@@ -1,0 +1,527 @@
+src/core/platform-plugin/__tests__/parity.test.ts
+  03f356246f933119 62
+docs/harmony-acceptance/screenshot.md
+  03f356246f933119 1-24
+docs/harmony-acceptance/batch.md
+  03f356246f933119 1-21
+docs/harmony-acceptance/react-native.md
+  03f356246f933119 1-20
+docs/harmony-acceptance/network.md
+  03f356246f933119 1-21
+docs/harmony-acceptance/press.md
+  03f356246f933119 1-26
+src/daemon/handlers/session-doctor-device.ts
+  03f356246f933119 228,244,254
+docs/harmony-acceptance/focus.md
+  03f356246f933119 1-26
+docs/harmony-acceptance/is.md
+  03f356246f933119 1-18
+docs/harmony-acceptance/swipe.md
+  03f356246f933119 1-36
+src/contracts/device-inventory.ts
+  03f356246f933119 25,66
+scripts/harmony-acceptance.ts
+  03f356246f933119 1-256
+docs/harmony-acceptance/gesture.md
+  03f356246f933119 1-40
+docs/harmony-acceptance/perf.md
+  03f356246f933119 1-21
+src/core/capabilities.ts
+  03f356246f933119 30,132
+src/platforms/harmony/devices.ts
+  03f356246f933119 1-28
+docs/harmony-acceptance/devices.md
+  03f356246f933119 1-24
+docs/harmony-acceptance/tv-remote.md
+  03f356246f933119 1-12
+src/__tests__/client-normalizers.test.ts
+  03f356246f933119 21
+src/commands/cli-grammar/flag-registry.test.ts
+  03f356246f933119 11
+src/replay/__tests__/script.test.ts
+  03f356246f933119 283
+docs/harmony-acceptance/app-switcher.md
+  03f356246f933119 1-17
+docs/harmony-acceptance/events.md
+  03f356246f933119 1-19
+src/commands/__tests__/command-surface-metadata.test.ts
+  03f356246f933119 50
+docs/harmony-acceptance/test.md
+  03f356246f933119 1-21
+docs/harmony-acceptance/alert.md
+  03f356246f933119 1-17
+docs/harmony-acceptance/back.md
+  03f356246f933119 1-17
+docs/harmony-acceptance/click.md
+  03f356246f933119 1-26
+docs/harmony-acceptance/keyboard.md
+  03f356246f933119 1-21
+src/daemon/request-lock-policy.ts
+  03f356246f933119 191,224
+docs/harmony-acceptance/reinstall.md
+  03f356246f933119 1-20
+docs/harmony-acceptance/scroll.md
+  03f356246f933119 1-26
+docs/harmony-acceptance/shutdown.md
+  03f356246f933119 1-12
+docs/harmony-acceptance/trace.md
+  03f356246f933119 1-20
+docs/harmony-acceptance/type.md
+  03f356246f933119 1-23
+src/contracts/gesture-plan.ts
+  03f356246f933119 54
+src/core/interactors/register-builtins.ts
+  03f356246f933119 102-123,133
+src/core/__tests__/harmony-interactor.test.ts
+  03f356246f933119 1-122
+docs/harmony-acceptance/boot.md
+  03f356246f933119 1-20
+docs/harmony-acceptance/push.md
+  03f356246f933119 1-21
+scripts/harmony-hdc-acceptance.ts
+  03f356246f933119 1-242
+docs/harmony-acceptance/longpress.md
+  03f356246f933119 1-28
+docs/harmony-acceptance/settings.md
+  03f356246f933119 1-27
+src/mcp/__tests__/command-tools.test.ts
+  03f356246f933119 504,561
+docs/harmony-acceptance/install.md
+  03f356246f933119 1-20
+src/core/command-descriptor/registry.ts
+  03f356246f933119 167-170,176,183,189,201,444,479,489,514,528,587,608,670,683,793,810,824,840,884,902,920,943,1061,1083,1113,1135
+src/kernel/snapshot.ts
+  03f356246f933119 88,96-97,102
+src/core/interactor-types.ts
+  03f356246f933119 81
+docs/harmony-acceptance/apps.md
+  03f356246f933119 1-25
+docs/harmony-acceptance/diff.md
+  03f356246f933119 1-19
+docs/harmony-acceptance/logs.md
+  03f356246f933119 1-22
+docs/harmony-acceptance/doctor.md
+  03f356246f933119 1-32
+docs/harmony-acceptance/snapshot.md
+  03f356246f933119 1-21
+src/kernel/device.ts
+  03f356246f933119 15,19
+docs/harmony-acceptance/appstate.md
+  03f356246f933119 1-20
+docs/harmony-acceptance/artifacts.md
+  03f356246f933119 1-22
+docs/harmony-acceptance/audio.md
+  03f356246f933119 1-21
+src/core/__tests__/capability-plugin-routing-parity.test.ts
+  03f356246f933119 166,179-183,185-191
+docs/harmony-acceptance/open.md
+  03f356246f933119 1-23
+docs/harmony-acceptance/prepare.md
+  03f356246f933119 1-20
+docs/harmony-acceptance/home.md
+  03f356246f933119 1-17
+src/core/platform-plugin/plugin.ts
+  03f356246f933119 10
+docs/harmony-acceptance/capabilities.md
+  03f356246f933119 1-60
+docs/harmony-acceptance/close.md
+  03f356246f933119 1-23
+docs/harmony-acceptance/replay.md
+  03f356246f933119 1-21
+docs/harmony-acceptance/trigger-app-event.md
+  03f356246f933119 1-20
+src/core/interactors/harmony.ts
+  03f356246f933119 1-245
+docs/harmony-acceptance/viewport.md
+  03f356246f933119 1-26
+docs/harmony-acceptance/install-from-source.md
+  03f356246f933119 1-21
+docs/harmony-acceptance/wait.md
+  03f356246f933119 1-18
+docs/harmony-acceptance/README.md
+  03f356246f933119 1-80
+docs/harmony-acceptance/record.md
+  03f356246f933119 1-20
+docs/harmony-acceptance/harmony-hdc-acceptance.md
+  03f356246f933119 1-469
+docs/harmony-acceptance/clipboard.md
+  03f356246f933119 1-23
+docs/harmony-acceptance/find.md
+  03f356246f933119 1-20
+docs/harmony-acceptance/fill.md
+  03f356246f933119 1-26
+docs/harmony-acceptance/orientation.md
+  03f356246f933119 1-23
+docs/harmony-acceptance/get.md
+  03f356246f933119 1-17
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "94dd3ac6de60d8f45768f473068db0a352f49a3c",
+  "prompts": {
+    "03f356246f933119": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "20998973-27ba-4ed2-839f-44396330c028",
+        "model": "glm-5.2"
+      },
+      "human_author": "赵桂雄",
+      "messages": [],
+      "total_additions": 4324,
+      "total_deletions": 1605,
+      "accepted_lines": 2742,
+      "overriden_lines": 5,
+      "per_file_stats": {
+        "src/daemon/handlers/session-doctor-device.ts": {
+          "additions": 3,
+          "deletions": 1,
+          "accepted_lines": 3
+        },
+        "src/core/__tests__/capability-plugin-routing-parity.test.ts": {
+          "additions": 13,
+          "deletions": 1,
+          "accepted_lines": 13
+        },
+        "docs/harmony-acceptance/longpress.md": {
+          "additions": 28,
+          "accepted_lines": 28
+        },
+        "src/core/command-descriptor/registry.ts": {
+          "additions": 29,
+          "deletions": 13,
+          "accepted_lines": 29
+        },
+        "docs/harmony-acceptance/settings.md": {
+          "additions": 27,
+          "accepted_lines": 27
+        },
+        "docs/harmony-acceptance/devices.md": {
+          "additions": 24,
+          "accepted_lines": 24
+        },
+        "docs/harmony-acceptance/appstate.md": {
+          "additions": 21,
+          "deletions": 1,
+          "accepted_lines": 20
+        },
+        "docs/harmony-acceptance/home.md": {
+          "additions": 21,
+          "deletions": 4,
+          "accepted_lines": 17
+        },
+        "docs/harmony-acceptance/audio.md": {
+          "additions": 23,
+          "deletions": 2,
+          "accepted_lines": 21
+        },
+        "docs/harmony-acceptance/logs.md": {
+          "additions": 22,
+          "accepted_lines": 22
+        },
+        "src/contracts/device-inventory.ts": {
+          "additions": 2,
+          "deletions": 1,
+          "accepted_lines": 2
+        },
+        "docs/harmony-acceptance/perf.md": {
+          "additions": 21,
+          "accepted_lines": 21
+        },
+        "docs/harmony-acceptance/wait.md": {
+          "additions": 18,
+          "accepted_lines": 18
+        },
+        "docs/harmony-acceptance/screenshot.md": {
+          "additions": 26,
+          "deletions": 2,
+          "accepted_lines": 24
+        },
+        "docs/harmony-acceptance/alert.md": {
+          "additions": 17,
+          "accepted_lines": 17
+        },
+        "docs/harmony-acceptance/apps.md": {
+          "additions": 25,
+          "accepted_lines": 25
+        },
+        "docs/harmony-acceptance/network.md": {
+          "additions": 21,
+          "accepted_lines": 21
+        },
+        "docs/harmony-acceptance/keyboard.md": {
+          "additions": 21,
+          "accepted_lines": 21
+        },
+        "docs/harmony-acceptance/snapshot.md": {
+          "additions": 21,
+          "accepted_lines": 21
+        },
+        "src/__tests__/client-normalizers.test.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "src/replay/__tests__/script.test.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "docs/harmony-acceptance/back.md": {
+          "additions": 21,
+          "deletions": 4,
+          "accepted_lines": 17
+        },
+        "docs/harmony-acceptance/push.md": {
+          "additions": 21,
+          "accepted_lines": 21
+        },
+        "src/contracts/gesture-plan.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "docs/harmony-acceptance/artifacts.md": {
+          "additions": 23,
+          "deletions": 1,
+          "accepted_lines": 22
+        },
+        "docs/harmony-acceptance/clipboard.md": {
+          "additions": 23,
+          "accepted_lines": 23
+        },
+        "docs/harmony-acceptance/test.md": {
+          "additions": 21,
+          "accepted_lines": 21
+        },
+        "docs/harmony-acceptance/tv-remote.md": {
+          "additions": 12,
+          "accepted_lines": 12
+        },
+        "docs/harmony-acceptance/app-switcher.md": {
+          "additions": 17,
+          "accepted_lines": 17
+        },
+        "docs/harmony-acceptance/diff.md": {
+          "additions": 21,
+          "deletions": 2,
+          "accepted_lines": 19
+        },
+        "docs/harmony-acceptance/find.md": {
+          "additions": 20,
+          "accepted_lines": 20
+        },
+        "docs/harmony-acceptance/events.md": {
+          "additions": 19,
+          "accepted_lines": 19
+        },
+        "src/platforms/harmony/devices.ts": {
+          "additions": 28,
+          "accepted_lines": 28
+        },
+        "src/core/interactors/harmony.ts": {
+          "additions": 246,
+          "deletions": 1,
+          "accepted_lines": 245
+        },
+        "docs/harmony-acceptance/longPress.md": {
+          "additions": 12,
+          "accepted_lines": 6,
+          "overriden_lines": 5
+        },
+        "docs/harmony-acceptance/harmony-hdc-acceptance.md": {
+          "additions": 1660,
+          "deletions": 1191,
+          "accepted_lines": 469
+        },
+        "docs/harmony-acceptance/capabilities.md": {
+          "additions": 62,
+          "deletions": 2,
+          "accepted_lines": 60
+        },
+        "docs/harmony-acceptance/doctor.md": {
+          "additions": 32,
+          "accepted_lines": 32
+        },
+        "docs/harmony-acceptance/replay.md": {
+          "additions": 21,
+          "accepted_lines": 21
+        },
+        "scripts/harmony-hdc-acceptance.ts": {
+          "additions": 555,
+          "deletions": 313,
+          "accepted_lines": 242
+        },
+        "docs/harmony-acceptance/boot.md": {
+          "additions": 20,
+          "accepted_lines": 20
+        },
+        "docs/harmony-acceptance/install.md": {
+          "additions": 20,
+          "accepted_lines": 20
+        },
+        "docs/harmony-acceptance/press.md": {
+          "additions": 26,
+          "accepted_lines": 26
+        },
+        "docs/harmony-acceptance/trace.md": {
+          "additions": 20,
+          "accepted_lines": 20
+        },
+        "src/core/__tests__/harmony-interactor.test.ts": {
+          "additions": 130,
+          "deletions": 8,
+          "accepted_lines": 122
+        },
+        "docs/harmony-acceptance/click.md": {
+          "additions": 26,
+          "accepted_lines": 26
+        },
+        "docs/harmony-acceptance/focus.md": {
+          "additions": 32,
+          "deletions": 6,
+          "accepted_lines": 26
+        },
+        "docs/harmony-acceptance/prepare.md": {
+          "additions": 20,
+          "accepted_lines": 20
+        },
+        "scripts/harmony-acceptance.ts": {
+          "additions": 261,
+          "deletions": 5,
+          "accepted_lines": 256
+        },
+        "docs/harmony-acceptance/get.md": {
+          "additions": 17,
+          "accepted_lines": 17
+        },
+        "src/mcp/__tests__/command-tools.test.ts": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 2
+        },
+        "docs/harmony-acceptance/reinstall.md": {
+          "additions": 20,
+          "accepted_lines": 20
+        },
+        "docs/harmony-acceptance/open.md": {
+          "additions": 23,
+          "accepted_lines": 23
+        },
+        "docs/harmony-acceptance/viewport.md": {
+          "additions": 26,
+          "accepted_lines": 26
+        },
+        "src/commands/__tests__/command-surface-metadata.test.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "src/kernel/snapshot.ts": {
+          "additions": 4,
+          "deletions": 3,
+          "accepted_lines": 4
+        },
+        "docs/harmony-acceptance/batch.md": {
+          "additions": 21,
+          "accepted_lines": 21
+        },
+        "src/core/interactors/register-builtins.ts": {
+          "additions": 23,
+          "accepted_lines": 23
+        },
+        "src/core/interactor-types.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "docs/harmony-acceptance/gesture.md": {
+          "additions": 43,
+          "deletions": 3,
+          "accepted_lines": 40
+        },
+        "docs/harmony-acceptance/swipe.md": {
+          "additions": 36,
+          "accepted_lines": 36
+        },
+        "docs/harmony-acceptance/fill.md": {
+          "additions": 26,
+          "accepted_lines": 26
+        },
+        "docs/harmony-acceptance/record.md": {
+          "additions": 20,
+          "accepted_lines": 20
+        },
+        "docs/harmony-acceptance/README.md": {
+          "additions": 105,
+          "deletions": 25,
+          "accepted_lines": 80
+        },
+        "src/commands/cli-grammar/flag-registry.test.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "docs/harmony-acceptance/close.md": {
+          "additions": 23,
+          "accepted_lines": 23
+        },
+        "docs/harmony-acceptance/orientation.md": {
+          "additions": 25,
+          "deletions": 2,
+          "accepted_lines": 23
+        },
+        "src/kernel/device.ts": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 2
+        },
+        "docs/harmony-acceptance/install-from-source.md": {
+          "additions": 21,
+          "accepted_lines": 21
+        },
+        "src/core/platform-plugin/__tests__/parity.test.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "docs/harmony-acceptance/react-native.md": {
+          "additions": 20,
+          "accepted_lines": 20
+        },
+        "docs/harmony-acceptance/shutdown.md": {
+          "additions": 12,
+          "accepted_lines": 12
+        },
+        "docs/harmony-acceptance/is.md": {
+          "additions": 18,
+          "accepted_lines": 18
+        },
+        "docs/harmony-acceptance/scroll.md": {
+          "additions": 30,
+          "deletions": 4,
+          "accepted_lines": 26
+        },
+        "src/core/platform-plugin/plugin.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "src/core/capabilities.ts": {
+          "additions": 2,
+          "deletions": 1,
+          "accepted_lines": 2
+        },
+        "docs/harmony-acceptance/type.md": {
+          "additions": 23,
+          "accepted_lines": 23
+        },
+        "docs/harmony-acceptance/trigger-app-event.md": {
+          "additions": 20,
+          "accepted_lines": 20
+        },
+        "src/daemon/request-lock-policy.ts": {
+          "additions": 2,
+          "accepted_lines": 2
+        }
+      }
+    }
+  }
+}
