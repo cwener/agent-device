@@ -1,0 +1,470 @@
+docs/harmony-acceptance/audio.md
+  f036a9ce13df6224 5-7,10,12
+src/core/command-descriptor/registry.ts
+  f036a9ce13df6224 167-169,492-494,551-556,573-575,723-726,858-860
+src/utils/parsing.ts
+  f036a9ce13df6224 120-121
+docs/harmony-acceptance/record.md
+  f036a9ce13df6224 5-7,10,12
+docs/harmony-acceptance/test.md
+  f036a9ce13df6224 21
+src/core/__tests__/harmony-interactor.test.ts
+  f036a9ce13df6224 45-57,60,73-76,80-95
+src/contracts/keyboard.ts
+  f036a9ce13df6224 16,23
+scripts/harmony-acceptance.ts
+  f036a9ce13df6224 97,99-100,103-104,106-108
+src/daemon/network-log.ts
+  f036a9ce13df6224 23
+src/commands/system/index.ts
+  f036a9ce13df6224 177
+src/daemon/handlers/session-open-target.ts
+  f036a9ce13df6224 107-113
+src/core/platform-inventory.ts
+  f036a9ce13df6224 33-37
+src/commands/system/output.ts
+  f036a9ce13df6224 35-41,73-77
+src/daemon/__tests__/applog-plugin-routing-parity.test.ts
+  f036a9ce13df6224 42,98
+docs/harmony-acceptance/gesture.md
+  f036a9ce13df6224 7
+src/core/interactors/register-builtins.ts
+  f036a9ce13df6224 12-29,131-139
+src/daemon/app-log.ts
+  f036a9ce13df6224 370-372,377-406
+docs/harmony-acceptance/prepare.md
+  f036a9ce13df6224 5-7,10,12
+docs/harmony-acceptance/capabilities.md
+  f036a9ce13df6224 7,15,47,53
+docs/harmony-acceptance/replay.md
+  f036a9ce13df6224 7,21
+src/daemon/handlers/session-perf.ts
+  f036a9ce13df6224 248,261-264,266,272-277,281-283,294,364-366,394-398,411-412,426-432,453-454,562-569
+src/daemon/handlers/session-state.ts
+  f036a9ce13df6224 131-143
+src/daemon/handlers/session-doctor-toolchain.ts
+  f036a9ce13df6224 30,32-33,37-46
+docs/harmony-acceptance/README.md
+  f036a9ce13df6224 6-7,16,25,52,68-70
+src/cli/parser/__tests__/cli-help-command-usage.test.ts
+  f036a9ce13df6224 378
+src/cli/commands/device.ts
+  f036a9ce13df6224 55-57
+src/core/__tests__/group-a-routing.acceptance.test.ts
+  f036a9ce13df6224 1-114
+src/core/__tests__/devices.acceptance.test.ts
+  f036a9ce13df6224 1-52
+src/contracts/app-state.ts
+  f036a9ce13df6224 30-34
+src/core/__tests__/capability-plugin-routing-parity.test.ts
+  f036a9ce13df6224 159-180,249-250,321-332
+src/daemon/handlers/session-inventory.ts
+  f036a9ce13df6224 154-164
+src/core/__tests__/capability-matrix.acceptance.test.ts
+  f036a9ce13df6224 1-105
+src/daemon/handlers/snapshot-alert.ts
+  f036a9ce13df6224 75-85
+docs/harmony-acceptance/perf.md
+  f036a9ce13df6224 15-16,20
+.autopilot/runtime/requirements/20260728-一次性解决以上所有问/state.md
+  f036a9ce13df6224 21,171-201,206-207
+src/daemon/handlers/session-replay.ts
+  f036a9ce13df6224 8-9,54-72,83-99
+src/daemon/handlers/install-source.ts
+  f036a9ce13df6224 52-57,92,167-187,361-374
+docs/harmony-acceptance/react-native.md
+  f036a9ce13df6224 15-16,20
+src/core/app-events.ts
+  f036a9ce13df6224 101-103
+src/daemon/handlers/session-doctor-app.ts
+  f036a9ce13df6224 74-78
+docs/harmony-acceptance/logs.md
+  f036a9ce13df6224 16-17,22
+src/daemon/resumable-upload.ts
+  f036a9ce13df6224 141-150
+src/core/__tests__/no-regression-exports.acceptance.test.ts
+  f036a9ce13df6224 1-47
+src/core/dispatch.ts
+  f036a9ce13df6224 429-431,435-462,641-651
+src/daemon/handlers/session-deploy.ts
+  f036a9ce13df6224 17,31-35,60-64,67-70,97-101,145-149,188,200-221,261-278
+src/contracts/device-inventory.ts
+  f036a9ce13df6224 9-14
+src/daemon/artifact-archive.ts
+  f036a9ce13df6224 9,26,77-80
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "f514a15a6ba32f926045d82f47dee9b739deced5",
+  "prompts": {
+    "6055528a6248b1c4": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "4487e5b1-bad6-4392-9f65-4e34a7a79569",
+        "model": "glm-5.2"
+      },
+      "human_author": "赵桂雄",
+      "messages": [],
+      "total_additions": 9,
+      "total_deletions": 5,
+      "accepted_lines": 9,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "server.json": {
+          "additions": 3,
+          "deletions": 3,
+          "accepted_lines": 3
+        },
+        "package.json": {
+          "additions": 6,
+          "deletions": 2,
+          "accepted_lines": 6
+        }
+      }
+    },
+    "f036a9ce13df6224": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "da9ac19c-fb15-45ac-b1a3-9a52712d6084",
+        "model": "glm-5.2"
+      },
+      "human_author": "赵桂雄",
+      "messages": [],
+      "total_additions": 1200,
+      "total_deletions": 1193,
+      "accepted_lines": 996,
+      "overriden_lines": 16,
+      "per_file_stats": {
+        "src/daemon/handlers/install-source.ts": {
+          "additions": 50,
+          "deletions": 11,
+          "accepted_lines": 42
+        },
+        "src/daemon/app-log.ts": {
+          "additions": 35,
+          "accepted_lines": 35
+        },
+        "src/core/__tests__/group-a-routing.acceptance.test.ts": {
+          "additions": 138,
+          "deletions": 24,
+          "accepted_lines": 114
+        },
+        ".autopilot/runtime/requirements/20260728-一次性解决以上所有问/state.md": {
+          "additions": 37,
+          "deletions": 4,
+          "accepted_lines": 34,
+          "overriden_lines": 2
+        },
+        "src/core/command-descriptor/registry.ts": {
+          "additions": 33,
+          "deletions": 13,
+          "accepted_lines": 23
+        },
+        "src/daemon/resumable-upload.ts": {
+          "additions": 10,
+          "deletions": 1,
+          "accepted_lines": 10
+        },
+        "docs/harmony-acceptance/react-native.md": {
+          "additions": 3,
+          "deletions": 3,
+          "accepted_lines": 3
+        },
+        "src/daemon/handlers/session-perf.ts": {
+          "additions": 62,
+          "deletions": 24,
+          "accepted_lines": 47
+        },
+        "src/core/dispatch.ts": {
+          "additions": 44,
+          "accepted_lines": 44
+        },
+        "docs/harmony-acceptance/artifacts.md": {
+          "additions": 3,
+          "deletions": 3,
+          "overriden_lines": 1
+        },
+        "docs/harmony-acceptance/swipe.md": {
+          "additions": 4,
+          "deletions": 4,
+          "accepted_lines": 1
+        },
+        "docs/harmony-acceptance/orientation.md": {
+          "additions": 1,
+          "deletions": 1,
+          "overriden_lines": 1
+        },
+        "src/contracts/device-inventory.ts": {
+          "additions": 6,
+          "deletions": 1,
+          "accepted_lines": 6
+        },
+        "src/core/interactors/register-builtins.ts": {
+          "additions": 35,
+          "deletions": 9,
+          "accepted_lines": 27
+        },
+        "src/contracts/keyboard.ts": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 2
+        },
+        "docs/harmony-acceptance/audio.md": {
+          "additions": 5,
+          "deletions": 14,
+          "accepted_lines": 5
+        },
+        "src/core/__tests__/harmony-interactor.test.ts": {
+          "additions": 46,
+          "deletions": 21,
+          "accepted_lines": 34
+        },
+        "docs/harmony-acceptance/test.md": {
+          "additions": 19,
+          "deletions": 19,
+          "accepted_lines": 14
+        },
+        "src/daemon/handlers/session-doctor-toolchain.ts": {
+          "additions": 16,
+          "accepted_lines": 16
+        },
+        "docs/harmony-acceptance/doctor.md": {
+          "additions": 1,
+          "deletions": 1,
+          "overriden_lines": 1
+        },
+        "src/cli/parser/__tests__/cli-help-command-usage.test.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        ".agent-device/test-artifacts/a7a213fa4305b7d6/smoke.ad/attempt-1/replay.ad": {
+          "additions": 3,
+          "accepted_lines": 3
+        },
+        "docs/harmony-acceptance/screenshot.md": {
+          "additions": 2,
+          "deletions": 2,
+          "overriden_lines": 1
+        },
+        "docs/harmony-acceptance/network.md": {
+          "additions": 1,
+          "deletions": 1,
+          "overriden_lines": 1
+        },
+        "src/commands/system/index.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "src/cli/commands/device.ts": {
+          "additions": 3,
+          "accepted_lines": 3
+        },
+        "docs/harmony-acceptance/devices.md": {
+          "additions": 1,
+          "deletions": 1,
+          "overriden_lines": 1
+        },
+        "src/core/__tests__/capability-matrix.acceptance.test.ts": {
+          "additions": 109,
+          "deletions": 4,
+          "accepted_lines": 105
+        },
+        "docs/harmony-acceptance/find.md": {
+          "additions": 1,
+          "deletions": 1,
+          "overriden_lines": 1
+        },
+        "docs/harmony-acceptance/replay.md": {
+          "additions": 20,
+          "deletions": 20,
+          "accepted_lines": 15
+        },
+        "docs/harmony-acceptance/wait.md": {
+          "additions": 1,
+          "deletions": 1,
+          "overriden_lines": 1
+        },
+        "docs/harmony-acceptance/perf.md": {
+          "additions": 3,
+          "deletions": 4,
+          "accepted_lines": 3
+        },
+        ".autopilot/runtime/requirements/20260728-一次性解决以上所有问/acceptance-staging/capability-matrix.acceptance.test.ts": {
+          "deletions": 105
+        },
+        ".agent-device/test-artifacts/a7a213fa4305b7d6/smoke.ad/attempt-1/replay-timing.ndjson": {
+          "additions": 10,
+          "accepted_lines": 10
+        },
+        "docs/harmony-acceptance/prepare.md": {
+          "additions": 5,
+          "deletions": 13,
+          "accepted_lines": 5
+        },
+        "src/core/__tests__/devices.acceptance.test.ts": {
+          "additions": 52,
+          "accepted_lines": 52
+        },
+        "src/commands/system/output.ts": {
+          "additions": 12,
+          "accepted_lines": 12
+        },
+        "docs/harmony-acceptance/diff.md": {
+          "additions": 2,
+          "deletions": 2,
+          "overriden_lines": 1
+        },
+        "src/contracts/app-state.ts": {
+          "additions": 5,
+          "accepted_lines": 5
+        },
+        "docs/harmony-acceptance/scroll.md": {
+          "additions": 1,
+          "deletions": 1,
+          "overriden_lines": 1
+        },
+        "src/daemon/handlers/session-state.ts": {
+          "additions": 13,
+          "accepted_lines": 13
+        },
+        "src/daemon/handlers/snapshot-alert.ts": {
+          "additions": 11,
+          "accepted_lines": 11
+        },
+        ".autopilot/runtime/requirements/20260728-一次性解决以上所有问/acceptance-staging/group-a-routing.acceptance.test.ts": {
+          "deletions": 138
+        },
+        "docs/harmony-acceptance/app-switcher.md": {
+          "additions": 1,
+          "deletions": 1,
+          "overriden_lines": 1
+        },
+        "src/daemon/artifact-archive.ts": {
+          "additions": 6,
+          "deletions": 3,
+          "accepted_lines": 6
+        },
+        "docs/harmony-acceptance/home.md": {
+          "additions": 1,
+          "deletions": 1,
+          "overriden_lines": 1
+        },
+        "docs/harmony-acceptance/apps.md": {
+          "additions": 1,
+          "deletions": 1,
+          "overriden_lines": 1
+        },
+        "src/core/__tests__/capability-plugin-routing-parity.test.ts": {
+          "additions": 45,
+          "deletions": 10,
+          "accepted_lines": 36
+        },
+        "src/daemon/network-log.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "src/utils/parsing.ts": {
+          "additions": 2,
+          "deletions": 1,
+          "accepted_lines": 2
+        },
+        "scripts/harmony-acceptance.ts": {
+          "additions": 11,
+          "deletions": 11,
+          "accepted_lines": 8
+        },
+        "src/core/app-events.ts": {
+          "additions": 3,
+          "deletions": 1,
+          "accepted_lines": 3
+        },
+        "docs/harmony-acceptance/clipboard.md": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 1
+        },
+        "src/daemon/handlers/session-replay.ts": {
+          "additions": 61,
+          "deletions": 24,
+          "accepted_lines": 38
+        },
+        "src/daemon/handlers/session-deploy.ts": {
+          "additions": 70,
+          "deletions": 5,
+          "accepted_lines": 69
+        },
+        "src/daemon/__tests__/applog-plugin-routing-parity.test.ts": {
+          "additions": 2,
+          "accepted_lines": 2
+        },
+        "src/daemon/handlers/session-open-target.ts": {
+          "additions": 7,
+          "accepted_lines": 7
+        },
+        "docs/harmony-acceptance/harmony-hdc-acceptance.md": {
+          "deletions": 469
+        },
+        "docs/harmony-acceptance/logs.md": {
+          "additions": 20,
+          "deletions": 20,
+          "accepted_lines": 15
+        },
+        ".agent-device/test-artifacts/a7a213fa4305b7d6/smoke.ad/attempt-1/result.txt": {
+          "additions": 6,
+          "accepted_lines": 6
+        },
+        "docs/harmony-acceptance/README.md": {
+          "additions": 69,
+          "deletions": 69,
+          "accepted_lines": 26
+        },
+        "src/daemon/handlers/session-inventory.ts": {
+          "additions": 11,
+          "accepted_lines": 11
+        },
+        "docs/harmony-acceptance/gesture.md": {
+          "additions": 3,
+          "deletions": 3,
+          "accepted_lines": 1
+        },
+        "src/core/platform-inventory.ts": {
+          "additions": 5,
+          "accepted_lines": 5
+        },
+        "docs/harmony-acceptance/is.md": {
+          "additions": 1,
+          "deletions": 1,
+          "overriden_lines": 1
+        },
+        "src/core/__tests__/no-regression-exports.acceptance.test.ts": {
+          "additions": 47,
+          "accepted_lines": 47
+        },
+        "docs/harmony-acceptance/record.md": {
+          "additions": 5,
+          "deletions": 13,
+          "accepted_lines": 5
+        },
+        "docs/harmony-acceptance/capabilities.md": {
+          "additions": 8,
+          "deletions": 8,
+          "accepted_lines": 6
+        },
+        "src/daemon/handlers/session-doctor-app.ts": {
+          "additions": 5,
+          "accepted_lines": 5
+        },
+        ".autopilot/runtime/requirements/20260728-一次性解决以上所有问/acceptance-staging/no-regression-exports.acceptance.test.ts": {
+          "deletions": 47
+        },
+        ".autopilot/runtime/requirements/20260728-一次性解决以上所有问/acceptance-staging/devices.acceptance.test.ts": {
+          "deletions": 52
+        }
+      }
+    }
+  }
+}
