@@ -1,0 +1,43 @@
+.gitignore
+  f036a9ce13df6224 43-45
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "d3847fcb2efdabf85e724f889d7ec93a103baf5b",
+  "prompts": {
+    "f036a9ce13df6224": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "da9ac19c-fb15-45ac-b1a3-9a52712d6084",
+        "model": "glm-5.2"
+      },
+      "human_author": "赵桂雄",
+      "messages": [],
+      "total_additions": 5,
+      "total_deletions": 3,
+      "accepted_lines": 18,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "server.json": {
+          "accepted_lines": 3
+        },
+        ".autopilot/runtime/requirements/20260728-之前的-harmony-没有支持/state.md": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 2
+        },
+        "package.json": {
+          "accepted_lines": 10
+        },
+        ".gitignore": {
+          "additions": 3,
+          "accepted_lines": 3
+        },
+        ".autopilot/runtime/active.ptr": {
+          "deletions": 1
+        }
+      }
+    }
+  }
+}
