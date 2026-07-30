@@ -1,0 +1,30 @@
+.autopilot/knowledge/index.md
+  25fd7b549e924c90 4
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "d7dd90a1a6383cf0f2a505c69a17a6007b6d2d22",
+  "prompts": {
+    "25fd7b549e924c90": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "d1aeb5df-d943-42cc-9a36-cf7aa4212224",
+        "model": "glm-5.2"
+      },
+      "human_author": "赵桂雄",
+      "messages": [],
+      "total_additions": 1,
+      "total_deletions": 1,
+      "accepted_lines": 1,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        ".autopilot/knowledge/index.md": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        }
+      }
+    }
+  }
+}
