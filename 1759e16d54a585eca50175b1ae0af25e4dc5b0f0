@@ -1,0 +1,36 @@
+.autopilot/knowledge/domains/harmony.md
+  25fd7b549e924c90 74-85
+.autopilot/knowledge/index.md
+  25fd7b549e924c90 4
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "1759e16d54a585eca50175b1ae0af25e4dc5b0f0",
+  "prompts": {
+    "25fd7b549e924c90": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "d1aeb5df-d943-42cc-9a36-cf7aa4212224",
+        "model": "glm-5.2"
+      },
+      "human_author": "赵桂雄",
+      "messages": [],
+      "total_additions": 13,
+      "total_deletions": 1,
+      "accepted_lines": 13,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        ".autopilot/knowledge/domains/harmony.md": {
+          "additions": 12,
+          "accepted_lines": 12
+        },
+        ".autopilot/knowledge/index.md": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        }
+      }
+    }
+  }
+}
