@@ -1,0 +1,42 @@
+src/platforms/apple/core/__tests__/runner-xctestrun.test.ts
+  7e29fe9573cfaae2 268-301
+scripts/build-xcuitest-apple.sh
+  7e29fe9573cfaae2 73-90,144,150-158,180
+scripts/write-xcuitest-cache-metadata.mjs
+  7e29fe9573cfaae2 236,244,256
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "9d4e85cdc7b46a0ecdfbb257d4a22b73896eb95b",
+  "prompts": {
+    "7e29fe9573cfaae2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fec4c-aa82-79f0-acd9-c05f428726f9",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "XieHaojie",
+      "messages": [],
+      "total_additions": 71,
+      "total_deletions": 1,
+      "accepted_lines": 71,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "src/platforms/apple/core/__tests__/runner-xctestrun.test.ts": {
+          "additions": 34,
+          "accepted_lines": 34
+        },
+        "scripts/build-xcuitest-apple.sh": {
+          "additions": 29,
+          "deletions": 1,
+          "accepted_lines": 29
+        },
+        "scripts/write-xcuitest-cache-metadata.mjs": {
+          "additions": 8,
+          "accepted_lines": 8
+        }
+      }
+    }
+  }
+}

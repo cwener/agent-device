@@ -1,18 +1,12 @@
-src/core/command-descriptor/registry.ts
-  1bc2f85a1e0b5ca9 255-268,1236
-src/utils/__tests__/daemon-client.test.ts
-  1bc2f85a1e0b5ca9 404-411,414-416
-src/core/command-descriptor/types.ts
-  1bc2f85a1e0b5ca9 46-49,54-55
-src/daemon/client/daemon-client-timeout.ts
-  1bc2f85a1e0b5ca9 28,42,75-81
-src/commands/command-explain.ts
-  1bc2f85a1e0b5ca9 275-277
+src/daemon/code-signature.test.ts
+  1bc2f85a1e0b5ca9 1-60,62-65,67-77
+src/daemon/code-signature.ts
+  1bc2f85a1e0b5ca9 38-39
 ---
 {
   "schema_version": "authorship/3.0.0",
   "git_ai_version": "1.2.8-ntes.9",
-  "base_commit_sha": "13e6943910bbc82ac5f81e706d6e434a355ccb9c",
+  "base_commit_sha": "452bc31c0db0319d5e090012e391bcdb353b79b7",
   "prompts": {
     "1bc2f85a1e0b5ca9": {
       "agent_id": {
@@ -24,14 +18,9 @@ src/commands/command-explain.ts
       "messages": [],
       "total_additions": 56,
       "total_deletions": 5,
-      "accepted_lines": 376,
-      "overriden_lines": 2,
+      "accepted_lines": 77,
+      "overriden_lines": 0,
       "per_file_stats": {
-        "src/core/command-descriptor/registry.ts": {
-          "additions": 17,
-          "deletions": 3,
-          "accepted_lines": 16
-        },
         "src/core/command-descriptor/types.ts": {
           "additions": 6,
           "deletions": 1,
@@ -47,15 +36,20 @@ src/commands/command-explain.ts
         "src/daemon/app-capability-loopback-provider.ts": {
           "accepted_lines": 200
         },
+        "src/utils/__tests__/daemon-client.test.ts": {
+          "additions": 19,
+          "accepted_lines": 11,
+          "overriden_lines": 2
+        },
         "src/commands/command-explain.ts": {
           "additions": 3,
           "deletions": 1,
           "accepted_lines": 3
         },
-        "src/utils/__tests__/daemon-client.test.ts": {
-          "additions": 19,
-          "accepted_lines": 11,
-          "overriden_lines": 2
+        "src/core/command-descriptor/registry.ts": {
+          "additions": 17,
+          "deletions": 3,
+          "accepted_lines": 16
         }
       }
     }
