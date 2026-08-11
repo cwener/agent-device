@@ -1,0 +1,48 @@
+packages/kernel/src/device.ts
+  7e29fe9573cfaae2 252-253,255,264-270,272-294,296-303,310,320
+src/core/command-descriptor/registry.ts
+  7e29fe9573cfaae2 353-382,994,1024
+src/daemon/request-lock-policy.ts
+  7e29fe9573cfaae2 224-236,241-244
+src/platforms/harmony/snapshot.ts
+  7e29fe9573cfaae2 57,62-122
+src/platforms/apple/core/apple-runner-platform.ts
+  7e29fe9573cfaae2 152,155,165-174,182-183
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "976e7914560edaf7ce2d939af4db75c269773ad8",
+  "prompts": {
+    "7e29fe9573cfaae2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fec4c-aa82-79f0-acd9-c05f428726f9",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "XieHaojie",
+      "messages": [],
+      "total_additions": 0,
+      "total_deletions": 0,
+      "accepted_lines": 173,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "src/core/command-descriptor/registry.ts": {
+          "accepted_lines": 32
+        },
+        "src/daemon/request-lock-policy.ts": {
+          "accepted_lines": 17
+        },
+        "src/platforms/harmony/snapshot.ts": {
+          "accepted_lines": 64
+        },
+        "src/platforms/apple/core/apple-runner-platform.ts": {
+          "accepted_lines": 14
+        },
+        "packages/kernel/src/device.ts": {
+          "accepted_lines": 46
+        }
+      }
+    }
+  }
+}
