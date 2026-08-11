@@ -1,0 +1,671 @@
+docs/app-capability-control-plane.md
+  7e29fe9573cfaae2 64-85
+src/commands/app-capability/index.test.ts
+  7e29fe9573cfaae2 3-7,10-14,16-18
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "3c6dd70cdc1d1c744f64885b087d63628828b705",
+  "prompts": {
+    "1bc2f85a1e0b5ca9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fdb19-4211-7c00-bbfc-ef4333894260",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "XieHaojie",
+      "messages": [],
+      "total_additions": 0,
+      "total_deletions": 0,
+      "accepted_lines": 329,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "src/daemon/app-capability-loopback-provider.ts": {
+          "accepted_lines": 200
+        },
+        "packages/contracts/src/app-capability.ts": {
+          "accepted_lines": 129
+        }
+      }
+    },
+    "7e29fe9573cfaae2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fec4c-aa82-79f0-acd9-c05f428726f9",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "XieHaojie",
+      "messages": [],
+      "total_additions": 39,
+      "total_deletions": 0,
+      "accepted_lines": 36,
+      "overriden_lines": 1,
+      "per_file_stats": {
+        "src/commands/app-capability/index.test.ts": {
+          "additions": 17,
+          "accepted_lines": 14,
+          "overriden_lines": 1
+        },
+        "docs/app-capability-control-plane.md": {
+          "additions": 22,
+          "accepted_lines": 22
+        }
+      }
+    }
+  }
+}
+
+src/platforms/harmony/__tests__/screenshot.test.ts
+  7e29fe9573cfaae2 1-22,24-27
+packages/kernel/src/device.ts
+  7e29fe9573cfaae2 15,19-27,101-105,356-357,367-370
+src/commands/cli-grammar/flag-registry.test.ts
+  7e29fe9573cfaae2 14
+packages/selectors/src/internal/match.test.ts
+  7e29fe9573cfaae2 98-125
+packages/contracts/src/snapshot.test.ts
+  7e29fe9573cfaae2 29-31
+src/platforms/harmony/plugin.ts
+  7e29fe9573cfaae2 1-21
+src/cli/parser/cli-help.ts
+  7e29fe9573cfaae2 86
+packages/kernel/src/snapshot.ts
+  7e29fe9573cfaae2 94-95,141-147,153,161-163
+src/platforms/harmony/__tests__/snapshot.test.ts
+  7e29fe9573cfaae2 1-74
+src/platforms/harmony/__tests__/devices.test.ts
+  7e29fe9573cfaae2 1-54
+src/platforms/harmony/screenshot.ts
+  7e29fe9573cfaae2 1-19
+packages/contracts/src/platform-plugin.ts
+  7e29fe9573cfaae2 9
+src/platforms/harmony/interactor.ts
+  7e29fe9573cfaae2 1-65
+src/platforms/harmony/__tests__/app-lifecycle.test.ts
+  7e29fe9573cfaae2 1-52
+packages/contracts/src/interactor-types.ts
+  7e29fe9573cfaae2 154
+src/platforms/harmony/devices.ts
+  7e29fe9573cfaae2 1-40
+src/daemon/handlers/session-doctor-device.ts
+  7e29fe9573cfaae2 228,242
+packages/contracts/src/client-device-view.ts
+  7e29fe9573cfaae2 30-32,61
+src/commands/app-capability/index.test.ts
+  7e29fe9573cfaae2 10,12-14
+packages/ad-script/src/internal/__tests__/script.test.ts
+  7e29fe9573cfaae2 348
+packages/selectors/src/internal/parse.ts
+  7e29fe9573cfaae2 9,41
+src/platforms/harmony/device-ready.ts
+  7e29fe9573cfaae2 1-54
+src/core/command-descriptor/registry.ts
+  7e29fe9573cfaae2 181,192-196,198-201,224-229,807,820,834,920,944-949,968-973,992-997,1021-1026,1044,1056,1077,1199
+src/cli/parser/__tests__/cli-help-topics.test.ts
+  7e29fe9573cfaae2 104
+src/__tests__/contracts/platform-plugin-parity.test.ts
+  7e29fe9573cfaae2 25,47,70
+packages/contracts/src/device-inventory.ts
+  7e29fe9573cfaae2 12,31,70
+packages/contracts/src/gesture-plan.ts
+  7e29fe9573cfaae2 61
+src/platforms/harmony/snapshot.ts
+  7e29fe9573cfaae2 1-163
+src/core/capabilities.ts
+  7e29fe9573cfaae2 31,136-143
+src/daemon/request-lock-policy.ts
+  7e29fe9573cfaae2 196,231-232
+src/platforms/harmony/__tests__/plugin.test.ts
+  7e29fe9573cfaae2 1-30,32-36
+src/platforms/harmony/app-lifecycle.ts
+  7e29fe9573cfaae2 1-62
+src/client/client-normalizers.ts
+  7e29fe9573cfaae2 162,175-177
+src/core/platform-inventory.ts
+  7e29fe9573cfaae2 33-37
+src/core/__tests__/capabilities.test.ts
+  7e29fe9573cfaae2 57-64,232-269,271
+packages/selectors/src/internal/__tests__/property-arbitraries.ts
+  7e29fe9573cfaae2 12
+src/commands/__tests__/command-surface-metadata.test.ts
+  7e29fe9573cfaae2 140
+src/core/platform-inventory.test.ts
+  7e29fe9573cfaae2 5-11,14,17,25-26,63,84-86,102,109
+src/core/__tests__/capability-plugin-routing-parity.test.ts
+  7e29fe9573cfaae2 189
+src/platforms/harmony/input-actions.ts
+  7e29fe9573cfaae2 1-46,48-147
+src/utils/__tests__/device.test.ts
+  7e29fe9573cfaae2 52,67-73,92-99,107
+src/core/interactors/register-builtins.ts
+  7e29fe9573cfaae2 5,110
+src/platforms/harmony/__tests__/input-actions.test.ts
+  7e29fe9573cfaae2 1-106,108-137
+src/__tests__/client-normalizers.test.ts
+  7e29fe9573cfaae2 21-22,24
+src/platforms/harmony/__tests__/device-ready.test.ts
+  7e29fe9573cfaae2 1-20,22-51
+packages/contracts/src/snapshot-text.ts
+  7e29fe9573cfaae2 23-30
+src/platforms/harmony/hdc.ts
+  7e29fe9573cfaae2 1-101
+packages/contracts/src/device-inventory.test.ts
+  7e29fe9573cfaae2 9,13,19,22-28,42
+packages/selectors/src/internal/match.ts
+  7e29fe9573cfaae2 30-31
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "892f02032f0812312d0d016ed8146ba0cd8bea12",
+  "prompts": {
+    "1bc2f85a1e0b5ca9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fdb19-4211-7c00-bbfc-ef4333894260",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "XieHaojie",
+      "messages": [],
+      "total_additions": 0,
+      "total_deletions": 0,
+      "accepted_lines": 329,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "src/daemon/app-capability-loopback-provider.ts": {
+          "accepted_lines": 200
+        },
+        "packages/contracts/src/app-capability.ts": {
+          "accepted_lines": 129
+        }
+      }
+    },
+    "7e29fe9573cfaae2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fec4c-aa82-79f0-acd9-c05f428726f9",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "XieHaojie",
+      "messages": [],
+      "total_additions": 1556,
+      "total_deletions": 174,
+      "accepted_lines": 1378,
+      "overriden_lines": 8,
+      "per_file_stats": {
+        "src/platforms/harmony/__tests__/screenshot.test.ts": {
+          "additions": 35,
+          "accepted_lines": 26,
+          "overriden_lines": 1
+        },
+        "src/platforms/harmony/__tests__/plugin.test.ts": {
+          "additions": 39,
+          "accepted_lines": 35,
+          "overriden_lines": 1
+        },
+        "src/core/platform-inventory.ts": {
+          "additions": 5,
+          "accepted_lines": 5
+        },
+        "packages/contracts/src/snapshot-text.ts": {
+          "additions": 8,
+          "accepted_lines": 8
+        },
+        "src/platforms/harmony/snapshot.ts": {
+          "additions": 172,
+          "deletions": 9,
+          "accepted_lines": 163
+        },
+        "src/core/interactors/register-builtins.ts": {
+          "additions": 2,
+          "accepted_lines": 2
+        },
+        "src/platforms/harmony/__tests__/devices.test.ts": {
+          "additions": 59,
+          "deletions": 5,
+          "accepted_lines": 54
+        },
+        "src/platforms/harmony/screenshot.ts": {
+          "additions": 31,
+          "deletions": 12,
+          "accepted_lines": 19
+        },
+        "src/platforms/harmony/__tests__/snapshot.test.ts": {
+          "additions": 82,
+          "deletions": 8,
+          "accepted_lines": 74
+        },
+        "packages/contracts/src/platform-plugin.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "packages/contracts/src/device-inventory.test.ts": {
+          "additions": 12,
+          "deletions": 2,
+          "accepted_lines": 12
+        },
+        "src/core/platform-inventory.test.ts": {
+          "additions": 19,
+          "deletions": 6,
+          "accepted_lines": 19
+        },
+        "packages/selectors/src/internal/match.test.ts": {
+          "additions": 28,
+          "accepted_lines": 28
+        },
+        "packages/contracts/src/client-device-view.ts": {
+          "additions": 6,
+          "accepted_lines": 6
+        },
+        "src/platforms/harmony/__tests__/input-actions.test.ts": {
+          "additions": 150,
+          "deletions": 11,
+          "accepted_lines": 136,
+          "overriden_lines": 1
+        },
+        "src/__tests__/client-normalizers.test.ts": {
+          "additions": 9,
+          "deletions": 1,
+          "accepted_lines": 3,
+          "overriden_lines": 1
+        },
+        "src/core/__tests__/capability-plugin-routing-parity.test.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "src/mcp/__tests__/command-tools.test.ts": {
+          "additions": 18,
+          "deletions": 2,
+          "overriden_lines": 2
+        },
+        "src/platforms/harmony/__tests__/app-lifecycle.test.ts": {
+          "additions": 60,
+          "deletions": 8,
+          "accepted_lines": 52
+        },
+        "src/core/capabilities.ts": {
+          "additions": 9,
+          "deletions": 1,
+          "accepted_lines": 9
+        },
+        "src/commands/app-capability/index.test.ts": {
+          "additions": 4,
+          "deletions": 3,
+          "accepted_lines": 4
+        },
+        "src/core/command-descriptor/registry.ts": {
+          "additions": 52,
+          "deletions": 18,
+          "accepted_lines": 49
+        },
+        "src/platforms/harmony/devices.ts": {
+          "additions": 48,
+          "deletions": 8,
+          "accepted_lines": 40
+        },
+        "src/cli/parser/__tests__/cli-help-topics.test.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "src/cli/parser/cli-help.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "src/utils/__tests__/device.test.ts": {
+          "additions": 18,
+          "deletions": 2,
+          "accepted_lines": 18
+        },
+        "src/commands/cli-grammar/flag-registry.test.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "packages/selectors/src/internal/__tests__/property-arbitraries.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "src/client/client-normalizers.ts": {
+          "additions": 4,
+          "deletions": 2,
+          "accepted_lines": 4
+        },
+        "src/commands/__tests__/command-surface-metadata.test.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "src/platforms/harmony/hdc.ts": {
+          "additions": 108,
+          "deletions": 7,
+          "accepted_lines": 101
+        },
+        "src/daemon/request-lock-policy.ts": {
+          "additions": 3,
+          "accepted_lines": 3
+        },
+        "packages/contracts/src/gesture-plan.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "packages/contracts/src/snapshot.test.ts": {
+          "additions": 3,
+          "accepted_lines": 3
+        },
+        "packages/kernel/src/snapshot.ts": {
+          "additions": 13,
+          "deletions": 2,
+          "accepted_lines": 13
+        },
+        "packages/kernel/src/device.ts": {
+          "additions": 21,
+          "deletions": 6,
+          "accepted_lines": 21
+        },
+        "packages/selectors/src/internal/match.ts": {
+          "additions": 2,
+          "accepted_lines": 2
+        },
+        "src/platforms/harmony/app-lifecycle.ts": {
+          "additions": 69,
+          "deletions": 7,
+          "accepted_lines": 62
+        },
+        "packages/selectors/src/internal/parse.ts": {
+          "additions": 2,
+          "accepted_lines": 2
+        },
+        "src/platforms/harmony/device-ready.ts": {
+          "additions": 54,
+          "accepted_lines": 54
+        },
+        "src/platforms/harmony/input-actions.ts": {
+          "additions": 181,
+          "deletions": 31,
+          "accepted_lines": 146,
+          "overriden_lines": 1
+        },
+        "src/core/__tests__/capabilities.test.ts": {
+          "additions": 51,
+          "accepted_lines": 51
+        },
+        "packages/contracts/src/interactor-types.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "packages/ad-script/src/internal/__tests__/script.test.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "src/__tests__/contracts/platform-plugin-parity.test.ts": {
+          "additions": 3,
+          "accepted_lines": 3
+        },
+        "src/platforms/harmony/plugin.ts": {
+          "additions": 21,
+          "accepted_lines": 21
+        },
+        "src/platforms/harmony/__tests__/device-ready.test.ts": {
+          "additions": 58,
+          "accepted_lines": 50,
+          "overriden_lines": 1
+        },
+        "src/daemon/handlers/session-doctor-device.ts": {
+          "additions": 2,
+          "deletions": 1,
+          "accepted_lines": 2
+        },
+        "packages/contracts/src/device-inventory.ts": {
+          "additions": 3,
+          "deletions": 1,
+          "accepted_lines": 3
+        },
+        "src/platforms/harmony/interactor.ts": {
+          "additions": 82,
+          "deletions": 17,
+          "accepted_lines": 65
+        }
+      }
+    }
+  }
+}
+
+src/utils/parsing.ts
+  7e29fe9573cfaae2 2-7,121
+src/platforms/harmony/__tests__/input-actions.test.ts
+  7e29fe9573cfaae2 10,40-43,80-112
+src/platforms/harmony/device-ready.ts
+  7e29fe9573cfaae2 4,11-42
+src/platforms/harmony/input-actions.ts
+  7e29fe9573cfaae2 5,9-13,49-54,58-70,85-107
+src/platforms/harmony/interactor.ts
+  7e29fe9573cfaae2 59
+src/utils/__tests__/parsing.test.ts
+  7e29fe9573cfaae2 1-21
+src/platforms/harmony/__tests__/plugin.test.ts
+  7e29fe9573cfaae2 4-5,39-60
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "6a680f65103ec9373c484253a84f4ebf77e8740a",
+  "prompts": {
+    "1bc2f85a1e0b5ca9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fdb19-4211-7c00-bbfc-ef4333894260",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "XieHaojie",
+      "messages": [],
+      "total_additions": 0,
+      "total_deletions": 0,
+      "accepted_lines": 329,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "packages/contracts/src/app-capability.ts": {
+          "accepted_lines": 129
+        },
+        "src/daemon/app-capability-loopback-provider.ts": {
+          "accepted_lines": 200
+        }
+      }
+    },
+    "7e29fe9573cfaae2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fec4c-aa82-79f0-acd9-c05f428726f9",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "XieHaojie",
+      "messages": [],
+      "total_additions": 186,
+      "total_deletions": 87,
+      "accepted_lines": 175,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "src/utils/parsing.ts": {
+          "additions": 7,
+          "deletions": 9,
+          "accepted_lines": 7
+        },
+        "src/platforms/harmony/__tests__/input-actions.test.ts": {
+          "additions": 40,
+          "deletions": 1,
+          "accepted_lines": 40
+        },
+        "src/platforms/harmony/device-ready.ts": {
+          "additions": 33,
+          "deletions": 31,
+          "accepted_lines": 33
+        },
+        "src/utils/__tests__/parsing.test.ts": {
+          "additions": 21,
+          "accepted_lines": 21
+        },
+        "src/platforms/harmony/input-actions.ts": {
+          "additions": 48,
+          "deletions": 34,
+          "accepted_lines": 48
+        },
+        "src/platforms/harmony/__tests__/plugin.test.ts": {
+          "additions": 36,
+          "deletions": 11,
+          "accepted_lines": 25
+        },
+        "src/platforms/harmony/interactor.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        }
+      }
+    }
+  }
+}
+
+src/platforms/harmony/plugin.ts
+  7e29fe9573cfaae2 10
+src/daemon/__tests__/applog-plugin-routing-parity.test.ts
+  7e29fe9573cfaae2 42,94,98,107
+src/core/command-descriptor/registry.ts
+  7e29fe9573cfaae2 531-535,545-550
+src/daemon/__tests__/app-log-harmony.test.ts
+  7e29fe9573cfaae2 1-59
+packages/contracts/src/logs.ts
+  7e29fe9573cfaae2 9
+src/platforms/harmony/__tests__/screenshot.test.ts
+  7e29fe9573cfaae2 28-46,48
+src/core/__tests__/capabilities.test.ts
+  7e29fe9573cfaae2 246
+src/daemon/handlers/session-open-target.ts
+  7e29fe9573cfaae2 100-111,149
+src/daemon/app-log.ts
+  7e29fe9573cfaae2 21,367-369
+src/daemon/app-log-doctor.ts
+  7e29fe9573cfaae2 4,28-30,45-65
+src/daemon/handlers/__tests__/session-open-target.test.ts
+  7e29fe9573cfaae2 27-33,125-148
+src/daemon/app-log-process.ts
+  7e29fe9573cfaae2 52
+src/platforms/harmony/hdc.ts
+  7e29fe9573cfaae2 7,9-10,27,35-38,90-101
+src/platforms/harmony/__tests__/plugin.test.ts
+  7e29fe9573cfaae2 20
+src/daemon/app-log-harmony.ts
+  7e29fe9573cfaae2 1-97
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "2c6d13e25d7d5a45776d053b509e7d8b21d31715",
+  "prompts": {
+    "1bc2f85a1e0b5ca9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fdb19-4211-7c00-bbfc-ef4333894260",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "XieHaojie",
+      "messages": [],
+      "total_additions": 0,
+      "total_deletions": 0,
+      "accepted_lines": 329,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "src/daemon/app-capability-loopback-provider.ts": {
+          "accepted_lines": 200
+        },
+        "packages/contracts/src/app-capability.ts": {
+          "accepted_lines": 129
+        }
+      }
+    },
+    "7e29fe9573cfaae2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fec4c-aa82-79f0-acd9-c05f428726f9",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "XieHaojie",
+      "messages": [],
+      "total_additions": 313,
+      "total_deletions": 11,
+      "accepted_lines": 301,
+      "overriden_lines": 1,
+      "per_file_stats": {
+        "src/daemon/__tests__/applog-plugin-routing-parity.test.ts": {
+          "additions": 5,
+          "deletions": 2,
+          "accepted_lines": 4
+        },
+        "src/daemon/handlers/__tests__/session-open-target.test.ts": {
+          "additions": 38,
+          "deletions": 1,
+          "accepted_lines": 37
+        },
+        "packages/contracts/src/logs.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "src/daemon/__tests__/app-log-harmony.test.ts": {
+          "additions": 59,
+          "accepted_lines": 59
+        },
+        "src/daemon/app-log-process.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "src/platforms/harmony/__tests__/screenshot.test.ts": {
+          "additions": 28,
+          "accepted_lines": 20,
+          "overriden_lines": 1
+        },
+        "src/platforms/harmony/plugin.ts": {
+          "additions": 2,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "src/daemon/app-log-harmony.ts": {
+          "additions": 97,
+          "accepted_lines": 97
+        },
+        "src/platforms/harmony/hdc.ts": {
+          "additions": 23,
+          "accepted_lines": 23
+        },
+        "src/core/command-descriptor/registry.ts": {
+          "additions": 12,
+          "deletions": 3,
+          "accepted_lines": 11
+        },
+        "src/daemon/handlers/session-open-target.ts": {
+          "additions": 14,
+          "deletions": 1,
+          "accepted_lines": 14
+        },
+        "src/core/__tests__/capabilities.test.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "src/platforms/harmony/__tests__/plugin.test.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "src/daemon/app-log.ts": {
+          "additions": 4,
+          "accepted_lines": 4
+        },
+        "src/daemon/app-log-doctor.ts": {
+          "additions": 27,
+          "accepted_lines": 27
+        }
+      }
+    }
+  }
+}

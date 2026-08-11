@@ -1,0 +1,48 @@
+src/daemon/code-signature.ts
+  1bc2f85a1e0b5ca9 38-39
+src/daemon/code-signature.test.ts
+  1bc2f85a1e0b5ca9 1-60,62-65,67-77
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "fef42d1cf5e59ed6fd9661160554e57118bdcb61",
+  "prompts": {
+    "1bc2f85a1e0b5ca9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fdb19-4211-7c00-bbfc-ef4333894260",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "XieHaojie",
+      "messages": [],
+      "total_additions": 72,
+      "total_deletions": 41,
+      "accepted_lines": 407,
+      "overriden_lines": 2,
+      "per_file_stats": {
+        "src/daemon/code-signature.ts": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 2
+        },
+        "src/daemon/code-signature.test.ts": {
+          "additions": 69,
+          "accepted_lines": 75,
+          "overriden_lines": 2
+        },
+        "src/daemon/app-capability-loopback-provider.ts": {
+          "accepted_lines": 200
+        },
+        "src/utils/__tests__/daemon-client.test.ts": {
+          "additions": 1,
+          "deletions": 39,
+          "accepted_lines": 1
+        },
+        "packages/contracts/src/app-capability.ts": {
+          "accepted_lines": 129
+        }
+      }
+    }
+  }
+}
