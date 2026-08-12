@@ -1,0 +1,354 @@
+src/platform-runtime-device-inventory.ts
+  7e29fe9573cfaae2 136,166,201
+src/client/client-normalizers.ts
+  7e29fe9573cfaae2 25,199-201,204
+src/daemon/handlers/__tests__/session-reinstall.test.ts
+  7e29fe9573cfaae2 13-14,33,280
+packages/ad-script/src/internal/script.ts
+  7e29fe9573cfaae2 9,35-39,41-42,167,169-172
+src/daemon/handlers/session-state.ts
+  7e29fe9573cfaae2 139
+src/utils/parsing.ts
+  7e29fe9573cfaae2 63,114,116
+scripts/layering/platform-package-policy.ts
+  7e29fe9573cfaae2 9,31,35,38-42,117-118
+website/docs/docs/quick-start.md
+  7e29fe9573cfaae2 13,16
+src/daemon/__tests__/perf-plugin-routing-parity.test.ts
+  7e29fe9573cfaae2 30,79
+packages/contracts/src/platform-module.test.ts
+  7e29fe9573cfaae2 17
+src/platform-runtime-device-inventory.test.ts
+  7e29fe9573cfaae2 207,216
+packages/replay-test/src/internal/session-test-discovery.ts
+  7e29fe9573cfaae2 4-8,46-47
+src/commands/__tests__/command-surface-metadata.test.ts
+  7e29fe9573cfaae2 140,146
+packages/kernel/src/device.ts
+  7e29fe9573cfaae2 24,26-27,38-40,112,118-120,125-127,144,148-154,207,401-407,417
+CONTEXT.md
+  7e29fe9573cfaae2 26,328,332-333
+src/daemon/handlers/__tests__/session-test-harness.ts
+  7e29fe9573cfaae2 86-87
+packages/replay-test/src/internal/__tests__/session-test-discovery.test.ts
+  7e29fe9573cfaae2 72-84
+README.md
+  7e29fe9573cfaae2 18
+src/core/capabilities.ts
+  7e29fe9573cfaae2 31,107,187
+src/__tests__/kernel/platform-collapse-parity.test.ts
+  7e29fe9573cfaae2 47-52,93-103,119
+src/commands/cli-grammar/flag-registry.test.ts
+  7e29fe9573cfaae2 14,20
+src/daemon/handlers/session-doctor-device.ts
+  7e29fe9573cfaae2 226,239,251
+src/__tests__/client-normalizers.test.ts
+  7e29fe9573cfaae2 43-51
+src/cli/parser/args.ts
+  7e29fe9573cfaae2 2,205
+src/__tests__/contracts/platform-plugin-parity.test.ts
+  7e29fe9573cfaae2 25,47,70
+src/commands/app-capability/index.test.ts
+  7e29fe9573cfaae2 10,12-13,20
+test/wire-compat/ledger.json
+  7e29fe9573cfaae2 32,156-162
+packages/ad-script/src/internal/__tests__/script.test.ts
+  7e29fe9573cfaae2 371-379,383,393
+src/core/command-descriptor/registry.ts
+  7e29fe9573cfaae2 1317-1320
+src/commands/cli-grammar/common.ts
+  7e29fe9573cfaae2 7,76,115
+docs/app-capability-control-plane.md
+  7e29fe9573cfaae2 96-99,101,103-105,107-108,115-117
+docs/adr/0019-request-bound-platform-runtime.md
+  7e29fe9573cfaae2 84
+packages/contracts/src/device-inventory.ts
+  7e29fe9573cfaae2 13,45,86
+src/core/__tests__/capability-plugin-routing-parity.test.ts
+  7e29fe9573cfaae2 185,221,234
+packages/contracts/src/platform-runtime-host.ts
+  7e29fe9573cfaae2 101
+src/commands/command-input.ts
+  7e29fe9573cfaae2 13,318,471
+src/platform-runtime.ts
+  7e29fe9573cfaae2 23,45,54,79
+src/daemon/handlers/session-deploy.ts
+  7e29fe9573cfaae2 17,31,97,144,188-189,259
+src/core/interactors/register-builtins.ts
+  7e29fe9573cfaae2 46-49,90
+src/daemon/request-lock-policy.ts
+  7e29fe9573cfaae2 195,252-253
+website/docs/docs/commands.md
+  7e29fe9573cfaae2 171,187
+src/commands/management/doctor.ts
+  7e29fe9573cfaae2 30
+scripts/layering/platform-package-policy.test.ts
+  7e29fe9573cfaae2 13,19-22,25,27,29,54,66-67,83,281-283
+src/cli/parser/__tests__/args-parse-session.test.ts
+  7e29fe9573cfaae2 151-158
+packages/replay-test/src/internal/session-test-types.ts
+  7e29fe9573cfaae2 21
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "3707724a5b698f5caa040b3bcc2f545a054ae887",
+  "prompts": {
+    "7e29fe9573cfaae2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fec4c-aa82-79f0-acd9-c05f428726f9",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "XieHaojie",
+      "messages": [],
+      "total_additions": 308,
+      "total_deletions": 178,
+      "accepted_lines": 261,
+      "overriden_lines": 5,
+      "per_file_stats": {
+        "docs/adr/0019-request-bound-platform-runtime.md": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "CONTEXT.md": {
+          "additions": 4,
+          "deletions": 3,
+          "accepted_lines": 4
+        },
+        "src/cli/parser/args.ts": {
+          "additions": 3,
+          "deletions": 1,
+          "accepted_lines": 2
+        },
+        "src/platform-runtime.ts": {
+          "additions": 4,
+          "deletions": 4,
+          "accepted_lines": 4
+        },
+        "src/core/interactors/register-builtins.ts": {
+          "additions": 5,
+          "deletions": 5,
+          "accepted_lines": 5
+        },
+        "src/__tests__/contracts/platform-plugin-parity.test.ts": {
+          "additions": 3,
+          "deletions": 3,
+          "accepted_lines": 3
+        },
+        "src/daemon/request-lock-policy.ts": {
+          "additions": 3,
+          "deletions": 2,
+          "accepted_lines": 3
+        },
+        "src/daemon/handlers/session-state.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "src/commands/cli-grammar/flag-registry.test.ts": {
+          "additions": 2,
+          "deletions": 1,
+          "accepted_lines": 2
+        },
+        "packages/ad-script/src/internal/script.ts": {
+          "additions": 14,
+          "deletions": 10,
+          "accepted_lines": 13
+        },
+        "src/commands/command-input.ts": {
+          "additions": 3,
+          "deletions": 2,
+          "accepted_lines": 3
+        },
+        "src/core/command-descriptor/registry.ts": {
+          "additions": 4,
+          "deletions": 3,
+          "accepted_lines": 4
+        },
+        "src/__tests__/kernel/platform-collapse-parity.test.ts": {
+          "additions": 24,
+          "deletions": 7,
+          "accepted_lines": 19
+        },
+        "scripts/layering/platform-package-policy.ts": {
+          "additions": 12,
+          "deletions": 4,
+          "accepted_lines": 12
+        },
+        "src/commands/app-capability/index.test.ts": {
+          "additions": 5,
+          "deletions": 5,
+          "accepted_lines": 4
+        },
+        "packages/ad-script/src/internal/__tests__/script.test.ts": {
+          "additions": 11,
+          "deletions": 2,
+          "accepted_lines": 11
+        },
+        "src/daemon/handlers/__tests__/session-reinstall.test.ts": {
+          "additions": 4,
+          "deletions": 4,
+          "accepted_lines": 4
+        },
+        "src/commands/__tests__/command-surface-metadata.test.ts": {
+          "additions": 2,
+          "deletions": 1,
+          "accepted_lines": 2
+        },
+        "src/daemon/handlers/session-deploy.ts": {
+          "additions": 13,
+          "deletions": 13,
+          "accepted_lines": 10
+        },
+        "src/daemon/handlers/session-doctor-device.ts": {
+          "additions": 3,
+          "deletions": 3,
+          "accepted_lines": 3
+        },
+        "src/__tests__/client-normalizers.test.ts": {
+          "additions": 17,
+          "deletions": 6,
+          "accepted_lines": 12
+        },
+        "src/daemon/__tests__/perf-plugin-routing-parity.test.ts": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 2
+        },
+        "scripts/layering/platform-package-policy.test.ts": {
+          "additions": 14,
+          "deletions": 9,
+          "accepted_lines": 15
+        },
+        "src/platforms/android/app-lifecycle.ts": {
+          "accepted_lines": 2
+        },
+        "website/docs/docs/commands.md": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 2
+        },
+        "packages/contracts/src/client-device-view.ts": {
+          "additions": 2,
+          "deletions": 2,
+          "overriden_lines": 2
+        },
+        "src/utils/parsing.ts": {
+          "additions": 6,
+          "deletions": 5,
+          "accepted_lines": 4
+        },
+        "src/client/client-normalizers.ts": {
+          "additions": 9,
+          "deletions": 7,
+          "accepted_lines": 7
+        },
+        "packages/contracts/src/gesture-plan.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "overriden_lines": 1
+        },
+        "packages/replay-test/src/internal/__tests__/session-test-discovery.test.ts": {
+          "additions": 13,
+          "accepted_lines": 13
+        },
+        "docs/app-capability-control-plane.md": {
+          "additions": 14,
+          "deletions": 17,
+          "accepted_lines": 13
+        },
+        "packages/contracts/src/device-inventory.ts": {
+          "additions": 3,
+          "deletions": 3,
+          "accepted_lines": 3
+        },
+        "packages/replay-test/src/internal/session-test-types.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "packages/kernel/src/device.ts": {
+          "additions": 39,
+          "deletions": 22,
+          "accepted_lines": 31
+        },
+        "README.md": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "src/cli/parser/__tests__/args-parse-session.test.ts": {
+          "additions": 9,
+          "accepted_lines": 9
+        },
+        "src/commands/management/doctor.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "packages/replay-test/src/internal/session-test-discovery.ts": {
+          "additions": 7,
+          "deletions": 2,
+          "accepted_lines": 7
+        },
+        "src/daemon/handlers/__tests__/session-test-harness.ts": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 2
+        },
+        "src/core/__tests__/capability-plugin-routing-parity.test.ts": {
+          "additions": 3,
+          "deletions": 3,
+          "accepted_lines": 3
+        },
+        "src/core/capabilities.ts": {
+          "additions": 3,
+          "deletions": 3,
+          "accepted_lines": 3
+        },
+        "src/platform-runtime-device-inventory.ts": {
+          "additions": 3,
+          "deletions": 2,
+          "accepted_lines": 3
+        },
+        "test/wire-compat/ledger.json": {
+          "additions": 8,
+          "deletions": 2,
+          "accepted_lines": 8
+        },
+        "src/mcp/__tests__/command-tools.test.ts": {
+          "additions": 18,
+          "deletions": 2,
+          "overriden_lines": 2
+        },
+        "packages/contracts/src/platform-module.test.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "src/platform-runtime-device-inventory.test.ts": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 2
+        },
+        "website/docs/docs/quick-start.md": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 2
+        },
+        "packages/contracts/src/platform-runtime-host.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "src/commands/cli-grammar/common.ts": {
+          "additions": 3,
+          "deletions": 2,
+          "accepted_lines": 3
+        }
+      }
+    }
+  }
+}
