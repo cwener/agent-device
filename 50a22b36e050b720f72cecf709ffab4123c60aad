@@ -1,10 +1,10 @@
 src/platforms/android/__tests__/app-lifecycle-open.test.ts
-  7e29fe9573cfaae2 608-647
+  7e29fe9573cfaae2 608-638
 ---
 {
   "schema_version": "authorship/3.0.0",
   "git_ai_version": "1.2.8-ntes.9",
-  "base_commit_sha": "ceb79b087584d3a03c7a14570e4ec035d79d163e",
+  "base_commit_sha": "50a22b36e050b720f72cecf709ffab4123c60aad",
   "prompts": {
     "7e29fe9573cfaae2": {
       "agent_id": {
@@ -16,16 +16,17 @@ src/platforms/android/__tests__/app-lifecycle-open.test.ts
       "messages": [],
       "total_additions": 42,
       "total_deletions": 2,
-      "accepted_lines": 42,
-      "overriden_lines": 2,
+      "accepted_lines": 44,
+      "overriden_lines": 0,
       "per_file_stats": {
-        "test/integration/smoke-android-emulator-coverage.test.ts": {
-          "accepted_lines": 2
-        },
         "src/platforms/android/app-lifecycle.ts": {
           "additions": 2,
           "deletions": 2,
+          "accepted_lines": 2,
           "overriden_lines": 2
+        },
+        "test/integration/smoke-android-emulator-coverage.test.ts": {
+          "accepted_lines": 4
         },
         "src/platforms/android/__tests__/app-lifecycle-open.test.ts": {
           "additions": 40,
