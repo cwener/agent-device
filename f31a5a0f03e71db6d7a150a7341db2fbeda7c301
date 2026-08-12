@@ -1,0 +1,33 @@
+scripts/harmony-hdc-acceptance.ts
+  03f356246f933119 91,138
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "f31a5a0f03e71db6d7a150a7341db2fbeda7c301",
+  "prompts": {
+    "03f356246f933119": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "20998973-27ba-4ed2-839f-44396330c028",
+        "model": "glm-5.2"
+      },
+      "human_author": "赵桂雄",
+      "messages": [],
+      "total_additions": 2,
+      "total_deletions": 2,
+      "accepted_lines": 13,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "docs/harmony-acceptance/longPress.md": {
+          "accepted_lines": 11
+        },
+        "scripts/harmony-hdc-acceptance.ts": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 2
+        }
+      }
+    }
+  }
+}

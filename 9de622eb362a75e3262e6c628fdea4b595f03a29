@@ -1,0 +1,175 @@
+src/__tests__/cli-client-commands.test.ts
+  3b462a8a74822ba5 1178
+src/core/interactors/harmony.ts
+  3b462a8a74822ba5 31-36,181-185
+src/commands/family/registry.ts
+  3b462a8a74822ba5 5,36
+src/__tests__/remote-connection.test.ts
+  3b462a8a74822ba5 110
+src/core/dispatch-context.ts
+  3b462a8a74822ba5 80-83
+src/platforms/harmony/files.ts
+  3b462a8a74822ba5 1-316
+src/daemon/__tests__/request-handler-catalog.test.ts
+  3b462a8a74822ba5 44-48
+src/core/interactors/android.ts
+  3b462a8a74822ba5 38-44,106-110
+src/contracts/cli-flags.ts
+  3b462a8a74822ba5 85-87
+src/commands/file/index.ts
+  3b462a8a74822ba5 1-191
+src/agent-device-client.ts
+  3b462a8a74822ba5 301-313
+src/platforms/android/files.test.ts
+  3b462a8a74822ba5 1-71
+test/integration/provider-scenarios/apple-platform-output-guard.test.ts
+  3b462a8a74822ba5 93-101
+src/platforms/android/adb-executor.ts
+  3b462a8a74822ba5 97-102,150,403,467-468,594-612
+src/platforms/android/files.ts
+  3b462a8a74822ba5 1-124
+src/commands/cli-grammar/flag-definitions-connection.ts
+  3b462a8a74822ba5 202
+src/platforms/ls-stat-parser.ts
+  3b462a8a74822ba5 1-113
+src/core/dispatch.ts
+  3b462a8a74822ba5 189-196,231-357
+src/client/client-types.ts
+  3b462a8a74822ba5 693-713,1184-1190
+src/commands/cli-grammar/flag-definitions-workflow.ts
+  3b462a8a74822ba5 166-187
+src/core/command-descriptor/registry.ts
+  3b462a8a74822ba5 690-743
+src/platforms/harmony/__tests__/files.acceptance.test.ts
+  3b462a8a74822ba5 1-184
+src/core/interactor-types.ts
+  3b462a8a74822ba5 9,138-145
+src/platforms/ls-stat-parser.test.ts
+  3b462a8a74822ba5 1-42
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "9de622eb362a75e3262e6c628fdea4b595f03a29",
+  "prompts": {
+    "3b462a8a74822ba5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fd9e8-bd4c-7213-a4b0-ffc5b584c981",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "dongdongzhang",
+      "messages": [],
+      "total_additions": 1481,
+      "total_deletions": 92,
+      "accepted_lines": 1386,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "src/platforms/ls-stat-parser.ts": {
+          "additions": 121,
+          "deletions": 8,
+          "accepted_lines": 113
+        },
+        "src/commands/cli-grammar/flag-definitions-connection.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "src/platforms/harmony/files.ts": {
+          "additions": 338,
+          "deletions": 22,
+          "accepted_lines": 316
+        },
+        "src/core/dispatch-context.ts": {
+          "additions": 4,
+          "accepted_lines": 4
+        },
+        "src/agent-device-client.ts": {
+          "additions": 13,
+          "accepted_lines": 13
+        },
+        "src/core/command-descriptor/registry.ts": {
+          "additions": 55,
+          "accepted_lines": 55
+        },
+        "src/__tests__/remote-connection.test.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "src/client/client-types.ts": {
+          "additions": 28,
+          "accepted_lines": 28
+        },
+        "src/__tests__/cli-client-commands.test.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "src/core/interactor-types.ts": {
+          "additions": 9,
+          "accepted_lines": 9
+        },
+        "src/platforms/android/adb-executor.ts": {
+          "additions": 32,
+          "accepted_lines": 32
+        },
+        "src/commands/family/registry.ts": {
+          "additions": 2,
+          "accepted_lines": 2
+        },
+        "test/integration/provider-scenarios/apple-platform-output-guard.test.ts": {
+          "additions": 9,
+          "accepted_lines": 9
+        },
+        "src/platforms/ls-stat-parser.test.ts": {
+          "additions": 54,
+          "deletions": 12,
+          "accepted_lines": 42
+        },
+        "src/core/interactors/harmony.ts": {
+          "additions": 15,
+          "accepted_lines": 11
+        },
+        "src/commands/file/index.ts": {
+          "additions": 207,
+          "deletions": 16,
+          "accepted_lines": 191
+        },
+        "src/core/dispatch.ts": {
+          "additions": 137,
+          "deletions": 1,
+          "accepted_lines": 136
+        },
+        "src/daemon/__tests__/request-handler-catalog.test.ts": {
+          "additions": 5,
+          "accepted_lines": 5
+        },
+        "src/commands/cli-grammar/flag-definitions-workflow.ts": {
+          "additions": 23,
+          "accepted_lines": 23
+        },
+        "src/core/interactors/android.ts": {
+          "additions": 12,
+          "accepted_lines": 12
+        },
+        "src/platforms/harmony/__tests__/files.acceptance.test.ts": {
+          "additions": 203,
+          "deletions": 19,
+          "accepted_lines": 184
+        },
+        "src/platforms/android/files.ts": {
+          "additions": 137,
+          "deletions": 13,
+          "accepted_lines": 124
+        },
+        "src/contracts/cli-flags.ts": {
+          "additions": 3,
+          "accepted_lines": 3
+        },
+        "src/platforms/android/files.test.ts": {
+          "additions": 71,
+          "accepted_lines": 71
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,392 @@
+.autopilot/runtime/requirements/20260728-之前的-harmony-没有支持/visual/9992-1785226944/state/server-info
+  f036a9ce13df6224 1
+src/platforms/harmony/__tests__/app-lifecycle.acceptance.test.ts
+  f036a9ce13df6224 1-122
+src/platforms/harmony/__tests__/devices.acceptance.test.ts
+  f036a9ce13df6224 1-134
+src/platforms/harmony/app-parsers.ts
+  f036a9ce13df6224 1-260
+.autopilot/runtime/requirements/20260728-之前的-harmony-没有支持/visual/9992-1785226944/content/plan-review.html
+  f036a9ce13df6224 1-2055
+src/daemon/handlers/session-doctor-app.ts
+  f036a9ce13df6224 75-86
+src/daemon/handlers/session-deploy.ts
+  f036a9ce13df6224 5-6,99-119,165-184,255-273
+src/core/__tests__/harmony-capability-routing.acceptance.test.ts
+  f036a9ce13df6224 1-177
+src/platforms/harmony/__tests__/perf.acceptance.test.ts
+  f036a9ce13df6224 1-114
+.agent-device/test-artifacts/a7a213fa4305b7d6/smoke.ad/attempt-1/result.txt
+  f036a9ce13df6224 1-6
+src/core/__tests__/harmony-interactor-real.acceptance.test.ts
+  f036a9ce13df6224 1-348
+src/core/__tests__/devices.acceptance.test.ts
+  f036a9ce13df6224 8-12,20-44,62-68
+src/platforms/harmony/alert-detection.ts
+  f036a9ce13df6224 1-78
+src/daemon/handlers/session-inventory.ts
+  f036a9ce13df6224 155-161,165-169
+src/platforms/harmony/ui-hierarchy.ts
+  f036a9ce13df6224 1-69
+src/daemon/handlers/session-doctor-toolchain.ts
+  f036a9ce13df6224 33,37-56,60-61
+src/platforms/harmony/hdc.ts
+  f036a9ce13df6224 1-32
+src/platforms/harmony/input-actions.ts
+  f036a9ce13df6224 1-107
+src/core/__tests__/harmony-interactor.test.ts
+  f036a9ce13df6224 5,24-28,37,87-91,94-100,103-106,109-112,115-118,121-124
+.autopilot/knowledge/domains/harmony.md
+  f036a9ce13df6224 1-73
+src/platforms/harmony/__tests__/app-parsers.acceptance.test.ts
+  f036a9ce13df6224 1-101
+src/daemon/handlers/__tests__/harmony-deploy-ops.acceptance.test.ts
+  f036a9ce13df6224 1-123
+src/platforms/harmony/__tests__/harmony-acceptance-helpers.ts
+  f036a9ce13df6224 1-355
+src/platforms/harmony/__tests__/hdc-executor.acceptance.test.ts
+  f036a9ce13df6224 1-206
+src/daemon/handlers/install-source.ts
+  f036a9ce13df6224 20,169-180,182-183,189-190,366-368,370-388
+src/daemon/handlers/snapshot-alert.ts
+  f036a9ce13df6224 76-87
+src/platforms/harmony/__tests__/alert-detection.acceptance.test.ts
+  f036a9ce13df6224 1-59
+src/platforms/harmony/screenshot.ts
+  f036a9ce13df6224 1-62
+.autopilot/runtime/requirements/20260728-之前的-harmony-没有支持/tsc-link
+  f036a9ce13df6224 1-22
+src/platforms/harmony/__tests__/ui-hierarchy.acceptance.test.ts
+  f036a9ce13df6224 1-84
+.autopilot/runtime/requirements/20260728-一次性解决以上所有问/state.md
+  f036a9ce13df6224 3,15
+src/core/interactors/harmony.ts
+  f036a9ce13df6224 16-32,34-35,38-41,60-64,66,69,73,75,77-78,82,87-89,91,94-95,99,102-123,125,128,131-132,134-135,137,140-142,144-145,147-148,154,158-160,169-171,174-175,180-185,188-190
+src/daemon/app-log.ts
+  f036a9ce13df6224 371,377-384,386,391-420,422-434,437,441-447
+src/platforms/harmony/perf.ts
+  f036a9ce13df6224 1-192
+src/platforms/harmony/hilog.ts
+  f036a9ce13df6224 1-96
+src/platforms/harmony/__tests__/app-parsers.test.ts
+  f036a9ce13df6224 1-182
+src/platforms/harmony/devices.ts
+  f036a9ce13df6224 1,3-5,7-8,11-15,26-27,29-44,46-80,82-86,91-135
+src/platforms/harmony/__tests__/hilog.acceptance.test.ts
+  f036a9ce13df6224 1-140
+src/platforms/harmony/__tests__/hdc-executor.test.ts
+  f036a9ce13df6224 1-53
+src/platforms/harmony/hdc-executor.ts
+  f036a9ce13df6224 1-323
+src/daemon/handlers/session-state.ts
+  f036a9ce13df6224 132-138,143-145
+src/platforms/harmony/app-lifecycle.ts
+  f036a9ce13df6224 1-138
+scripts/harmony-acceptance.ts
+  f036a9ce13df6224 46,58-72,74-82,84,122,128-137,151-163,166,203-207,213-214,225,229,236,242,246,257-266,285,294
+.agent-device/test-artifacts/a7a213fa4305b7d6/smoke.ad/attempt-1/replay.ad
+  f036a9ce13df6224 1-3
+src/daemon/handlers/session-perf.ts
+  f036a9ce13df6224 32-43,105,285-287,292,405-423,438-442,458-459,462,486-491,543,546-563,621-622
+src/core/interactors/register-builtins.ts
+  f036a9ce13df6224 120-123,133-135,139-140,142
+src/daemon/__tests__/perf-plugin-routing-parity.test.ts
+  f036a9ce13df6224 41-42,44-49,56-60
+src/platforms/harmony/install-artifact.ts
+  f036a9ce13df6224 1-54
+.autopilot/runtime/requirements/20260728-之前的-harmony-没有支持/state.md
+  f036a9ce13df6224 21,267-268,280,316-361,371-373
+src/platforms/harmony/__tests__/input-actions.acceptance.test.ts
+  f036a9ce13df6224 1-136
+.agent-device/test-artifacts/a7a213fa4305b7d6/smoke.ad/attempt-1/replay-timing.ndjson
+  f036a9ce13df6224 1-10
+src/platforms/harmony/sdk.ts
+  f036a9ce13df6224 1-120
+src/platforms/harmony/__tests__/screenshot.acceptance.test.ts
+  f036a9ce13df6224 1-102
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "94f19e70c5b62bc4c83f4db098513217d9a9118a",
+  "prompts": {
+    "f036a9ce13df6224": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "da9ac19c-fb15-45ac-b1a3-9a52712d6084",
+        "model": "glm-5.2"
+      },
+      "human_author": "赵桂雄",
+      "messages": [],
+      "total_additions": 7596,
+      "total_deletions": 973,
+      "accepted_lines": 6907,
+      "overriden_lines": 2,
+      "per_file_stats": {
+        "src/platforms/harmony/hilog.ts": {
+          "additions": 101,
+          "deletions": 5,
+          "accepted_lines": 96
+        },
+        "src/platforms/harmony/app-lifecycle.ts": {
+          "additions": 151,
+          "deletions": 13,
+          "accepted_lines": 138
+        },
+        "src/core/__tests__/harmony-interactor-real.acceptance.test.ts": {
+          "additions": 385,
+          "deletions": 37,
+          "accepted_lines": 348
+        },
+        "src/platforms/harmony/hdc-executor.ts": {
+          "additions": 326,
+          "deletions": 3,
+          "accepted_lines": 323
+        },
+        "src/platforms/harmony/__tests__/perf.acceptance.test.ts": {
+          "additions": 147,
+          "deletions": 33,
+          "accepted_lines": 114
+        },
+        "src/platforms/harmony/__tests__/app-lifecycle.acceptance.test.ts": {
+          "additions": 149,
+          "deletions": 27,
+          "accepted_lines": 122
+        },
+        "src/core/__tests__/harmony-interactor.test.ts": {
+          "additions": 35,
+          "deletions": 57,
+          "accepted_lines": 35
+        },
+        "scripts/harmony-acceptance.ts": {
+          "additions": 76,
+          "deletions": 33,
+          "accepted_lines": 76
+        },
+        "src/platforms/harmony/install-artifact.ts": {
+          "additions": 54,
+          "accepted_lines": 54
+        },
+        ".autopilot/runtime/requirements/20260728-之前的-harmony-没有支持/visual/9992-1785226944/state/server-info": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "src/platforms/harmony/input-actions.ts": {
+          "additions": 107,
+          "accepted_lines": 107
+        },
+        "src/platforms/harmony/sdk.ts": {
+          "additions": 120,
+          "accepted_lines": 120
+        },
+        "src/daemon/handlers/__tests__/harmony-deploy-ops.acceptance.test.ts": {
+          "additions": 163,
+          "deletions": 40,
+          "accepted_lines": 123
+        },
+        "src/platforms/harmony/__tests__/hdc-executor.test.ts": {
+          "additions": 95,
+          "deletions": 42,
+          "accepted_lines": 53
+        },
+        "server.json": {
+          "accepted_lines": 3
+        },
+        "src/daemon/app-log.ts": {
+          "additions": 62,
+          "deletions": 19,
+          "accepted_lines": 61
+        },
+        ".autopilot/runtime/requirements/20260728-之前的-harmony-没有支持/tsc-link": {
+          "additions": 22,
+          "accepted_lines": 22
+        },
+        "src/core/interactors/harmony.ts": {
+          "additions": 108,
+          "deletions": 163,
+          "accepted_lines": 100
+        },
+        "src/platforms/harmony/alert-detection.ts": {
+          "additions": 78,
+          "accepted_lines": 78
+        },
+        "src/platforms/harmony/__tests__/alert-detection.acceptance.test.ts": {
+          "additions": 74,
+          "deletions": 15,
+          "accepted_lines": 59
+        },
+        "package.json": {
+          "accepted_lines": 10
+        },
+        ".autopilot/knowledge/index.md": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "src/platforms/harmony/perf.ts": {
+          "additions": 193,
+          "deletions": 1,
+          "accepted_lines": 192
+        },
+        ".agent-device/test-artifacts/a7a213fa4305b7d6/smoke.ad/attempt-1/result.txt": {
+          "accepted_lines": 6
+        },
+        "src/daemon/handlers/install-source.ts": {
+          "additions": 66,
+          "deletions": 44,
+          "accepted_lines": 48
+        },
+        ".agent-device/test-artifacts/a7a213fa4305b7d6/smoke.ad/attempt-1/replay.ad": {
+          "accepted_lines": 3
+        },
+        "src/core/interactors/register-builtins.ts": {
+          "additions": 10,
+          "deletions": 10,
+          "accepted_lines": 10
+        },
+        ".autopilot/knowledge/domains/harmony.md": {
+          "additions": 73,
+          "accepted_lines": 73
+        },
+        "src/daemon/handlers/session-deploy.ts": {
+          "additions": 80,
+          "deletions": 26,
+          "accepted_lines": 62
+        },
+        "src/core/__tests__/harmony-capability-routing.acceptance.test.ts": {
+          "additions": 217,
+          "deletions": 40,
+          "accepted_lines": 177
+        },
+        ".autopilot/runtime/requirements/20260728-之前的-harmony-没有支持/visual/9992-1785226944/content/plan-review.html": {
+          "additions": 2055,
+          "accepted_lines": 2055
+        },
+        "src/platforms/harmony/__tests__/ui-hierarchy.acceptance.test.ts": {
+          "additions": 141,
+          "deletions": 57,
+          "accepted_lines": 84
+        },
+        "src/core/__tests__/devices.acceptance.test.ts": {
+          "additions": 46,
+          "deletions": 12,
+          "accepted_lines": 38
+        },
+        "src/platforms/harmony/__tests__/devices.acceptance.test.ts": {
+          "additions": 136,
+          "deletions": 2,
+          "accepted_lines": 134
+        },
+        "src/daemon/__tests__/perf-plugin-routing-parity.test.ts": {
+          "additions": 13,
+          "deletions": 3,
+          "accepted_lines": 13
+        },
+        "src/platforms/harmony/app-parsers.ts": {
+          "additions": 267,
+          "deletions": 7,
+          "accepted_lines": 260
+        },
+        "src/daemon/handlers/session-inventory.ts": {
+          "additions": 12,
+          "deletions": 4,
+          "accepted_lines": 12
+        },
+        "src/platforms/harmony/__tests__/input-actions.acceptance.test.ts": {
+          "additions": 145,
+          "deletions": 9,
+          "accepted_lines": 136
+        },
+        "src/platforms/harmony/ui-hierarchy.ts": {
+          "additions": 82,
+          "deletions": 13,
+          "accepted_lines": 69
+        },
+        "src/daemon/handlers/session-state.ts": {
+          "additions": 10,
+          "deletions": 5,
+          "accepted_lines": 10
+        },
+        "src/platforms/harmony/__tests__/app-parsers.acceptance.test.ts": {
+          "additions": 122,
+          "deletions": 21,
+          "accepted_lines": 101
+        },
+        "src/daemon/handlers/session-doctor-toolchain.ts": {
+          "additions": 23,
+          "deletions": 7,
+          "accepted_lines": 23
+        },
+        "src/platforms/harmony/__tests__/screenshot.acceptance.test.ts": {
+          "additions": 157,
+          "deletions": 55,
+          "accepted_lines": 102
+        },
+        ".autopilot/runtime/requirements/20260728-之前的-harmony-没有支持/acceptance-staging/app-lifecycle.acceptance.test.ts": {
+          "additions": 117
+        },
+        "src/platforms/harmony/__tests__/app-parsers.test.ts": {
+          "additions": 182,
+          "accepted_lines": 182
+        },
+        "src/daemon/handlers/session-perf.ts": {
+          "additions": 76,
+          "deletions": 19,
+          "accepted_lines": 72
+        },
+        ".autopilot/runtime/requirements/20260728-之前的-harmony-没有支持/state.md": {
+          "additions": 60,
+          "deletions": 9,
+          "accepted_lines": 53,
+          "overriden_lines": 2
+        },
+        "src/platforms/harmony/devices.ts": {
+          "additions": 117,
+          "deletions": 9,
+          "accepted_lines": 117
+        },
+        "src/platforms/harmony/__tests__/hdc-executor.acceptance.test.ts": {
+          "additions": 255,
+          "deletions": 49,
+          "accepted_lines": 206
+        },
+        "src/platforms/harmony/hdc.ts": {
+          "additions": 32,
+          "accepted_lines": 32
+        },
+        "src/daemon/handlers/snapshot-alert.ts": {
+          "additions": 12,
+          "deletions": 8,
+          "accepted_lines": 12
+        },
+        "src/daemon/handlers/session-doctor-app.ts": {
+          "additions": 12,
+          "deletions": 3,
+          "accepted_lines": 12
+        },
+        "src/platforms/harmony/screenshot.ts": {
+          "additions": 75,
+          "deletions": 13,
+          "accepted_lines": 62
+        },
+        ".agent-device/test-artifacts/a7a213fa4305b7d6/smoke.ad/attempt-1/replay-timing.ndjson": {
+          "accepted_lines": 10
+        },
+        "src/platforms/harmony/__tests__/hilog.acceptance.test.ts": {
+          "additions": 169,
+          "deletions": 29,
+          "accepted_lines": 140
+        },
+        "src/platforms/harmony/__tests__/harmony-acceptance-helpers.ts": {
+          "additions": 384,
+          "deletions": 29,
+          "accepted_lines": 355
+        },
+        ".autopilot/runtime/requirements/20260728-一次性解决以上所有问/state.md": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 2
+        }
+      }
+    }
+  }
+}

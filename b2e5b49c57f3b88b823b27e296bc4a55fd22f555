@@ -1,0 +1,40 @@
+server.json
+  f036a9ce13df6224 10,14-15
+package.json
+  f036a9ce13df6224 2-7
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "b2e5b49c57f3b88b823b27e296bc4a55fd22f555",
+  "prompts": {
+    "f036a9ce13df6224": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "da9ac19c-fb15-45ac-b1a3-9a52712d6084",
+        "model": "glm-5.2"
+      },
+      "human_author": "赵桂雄",
+      "messages": [],
+      "total_additions": 3,
+      "total_deletions": 3,
+      "accepted_lines": 15,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "package.json": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 10
+        },
+        ".autopilot/runtime/requirements/20260728-之前的-harmony-没有支持/state.md": {
+          "accepted_lines": 2
+        },
+        "server.json": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 3
+        }
+      }
+    }
+  }
+}

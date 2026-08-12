@@ -1,0 +1,36 @@
+tsdown.config.ts
+  6055528a6248b1c4 2-4,7-13,15
+package.json
+  6055528a6248b1c4 238
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "21372f0622cb99bbc5f6cc32429141ffb8f50b01",
+  "prompts": {
+    "6055528a6248b1c4": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "4487e5b1-bad6-4392-9f65-4e34a7a79569",
+        "model": "glm-5.2"
+      },
+      "human_author": "赵桂雄",
+      "messages": [],
+      "total_additions": 12,
+      "total_deletions": 2,
+      "accepted_lines": 12,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "tsdown.config.ts": {
+          "additions": 11,
+          "deletions": 2,
+          "accepted_lines": 11
+        },
+        "package.json": {
+          "additions": 1,
+          "accepted_lines": 1
+        }
+      }
+    }
+  }
+}

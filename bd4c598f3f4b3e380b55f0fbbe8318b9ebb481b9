@@ -1,0 +1,84 @@
+src/utils/__tests__/mobile-snapshot-semantics.test.ts
+  f291c6fe9d495831 6,453-508
+src/utils/rect-visibility.ts
+  f291c6fe9d495831 8-13
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "bd4c598f3f4b3e380b55f0fbbe8318b9ebb481b9",
+  "prompts": {
+    "35a1b1499b9a6932": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "a7f101bb-acf1-466c-8f47-6aec52fe42f6",
+        "model": "glm-5.2"
+      },
+      "human_author": "赵桂雄",
+      "messages": [],
+      "total_additions": 590,
+      "total_deletions": 206,
+      "accepted_lines": 0,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "docs/harmony-why-agent-device.md": {
+          "additions": 590,
+          "deletions": 206
+        }
+      }
+    },
+    "f036a9ce13df6224": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "da9ac19c-fb15-45ac-b1a3-9a52712d6084",
+        "model": "glm-5.2"
+      },
+      "human_author": "赵桂雄",
+      "messages": [],
+      "total_additions": 0,
+      "total_deletions": 0,
+      "accepted_lines": 2,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        ".autopilot/runtime/requirements/20260728-之前的-harmony-没有支持/state.md": {
+          "accepted_lines": 2
+        }
+      }
+    },
+    "f291c6fe9d495831": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "52ec90c4-d1cd-4ded-80a6-87b6aa0a1c9f",
+        "model": "glm-5.2"
+      },
+      "human_author": "赵桂雄",
+      "messages": [],
+      "total_additions": 69,
+      "total_deletions": 7,
+      "accepted_lines": 66,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "package.json": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "src/utils/rect-visibility.ts": {
+          "additions": 8,
+          "deletions": 3,
+          "accepted_lines": 6
+        },
+        "src/utils/__tests__/mobile-snapshot-semantics.test.ts": {
+          "additions": 58,
+          "deletions": 1,
+          "accepted_lines": 57
+        },
+        "server.json": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 2
+        }
+      }
+    }
+  }
+}
