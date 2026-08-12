@@ -1,0 +1,48 @@
+packages/platform-harmonyos/src/runtime.test.ts
+  7e29fe9573cfaae2 38
+packages/platform-harmonyos/src/device-files.test.ts
+  7e29fe9573cfaae2 1-91
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "d4fbec708e206187c5d3414af07d6e6c438703f7",
+  "prompts": {
+    "7e29fe9573cfaae2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fec4c-aa82-79f0-acd9-c05f428726f9",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "XieHaojie",
+      "messages": [],
+      "total_additions": 120,
+      "total_deletions": 28,
+      "accepted_lines": 99,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "packages/platform-harmonyos/src/device-files.test.ts": {
+          "additions": 119,
+          "deletions": 28,
+          "accepted_lines": 91
+        },
+        "packages/platform-harmonyos/src/runtime.test.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "packages/contracts/src/client-device-view.ts": {
+          "accepted_lines": 2
+        },
+        "packages/contracts/src/gesture-plan.ts": {
+          "accepted_lines": 1
+        },
+        "src/mcp/__tests__/command-tools.test.ts": {
+          "accepted_lines": 2
+        },
+        "src/platforms/android/app-lifecycle.ts": {
+          "accepted_lines": 2
+        }
+      }
+    }
+  }
+}
