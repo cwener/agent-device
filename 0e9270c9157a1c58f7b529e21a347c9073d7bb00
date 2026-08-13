@@ -1,0 +1,119 @@
+src/daemon/__tests__/app-capability-loopback-provider.coverage.ts
+  7e29fe9573cfaae2 1-7
+scripts/layering/model.test.ts
+  7e29fe9573cfaae2 149
+package.json
+  7e29fe9573cfaae2 3
+src/core/app-capability/security.ts
+  7e29fe9573cfaae2 2
+src/daemon/app-capability-store.ts
+  7e29fe9573cfaae2 12
+scripts/layering/package-boundaries.test.ts
+  7e29fe9573cfaae2 47
+src/daemon/handlers/app-capability.ts
+  7e29fe9573cfaae2 2
+scripts/layering/model.ts
+  7e29fe9573cfaae2 55
+src/daemon/__tests__/app-capability-loopback-provider.test.ts
+  7e29fe9573cfaae2 7-8,10-11,14-16,37-38
+test/integration/ios-simulator-e2e/coverage-manifest.ts
+  7e29fe9573cfaae2 48-52
+src/commands/app-capability/index.ts
+  7e29fe9573cfaae2 6,80-84
+CHANGELOG.md
+  7e29fe9573cfaae2 5-6
+test/integration/android-emulator-e2e/coverage-manifest.ts
+  7e29fe9573cfaae2 2,45-48
+server.json
+  7e29fe9573cfaae2 10,15
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "0e9270c9157a1c58f7b529e21a347c9073d7bb00",
+  "prompts": {
+    "7e29fe9573cfaae2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fec4c-aa82-79f0-acd9-c05f428726f9",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "XieHaojie",
+      "messages": [],
+      "total_additions": 47,
+      "total_deletions": 19,
+      "accepted_lines": 44,
+      "overriden_lines": 2,
+      "per_file_stats": {
+        "scripts/layering/package-boundaries.test.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "scripts/layering/model.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "server.json": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 2
+        },
+        "test/integration/smoke-android-emulator-coverage.test.ts": {
+          "additions": 2,
+          "deletions": 2,
+          "overriden_lines": 2
+        },
+        "src/core/app-capability/security.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "src/daemon/__tests__/app-capability-loopback-provider.coverage.ts": {
+          "additions": 7,
+          "accepted_lines": 7
+        },
+        "src/daemon/app-capability-store.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "src/commands/app-capability/index.ts": {
+          "additions": 6,
+          "deletions": 4,
+          "accepted_lines": 6
+        },
+        "package.json": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "scripts/layering/model.test.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "test/integration/ios-simulator-e2e/coverage-manifest.ts": {
+          "additions": 5,
+          "accepted_lines": 5
+        },
+        "src/daemon/handlers/app-capability.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "test/integration/android-emulator-e2e/coverage-manifest.ts": {
+          "additions": 5,
+          "accepted_lines": 5
+        },
+        "CHANGELOG.md": {
+          "additions": 2,
+          "accepted_lines": 2
+        },
+        "src/daemon/__tests__/app-capability-loopback-provider.test.ts": {
+          "additions": 11,
+          "deletions": 7,
+          "accepted_lines": 10
+        }
+      }
+    }
+  }
+}

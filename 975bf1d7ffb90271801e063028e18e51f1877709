@@ -1,0 +1,55 @@
+src/providers/app-capability/loopback-provider.ts
+  1bc2f85a1e0b5ca9 64-88
+src/daemon/app-capability-store.ts
+  1bc2f85a1e0b5ca9 36-38,144-145,172,187-188,207,212-250
+src/daemon/__tests__/app-capability-store.test.ts
+  1bc2f85a1e0b5ca9 2,11,21-24,205-234
+docs/app-capability-control-plane.md
+  1bc2f85a1e0b5ca9 54-55
+src/contracts/app-capability.ts
+  1bc2f85a1e0b5ca9 128
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "975bf1d7ffb90271801e063028e18e51f1877709",
+  "prompts": {
+    "1bc2f85a1e0b5ca9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fdb19-4211-7c00-bbfc-ef4333894260",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "XieHaojie",
+      "messages": [],
+      "total_additions": 116,
+      "total_deletions": 3,
+      "accepted_lines": 116,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "src/providers/app-capability/loopback-provider.ts": {
+          "additions": 25,
+          "accepted_lines": 25
+        },
+        "src/contracts/app-capability.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "docs/app-capability-control-plane.md": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 2
+        },
+        "src/daemon/app-capability-store.ts": {
+          "additions": 51,
+          "accepted_lines": 51
+        },
+        "src/daemon/__tests__/app-capability-store.test.ts": {
+          "additions": 37,
+          "deletions": 1,
+          "accepted_lines": 37
+        }
+      }
+    }
+  }
+}

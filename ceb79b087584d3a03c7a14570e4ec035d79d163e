@@ -1,0 +1,37 @@
+src/platforms/android/__tests__/app-lifecycle-open.test.ts
+  7e29fe9573cfaae2 608-647
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "ceb79b087584d3a03c7a14570e4ec035d79d163e",
+  "prompts": {
+    "7e29fe9573cfaae2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fec4c-aa82-79f0-acd9-c05f428726f9",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "XieHaojie",
+      "messages": [],
+      "total_additions": 42,
+      "total_deletions": 2,
+      "accepted_lines": 42,
+      "overriden_lines": 2,
+      "per_file_stats": {
+        "test/integration/smoke-android-emulator-coverage.test.ts": {
+          "accepted_lines": 2
+        },
+        "src/platforms/android/app-lifecycle.ts": {
+          "additions": 2,
+          "deletions": 2,
+          "overriden_lines": 2
+        },
+        "src/platforms/android/__tests__/app-lifecycle-open.test.ts": {
+          "additions": 40,
+          "accepted_lines": 40
+        }
+      }
+    }
+  }
+}

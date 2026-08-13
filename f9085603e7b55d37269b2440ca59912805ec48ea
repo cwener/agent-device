@@ -1,0 +1,37 @@
+server.json
+  3b462a8a74822ba5 10,15
+package.json
+  3b462a8a74822ba5 3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "f9085603e7b55d37269b2440ca59912805ec48ea",
+  "prompts": {
+    "3b462a8a74822ba5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fd9e8-bd4c-7213-a4b0-ffc5b584c981",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "dongdongzhang",
+      "messages": [],
+      "total_additions": 3,
+      "total_deletions": 3,
+      "accepted_lines": 3,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "package.json": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "server.json": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 2
+        }
+      }
+    }
+  }
+}

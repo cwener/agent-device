@@ -1,0 +1,186 @@
+src/core/command-descriptor/registry.ts
+  7e29fe9573cfaae2 200,333,483-487,497-502,751,764,778,864,888-893,912-917,950-954,973,993-996,1014,1026,1047,1169
+  1bc2f85a1e0b5ca9 262-263,1240
+src/commands/app-capability/index.test.ts
+  1bc2f85a1e0b5ca9 53-55
+docs/app-capability-control-plane.md
+  7e29fe9573cfaae2 63
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "436782b6561e8905b4d43237ed564aa38802013c",
+  "prompts": {
+    "1bc2f85a1e0b5ca9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fdb19-4211-7c00-bbfc-ef4333894260",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "XieHaojie",
+      "messages": [],
+      "total_additions": 1484,
+      "total_deletions": 344,
+      "accepted_lines": 3,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "src/daemon/handlers/app-capability.ts": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 2
+        },
+        "src/providers/app-capability/loopback-provider.ts": {
+          "additions": 2,
+          "deletions": 202
+        },
+        "src/commands/app-capability/index.ts": {
+          "additions": 7,
+          "deletions": 5,
+          "accepted_lines": 7
+        },
+        "src/core/app-capability/security.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "src/daemon/app-capability-store.ts": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 2
+        },
+        "src/daemon/app-capability-runtime.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "src/daemon/__tests__/app-capability-store.test.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "packages/contracts/package.json": {
+          "additions": 76,
+          "accepted_lines": 76
+        },
+        "scripts/layering/package-boundaries.test.ts": {
+          "additions": 575,
+          "accepted_lines": 575
+        },
+        "packages/contracts/src/app-capability.ts": {
+          "additions": 129,
+          "accepted_lines": 129
+        },
+        "src/daemon/__tests__/app-capability-store.coverage.ts": {
+          "additions": 7,
+          "accepted_lines": 7
+        },
+        "src/contracts/app-capability.ts": {
+          "deletions": 129
+        },
+        "src/daemon/app-capability-loopback-provider.ts": {
+          "additions": 200,
+          "accepted_lines": 200
+        },
+        "packages/contracts/src/facades/app-capability.ts": {
+          "additions": 27,
+          "accepted_lines": 27
+        },
+        "src/providers/app-capability/index.ts": {
+          "deletions": 1
+        },
+        "test/integration/ios-simulator-e2e/coverage-manifest.ts": {
+          "additions": 218,
+          "accepted_lines": 218
+        },
+        "test/integration/android-emulator-e2e/coverage-manifest.ts": {
+          "additions": 236,
+          "accepted_lines": 236
+        }
+      }
+    },
+    "7e29fe9573cfaae2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fec4c-aa82-79f0-acd9-c05f428726f9",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "XieHaojie",
+      "messages": [],
+      "total_additions": 313,
+      "total_deletions": 11,
+      "accepted_lines": 1,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "src/platforms/harmony/hdc.ts": {
+          "additions": 23,
+          "accepted_lines": 23
+        },
+        "src/daemon/handlers/__tests__/session-open-target.test.ts": {
+          "additions": 38,
+          "deletions": 1,
+          "accepted_lines": 37
+        },
+        "src/daemon/__tests__/applog-plugin-routing-parity.test.ts": {
+          "additions": 5,
+          "deletions": 2,
+          "accepted_lines": 4
+        },
+        "packages/contracts/src/logs.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "src/daemon/app-log-process.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "src/daemon/handlers/session-open-target.ts": {
+          "additions": 14,
+          "deletions": 1,
+          "accepted_lines": 14
+        },
+        "src/daemon/app-log.ts": {
+          "additions": 4,
+          "accepted_lines": 4
+        },
+        "src/daemon/__tests__/app-log-harmony.test.ts": {
+          "additions": 59,
+          "accepted_lines": 59
+        },
+        "src/daemon/app-log-doctor.ts": {
+          "additions": 27,
+          "accepted_lines": 27
+        },
+        "src/core/command-descriptor/registry.ts": {
+          "additions": 12,
+          "deletions": 3,
+          "accepted_lines": 11
+        },
+        "src/daemon/app-log-harmony.ts": {
+          "additions": 97,
+          "accepted_lines": 97
+        },
+        "src/platforms/harmony/__tests__/screenshot.test.ts": {
+          "additions": 28,
+          "accepted_lines": 20,
+          "overriden_lines": 1
+        },
+        "src/platforms/harmony/plugin.ts": {
+          "additions": 2,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "src/platforms/harmony/__tests__/plugin.test.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "src/core/__tests__/capabilities.test.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        }
+      }
+    }
+  }
+}

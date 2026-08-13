@@ -1,0 +1,92 @@
+src/utils/parsing.ts
+  7e29fe9573cfaae2 2-7,121
+src/platforms/harmony/__tests__/input-actions.test.ts
+  7e29fe9573cfaae2 10,40-43,80-112
+src/platforms/harmony/device-ready.ts
+  7e29fe9573cfaae2 4,11-42
+src/platforms/harmony/input-actions.ts
+  7e29fe9573cfaae2 5,9-13,49-54,58-70,85-107
+src/platforms/harmony/interactor.ts
+  7e29fe9573cfaae2 59
+src/utils/__tests__/parsing.test.ts
+  7e29fe9573cfaae2 1-21
+src/platforms/harmony/__tests__/plugin.test.ts
+  7e29fe9573cfaae2 4-5,39-60
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "6a680f65103ec9373c484253a84f4ebf77e8740a",
+  "prompts": {
+    "1bc2f85a1e0b5ca9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fdb19-4211-7c00-bbfc-ef4333894260",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "XieHaojie",
+      "messages": [],
+      "total_additions": 0,
+      "total_deletions": 0,
+      "accepted_lines": 329,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "packages/contracts/src/app-capability.ts": {
+          "accepted_lines": 129
+        },
+        "src/daemon/app-capability-loopback-provider.ts": {
+          "accepted_lines": 200
+        }
+      }
+    },
+    "7e29fe9573cfaae2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fec4c-aa82-79f0-acd9-c05f428726f9",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "XieHaojie",
+      "messages": [],
+      "total_additions": 186,
+      "total_deletions": 87,
+      "accepted_lines": 175,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "src/utils/parsing.ts": {
+          "additions": 7,
+          "deletions": 9,
+          "accepted_lines": 7
+        },
+        "src/platforms/harmony/__tests__/input-actions.test.ts": {
+          "additions": 40,
+          "deletions": 1,
+          "accepted_lines": 40
+        },
+        "src/platforms/harmony/device-ready.ts": {
+          "additions": 33,
+          "deletions": 31,
+          "accepted_lines": 33
+        },
+        "src/utils/__tests__/parsing.test.ts": {
+          "additions": 21,
+          "accepted_lines": 21
+        },
+        "src/platforms/harmony/input-actions.ts": {
+          "additions": 48,
+          "deletions": 34,
+          "accepted_lines": 48
+        },
+        "src/platforms/harmony/__tests__/plugin.test.ts": {
+          "additions": 36,
+          "deletions": 11,
+          "accepted_lines": 25
+        },
+        "src/platforms/harmony/interactor.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        }
+      }
+    }
+  }
+}

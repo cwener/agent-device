@@ -1,0 +1,56 @@
+src/commands/app-capability/index.test.ts
+  1bc2f85a1e0b5ca9 53-183
+test/integration/smoke-android-emulator-coverage.test.ts
+  1bc2f85a1e0b5ca9 51,54
+test/integration/provider-scenarios/apple-platform-output-guard.test.ts
+  1bc2f85a1e0b5ca9 141-143,145-148
+test/integration/installed-package-metro.test.ts
+  1bc2f85a1e0b5ca9 369-371
+test/integration/provider-scenarios/app-capability.test.ts
+  1bc2f85a1e0b5ca9 1-39,41-191
+src/commands/app-capability/index.ts
+  1bc2f85a1e0b5ca9 31-35,41-42,45-51
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "bb78bd8e9bfe647cc6751907e4b02e43e222db0a",
+  "prompts": {
+    "1bc2f85a1e0b5ca9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fdb19-4211-7c00-bbfc-ef4333894260",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "XieHaojie",
+      "messages": [],
+      "total_additions": 72,
+      "total_deletions": 41,
+      "accepted_lines": 344,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "src/daemon/code-signature.ts": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 2
+        },
+        "src/daemon/app-capability-loopback-provider.ts": {
+          "accepted_lines": 200
+        },
+        "src/utils/__tests__/daemon-client.test.ts": {
+          "additions": 1,
+          "deletions": 39,
+          "accepted_lines": 1
+        },
+        "packages/contracts/src/app-capability.ts": {
+          "accepted_lines": 129
+        },
+        "src/daemon/code-signature.test.ts": {
+          "additions": 69,
+          "accepted_lines": 75,
+          "overriden_lines": 2
+        }
+      }
+    }
+  }
+}

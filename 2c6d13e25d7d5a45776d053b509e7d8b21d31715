@@ -1,0 +1,143 @@
+src/platforms/harmony/plugin.ts
+  7e29fe9573cfaae2 10
+src/daemon/__tests__/applog-plugin-routing-parity.test.ts
+  7e29fe9573cfaae2 42,94,98,107
+src/core/command-descriptor/registry.ts
+  7e29fe9573cfaae2 531-535,545-550
+src/daemon/__tests__/app-log-harmony.test.ts
+  7e29fe9573cfaae2 1-59
+packages/contracts/src/logs.ts
+  7e29fe9573cfaae2 9
+src/platforms/harmony/__tests__/screenshot.test.ts
+  7e29fe9573cfaae2 28-46,48
+src/core/__tests__/capabilities.test.ts
+  7e29fe9573cfaae2 246
+src/daemon/handlers/session-open-target.ts
+  7e29fe9573cfaae2 100-111,149
+src/daemon/app-log.ts
+  7e29fe9573cfaae2 21,367-369
+src/daemon/app-log-doctor.ts
+  7e29fe9573cfaae2 4,28-30,45-65
+src/daemon/handlers/__tests__/session-open-target.test.ts
+  7e29fe9573cfaae2 27-33,125-148
+src/daemon/app-log-process.ts
+  7e29fe9573cfaae2 52
+src/platforms/harmony/hdc.ts
+  7e29fe9573cfaae2 7,9-10,27,35-38,90-101
+src/platforms/harmony/__tests__/plugin.test.ts
+  7e29fe9573cfaae2 20
+src/daemon/app-log-harmony.ts
+  7e29fe9573cfaae2 1-97
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "2c6d13e25d7d5a45776d053b509e7d8b21d31715",
+  "prompts": {
+    "1bc2f85a1e0b5ca9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fdb19-4211-7c00-bbfc-ef4333894260",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "XieHaojie",
+      "messages": [],
+      "total_additions": 0,
+      "total_deletions": 0,
+      "accepted_lines": 329,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "src/daemon/app-capability-loopback-provider.ts": {
+          "accepted_lines": 200
+        },
+        "packages/contracts/src/app-capability.ts": {
+          "accepted_lines": 129
+        }
+      }
+    },
+    "7e29fe9573cfaae2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fec4c-aa82-79f0-acd9-c05f428726f9",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "XieHaojie",
+      "messages": [],
+      "total_additions": 313,
+      "total_deletions": 11,
+      "accepted_lines": 301,
+      "overriden_lines": 1,
+      "per_file_stats": {
+        "src/daemon/__tests__/applog-plugin-routing-parity.test.ts": {
+          "additions": 5,
+          "deletions": 2,
+          "accepted_lines": 4
+        },
+        "src/daemon/handlers/__tests__/session-open-target.test.ts": {
+          "additions": 38,
+          "deletions": 1,
+          "accepted_lines": 37
+        },
+        "packages/contracts/src/logs.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "src/daemon/__tests__/app-log-harmony.test.ts": {
+          "additions": 59,
+          "accepted_lines": 59
+        },
+        "src/daemon/app-log-process.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "src/platforms/harmony/__tests__/screenshot.test.ts": {
+          "additions": 28,
+          "accepted_lines": 20,
+          "overriden_lines": 1
+        },
+        "src/platforms/harmony/plugin.ts": {
+          "additions": 2,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "src/daemon/app-log-harmony.ts": {
+          "additions": 97,
+          "accepted_lines": 97
+        },
+        "src/platforms/harmony/hdc.ts": {
+          "additions": 23,
+          "accepted_lines": 23
+        },
+        "src/core/command-descriptor/registry.ts": {
+          "additions": 12,
+          "deletions": 3,
+          "accepted_lines": 11
+        },
+        "src/daemon/handlers/session-open-target.ts": {
+          "additions": 14,
+          "deletions": 1,
+          "accepted_lines": 14
+        },
+        "src/core/__tests__/capabilities.test.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "src/platforms/harmony/__tests__/plugin.test.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "src/daemon/app-log.ts": {
+          "additions": 4,
+          "accepted_lines": 4
+        },
+        "src/daemon/app-log-doctor.ts": {
+          "additions": 27,
+          "accepted_lines": 27
+        }
+      }
+    }
+  }
+}

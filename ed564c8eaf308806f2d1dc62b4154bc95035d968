@@ -1,0 +1,279 @@
+src/daemon/handlers/session.ts
+  7e29fe9573cfaae2 41,364-370,466-470
+test/integration/smoke-android-emulator-coverage.test.ts
+  7e29fe9573cfaae2 51,54
+packages/platform-android/src/runtime.ts
+  7e29fe9573cfaae2 12,41,49-50
+src/__tests__/test-utils/property-arbitraries.ts
+  7e29fe9573cfaae2 423-427
+test/integration/android-emulator-e2e/coverage-manifest.ts
+  7e29fe9573cfaae2 6,96-114
+packages/capture-kit/src/index.ts
+  7e29fe9573cfaae2 34-41
+packages/contracts/src/facades/platform.ts
+  7e29fe9573cfaae2 44-46,153-159,183
+packages/platform-apple/src/runtime.ts
+  7e29fe9573cfaae2 18-21,53
+src/commands/file/index.ts
+  7e29fe9573cfaae2 1-183
+scripts/check-package.ts
+  7e29fe9573cfaae2 36,38,121,127
+packages/platform-android/src/device-files.ts
+  7e29fe9573cfaae2 1-100
+packages/platform-harmonyos/src/runtime.ts
+  7e29fe9573cfaae2 13,16,41,54-55
+packages/contracts/src/device-files-runtime-plan.ts
+  7e29fe9573cfaae2 1-3
+packages/contracts/src/device-files.ts
+  7e29fe9573cfaae2 1-34
+src/daemon/__tests__/request-runtime-binding.test.ts
+  7e29fe9573cfaae2 312-314
+src/daemon/handlers/__tests__/session-files.coverage.ts
+  7e29fe9573cfaae2 1-7
+test/integration/ios-simulator-e2e/coverage-manifest.ts
+  7e29fe9573cfaae2 89-113
+src/daemon/handlers/__tests__/session-files.test.ts
+  7e29fe9573cfaae2 1-86
+packages/capture-kit/src/platform-runtime-unavailable.test.ts
+  7e29fe9573cfaae2 36
+website/docs/docs/commands.md
+  7e29fe9573cfaae2 1078-1097
+package.json
+  7e29fe9573cfaae2 2-7
+scripts/integration-progress-model.ts
+  7e29fe9573cfaae2 195-197
+packages/platform-web/src/runtime.ts
+  7e29fe9573cfaae2 95
+packages/capture-kit/src/device-file-parsers.ts
+  7e29fe9573cfaae2 1-125
+test/integration/limrun-public-types.test.ts
+  7e29fe9573cfaae2 11-15,59,83
+packages/provider-limrun/src/app-log-runtime.ts
+  7e29fe9573cfaae2 226
+packages/platform-harmonyos/src/device-files.ts
+  7e29fe9573cfaae2 1-215
+test/integration/provider-scenarios/android-device-files.test.ts
+  7e29fe9573cfaae2 1-89,91-148
+packages/contracts/src/platform-runtime.ts
+  7e29fe9573cfaae2 149-156
+packages/capture-kit/src/platform-runtime-unavailable.ts
+  7e29fe9573cfaae2 18,25,62,78,99
+packages/contracts/src/client-device-files.ts
+  7e29fe9573cfaae2 1-28
+src/daemon/handlers/session-files.ts
+  7e29fe9573cfaae2 1-136
+server.json
+  7e29fe9573cfaae2 10,14-15
+packages/provider-webdriver/src/platform-runtime.ts
+  7e29fe9573cfaae2 80
+packages/contracts/src/facades/client.ts
+  7e29fe9573cfaae2 45-50
+src/client/client-types.ts
+  7e29fe9573cfaae2 91-95,276-281
+packages/contracts/src/platform-runtime-operations.ts
+  7e29fe9573cfaae2 5,15-16
+src/core/command-descriptor/registry.ts
+  7e29fe9573cfaae2 19,522-606
+src/core/command-descriptor/__tests__/parity.test.ts
+  7e29fe9573cfaae2 56-60
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "ed564c8eaf308806f2d1dc62b4154bc95035d968",
+  "prompts": {
+    "7e29fe9573cfaae2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fec4c-aa82-79f0-acd9-c05f428726f9",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "XieHaojie",
+      "messages": [],
+      "total_additions": 1574,
+      "total_deletions": 249,
+      "accepted_lines": 1341,
+      "overriden_lines": 2,
+      "per_file_stats": {
+        "src/core/command-descriptor/registry.ts": {
+          "additions": 158,
+          "deletions": 72,
+          "accepted_lines": 86
+        },
+        "src/daemon/handlers/__tests__/session-files.test.ts": {
+          "additions": 91,
+          "deletions": 5,
+          "accepted_lines": 86
+        },
+        "packages/capture-kit/src/platform-runtime-unavailable.ts": {
+          "additions": 5,
+          "deletions": 1,
+          "accepted_lines": 5
+        },
+        "packages/contracts/src/device-files.ts": {
+          "additions": 34,
+          "accepted_lines": 34
+        },
+        "src/daemon/__tests__/request-runtime-binding.test.ts": {
+          "additions": 3,
+          "accepted_lines": 3
+        },
+        "packages/capture-kit/src/device-file-parsers.ts": {
+          "additions": 148,
+          "deletions": 23,
+          "accepted_lines": 125
+        },
+        "packages/platform-harmonyos/src/device-files.ts": {
+          "additions": 251,
+          "deletions": 36,
+          "accepted_lines": 215
+        },
+        "server.json": {
+          "additions": 3,
+          "deletions": 3,
+          "accepted_lines": 3
+        },
+        "packages/provider-limrun/src/app-log-runtime.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "src/daemon/handlers/__tests__/session-files.coverage.ts": {
+          "additions": 7,
+          "accepted_lines": 7
+        },
+        "src/platforms/android/app-lifecycle.ts": {
+          "accepted_lines": 2
+        },
+        "test/integration/provider-scenarios/android-device-files.test.ts": {
+          "additions": 175,
+          "deletions": 25,
+          "accepted_lines": 147,
+          "overriden_lines": 1
+        },
+        "packages/platform-apple/src/runtime.ts": {
+          "additions": 5,
+          "accepted_lines": 5
+        },
+        "src/commands/file/index.ts": {
+          "additions": 189,
+          "deletions": 6,
+          "accepted_lines": 183
+        },
+        "scripts/check-package.ts": {
+          "additions": 5,
+          "deletions": 2,
+          "accepted_lines": 4,
+          "overriden_lines": 1
+        },
+        "packages/contracts/src/device-files-runtime-plan.ts": {
+          "additions": 3,
+          "accepted_lines": 3
+        },
+        "scripts/integration-progress-model.ts": {
+          "additions": 3,
+          "accepted_lines": 3
+        },
+        "packages/platform-web/src/runtime.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "test/integration/smoke-android-emulator-coverage.test.ts": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 2
+        },
+        "packages/platform-android/src/runtime.ts": {
+          "additions": 4,
+          "accepted_lines": 4
+        },
+        "src/__tests__/test-utils/property-arbitraries.ts": {
+          "additions": 5,
+          "accepted_lines": 5
+        },
+        "packages/contracts/src/facades/client.ts": {
+          "additions": 7,
+          "accepted_lines": 7
+        },
+        "packages/contracts/src/client-device-files.ts": {
+          "additions": 28,
+          "accepted_lines": 28
+        },
+        "packages/contracts/src/platform-runtime-operations.ts": {
+          "additions": 3,
+          "deletions": 1,
+          "accepted_lines": 3
+        },
+        "packages/platform-android/src/device-files.ts": {
+          "additions": 129,
+          "deletions": 29,
+          "accepted_lines": 100
+        },
+        "packages/capture-kit/src/index.ts": {
+          "additions": 10,
+          "deletions": 2,
+          "accepted_lines": 8
+        },
+        "src/client/client-types.ts": {
+          "additions": 12,
+          "accepted_lines": 12
+        },
+        "src/daemon/handlers/session.ts": {
+          "additions": 13,
+          "accepted_lines": 13
+        },
+        "packages/contracts/src/facades/platform.ts": {
+          "additions": 11,
+          "accepted_lines": 11
+        },
+        "packages/provider-webdriver/src/platform-runtime.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "packages/capture-kit/src/platform-runtime-unavailable.test.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "src/daemon/handlers/session-files.ts": {
+          "additions": 171,
+          "deletions": 35,
+          "accepted_lines": 136
+        },
+        "package.json": {
+          "additions": 6,
+          "deletions": 2,
+          "accepted_lines": 6
+        },
+        "test/integration/ios-simulator-e2e/coverage-manifest.ts": {
+          "additions": 25,
+          "accepted_lines": 25
+        },
+        "src/core/command-descriptor/__tests__/parity.test.ts": {
+          "additions": 5,
+          "accepted_lines": 5
+        },
+        "test/integration/android-emulator-e2e/coverage-manifest.ts": {
+          "additions": 21,
+          "accepted_lines": 21
+        },
+        "website/docs/docs/commands.md": {
+          "additions": 20,
+          "accepted_lines": 20
+        },
+        "test/integration/limrun-public-types.test.ts": {
+          "additions": 5,
+          "deletions": 2,
+          "accepted_lines": 7
+        },
+        "packages/contracts/src/platform-runtime.ts": {
+          "additions": 8,
+          "deletions": 3,
+          "accepted_lines": 8
+        },
+        "packages/platform-harmonyos/src/runtime.ts": {
+          "additions": 5,
+          "accepted_lines": 5
+        }
+      }
+    }
+  }
+}

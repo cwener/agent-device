@@ -1,0 +1,9 @@
+docs/app-capability-control-plane.md
+  7e29fe9573cfaae2 63
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "562538822172f565e0c042433fad1b8dd39018c7",
+  "prompts": {}
+}
