@@ -1,0 +1,90 @@
+src/daemon/app-capability-store.ts
+  7e29fe9573cfaae2 4,10,27-29,31-37,52,71-72,78,95-99,112-114,120,143,169,200,232,279,291,355,359-448,455,462,488,544-545,602-611,613-624
+src/daemon/__tests__/http-server-rpc-validation.test.ts
+  7e29fe9573cfaae2 130-162
+src/agent-device-client.ts
+  7e29fe9573cfaae2 60,62,153,161-162,191-204
+src/daemon/__tests__/app-capability-store.test.ts
+  7e29fe9573cfaae2 8,15-20,39-57,183-265
+src/providers/app-capability/loopback-provider.ts
+  7e29fe9573cfaae2 9,34-36,48,111-142
+src/client/client-types.ts
+  7e29fe9573cfaae2 140-141,237-239
+src/daemon/server/transport.ts
+  7e29fe9573cfaae2 126-129
+src/daemon/handlers/app-capability.ts
+  7e29fe9573cfaae2 1,17-26
+src/daemon/types.ts
+  7e29fe9573cfaae2 59-60
+docs/app-capability-control-plane.md
+  7e29fe9573cfaae2 54-82
+packages/contracts/src/app-capability.ts
+  7e29fe9573cfaae2 44-45,68-69,72-82,109-112,149-155,164-167,178-179
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "02ccc665c3e4ea06f652fad030a2458fcdb281b9",
+  "prompts": {
+    "7e29fe9573cfaae2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fec4c-aa82-79f0-acd9-c05f428726f9",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "XieHaojie",
+      "messages": [],
+      "total_additions": 0,
+      "total_deletions": 0,
+      "accepted_lines": 455,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "src/daemon/__tests__/app-capability-store.test.ts": {
+          "accepted_lines": 110
+        },
+        "src/providers/app-capability/loopback-provider.ts": {
+          "accepted_lines": 39
+        },
+        "packages/contracts/src/gesture-plan.ts": {
+          "accepted_lines": 1
+        },
+        "src/agent-device-client.ts": {
+          "accepted_lines": 20
+        },
+        "src/client/client-types.ts": {
+          "accepted_lines": 6
+        },
+        "packages/contracts/src/app-capability.ts": {
+          "accepted_lines": 39
+        },
+        "src/mcp/__tests__/command-tools.test.ts": {
+          "accepted_lines": 2
+        },
+        "src/daemon/server/transport.ts": {
+          "accepted_lines": 4
+        },
+        "src/daemon/handlers/app-capability.ts": {
+          "accepted_lines": 11
+        },
+        "src/daemon/app-capability-store.ts": {
+          "accepted_lines": 155
+        },
+        "src/daemon/types.ts": {
+          "accepted_lines": 2
+        },
+        "packages/contracts/src/client-device-view.ts": {
+          "accepted_lines": 2
+        },
+        "docs/app-capability-control-plane.md": {
+          "accepted_lines": 29
+        },
+        "src/daemon/__tests__/http-server-rpc-validation.test.ts": {
+          "accepted_lines": 33
+        },
+        "src/platforms/android/app-lifecycle.ts": {
+          "accepted_lines": 2
+        }
+      }
+    }
+  }
+}
