@@ -1,0 +1,119 @@
+.gitignore
+  0ff1e9ccc2e274ef 46-48
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "02eed91fcb1dcf4a73701c8ef67d5a0a3955331e",
+  "prompts": {
+    "0ff1e9ccc2e274ef": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "a05dcf08-e659-470a-980d-a80c925f0f6f",
+        "model": "deepseek-v4-pro"
+      },
+      "human_author": "赵桂雄",
+      "messages": [],
+      "total_additions": 3,
+      "total_deletions": 0,
+      "accepted_lines": 3,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        ".gitignore": {
+          "additions": 3,
+          "accepted_lines": 3
+        }
+      }
+    },
+    "57f134e4913a0cab": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6e2c524c-a294-4c8b-9044-996cada31cd1",
+        "model": "glm-5.2"
+      },
+      "human_author": "赵桂雄",
+      "messages": [],
+      "total_additions": 2285,
+      "total_deletions": 0,
+      "accepted_lines": 0,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "src/core/dispatch-context.ts": {
+          "additions": 1
+        },
+        "src/__tests__/remote-connection.test.ts": {
+          "additions": 1
+        },
+        "src/platforms/android/__tests__/adb-file-transfer.acceptance.test.ts": {
+          "additions": 255
+        },
+        "src/mcp/__tests__/file-mcp-tools.acceptance.test.ts": {
+          "additions": 53
+        },
+        "src/commands/file/file-stat.ts": {
+          "additions": 45
+        },
+        "src/daemon/__tests__/request-handler-catalog.test.ts": {
+          "additions": 4
+        },
+        "src/__tests__/cli-client-commands.test.ts": {
+          "additions": 1
+        },
+        "src/core/interactors/android.ts": {
+          "additions": 10
+        },
+        "src/commands/file/file-pull.ts": {
+          "additions": 51
+        },
+        "src/platforms/android/adb-executor.ts": {
+          "additions": 32
+        },
+        "src/daemon/context.ts": {
+          "additions": 1
+        },
+        "src/core/__tests__/dispatch-file.test.ts": {
+          "additions": 278
+        },
+        "src/commands/family/registry.ts": {
+          "additions": 1
+        },
+        "src/core/command-descriptor/registry.ts": {
+          "additions": 44
+        },
+        "src/commands/file/file-types.ts": {
+          "additions": 20
+        },
+        "src/platforms/android/__tests__/adb-file-transfer.test.ts": {
+          "additions": 113
+        },
+        "src/platforms/harmony/__tests__/file-transfer.acceptance.test.ts": {
+          "additions": 191
+        },
+        "src/platforms/android/file-transfer.ts": {
+          "additions": 91
+        },
+        "src/commands/file/ls-stat-parser.ts": {
+          "additions": 125
+        },
+        "test/integration/provider-scenarios/apple-platform-output-guard.test.ts": {
+          "additions": 4
+        },
+        "src/commands/file/__tests__/file-dispatch.acceptance.test.ts": {
+          "additions": 430
+        },
+        "src/commands/file/file-push.ts": {
+          "additions": 51
+        },
+        "src/platforms/harmony/file-transfer.ts": {
+          "additions": 134
+        },
+        "src/platforms/harmony/__tests__/harmony-file-transfer.acceptance.test.ts": {
+          "additions": 304
+        },
+        "src/commands/file/file-list.ts": {
+          "additions": 45
+        }
+      }
+    }
+  }
+}
