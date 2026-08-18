@@ -1,0 +1,36 @@
+package.json
+  25fd7b549e924c90 3
+CHANGELOG.md
+  25fd7b549e924c90 5-11
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "839d82077691b3361ac158c6517377b9474d4ea7",
+  "prompts": {
+    "25fd7b549e924c90": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "d1aeb5df-d943-42cc-9a36-cf7aa4212224",
+        "model": "glm-5.2"
+      },
+      "human_author": "赵桂雄",
+      "messages": [],
+      "total_additions": 8,
+      "total_deletions": 1,
+      "accepted_lines": 8,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "package.json": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "CHANGELOG.md": {
+          "additions": 7,
+          "accepted_lines": 7
+        }
+      }
+    }
+  }
+}

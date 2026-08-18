@@ -1,0 +1,281 @@
+src/__tests__/cli-client-commands.test.ts
+  25fd7b549e924c90 608,629
+src/contracts/cli-flags.ts
+  25fd7b549e924c90 157-173
+src/core/dispatch.ts
+  25fd7b549e924c90 196-197,828-865
+src/mcp/mcp-output-schemas.ts
+  25fd7b549e924c90 29-42
+src/commands/cli-grammar/flag-definitions-workflow.ts
+  25fd7b549e924c90 266-296
+src/commands/file/__tests__/find-parser.test.ts
+  25fd7b549e924c90 1-43
+src/core/interactors/harmony.ts
+  25fd7b549e924c90 34,192
+src/daemon/handlers/session-inventory.ts
+  25fd7b549e924c90 154-155,159-163,167-172,178-179,183-186,191,195-200
+test/integration/provider-scenarios/ios-lifecycle.test.ts
+  25fd7b549e924c90 103,112-113
+src/agent-device-client.ts
+  25fd7b549e924c90 46,55,252,409-415
+src/commands/command-flags.ts
+  25fd7b549e924c90 68-71
+test/integration/provider-scenarios/macos-desktop.test.ts
+  25fd7b549e924c90 117,126-127
+src/commands/file/__tests__/file-find-dispatch.acceptance.test.ts
+  25fd7b549e924c90 79-88,445
+src/core/__tests__/file-batch-runtime.acceptance.test.ts
+  25fd7b549e924c90 82-86,99,101,106-113
+src/daemon/__tests__/request-handler-catalog.test.ts
+  25fd7b549e924c90 44
+src/platforms/android/app-lifecycle.ts
+  25fd7b549e924c90 104-105,111-114,117-122,683
+src/core/command-descriptor/registry.ts
+  25fd7b549e924c90 1146,1157,1168,1179-1190
+test/integration/provider-scenarios/apple-platform-output-guard.test.ts
+  25fd7b549e924c90 72
+test/integration/provider-scenarios/android-lifecycle.test.ts
+  25fd7b549e924c90 513-515,518-520,523-526
+src/commands/file/file-find.ts
+  25fd7b549e924c90 1-59
+src/platforms/harmony/file-transfer.ts
+  25fd7b549e924c90 4-5,135-177
+src/backend.ts
+  25fd7b549e924c90 197-209
+src/commands/file/ls-stat-parser.ts
+  25fd7b549e924c90 1,126-157
+src/platforms/android/file-transfer.ts
+  25fd7b549e924c90 5-6,92-131
+src/core/interactor-types.ts
+  25fd7b549e924c90 10,142-145
+src/client/client-types.ts
+  25fd7b549e924c90 713-742,1163-1170,1216,1246
+src/commands/file/index.ts
+  25fd7b549e924c90 2,13
+src/commands/file/file-types.ts
+  25fd7b549e924c90 21-34
+src/commands/management/app.ts
+  25fd7b549e924c90 28-30,108,141
+src/core/dispatch-context.ts
+  25fd7b549e924c90 81-86
+src/commands/management/output.ts
+  25fd7b549e924c90 59-67,69,73-79,87-88
+src/platforms/android/__tests__/apps-aggregation.acceptance.test.ts
+  25fd7b549e924c90 156-159
+src/mcp/__tests__/command-tools-parity.test.ts
+  25fd7b549e924c90 34,54
+src/platforms/harmony/app-lifecycle.ts
+  25fd7b549e924c90 26-27,40-49
+src/core/interactors/android.ts
+  25fd7b549e924c90 35,110
+src/daemon/context.ts
+  25fd7b549e924c90 59-61
+src/daemon/response-views.ts
+  25fd7b549e924c90 259-282,293
+src/commands/__tests__/command-explain.test.ts
+  25fd7b549e924c90 235
+src/core/__tests__/dispatch-file.test.ts
+  25fd7b549e924c90 29,280-345
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "afd528baf8f82c5be2576fa70143c7e5c25552c2",
+  "prompts": {
+    "25fd7b549e924c90": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "d1aeb5df-d943-42cc-9a36-cf7aa4212224",
+        "model": "glm-5.2"
+      },
+      "human_author": "赵桂雄",
+      "messages": [],
+      "total_additions": 687,
+      "total_deletions": 105,
+      "accepted_lines": 663,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "src/contracts/cli-flags.ts": {
+          "additions": 17,
+          "accepted_lines": 17
+        },
+        "src/commands/cli-grammar/flag-definitions-workflow.ts": {
+          "additions": 31,
+          "accepted_lines": 31
+        },
+        "src/platforms/android/__tests__/apps-aggregation.acceptance.test.ts": {
+          "additions": 4,
+          "deletions": 3,
+          "accepted_lines": 4
+        },
+        "src/commands/command-flags.ts": {
+          "additions": 4,
+          "accepted_lines": 4
+        },
+        "src/core/__tests__/dispatch-file.test.ts": {
+          "additions": 67,
+          "accepted_lines": 67
+        },
+        "src/platforms/harmony/app-lifecycle.ts": {
+          "additions": 12,
+          "deletions": 2,
+          "accepted_lines": 12
+        },
+        "src/core/dispatch.ts": {
+          "additions": 45,
+          "deletions": 3,
+          "accepted_lines": 43
+        },
+        "src/commands/file/__tests__/find-parser.test.ts": {
+          "additions": 43,
+          "accepted_lines": 43
+        },
+        "src/commands/file/ls-stat-parser.ts": {
+          "additions": 33,
+          "deletions": 1,
+          "accepted_lines": 33
+        },
+        "test/integration/provider-scenarios/macos-desktop.test.ts": {
+          "additions": 3,
+          "deletions": 3,
+          "accepted_lines": 3
+        },
+        "src/platforms/harmony/file-transfer.ts": {
+          "additions": 45,
+          "deletions": 2,
+          "accepted_lines": 45
+        },
+        "src/daemon/response-views.ts": {
+          "additions": 25,
+          "accepted_lines": 25
+        },
+        "src/mcp/__tests__/command-tools-parity.test.ts": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 2
+        },
+        "src/commands/file/file-find.ts": {
+          "additions": 63,
+          "deletions": 4,
+          "accepted_lines": 59
+        },
+        "src/daemon/handlers/session-inventory.ts": {
+          "additions": 44,
+          "deletions": 35,
+          "accepted_lines": 26
+        },
+        "src/daemon/__tests__/request-handler-catalog.test.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "test/integration/provider-scenarios/ios-lifecycle.test.ts": {
+          "additions": 3,
+          "deletions": 3,
+          "accepted_lines": 3
+        },
+        "src/platforms/android/file-transfer.ts": {
+          "additions": 42,
+          "deletions": 2,
+          "accepted_lines": 42
+        },
+        "src/core/interactors/android.ts": {
+          "additions": 2,
+          "accepted_lines": 2
+        },
+        "src/platforms/android/app-lifecycle.ts": {
+          "additions": 13,
+          "deletions": 3,
+          "accepted_lines": 13
+        },
+        "src/core/__tests__/file-batch-runtime.acceptance.test.ts": {
+          "additions": 15,
+          "deletions": 22,
+          "accepted_lines": 15
+        },
+        "src/commands/file/file-types.ts": {
+          "additions": 14,
+          "accepted_lines": 14
+        },
+        "src/commands/file/__tests__/file-find-dispatch.acceptance.test.ts": {
+          "additions": 11,
+          "deletions": 2,
+          "accepted_lines": 11
+        },
+        "test/integration/provider-scenarios/apple-platform-output-guard.test.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "src/core/dispatch-context.ts": {
+          "additions": 6,
+          "accepted_lines": 6
+        },
+        "src/backend.ts": {
+          "additions": 13,
+          "accepted_lines": 13
+        },
+        "test/integration/provider-scenarios/android-lifecycle.test.ts": {
+          "additions": 10,
+          "deletions": 3,
+          "accepted_lines": 10
+        },
+        "src/agent-device-client.ts": {
+          "additions": 10,
+          "deletions": 1,
+          "accepted_lines": 10
+        },
+        "src/daemon/context.ts": {
+          "additions": 3,
+          "accepted_lines": 3
+        },
+        "src/core/interactors/harmony.ts": {
+          "additions": 2,
+          "accepted_lines": 2
+        },
+        "src/__tests__/cli-client-commands.test.ts": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 2
+        },
+        "src/commands/management/output.ts": {
+          "additions": 19,
+          "deletions": 3,
+          "accepted_lines": 19
+        },
+        "src/mcp/mcp-output-schemas.ts": {
+          "additions": 14,
+          "deletions": 1,
+          "accepted_lines": 14
+        },
+        "src/commands/__tests__/command-explain.test.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "src/core/command-descriptor/registry.ts": {
+          "additions": 15,
+          "deletions": 4,
+          "accepted_lines": 15
+        },
+        "src/core/interactor-types.ts": {
+          "additions": 5,
+          "deletions": 1,
+          "accepted_lines": 5
+        },
+        "src/commands/management/app.ts": {
+          "additions": 5,
+          "deletions": 1,
+          "accepted_lines": 5
+        },
+        "src/commands/file/index.ts": {
+          "additions": 2,
+          "accepted_lines": 2
+        },
+        "src/client/client-types.ts": {
+          "additions": 40,
+          "deletions": 1,
+          "accepted_lines": 40
+        }
+      }
+    }
+  }
+}
