@@ -1,0 +1,149 @@
+spikes/probe-hermes/src/spike-server.js
+  6092245f714d2570 10-16
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "abce662334e24e4f03c9fefdb282b5cf6b3cd2fe",
+  "prompts": {
+    "6092245f714d2570": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "240f076e-1229-4a8c-a448-0d1d467471e9",
+        "model": "deepseek-v4-pro"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 71,
+      "total_deletions": 2,
+      "accepted_lines": 41,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "spikes/probe-hermes/src/spike-server.js": {
+          "additions": 7,
+          "deletions": 1,
+          "accepted_lines": 7
+        },
+        "docs/superpowers/specs/2026-08-19-probe-hermes-spike-design.md": {
+          "additions": 34,
+          "deletions": 1,
+          "accepted_lines": 34
+        },
+        "spikes/probe-hermes/debug-server.js": {
+          "additions": 30
+        }
+      }
+    },
+    "d6cefcfb92e07c1f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "9b31eeef-012d-4713-95df-dbae84ec1a70",
+        "model": "deepseek-v4-pro"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 845,
+      "total_deletions": 55,
+      "accepted_lines": 844,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "src/commands/observability/output.ts": {
+          "additions": 52,
+          "deletions": 3,
+          "accepted_lines": 52
+        },
+        "src/daemon/app-log.ts": {
+          "additions": 11,
+          "accepted_lines": 11
+        },
+        "src/commands/observability/index.ts": {
+          "additions": 41,
+          "deletions": 5,
+          "accepted_lines": 41
+        },
+        "packages/contracts/src/logs-runtime-plan.ts": {
+          "additions": 86,
+          "deletions": 4,
+          "accepted_lines": 86
+        },
+        "src/commands/cli-grammar/flag-definitions-action.ts": {
+          "additions": 62,
+          "accepted_lines": 62
+        },
+        "src/app-log-filter.ts": {
+          "additions": 131,
+          "deletions": 1,
+          "accepted_lines": 130
+        },
+        "packages/contracts/src/app-log-runtime.ts": {
+          "additions": 4,
+          "accepted_lines": 4
+        },
+        "src/app-log-filter.test.ts": {
+          "additions": 105,
+          "accepted_lines": 105
+        },
+        "packages/contracts/src/logs-runtime-cutover.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "packages/platform-harmonyos/src/logs/runtime.test.ts": {
+          "additions": 20,
+          "accepted_lines": 20
+        },
+        "packages/platform-android/src/logs/runtime.test.ts": {
+          "additions": 35,
+          "deletions": 1,
+          "accepted_lines": 35
+        },
+        "packages/contracts/src/cli-flags.ts": {
+          "additions": 16,
+          "accepted_lines": 16
+        },
+        "packages/contracts/src/logs.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "packages/contracts/src/logs-runtime-plan.test.ts": {
+          "additions": 37,
+          "deletions": 1,
+          "accepted_lines": 37
+        },
+        "src/daemon/handlers/session-observability.ts": {
+          "additions": 96,
+          "deletions": 4,
+          "accepted_lines": 96
+        },
+        "packages/contracts/src/logs-runtime-cutover.test.ts": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 2
+        },
+        "packages/platform-harmonyos/src/logs/runtime.ts": {
+          "additions": 55,
+          "deletions": 17,
+          "accepted_lines": 55
+        },
+        "packages/contracts/src/client-observability.ts": {
+          "additions": 16,
+          "accepted_lines": 16
+        },
+        "src/commands/command-flags.ts": {
+          "additions": 8,
+          "accepted_lines": 8
+        },
+        "packages/contracts/src/client-request.ts": {
+          "additions": 8,
+          "accepted_lines": 8
+        },
+        "packages/platform-android/src/logs/runtime.ts": {
+          "additions": 58,
+          "deletions": 15,
+          "accepted_lines": 58
+        }
+      }
+    }
+  }
+}
