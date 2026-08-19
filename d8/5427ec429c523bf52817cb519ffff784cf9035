@@ -1,0 +1,156 @@
+docs/superpowers/plans/2026-08-19-runtime-probe-backend.md
+  6092245f714d2570 1-921
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "d85427ec429c523bf52817cb519ffff784cf9035",
+  "prompts": {
+    "6092245f714d2570": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "240f076e-1229-4a8c-a448-0d1d467471e9",
+        "model": "deepseek-v4-pro"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 923,
+      "total_deletions": 2,
+      "accepted_lines": 1309,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "packages/platform-harmonyos/src/logs/runtime.ts": {
+          "accepted_lines": 12
+        },
+        "src/commands/observability/index.ts": {
+          "accepted_lines": 33
+        },
+        "packages/contracts/src/app-log-runtime.ts": {
+          "accepted_lines": 4
+        },
+        "packages/contracts/src/cli-flags.ts": {
+          "accepted_lines": 16
+        },
+        "packages/platform-android/src/logs/runtime.test.ts": {
+          "accepted_lines": 34
+        },
+        "src/daemon/app-log.ts": {
+          "accepted_lines": 11
+        },
+        "packages/platform-harmonyos/src/logs/runtime.test.ts": {
+          "accepted_lines": 20
+        },
+        "docs/superpowers/plans/2026-08-19-runtime-probe-backend.md": {
+          "additions": 923,
+          "deletions": 2,
+          "accepted_lines": 921
+        },
+        "src/daemon/handlers/session-observability.ts": {
+          "accepted_lines": 87
+        },
+        "packages/contracts/src/client-request.ts": {
+          "accepted_lines": 8
+        },
+        "packages/contracts/src/logs-runtime-plan.ts": {
+          "accepted_lines": 26
+        },
+        "src/commands/cli-grammar/flag-definitions-action.ts": {
+          "accepted_lines": 30
+        },
+        "src/commands/command-flags.ts": {
+          "accepted_lines": 8
+        },
+        "packages/contracts/src/logs-runtime-plan.test.ts": {
+          "accepted_lines": 31
+        },
+        "packages/contracts/src/client-observability.ts": {
+          "accepted_lines": 16
+        },
+        "packages/platform-android/src/logs/runtime.ts": {
+          "accepted_lines": 3
+        },
+        "src/commands/observability/output.ts": {
+          "accepted_lines": 49
+        }
+      }
+    },
+    "d6cefcfb92e07c1f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "9b31eeef-012d-4713-95df-dbae84ec1a70",
+        "model": "deepseek-v4-pro"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 0,
+      "total_deletions": 0,
+      "accepted_lines": 844,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "packages/platform-harmonyos/src/logs/runtime.ts": {
+          "accepted_lines": 55
+        },
+        "packages/contracts/src/logs-runtime-cutover.ts": {
+          "accepted_lines": 1
+        },
+        "src/app-log-filter.ts": {
+          "accepted_lines": 130
+        },
+        "src/commands/cli-grammar/flag-definitions-action.ts": {
+          "accepted_lines": 62
+        },
+        "src/commands/observability/index.ts": {
+          "accepted_lines": 41
+        },
+        "packages/platform-android/src/logs/runtime.ts": {
+          "accepted_lines": 58
+        },
+        "packages/contracts/src/client-request.ts": {
+          "accepted_lines": 8
+        },
+        "src/app-log-filter.test.ts": {
+          "accepted_lines": 105
+        },
+        "src/commands/command-flags.ts": {
+          "accepted_lines": 8
+        },
+        "packages/contracts/src/cli-flags.ts": {
+          "accepted_lines": 16
+        },
+        "packages/contracts/src/logs-runtime-cutover.test.ts": {
+          "accepted_lines": 2
+        },
+        "packages/contracts/src/logs-runtime-plan.test.ts": {
+          "accepted_lines": 37
+        },
+        "src/commands/observability/output.ts": {
+          "accepted_lines": 52
+        },
+        "packages/contracts/src/client-observability.ts": {
+          "accepted_lines": 16
+        },
+        "packages/contracts/src/app-log-runtime.ts": {
+          "accepted_lines": 4
+        },
+        "packages/platform-harmonyos/src/logs/runtime.test.ts": {
+          "accepted_lines": 20
+        },
+        "packages/contracts/src/logs-runtime-plan.ts": {
+          "accepted_lines": 86
+        },
+        "packages/contracts/src/logs.ts": {
+          "accepted_lines": 1
+        },
+        "src/daemon/handlers/session-observability.ts": {
+          "accepted_lines": 96
+        },
+        "packages/platform-android/src/logs/runtime.test.ts": {
+          "accepted_lines": 35
+        },
+        "src/daemon/app-log.ts": {
+          "accepted_lines": 11
+        }
+      }
+    }
+  }
+}
