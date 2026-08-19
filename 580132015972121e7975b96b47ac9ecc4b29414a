@@ -1,0 +1,37 @@
+src/platforms/android/__tests__/app-lifecycle-install.test.ts
+  24fdf143cfc21c0c 211
+src/platforms/android/app-lifecycle.ts
+  24fdf143cfc21c0c 776-779
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "580132015972121e7975b96b47ac9ecc4b29414a",
+  "prompts": {
+    "24fdf143cfc21c0c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0179c-68a5-7391-befa-d8dc4bb600d8",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "XieHaojie",
+      "messages": [],
+      "total_additions": 5,
+      "total_deletions": 2,
+      "accepted_lines": 5,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "src/platforms/android/app-lifecycle.ts": {
+          "additions": 4,
+          "deletions": 1,
+          "accepted_lines": 4
+        },
+        "src/platforms/android/__tests__/app-lifecycle-install.test.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        }
+      }
+    }
+  }
+}
