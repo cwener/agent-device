@@ -1,0 +1,41 @@
+spikes/probe-hermes/test/cdp-client.test.js
+  6092245f714d2570 1-25
+spikes/probe-hermes/src/cdp-client.js
+  6092245f714d2570 1-30
+spikes/probe-hermes/package.json
+  6092245f714d2570 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "9e742adc5d1b5c04bde85c69b347cc6a9545c8e2",
+  "prompts": {
+    "6092245f714d2570": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "240f076e-1229-4a8c-a448-0d1d467471e9",
+        "model": "deepseek-v4-pro"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 56,
+      "total_deletions": 0,
+      "accepted_lines": 56,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "spikes/probe-hermes/package.json": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "spikes/probe-hermes/test/cdp-client.test.js": {
+          "additions": 25,
+          "accepted_lines": 25
+        },
+        "spikes/probe-hermes/src/cdp-client.js": {
+          "additions": 30,
+          "accepted_lines": 30
+        }
+      }
+    }
+  }
+}
