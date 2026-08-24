@@ -1,0 +1,372 @@
+packages/contracts/src/crash-log-runtime-plan.ts
+  d6cefcfb92e07c1f 1-3
+src/core/command-descriptor/registry.ts
+  d6cefcfb92e07c1f 19,609-624
+src/agent-device-client.ts
+  d6cefcfb92e07c1f 496
+src/daemon/__tests__/request-runtime-binding-router.test.ts
+  d6cefcfb92e07c1f 143,146
+packages/capture-kit/src/platform-runtime-unavailable.ts
+  d6cefcfb92e07c1f 79
+packages/capture-kit/src/platform-runtime-unavailable.test.ts
+  d6cefcfb92e07c1f 33,37
+src/daemon/__tests__/device-claim-reconciliation.test.ts
+  d6cefcfb92e07c1f 60,63
+website/docs/docs/commands.md
+  d6cefcfb92e07c1f 934-937
+packages/contracts/src/crash-log.ts
+  d6cefcfb92e07c1f 1-24
+packages/contracts/src/facades/platform.ts
+  d6cefcfb92e07c1f 184-189
+src/commands/observability/output.ts
+  d6cefcfb92e07c1f 220,223-254
+test/integration/android-emulator-e2e/coverage-manifest.ts
+  d6cefcfb92e07c1f 221-224
+src/daemon/__tests__/test-device-runtime-gateway.ts
+  d6cefcfb92e07c1f 33,36
+src/daemon/__tests__/request-router-record-runtime-lock.test.ts
+  d6cefcfb92e07c1f 159,162
+packages/provider-webdriver/src/platform-runtime.ts
+  d6cefcfb92e07c1f 81
+packages/contracts/src/platform-runtime-operations.ts
+  d6cefcfb92e07c1f 6,17-18
+packages/platform-apple/src/runtime.ts
+  d6cefcfb92e07c1f 54
+src/core/command-descriptor/__tests__/parity.test.ts
+  d6cefcfb92e07c1f 53
+src/daemon/__tests__/screen-recording-resource-recovery.test.ts
+  d6cefcfb92e07c1f 46,49
+src/daemon/__tests__/app-log-resource-recovery.test.ts
+  d6cefcfb92e07c1f 350,353
+src/daemon/handlers/__tests__/session-logs.test.ts
+  d6cefcfb92e07c1f 410,413
+src/commands/observability/index.ts
+  d6cefcfb92e07c1f 31,35,44-45,114-121,124-125,289-293,296-301
+src/daemon/handlers/__tests__/record-runtime.fixtures.ts
+  d6cefcfb92e07c1f 190,193
+src/client/client-types.ts
+  d6cefcfb92e07c1f 78,336
+test/integration/provider-scenarios/android-device-files.test.ts
+  d6cefcfb92e07c1f 134,137
+src/daemon/__tests__/request-runtime-binding.test.ts
+  d6cefcfb92e07c1f 315-317,332,335
+test/integration/provider-scenarios/ios-alert-settings.test.ts
+  d6cefcfb92e07c1f 222,225
+packages/contracts/src/client-device-files.ts
+  d6cefcfb92e07c1f 29-39
+src/commands/cli-grammar/flag-definitions-action.ts
+  d6cefcfb92e07c1f 354-381
+packages/contracts/src/facades/client.ts
+  d6cefcfb92e07c1f 45
+packages/platform-harmonyos/src/crashlog/runtime.test.ts
+  d6cefcfb92e07c1f 1-131
+packages/platform-harmonyos/src/crashlog/runtime.ts
+  d6cefcfb92e07c1f 1-100
+src/commands/command-flags.ts
+  d6cefcfb92e07c1f 107-110
+src/daemon/handlers/session.ts
+  d6cefcfb92e07c1f 42,372-378,479
+packages/platform-harmonyos/src/runtime.ts
+  d6cefcfb92e07c1f 14,43,58-59
+packages/contracts/src/cli-flags.ts
+  d6cefcfb92e07c1f 149-156
+src/daemon/handlers/__tests__/session-capabilities.test.ts
+  d6cefcfb92e07c1f 246,249
+src/platform-runtime-gateway.test.ts
+  d6cefcfb92e07c1f 266,269
+src/daemon/handlers/session-crashlog.ts
+  d6cefcfb92e07c1f 1-72
+packages/platform-web/src/runtime.ts
+  d6cefcfb92e07c1f 96
+test/integration/ios-simulator-e2e/coverage-manifest.ts
+  d6cefcfb92e07c1f 237-244
+packages/provider-limrun/src/app-log-runtime.ts
+  d6cefcfb92e07c1f 227
+src/daemon/handlers/__tests__/network-runtime-harness.ts
+  d6cefcfb92e07c1f 47,50
+packages/contracts/src/client-request.ts
+  d6cefcfb92e07c1f 61-64
+packages/platform-android/src/runtime.ts
+  d6cefcfb92e07c1f 16-19,46
+src/__tests__/test-utils/property-arbitraries.ts
+  d6cefcfb92e07c1f 419
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "128a466700ee86282a282b3847fb392060be7b8a",
+  "prompts": {
+    "d6cefcfb92e07c1f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "9b31eeef-012d-4713-95df-dbae84ec1a70",
+        "model": "deepseek-v4-pro"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 1067,
+      "total_deletions": 66,
+      "accepted_lines": 1038,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "packages/contracts/src/logs-runtime-plan.ts": {
+          "additions": 36,
+          "deletions": 2,
+          "accepted_lines": 35
+        },
+        "src/commands/observability/output.ts": {
+          "additions": 57,
+          "deletions": 2,
+          "accepted_lines": 57
+        },
+        "packages/contracts/src/app-log-runtime.ts": {
+          "additions": 21,
+          "deletions": 2,
+          "accepted_lines": 19
+        },
+        "src/daemon/__tests__/test-device-runtime-gateway.ts": {
+          "additions": 2,
+          "accepted_lines": 2
+        },
+        "src/daemon/__tests__/request-router-record-runtime-lock.test.ts": {
+          "additions": 2,
+          "accepted_lines": 2
+        },
+        "packages/provider-limrun/src/app-log-runtime.ts": {
+          "additions": 8,
+          "accepted_lines": 8
+        },
+        "packages/contracts/src/logs-runtime-plan.test.ts": {
+          "additions": 43,
+          "deletions": 2,
+          "accepted_lines": 43
+        },
+        "packages/contracts/src/client-request.ts": {
+          "additions": 5,
+          "accepted_lines": 5
+        },
+        "website/docs/docs/commands.md": {
+          "additions": 4,
+          "accepted_lines": 4
+        },
+        "src/daemon/__tests__/request-runtime-binding.test.ts": {
+          "additions": 8,
+          "accepted_lines": 8
+        },
+        "src/core/command-descriptor/__tests__/parity.test.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "packages/contracts/src/client-observability.ts": {
+          "additions": 2,
+          "accepted_lines": 2
+        },
+        "src/daemon/handlers/session.ts": {
+          "additions": 9,
+          "accepted_lines": 9
+        },
+        "src/daemon/handlers/__tests__/network-runtime-harness.ts": {
+          "additions": 2,
+          "accepted_lines": 2
+        },
+        "packages/contracts/src/crash-log-runtime-plan.ts": {
+          "additions": 3,
+          "accepted_lines": 3
+        },
+        "test/integration/android-emulator-e2e/coverage-manifest.ts": {
+          "additions": 4,
+          "accepted_lines": 4
+        },
+        "packages/contracts/src/facades/client.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "packages/capture-kit/src/platform-runtime-unavailable.test.ts": {
+          "additions": 2,
+          "accepted_lines": 2
+        },
+        "src/platform-runtime-gateway.test.ts": {
+          "additions": 2,
+          "accepted_lines": 2
+        },
+        "packages/platform-harmonyos/src/crashlog/runtime.ts": {
+          "additions": 101,
+          "deletions": 1,
+          "accepted_lines": 100
+        },
+        "src/commands/command-flags.ts": {
+          "additions": 5,
+          "accepted_lines": 5
+        },
+        "packages/capture-kit/src/platform-runtime-unavailable.ts": {
+          "additions": 2,
+          "accepted_lines": 2
+        },
+        "packages/platform-harmonyos/src/logs/runtime.ts": {
+          "additions": 83,
+          "deletions": 8,
+          "accepted_lines": 82
+        },
+        "packages/contracts/src/logs-runtime-cutover.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "packages/provider-webdriver/src/platform-runtime.ts": {
+          "additions": 2,
+          "accepted_lines": 2
+        },
+        "packages/contracts/src/logs.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "src/daemon/__tests__/request-runtime-binding-router.test.ts": {
+          "additions": 2,
+          "accepted_lines": 2
+        },
+        "packages/platform-apple/src/runtime.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "test/integration/provider-scenarios/ios-alert-settings.test.ts": {
+          "additions": 2,
+          "accepted_lines": 2
+        },
+        "test/integration/ios-simulator-e2e/coverage-manifest.ts": {
+          "additions": 8,
+          "accepted_lines": 8
+        },
+        "packages/contracts/src/logs-runtime-cutover.test.ts": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 2
+        },
+        "src/daemon/handlers/session-observability.ts": {
+          "additions": 62,
+          "deletions": 4,
+          "accepted_lines": 58
+        },
+        "packages/platform-android/src/logs/runtime.ts": {
+          "additions": 72,
+          "deletions": 9,
+          "accepted_lines": 71
+        },
+        "packages/platform-android/src/logs/runtime.test.ts": {
+          "additions": 37,
+          "accepted_lines": 37
+        },
+        "src/agent-device-client.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "src/client/client-types.ts": {
+          "additions": 2,
+          "accepted_lines": 2
+        },
+        "src/daemon/handlers/session-crashlog.ts": {
+          "additions": 74,
+          "deletions": 2,
+          "accepted_lines": 72
+        },
+        "src/commands/observability/index.ts": {
+          "additions": 79,
+          "deletions": 21,
+          "accepted_lines": 70
+        },
+        "src/daemon/handlers/__tests__/session-capabilities.test.ts": {
+          "additions": 2,
+          "accepted_lines": 2
+        },
+        "packages/contracts/src/platform-runtime-operations.ts": {
+          "additions": 3,
+          "deletions": 1,
+          "accepted_lines": 3
+        },
+        "src/daemon/handlers/__tests__/session-logs.test.ts": {
+          "additions": 2,
+          "accepted_lines": 2
+        },
+        "packages/capture-kit/src/app-log-pid-runtime.ts": {
+          "additions": 16,
+          "deletions": 2,
+          "accepted_lines": 14
+        },
+        "src/commands/cli-grammar/flag-definitions-action.ts": {
+          "additions": 36,
+          "accepted_lines": 36
+        },
+        "packages/platform-web/src/runtime.ts": {
+          "additions": 2,
+          "accepted_lines": 2
+        },
+        "src/__tests__/test-utils/property-arbitraries.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "packages/contracts/src/facades/platform.ts": {
+          "additions": 8,
+          "accepted_lines": 8
+        },
+        "src/daemon/handlers/__tests__/record-runtime.fixtures.ts": {
+          "additions": 2,
+          "accepted_lines": 2
+        },
+        "packages/platform-harmonyos/src/logs/runtime.test.ts": {
+          "additions": 19,
+          "accepted_lines": 19
+        },
+        "packages/platform-apple/src/logs/runtime.ts": {
+          "additions": 10,
+          "accepted_lines": 10
+        },
+        "packages/contracts/src/cli-flags.ts": {
+          "additions": 10,
+          "accepted_lines": 10
+        },
+        "src/daemon/__tests__/screen-recording-resource-recovery.test.ts": {
+          "additions": 2,
+          "accepted_lines": 2
+        },
+        "packages/platform-harmonyos/src/runtime.ts": {
+          "additions": 4,
+          "accepted_lines": 4
+        },
+        "packages/contracts/src/client-device-files.ts": {
+          "additions": 15,
+          "deletions": 4,
+          "accepted_lines": 11
+        },
+        "src/core/command-descriptor/registry.ts": {
+          "additions": 18,
+          "accepted_lines": 18
+        },
+        "src/daemon/__tests__/app-log-resource-recovery.test.ts": {
+          "additions": 2,
+          "accepted_lines": 2
+        },
+        "packages/contracts/src/crash-log.ts": {
+          "additions": 24,
+          "accepted_lines": 24
+        },
+        "packages/platform-harmonyos/src/crashlog/runtime.test.ts": {
+          "additions": 133,
+          "deletions": 2,
+          "accepted_lines": 131
+        },
+        "packages/platform-android/src/runtime.ts": {
+          "additions": 5,
+          "accepted_lines": 5
+        },
+        "src/daemon/__tests__/device-claim-reconciliation.test.ts": {
+          "additions": 2,
+          "accepted_lines": 2
+        },
+        "test/integration/provider-scenarios/android-device-files.test.ts": {
+          "additions": 2,
+          "accepted_lines": 2
+        }
+      }
+    }
+  }
+}
