@@ -1,0 +1,73 @@
+packages/capture-kit/src/probe/hermes-cdp/runtime.ts
+  6092245f714d2570 52,54-62,64-75,95,97,110,113,116,130-136,141-159,164-177
+packages/capture-kit/src/probe/hermes-cdp/runtime.test.ts
+  6092245f714d2570 289-294,318-320
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "d34770cef9d007186266376c85d94136b547577f",
+  "prompts": {
+    "6092245f714d2570": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "240f076e-1229-4a8c-a448-0d1d467471e9",
+        "model": "deepseek-v4-pro"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 76,
+      "total_deletions": 91,
+      "accepted_lines": 5955,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        ".superpowers/sdd/2026-08-19-runtime-probe-backend/review-package-task4.txt": {
+          "accepted_lines": 128
+        },
+        "packages/capture-kit/src/probe/hermes-cdp/runtime.ts": {
+          "additions": 67,
+          "deletions": 86,
+          "accepted_lines": 67
+        },
+        ".superpowers/sdd/2026-08-19-runtime-probe-backend/task-3-report.md": {
+          "accepted_lines": 94
+        },
+        ".superpowers/sdd/2026-08-19-runtime-probe-backend/review-package-task1.txt": {
+          "accepted_lines": 383
+        },
+        ".superpowers/sdd/2026-08-19-runtime-probe-backend/review-package-task2.txt": {
+          "accepted_lines": 144
+        },
+        ".superpowers/sdd/2026-08-19-runtime-probe-backend/task-2-report.md": {
+          "accepted_lines": 54
+        },
+        ".superpowers/sdd/2026-08-19-runtime-probe-backend/progress.md": {
+          "accepted_lines": 88
+        },
+        ".superpowers/sdd/2026-08-19-runtime-probe-backend/task-4-report.md": {
+          "accepted_lines": 33
+        },
+        ".superpowers/sdd/2026-08-19-runtime-probe-backend/task-5-report.md": {
+          "accepted_lines": 59
+        },
+        ".superpowers/sdd/2026-08-19-runtime-probe-backend/review-package-task5.txt": {
+          "accepted_lines": 1135
+        },
+        ".superpowers/sdd/2026-08-19-runtime-probe-backend/task-1-report.md": {
+          "accepted_lines": 52
+        },
+        ".superpowers/sdd/2026-08-19-runtime-probe-backend/review-package-final.txt": {
+          "accepted_lines": 3046
+        },
+        "packages/capture-kit/src/probe/hermes-cdp/runtime.test.ts": {
+          "additions": 9,
+          "deletions": 5,
+          "accepted_lines": 9
+        },
+        ".superpowers/sdd/2026-08-19-runtime-probe-backend/review-package-task3.txt": {
+          "accepted_lines": 663
+        }
+      }
+    }
+  }
+}
