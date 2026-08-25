@@ -4,7 +4,7 @@ docs/superpowers/specs/2026-08-25-probe-foreground-surface-status-design.md
 {
   "schema_version": "authorship/3.0.0",
   "git_ai_version": "1.2.8-ntes.9",
-  "base_commit_sha": "68f313465e890ece93ad634fbc0dc8d700bf53ab",
+  "base_commit_sha": "e2fd362f10bfc47df35a7c8c1a943c35e821a2e6",
   "prompts": {
     "6092245f714d2570": {
       "agent_id": {
