@@ -1,0 +1,150 @@
+src/daemon/handlers/session-capability.ts
+  750f1d9150a53900 16,32-34,70
+src/remote/capability-store.ts
+  750f1d9150a53900 9-10,12-13,17-19
+src/remote/capability-sync.ts
+  750f1d9150a53900 7-10
+src/remote/capability-sync.test.ts
+  750f1d9150a53900 33,63
+src/remote/capability-store.test.ts
+  750f1d9150a53900 10,33-35
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "33beb3e2175443ea9f09f6d36ad49ed8e71dee3a",
+  "prompts": {
+    "59b644879dfaf2c6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "7a10938e-a1ce-4afe-b242-31c75a0ae9d6",
+        "model": "deepseek-v4-pro"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 332,
+      "total_deletions": 8,
+      "accepted_lines": 331,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "packages/capture-kit/src/probe/hermes-cdp/runtime.ts": {
+          "additions": 21,
+          "accepted_lines": 21
+        },
+        "packages/capture-kit/src/probe/hermes-cdp/discovery/expressions.test.ts": {
+          "additions": 74,
+          "deletions": 1,
+          "accepted_lines": 73
+        },
+        "packages/contracts/src/probe-runtime.ts": {
+          "additions": 4,
+          "accepted_lines": 4
+        },
+        "packages/provider-webdriver/src/platform-runtime.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "packages/provider-limrun/src/app-log-runtime.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "packages/contracts/src/client-observability.ts": {
+          "additions": 2,
+          "accepted_lines": 2
+        },
+        "packages/platform-apple/src/runtime.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "packages/contracts/src/probe-runtime-plan.test.ts": {
+          "additions": 10,
+          "deletions": 1,
+          "accepted_lines": 10
+        },
+        "src/daemon/handlers/session-probe.ts": {
+          "additions": 14,
+          "accepted_lines": 14
+        },
+        "packages/contracts/src/probe-runtime-plan.ts": {
+          "additions": 13,
+          "deletions": 1,
+          "accepted_lines": 13
+        },
+        "packages/capture-kit/src/platform-runtime-unavailable.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "src/agent-device-client.ts": {
+          "additions": 2,
+          "accepted_lines": 2
+        },
+        "packages/capture-kit/src/probe/hermes-cdp/discovery/expressions.ts": {
+          "additions": 113,
+          "accepted_lines": 113
+        },
+        "packages/contracts/src/probe.ts": {
+          "additions": 15,
+          "accepted_lines": 15
+        },
+        "src/commands/probe/index.ts": {
+          "additions": 13,
+          "deletions": 4,
+          "accepted_lines": 13
+        },
+        "packages/capture-kit/src/probe/hermes-cdp/discovery/invoker.ts": {
+          "additions": 45,
+          "deletions": 1,
+          "accepted_lines": 45
+        },
+        "packages/platform-web/src/runtime.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "packages/platform-android/src/runtime.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        }
+      }
+    },
+    "750f1d9150a53900": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "36f58f36-eff7-46d8-ade0-03b762d06fe5",
+        "model": "deepseek-v4-pro"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 24,
+      "total_deletions": 11,
+      "accepted_lines": 24,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "src/remote/capability-sync.test.ts": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 2
+        },
+        "src/remote/capability-store.test.ts": {
+          "additions": 4,
+          "deletions": 2,
+          "accepted_lines": 4
+        },
+        "src/daemon/handlers/session-capability.ts": {
+          "additions": 5,
+          "deletions": 2,
+          "accepted_lines": 5
+        },
+        "src/remote/capability-sync.ts": {
+          "additions": 4,
+          "deletions": 3,
+          "accepted_lines": 4
+        },
+        "src/remote/capability-store.ts": {
+          "additions": 9,
+          "deletions": 2,
+          "accepted_lines": 9
+        }
+      }
+    }
+  }
+}
