@@ -1,0 +1,305 @@
+src/commands/probe/index.ts
+  750f1d9150a53900 7-13,24,30-36,38-40,51-53,60-62,67-68,86,124-127,153-164,168,172-174,178-181
+src/daemon/__tests__/request-runtime-binding.test.ts
+  750f1d9150a53900 283-286,334-340
+packages/capture-kit/src/probe/hermes-cdp/runtime.test.ts
+  750f1d9150a53900 78-82,107,145-151,276-295,325-338,340-343,377-379,386-398,400-406
+src/daemon/handlers/__tests__/session-probe.test.ts
+  750f1d9150a53900 65-71,77-78,176-182,202-203,254-315,468-477
+packages/capture-kit/src/probe/hermes-cdp/discovery/expressions.test.ts
+  750f1d9150a53900 76-79,119-121,158-170,192-195,218-221,226-229,257-267,280-283,285-288,309-312
+src/utils/host-process.ts
+  750f1d9150a53900 8-20,94,116
+packages/contracts/src/probe-runtime-plan.ts
+  750f1d9150a53900 32-39,50-51,68-72,74-78,81-84,96-108,116-119,125-128
+src/app-log-filter.test.ts
+  750f1d9150a53900 40-43
+package.json
+  750f1d9150a53900 256
+spikes/probe-hermes/test/cdp-client.test.js
+  750f1d9150a53900 19
+packages/contracts/src/logs.ts
+  750f1d9150a53900 1-10
+packages/capture-kit/src/probe/hermes-cdp/discovery/discovery.test.ts
+  750f1d9150a53900 70-76,78-84,93-99,115-128,207-209,229-236
+packages/capture-kit/src/probe/hermes-cdp/hermes-cdp-connection.ts
+  750f1d9150a53900 140-142
+packages/contracts/src/facades/platform.ts
+  750f1d9150a53900 187,200-205,230
+src/client/client-types.ts
+  750f1d9150a53900 346
+packages/contracts/src/facades/client.ts
+  750f1d9150a53900 88-105
+packages/platform-harmonyos/src/crashlog/runtime.test.ts
+  750f1d9150a53900 89-91
+packages/capture-kit/src/probe/hermes-cdp/discovery/scanner.ts
+  750f1d9150a53900 52-54,66-71,93-99,106-112,123-131
+packages/capture-kit/src/probe/hermes-cdp/runtime.ts
+  750f1d9150a53900 94-97,100-103,126-129,158-169,179-182,294-297,301-303
+src/commands/observability/index.ts
+  750f1d9150a53900 12-18,178
+src/daemon/handlers/session-observability.ts
+  750f1d9150a53900 27-32
+packages/capture-kit/src/app-log-pid-runtime.ts
+  750f1d9150a53900 176
+spikes/probe-hermes/src/cdp-client.js
+  750f1d9150a53900 5-6
+packages/contracts/src/probe-runtime.ts
+  750f1d9150a53900 24-26,45-48
+packages/capture-kit/src/probe/hermes-cdp/cdp-client.test.ts
+  750f1d9150a53900 12-14
+packages/contracts/src/probe.ts
+  750f1d9150a53900 1-10,66-71
+packages/capture-kit/src/probe/hermes-cdp/discovery/expressions.ts
+  750f1d9150a53900 192-196
+packages/contracts/src/probe-runtime-cutover.ts
+  750f1d9150a53900 21-24
+src/daemon/handlers/session-probe.ts
+  750f1d9150a53900 48-49,65,110-121,156-159,177-180,196-199
+src/commands/observability/output.ts
+  750f1d9150a53900 154-155
+src/commands/cli-grammar/flag-definitions-action.ts
+  750f1d9150a53900 310-311
+spikes/probe-hermes/package.json
+  750f1d9150a53900 1-7
+packages/capture-kit/src/probe/hermes-cdp/discovery/bundles.test.ts
+  750f1d9150a53900 12-16,55-58,106-108,154-158,169-172
+packages/capture-kit/src/probe/hermes-cdp/discovery/bundles.ts
+  750f1d9150a53900 3-7,71-73,81-83,105-112,123-125,130-132,194-198
+packages/capture-kit/src/probe/hermes-cdp/discovery/invoker.ts
+  750f1d9150a53900 45-49,70-74,78-82
+packages/contracts/src/client-observability.ts
+  750f1d9150a53900 63-66
+packages/capture-kit/src/platform-runtime-unavailable.ts
+  750f1d9150a53900 64-65
+packages/platform-harmonyos/src/device-files.test.ts
+  750f1d9150a53900 58-62
+src/agent-device-client.ts
+  750f1d9150a53900 513-514
+packages/contracts/src/probe-runtime-plan.test.ts
+  750f1d9150a53900 13-16,18-22,60-64,72-75,77-85,90-97,133-134
+packages/contracts/src/logs-runtime-plan.ts
+  750f1d9150a53900 39-41,51-53,59-63,194-195
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "b7244f4023c6c41628d0ed82e34d79cfa188bb38",
+  "prompts": {
+    "750f1d9150a53900": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "36f58f36-eff7-46d8-ade0-03b762d06fe5",
+        "model": "deepseek-v4-pro"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 734,
+      "total_deletions": 209,
+      "accepted_lines": 725,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "packages/capture-kit/src/probe/hermes-cdp/hermes-cdp-connection.ts": {
+          "additions": 3,
+          "deletions": 1,
+          "accepted_lines": 3
+        },
+        "packages/capture-kit/src/platform-runtime-unavailable.ts": {
+          "additions": 2,
+          "deletions": 1,
+          "accepted_lines": 2
+        },
+        "src/daemon/handlers/session-observability.ts": {
+          "additions": 6,
+          "deletions": 1,
+          "accepted_lines": 6
+        },
+        "packages/capture-kit/src/probe/hermes-cdp/discovery/discovery.test.ts": {
+          "additions": 46,
+          "deletions": 7,
+          "accepted_lines": 46
+        },
+        "packages/contracts/src/probe.ts": {
+          "additions": 17,
+          "deletions": 3,
+          "accepted_lines": 16
+        },
+        "packages/contracts/src/probe-runtime-cutover.ts": {
+          "additions": 4,
+          "deletions": 1,
+          "accepted_lines": 4
+        },
+        "packages/capture-kit/src/probe/hermes-cdp/cdp-client.test.ts": {
+          "additions": 3,
+          "deletions": 1,
+          "accepted_lines": 3
+        },
+        "packages/platform-harmonyos/src/crashlog/runtime.test.ts": {
+          "additions": 3,
+          "deletions": 1,
+          "accepted_lines": 3
+        },
+        "src/commands/observability/output.ts": {
+          "additions": 2,
+          "deletions": 1,
+          "accepted_lines": 2
+        },
+        "src/commands/observability/index.ts": {
+          "additions": 8,
+          "deletions": 3,
+          "accepted_lines": 8
+        },
+        "packages/contracts/src/facades/client.ts": {
+          "additions": 18,
+          "deletions": 1,
+          "accepted_lines": 18
+        },
+        "src/daemon/__tests__/request-runtime-binding.test.ts": {
+          "additions": 11,
+          "deletions": 2,
+          "accepted_lines": 11
+        },
+        "src/app-log-filter.test.ts": {
+          "additions": 4,
+          "deletions": 1,
+          "accepted_lines": 4
+        },
+        "packages/capture-kit/src/probe/hermes-cdp/discovery/bundles.test.ts": {
+          "additions": 22,
+          "deletions": 5,
+          "accepted_lines": 22
+        },
+        "spikes/probe-hermes/package.json": {
+          "additions": 7,
+          "deletions": 1,
+          "accepted_lines": 7
+        },
+        "packages/contracts/src/client-observability.ts": {
+          "additions": 4,
+          "accepted_lines": 4
+        },
+        "packages/contracts/src/facades/platform.ts": {
+          "additions": 9,
+          "deletions": 7,
+          "accepted_lines": 8
+        },
+        "spikes/probe-hermes/src/cdp-client.js": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 2
+        },
+        "packages/capture-kit/src/probe/hermes-cdp/runtime.ts": {
+          "additions": 35,
+          "deletions": 16,
+          "accepted_lines": 35
+        },
+        "src/commands/cli-grammar/flag-definitions-action.ts": {
+          "additions": 2,
+          "deletions": 1,
+          "accepted_lines": 2
+        },
+        "spikes/probe-hermes/test/cdp-client.test.js": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "packages/capture-kit/src/probe/hermes-cdp/discovery/scanner.ts": {
+          "additions": 32,
+          "deletions": 17,
+          "accepted_lines": 32
+        },
+        "src/daemon/handlers/session-probe.ts": {
+          "additions": 27,
+          "deletions": 3,
+          "accepted_lines": 27
+        },
+        "packages/contracts/src/logs-runtime-plan.ts": {
+          "additions": 13,
+          "deletions": 4,
+          "accepted_lines": 13
+        },
+        "src/daemon/handlers/__tests__/session-probe.test.ts": {
+          "additions": 91,
+          "deletions": 5,
+          "accepted_lines": 91
+        },
+        "packages/contracts/src/probe-runtime-plan.ts": {
+          "additions": 47,
+          "deletions": 8,
+          "accepted_lines": 45
+        },
+        "packages/capture-kit/src/probe/hermes-cdp/discovery/expressions.test.ts": {
+          "additions": 55,
+          "deletions": 10,
+          "accepted_lines": 55
+        },
+        "package.json": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "packages/capture-kit/src/app-log-pid-runtime.ts": {
+          "additions": 1,
+          "deletions": 2,
+          "accepted_lines": 1
+        },
+        "packages/capture-kit/src/probe/hermes-cdp/runtime.test.ts": {
+          "additions": 74,
+          "deletions": 61,
+          "accepted_lines": 74
+        },
+        "packages/capture-kit/src/probe/hermes-cdp/discovery/bundles.ts": {
+          "additions": 30,
+          "deletions": 8,
+          "accepted_lines": 30
+        },
+        "src/utils/host-process.ts": {
+          "additions": 15,
+          "accepted_lines": 15
+        },
+        "src/client/client-types.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "packages/contracts/src/probe-runtime-plan.test.ts": {
+          "additions": 38,
+          "deletions": 8,
+          "accepted_lines": 38
+        },
+        "packages/contracts/src/logs.ts": {
+          "additions": 10,
+          "deletions": 1,
+          "accepted_lines": 10
+        },
+        "packages/platform-harmonyos/src/device-files.test.ts": {
+          "additions": 5,
+          "deletions": 1,
+          "accepted_lines": 5
+        },
+        "src/agent-device-client.ts": {
+          "additions": 2,
+          "accepted_lines": 2
+        },
+        "packages/contracts/src/probe-runtime.ts": {
+          "additions": 7,
+          "deletions": 2,
+          "accepted_lines": 7
+        },
+        "src/commands/probe/index.ts": {
+          "additions": 56,
+          "deletions": 18,
+          "accepted_lines": 51
+        },
+        "packages/capture-kit/src/probe/hermes-cdp/discovery/invoker.ts": {
+          "additions": 15,
+          "deletions": 3,
+          "accepted_lines": 15
+        },
+        "packages/capture-kit/src/probe/hermes-cdp/discovery/expressions.ts": {
+          "additions": 5,
+          "deletions": 1,
+          "accepted_lines": 5
+        }
+      }
+    }
+  }
+}
