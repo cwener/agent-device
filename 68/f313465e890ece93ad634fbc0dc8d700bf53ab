@@ -4,7 +4,7 @@ docs/superpowers/specs/2026-08-25-probe-foreground-surface-status-design.md
 {
   "schema_version": "authorship/3.0.0",
   "git_ai_version": "1.2.8-ntes.9",
-  "base_commit_sha": "ee11609a065ac65f71da80d2c3d6f0ab05544fd6",
+  "base_commit_sha": "68f313465e890ece93ad634fbc0dc8d700bf53ab",
   "prompts": {
     "6092245f714d2570": {
       "agent_id": {
@@ -14,14 +14,15 @@ docs/superpowers/specs/2026-08-25-probe-foreground-surface-status-design.md
       },
       "human_author": "chengwen",
       "messages": [],
-      "total_additions": 106,
-      "total_deletions": 0,
+      "total_additions": 108,
+      "total_deletions": 2,
       "accepted_lines": 106,
       "overriden_lines": 0,
       "per_file_stats": {
         "docs/superpowers/specs/2026-08-25-probe-foreground-surface-status-design.md": {
-          "additions": 106,
-          "accepted_lines": 106
+          "additions": 108,
+          "deletions": 2,
+          "accepted_lines": 108
         }
       }
     }
