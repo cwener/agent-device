@@ -1,0 +1,37 @@
+packages/capture-kit/src/probe/hermes-cdp/runtime.ts
+  6092245f714d2570 310-311,314-315
+packages/capture-kit/src/probe/hermes-cdp/runtime.test.ts
+  6092245f714d2570 64-69,96,453-454,506-545
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "2d181e790ae5d59142f0573fbbff71fe9f6779a9",
+  "prompts": {
+    "6092245f714d2570": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "240f076e-1229-4a8c-a448-0d1d467471e9",
+        "model": "deepseek-v4-pro"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 53,
+      "total_deletions": 4,
+      "accepted_lines": 53,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "packages/capture-kit/src/probe/hermes-cdp/runtime.test.ts": {
+          "additions": 49,
+          "deletions": 3,
+          "accepted_lines": 49
+        },
+        "packages/capture-kit/src/probe/hermes-cdp/runtime.ts": {
+          "additions": 4,
+          "deletions": 1,
+          "accepted_lines": 4
+        }
+      }
+    }
+  }
+}
