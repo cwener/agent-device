@@ -1,0 +1,55 @@
+packages/capture-kit/src/probe/hermes-cdp/runtime.test.ts
+  79025d1583458dd5 72-78,114-121,347-372,605-607,631-633,655-685,708-762,783-788,955-961,975-978,999,1005-1019
+packages/capture-kit/src/probe/hermes-cdp/hermes-cdp-connection.ts
+  79025d1583458dd5 29-33,73-124,230-232,376-383
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "10c59d8327529c01c43f0251662827b971b314db",
+  "prompts": {
+    "6092245f714d2570": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "240f076e-1229-4a8c-a448-0d1d467471e9",
+        "model": "deepseek-v4-pro"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 0,
+      "total_deletions": 0,
+      "accepted_lines": 1,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "src/commands/probe/index.ts": {
+          "accepted_lines": 1
+        }
+      }
+    },
+    "79025d1583458dd5": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "1b00dcfc-b39f-4977-8f0c-0ecd61673cbb",
+        "model": "glm-5.3"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 256,
+      "total_deletions": 93,
+      "accepted_lines": 235,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "packages/capture-kit/src/probe/hermes-cdp/runtime.test.ts": {
+          "additions": 187,
+          "deletions": 91,
+          "accepted_lines": 166
+        },
+        "packages/capture-kit/src/probe/hermes-cdp/hermes-cdp-connection.ts": {
+          "additions": 69,
+          "deletions": 2,
+          "accepted_lines": 69
+        }
+      }
+    }
+  }
+}
