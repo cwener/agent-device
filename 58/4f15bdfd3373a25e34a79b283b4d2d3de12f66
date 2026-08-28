@@ -1,0 +1,70 @@
+packages/capture-kit/src/probe/hermes-cdp/runtime.ts
+  b6f7f43954645bfd 145-153,427-431,437-441,443,447-453,471-474
+packages/capture-kit/src/probe/hermes-cdp/inspector-device-session.ts
+  b6f7f43954645bfd 122-131
+packages/contracts/src/probe.ts
+  b6f7f43954645bfd 192-197,199,203
+packages/capture-kit/src/probe/hermes-cdp/hermes-cdp-connection.ts
+  b6f7f43954645bfd 214-219,221,224,259,391-394
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "584f15bdfd3373a25e34a79b283b4d2d3de12f66",
+  "prompts": {
+    "b6f7f43954645bfd": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "85e54298-eb4e-4a8a-90a5-5c0f6f18aae1",
+        "model": "kimi-k3"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 0,
+      "total_deletions": 0,
+      "accepted_lines": 62,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "packages/capture-kit/src/probe/hermes-cdp/inspector-device-session.ts": {
+          "accepted_lines": 10
+        },
+        "packages/capture-kit/src/probe/hermes-cdp/runtime.ts": {
+          "accepted_lines": 31
+        },
+        "packages/contracts/src/probe.ts": {
+          "accepted_lines": 8
+        },
+        "packages/capture-kit/src/probe/hermes-cdp/hermes-cdp-connection.ts": {
+          "accepted_lines": 13
+        }
+      }
+    },
+    "f2635bbc16461151": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "fa3b1001-42ce-49cf-aad9-4369253c379e",
+        "model": "glm-5.3-flash"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 0,
+      "total_deletions": 0,
+      "accepted_lines": 32,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "packages/capture-kit/src/probe/hermes-cdp/runtime.ts": {
+          "accepted_lines": 10
+        },
+        "packages/capture-kit/src/probe/hermes-cdp/inspector-device-session.ts": {
+          "accepted_lines": 9
+        },
+        "packages/contracts/src/probe.ts": {
+          "accepted_lines": 4
+        },
+        "packages/capture-kit/src/probe/hermes-cdp/hermes-cdp-connection.ts": {
+          "accepted_lines": 9
+        }
+      }
+    }
+  }
+}
