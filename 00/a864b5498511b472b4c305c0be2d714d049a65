@@ -1,0 +1,104 @@
+packages/capture-kit/src/probe/hermes-cdp/discovery/discovery.test.ts
+  f2635bbc16461151 337-466
+src/commands/probe/index.test.ts
+  f2635bbc16461151 28-46
+src/commands/probe/index.ts
+  f2635bbc16461151 40,50,69,126-131,155-164,169
+packages/contracts/src/facades/client.ts
+  f2635bbc16461151 88
+src/daemon/handlers/__tests__/session-probe.test.ts
+  f2635bbc16461151 523-586
+packages/contracts/src/probe.ts
+  f2635bbc16461151 121-128,131-142
+packages/contracts/src/facades/platform.ts
+  f2635bbc16461151 202
+packages/capture-kit/src/probe/hermes-cdp/discovery/expressions.ts
+  f2635bbc16461151 419-530
+docs/probe-turbomodule-catalog.md
+  f2635bbc16461151 45,71,73,78
+src/daemon/handlers/session-probe.ts
+  f2635bbc16461151 2-6,57-60,148-163,175-177,187
+packages/capture-kit/src/probe/hermes-cdp/discovery/invoker.ts
+  f2635bbc16461151 2-8,46-49,150-253
+packages/capture-kit/src/probe/hermes-cdp/discovery/expressions.test.ts
+  f2635bbc16461151 6,12,434-545
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "00a864b5498511b472b4c305c0be2d714d049a65",
+  "prompts": {
+    "f2635bbc16461151": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "fa3b1001-42ce-49cf-aad9-4369253c379e",
+        "model": "glm-5.3-flash"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 655,
+      "total_deletions": 34,
+      "accepted_lines": 633,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "packages/contracts/src/facades/client.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "src/daemon/handlers/__tests__/session-probe.test.ts": {
+          "additions": 64,
+          "accepted_lines": 64
+        },
+        "packages/contracts/src/probe.ts": {
+          "additions": 21,
+          "accepted_lines": 21
+        },
+        "packages/contracts/src/facades/platform.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "docs/probe-turbomodule-catalog.md": {
+          "additions": 5,
+          "deletions": 2,
+          "accepted_lines": 5
+        },
+        "packages/capture-kit/src/probe/hermes-cdp/discovery/discovery.test.ts": {
+          "additions": 135,
+          "deletions": 5,
+          "accepted_lines": 130
+        },
+        "packages/capture-kit/src/probe/hermes-cdp/discovery/expressions.ts": {
+          "additions": 126,
+          "deletions": 14,
+          "accepted_lines": 112
+        },
+        "src/commands/probe/index.test.ts": {
+          "additions": 19,
+          "accepted_lines": 19
+        },
+        "packages/capture-kit/src/probe/hermes-cdp/discovery/expressions.test.ts": {
+          "additions": 117,
+          "deletions": 1,
+          "accepted_lines": 116
+        },
+        "src/daemon/handlers/session-probe.ts": {
+          "additions": 31,
+          "deletions": 4,
+          "accepted_lines": 29
+        },
+        "src/commands/probe/index.ts": {
+          "additions": 20,
+          "deletions": 5,
+          "accepted_lines": 20
+        },
+        "packages/capture-kit/src/probe/hermes-cdp/discovery/invoker.ts": {
+          "additions": 115,
+          "deletions": 1,
+          "accepted_lines": 115
+        }
+      }
+    }
+  }
+}
