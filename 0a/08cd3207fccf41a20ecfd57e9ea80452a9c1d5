@@ -1,0 +1,89 @@
+src/daemon/request-execution-scope.ts
+  f2635bbc16461151 12-13,270-272,281,335-357
+src/daemon/session-store.ts
+  f2635bbc16461151 54-76,86,107,111-126,145,149-151,362-451
+src/daemon/server/daemon-runtime.ts
+  f2635bbc16461151 161-164
+src/daemon/handlers/__tests__/session-close-script.test.ts
+  f2635bbc16461151 149-155,177
+src/daemon/request-router.ts
+  f2635bbc16461151 210
+src/daemon/handlers/__tests__/session-replay-repair-transaction.test.ts
+  f2635bbc16461151 315-317
+src/daemon/__tests__/session-store.test.ts
+  f2635bbc16461151 846-913
+src/daemon/session-dead-binding.ts
+  f2635bbc16461151 1-21
+src/daemon/__tests__/request-execution-scope.test.ts
+  f2635bbc16461151 592,597,599,620,645,674
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "0a08cd3207fccf41a20ecfd57e9ea80452a9c1d5",
+  "prompts": {
+    "f2635bbc16461151": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "fa3b1001-42ce-49cf-aad9-4369253c379e",
+        "model": "glm-5.3-flash"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 293,
+      "total_deletions": 21,
+      "accepted_lines": 291,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "src/daemon/handlers/__tests__/session-replay-repair-transaction.test.ts": {
+          "additions": 3,
+          "deletions": 1,
+          "accepted_lines": 3
+        },
+        "src/daemon/session-dead-binding.ts": {
+          "additions": 21,
+          "accepted_lines": 21
+        },
+        "src/daemon/handlers/__tests__/session-close-script.test.ts": {
+          "additions": 8,
+          "deletions": 2,
+          "accepted_lines": 8
+        },
+        "src/daemon/session-store.ts": {
+          "additions": 135,
+          "deletions": 1,
+          "accepted_lines": 135
+        },
+        "src/daemon/__tests__/request-execution-scope.test.ts": {
+          "additions": 8,
+          "deletions": 7,
+          "accepted_lines": 7
+        },
+        "src/daemon/request-router.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "src/commands/probe/index.ts": {
+          "additions": 15,
+          "deletions": 3,
+          "accepted_lines": 15
+        },
+        "src/daemon/__tests__/session-store.test.ts": {
+          "additions": 68,
+          "accepted_lines": 68
+        },
+        "src/daemon/request-execution-scope.ts": {
+          "additions": 30,
+          "deletions": 5,
+          "accepted_lines": 29
+        },
+        "src/daemon/server/daemon-runtime.ts": {
+          "additions": 4,
+          "deletions": 1,
+          "accepted_lines": 4
+        }
+      }
+    }
+  }
+}
