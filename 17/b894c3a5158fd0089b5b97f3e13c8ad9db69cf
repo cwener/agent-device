@@ -1,0 +1,62 @@
+packages/capture-kit/src/index.ts
+  f2635bbc16461151 24-28
+packages/capture-kit/src/probe/hermes-cdp/runtime.test.ts
+  f2635bbc16461151 8,10,337-341,344-345,663-701
+packages/capture-kit/src/probe/hermes-cdp/runtime.ts
+  f2635bbc16461151 45-99,144,148,150-154,158-162,239-242,245-251,276,318-319,329,349,366,385,425-426,459-460,498-541
+src/daemon/session-event-log.ts
+  f2635bbc16461151 11,155-161,170,183
+docs/probe-turbomodule-catalog.md
+  f2635bbc16461151 88
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "17b894c3a5158fd0089b5b97f3e13c8ad9db69cf",
+  "prompts": {
+    "f2635bbc16461151": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "fa3b1001-42ce-49cf-aad9-4369253c379e",
+        "model": "glm-5.3-flash"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 245,
+      "total_deletions": 62,
+      "accepted_lines": 201,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "src/daemon/session-event-log.ts": {
+          "additions": 10,
+          "deletions": 1,
+          "accepted_lines": 10
+        },
+        "src/daemon/handlers/session-probe.ts": {
+          "additions": 15,
+          "deletions": 13,
+          "accepted_lines": 1
+        },
+        "packages/capture-kit/src/index.ts": {
+          "additions": 5,
+          "deletions": 1,
+          "accepted_lines": 5
+        },
+        "packages/capture-kit/src/probe/hermes-cdp/runtime.test.ts": {
+          "additions": 48,
+          "deletions": 4,
+          "accepted_lines": 48
+        },
+        "docs/probe-turbomodule-catalog.md": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "packages/capture-kit/src/probe/hermes-cdp/runtime.ts": {
+          "additions": 166,
+          "deletions": 43,
+          "accepted_lines": 136
+        }
+      }
+    }
+  }
+}
