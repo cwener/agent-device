@@ -1,0 +1,65 @@
+packages/capture-kit/src/probe/hermes-cdp/discovery/expressions.ts
+  f2635bbc16461151 252-254,413-415
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "5e205e9ffd0a303bde607e1aa36aacc153982423",
+  "prompts": {
+    "b6f7f43954645bfd": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "85e54298-eb4e-4a8a-90a5-5c0f6f18aae1",
+        "model": "kimi-k3"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 62,
+      "total_deletions": 25,
+      "accepted_lines": 62,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "packages/capture-kit/src/probe/hermes-cdp/hermes-cdp-connection.ts": {
+          "additions": 13,
+          "deletions": 4,
+          "accepted_lines": 13
+        },
+        "packages/contracts/src/probe.ts": {
+          "additions": 8,
+          "deletions": 3,
+          "accepted_lines": 8
+        },
+        "packages/capture-kit/src/probe/hermes-cdp/runtime.ts": {
+          "additions": 31,
+          "deletions": 17,
+          "accepted_lines": 31
+        },
+        "packages/capture-kit/src/probe/hermes-cdp/inspector-device-session.ts": {
+          "additions": 10,
+          "deletions": 1,
+          "accepted_lines": 10
+        }
+      }
+    },
+    "f2635bbc16461151": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "fa3b1001-42ce-49cf-aad9-4369253c379e",
+        "model": "glm-5.3-flash"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 12,
+      "total_deletions": 10,
+      "accepted_lines": 12,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "packages/capture-kit/src/probe/hermes-cdp/discovery/expressions.ts": {
+          "additions": 12,
+          "deletions": 10,
+          "accepted_lines": 12
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,44 @@
+packages/capture-kit/src/probe/hermes-cdp/inspector-device-session.test.ts
+  b6f7f43954645bfd 1-317
+packages/capture-kit/src/probe/hermes-cdp/inspector-device-session.ts
+  b6f7f43954645bfd 1-192
+packages/capture-kit/src/probe/hermes-cdp/hermes-cdp-connection.ts
+  b6f7f43954645bfd 6,23-30,198-203,234-277,279-282,386-388,406
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "e1a35d6da4de04496d7ca8e9c11d337f05dce5ba",
+  "prompts": {
+    "b6f7f43954645bfd": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "85e54298-eb4e-4a8a-90a5-5c0f6f18aae1",
+        "model": "kimi-k3"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 585,
+      "total_deletions": 12,
+      "accepted_lines": 576,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "packages/capture-kit/src/probe/hermes-cdp/hermes-cdp-connection.ts": {
+          "additions": 67,
+          "deletions": 3,
+          "accepted_lines": 67
+        },
+        "packages/capture-kit/src/probe/hermes-cdp/inspector-device-session.ts": {
+          "additions": 194,
+          "deletions": 2,
+          "accepted_lines": 192
+        },
+        "packages/capture-kit/src/probe/hermes-cdp/inspector-device-session.test.ts": {
+          "additions": 324,
+          "deletions": 7,
+          "accepted_lines": 317
+        }
+      }
+    }
+  }
+}

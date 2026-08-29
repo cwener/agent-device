@@ -1,0 +1,52 @@
+src/commands/interaction/runtime/wait-deadline.test.ts
+  ce3207a0d420c43e 35-77
+src/commands/interaction/runtime/wait-polling.test.ts
+  ce3207a0d420c43e 42-74
+src/commands/interaction/runtime/wait-deadline.ts
+  ce3207a0d420c43e 1-3,7-20,31,39-45,49-61,71-73,85
+src/commands/interaction/runtime/wait-polling.ts
+  ce3207a0d420c43e 8-21,37,79,85-88
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "cd3310d7719ed014516d722c98fbd1a7b75e25e6",
+  "prompts": {
+    "ce3207a0d420c43e": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "eb9a0d1b-1311-40e1-a794-45f4038a489e",
+        "model": "deepseek-v4-pro"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 0,
+      "total_deletions": 0,
+      "accepted_lines": 299,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "src/daemon/handlers/__tests__/session-replay-target-guard.test.ts": {
+          "accepted_lines": 115
+        },
+        "dayrec5.ad": {
+          "accepted_lines": 4
+        },
+        "src/commands/interaction/runtime/wait-polling.test.ts": {
+          "accepted_lines": 33
+        },
+        "src/commands/interaction/runtime/wait-deadline.ts": {
+          "accepted_lines": 42
+        },
+        "src/commands/interaction/runtime/wait-deadline.test.ts": {
+          "accepted_lines": 43
+        },
+        "src/commands/interaction/runtime/resolution.ts": {
+          "accepted_lines": 42
+        },
+        "src/commands/interaction/runtime/wait-polling.ts": {
+          "accepted_lines": 20
+        }
+      }
+    }
+  }
+}
