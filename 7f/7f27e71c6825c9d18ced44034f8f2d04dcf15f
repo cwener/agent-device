@@ -1,0 +1,100 @@
+packages/contracts/src/client-observability.ts
+  f2635bbc16461151 80-81
+packages/capture-kit/src/probe/hermes-cdp/discovery/bundles.ts
+  f2635bbc16461151 50-55,165
+docs/probe-turbomodule-catalog.md
+  f2635bbc16461151 88-89
+packages/contracts/src/probe-runtime.ts
+  f2635bbc16461151 49-50
+src/commands/cli-grammar/flag-definitions-action.ts
+  f2635bbc16461151 344-350
+src/daemon/handlers/__tests__/session-probe.test.ts
+  f2635bbc16461151 160,174,183,205
+packages/contracts/src/cli-flags.ts
+  f2635bbc16461151 152-153
+src/daemon/handlers/session-probe.ts
+  f2635bbc16461151 61,154
+packages/capture-kit/src/probe/hermes-cdp/runtime.ts
+  f2635bbc16461151 424,435,439-442,444-452
+packages/contracts/src/probe-runtime-plan.ts
+  f2635bbc16461151 53,75,151
+src/commands/probe/index.ts
+  f2635bbc16461151 74-76,87,99,119
+packages/contracts/src/probe-runtime-plan.test.ts
+  f2635bbc16461151 98,110,120
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "7f7f27e71c6825c9d18ced44034f8f2d04dcf15f",
+  "prompts": {
+    "f2635bbc16461151": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "fa3b1001-42ce-49cf-aad9-4369253c379e",
+        "model": "glm-5.3-flash"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 56,
+      "total_deletions": 16,
+      "accepted_lines": 56,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "packages/contracts/src/probe-runtime.ts": {
+          "additions": 2,
+          "accepted_lines": 2
+        },
+        "src/commands/cli-grammar/flag-definitions-action.ts": {
+          "additions": 8,
+          "accepted_lines": 8
+        },
+        "src/daemon/handlers/__tests__/session-probe.test.ts": {
+          "additions": 4,
+          "deletions": 3,
+          "accepted_lines": 4
+        },
+        "src/daemon/handlers/session-probe.ts": {
+          "additions": 2,
+          "accepted_lines": 2
+        },
+        "docs/probe-turbomodule-catalog.md": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 2
+        },
+        "packages/contracts/src/probe-runtime-plan.ts": {
+          "additions": 3,
+          "accepted_lines": 3
+        },
+        "packages/capture-kit/src/probe/hermes-cdp/runtime.ts": {
+          "additions": 15,
+          "deletions": 9,
+          "accepted_lines": 15
+        },
+        "packages/contracts/src/client-observability.ts": {
+          "additions": 2,
+          "accepted_lines": 2
+        },
+        "packages/capture-kit/src/probe/hermes-cdp/discovery/bundles.ts": {
+          "additions": 7,
+          "deletions": 1,
+          "accepted_lines": 7
+        },
+        "src/commands/probe/index.ts": {
+          "additions": 6,
+          "deletions": 1,
+          "accepted_lines": 6
+        },
+        "packages/contracts/src/probe-runtime-plan.test.ts": {
+          "additions": 3,
+          "accepted_lines": 3
+        },
+        "packages/contracts/src/cli-flags.ts": {
+          "additions": 2,
+          "accepted_lines": 2
+        }
+      }
+    }
+  }
+}
