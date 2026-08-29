@@ -1,0 +1,171 @@
+src/daemon/session-snapshot.ts
+  0ebd2c2896040b54 4,187-193,203,216-225
+src/daemon/__tests__/ref-frame.test.ts
+  0ebd2c2896040b54 5,132-198
+src/daemon/types.ts
+  0ebd2c2896040b54 349-361
+.autopilot/knowledge/patterns.md
+  0ebd2c2896040b54 1-17
+package.json
+  0ebd2c2896040b54 3
+server.json
+  0ebd2c2896040b54 10,15
+src/daemon/ref-frame.ts
+  0ebd2c2896040b54 133-141
+src/daemon/runtime-session.ts
+  0ebd2c2896040b54 34-43
+src/commands/interaction/runtime/selector-read-utils.ts
+  0ebd2c2896040b54 8-17
+src/daemon/__tests__/session-snapshot.test.ts
+  0ebd2c2896040b54 211-278
+scripts/layering/daemon-modularity.ts
+  0ebd2c2896040b54 20-25
+src/daemon/selector-runtime.ts
+  0ebd2c2896040b54 183-185,192,306-308,319
+src/commands/interaction/runtime/selector-read.ts
+  0ebd2c2896040b54 35,37,187-202,205,211,214
+.autopilot/knowledge/index.md
+  0ebd2c2896040b54 1-5
+src/commands/interaction/runtime/selector-read-shared.ts
+  0ebd2c2896040b54 12,21-22,37,45-57,133,141-145,148-193
+scripts/layering/session-state.ts
+  0ebd2c2896040b54 44-46
+CHANGELOG.md
+  0ebd2c2896040b54 19
+src/runtime-contract.ts
+  0ebd2c2896040b54 26-34
+src/commands/interaction/runtime/selector-read-prior-frame.test.ts
+  0ebd2c2896040b54 1-233
+.autopilot/knowledge/decisions.md
+  0ebd2c2896040b54 1-13
+src/commands/interaction/runtime/selector-wait.ts
+  0ebd2c2896040b54 24,155-159,193-203,205-207
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "becb039670ccaba47e4e8a6142f436f13a2f64d3",
+  "prompts": {
+    "0ebd2c2896040b54": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "466cb203-7d8a-4fbc-86b1-76b3988cdb68",
+        "model": "glm-5.3"
+      },
+      "human_author": "赵桂雄",
+      "messages": [],
+      "total_additions": 1566,
+      "total_deletions": 189,
+      "accepted_lines": 607,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "src/daemon/types.ts": {
+          "additions": 13,
+          "accepted_lines": 13
+        },
+        "src/daemon/selector-runtime.ts": {
+          "additions": 8,
+          "deletions": 2,
+          "accepted_lines": 8
+        },
+        "src/commands/interaction/runtime/selector-read-shared.ts": {
+          "additions": 77,
+          "deletions": 11,
+          "accepted_lines": 70
+        },
+        "src/commands/interaction/runtime/selector-read-utils.ts": {
+          "additions": 10,
+          "accepted_lines": 10
+        },
+        "src/daemon/__tests__/ref-frame.test.ts": {
+          "additions": 68,
+          "accepted_lines": 68
+        },
+        ".autopilot/knowledge/index.md": {
+          "additions": 5,
+          "accepted_lines": 5
+        },
+        "server.json": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 2
+        },
+        "package.json": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "src/daemon/handlers/__tests__/__redteam-readonly-ref-fallback-wait.acceptance.test.ts": {
+          "additions": 198,
+          "deletions": 13
+        },
+        "scripts/layering/session-state.ts": {
+          "additions": 3,
+          "accepted_lines": 3
+        },
+        "src/daemon/__tests__/session-snapshot.test.ts": {
+          "additions": 68,
+          "accepted_lines": 68
+        },
+        "src/commands/interaction/runtime/selector-read-prior-frame.test.ts": {
+          "additions": 240,
+          "deletions": 7,
+          "accepted_lines": 233
+        },
+        "src/daemon/handlers/__tests__/__redteam-debug.test.ts": {
+          "additions": 175,
+          "deletions": 122
+        },
+        "src/daemon/ref-frame.ts": {
+          "additions": 9,
+          "accepted_lines": 9
+        },
+        "src/commands/interaction/runtime/selector-read.ts": {
+          "additions": 21,
+          "deletions": 9,
+          "accepted_lines": 21
+        },
+        "src/commands/interaction/runtime/selector-wait.ts": {
+          "additions": 21,
+          "deletions": 6,
+          "accepted_lines": 20
+        },
+        "src/daemon/session-snapshot.ts": {
+          "additions": 20,
+          "accepted_lines": 20
+        },
+        ".autopilot/knowledge/patterns.md": {
+          "additions": 17,
+          "accepted_lines": 17
+        },
+        "src/runtime-contract.ts": {
+          "additions": 12,
+          "deletions": 3,
+          "accepted_lines": 9
+        },
+        "src/daemon/handlers/__tests__/__redteam-readonly-ref-fallback.acceptance.test.ts": {
+          "additions": 568,
+          "deletions": 9
+        },
+        "CHANGELOG.md": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "scripts/layering/daemon-modularity.ts": {
+          "additions": 6,
+          "deletions": 3,
+          "accepted_lines": 6
+        },
+        "src/daemon/runtime-session.ts": {
+          "additions": 10,
+          "deletions": 1,
+          "accepted_lines": 10
+        },
+        ".autopilot/knowledge/decisions.md": {
+          "additions": 13,
+          "accepted_lines": 13
+        }
+      }
+    }
+  }
+}
