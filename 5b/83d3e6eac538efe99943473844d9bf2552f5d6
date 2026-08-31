@@ -1,0 +1,171 @@
+packages/contracts/src/probe-runtime-plan.ts
+  81eca9893437ccc8 53,154
+packages/capture-kit/src/probe/hermes-cdp/runtime.ts
+  81eca9893437ccc8 76-77
+CHANGELOG.md
+  81eca9893437ccc8 19
+src/commands/probe/index.ts
+  81eca9893437ccc8 25,33,57,87-88,120,156,242
+packages/contracts/src/client-observability.ts
+  81eca9893437ccc8 68
+docs/probe-turbomodule-catalog.md
+  81eca9893437ccc8 4
+test/integration/provider-scenarios/apple-platform-output-guard.test.ts
+  81eca9893437ccc8 141-142
+src/daemon/handlers/session-probe.ts
+  81eca9893437ccc8 242,245
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "5b83d3e6eac538efe99943473844d9bf2552f5d6",
+  "prompts": {
+    "81eca9893437ccc8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "93e57ed4-9c9a-4536-911b-853d44012ee8",
+        "model": "glm-5.3-flash"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 22,
+      "total_deletions": 233,
+      "accepted_lines": 19,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "src/daemon/handlers/__tests__/record-runtime.fixtures.ts": {
+          "deletions": 1
+        },
+        "packages/capture-kit/src/platform-runtime-unavailable.test.ts": {
+          "deletions": 1
+        },
+        "packages/capture-kit/src/platform-runtime-unavailable.ts": {
+          "deletions": 1
+        },
+        "src/client/client-types.ts": {
+          "deletions": 1
+        },
+        "test/integration/provider-scenarios/android-device-files.test.ts": {
+          "deletions": 1
+        },
+        "src/commands/probe/index.test.ts": {
+          "deletions": 19
+        },
+        "website/docs/docs/commands.md": {
+          "deletions": 2
+        },
+        "docs/probe-turbomodule-catalog.md": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "test/integration/provider-scenarios/ios-alert-settings.test.ts": {
+          "deletions": 1
+        },
+        "packages/provider-webdriver/src/platform-runtime.ts": {
+          "deletions": 1
+        },
+        "src/daemon/__tests__/request-runtime-binding.test.ts": {
+          "deletions": 7
+        },
+        "packages/capture-kit/src/probe/hermes-cdp/runtime.test.ts": {
+          "deletions": 30
+        },
+        "src/agent-device-client.ts": {
+          "deletions": 2
+        },
+        "packages/contracts/src/probe.ts": {
+          "deletions": 35
+        },
+        "src/daemon/__tests__/request-router-record-runtime-lock.test.ts": {
+          "deletions": 1
+        },
+        "src/daemon/handlers/__tests__/session-capabilities.test.ts": {
+          "deletions": 1
+        },
+        "src/platform-runtime-gateway.test.ts": {
+          "deletions": 1
+        },
+        "CHANGELOG.md": {
+          "additions": 2,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "src/daemon/handlers/__tests__/session-logs.test.ts": {
+          "deletions": 1
+        },
+        "packages/contracts/src/probe-runtime-plan.test.ts": {
+          "deletions": 14
+        },
+        "src/daemon/__tests__/screen-recording-resource-recovery.test.ts": {
+          "deletions": 1
+        },
+        "packages/contracts/src/facades/platform.ts": {
+          "deletions": 3
+        },
+        "packages/platform-apple/src/runtime.ts": {
+          "deletions": 1
+        },
+        "packages/contracts/src/probe-runtime-plan.ts": {
+          "additions": 4,
+          "deletions": 13,
+          "accepted_lines": 2
+        },
+        "src/daemon/handlers/__tests__/session-probe.test.ts": {
+          "deletions": 37
+        },
+        "src/daemon/__tests__/request-runtime-binding-router.test.ts": {
+          "deletions": 1
+        },
+        "packages/capture-kit/src/probe/hermes-cdp/runtime.ts": {
+          "additions": 2,
+          "deletions": 28,
+          "accepted_lines": 2
+        },
+        "src/daemon/handlers/__tests__/network-runtime-harness.ts": {
+          "deletions": 1
+        },
+        "packages/provider-limrun/src/app-log-runtime.ts": {
+          "deletions": 1
+        },
+        "src/commands/probe/index.ts": {
+          "additions": 8,
+          "deletions": 8,
+          "accepted_lines": 8
+        },
+        "packages/platform-web/src/runtime.ts": {
+          "deletions": 1
+        },
+        "test/integration/provider-scenarios/apple-platform-output-guard.test.ts": {
+          "additions": 2,
+          "accepted_lines": 2
+        },
+        "src/daemon/__tests__/test-device-runtime-gateway.ts": {
+          "deletions": 1
+        },
+        "src/daemon/handlers/session-probe.ts": {
+          "additions": 2,
+          "deletions": 6,
+          "accepted_lines": 2
+        },
+        "packages/contracts/src/probe-runtime.ts": {
+          "deletions": 5
+        },
+        "src/daemon/__tests__/device-claim-reconciliation.test.ts": {
+          "deletions": 1
+        },
+        "packages/contracts/src/client-observability.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "packages/platform-android/src/runtime.ts": {
+          "deletions": 1
+        },
+        "src/daemon/__tests__/app-log-resource-recovery.test.ts": {
+          "deletions": 1
+        }
+      }
+    }
+  }
+}
