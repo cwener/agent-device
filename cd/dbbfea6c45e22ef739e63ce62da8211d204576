@@ -1,0 +1,252 @@
+src/commands/rules/rules-update-filters.acceptance.test.ts
+  69e1e2cff9d11443 1-290
+packages/contracts/src/cli-flags.ts
+  69e1e2cff9d11443 192-193
+src/commands/rules/update.ts
+  69e1e2cff9d11443 1-54
+.autopilot/knowledge/patterns.md
+  69e1e2cff9d11443 42-49
+src/core/rules/state-store.ts
+  69e1e2cff9d11443 1,115,118-120,147-150
+src/commands/cli-grammar/flag-definitions-rules.ts
+  69e1e2cff9d11443 5-8,14,63-71
+src/commands/rules/index.ts
+  69e1e2cff9d11443 3,7,10,13-16,20
+src/core/rules/reset.test.ts
+  69e1e2cff9d11443 1-222
+src/commands/rules/rules-update-reset-surface.acceptance.test.ts
+  69e1e2cff9d11443 1-228
+src/core/rules/index.ts
+  69e1e2cff9d11443 64,91-105
+src/commands/rules/output.ts
+  69e1e2cff9d11443 1-8,19-20,82-116,122-123
+src/mcp/__tests__/rules-three-surface-parity.test.ts
+  69e1e2cff9d11443 29,42-47,51-52,77-99,103,113-119,139-142,158,160,164,230-254
+.autopilot/project/dag.yaml
+  69e1e2cff9d11443 19
+src/commands/rules/reset.ts
+  69e1e2cff9d11443 1-55
+src/client/client-types.ts
+  69e1e2cff9d11443 163-164,167-168,346-351
+src/__tests__/test-utils/index.ts
+  69e1e2cff9d11443 33-39
+src/core/rules/sync.ts
+  69e1e2cff9d11443 1-382
+.autopilot/project/tasks/004-rules-update-reset.handoff.md
+  69e1e2cff9d11443 1-18
+src/core/command-descriptor/registry.ts
+  69e1e2cff9d11443 1487-1498
+.autopilot/knowledge/index.md
+  69e1e2cff9d11443 9
+src/core/rules/sync.test.ts
+  69e1e2cff9d11443 1-547
+src/__tests__/test-utils/git-fixture.test.ts
+  69e1e2cff9d11443 1-77
+src/core/rules/reset.ts
+  69e1e2cff9d11443 1-85
+src/core/rules/git.ts
+  69e1e2cff9d11443 1-170
+src/__tests__/cli-client-commands.test.ts
+  69e1e2cff9d11443 1206-1207
+src/core/rules/sources-registry.test.ts
+  69e1e2cff9d11443 225-243
+src/core/rules/sources-registry.ts
+  69e1e2cff9d11443 36-45,158-164
+src/commands/rules/rules-update-sync.acceptance.test.ts
+  69e1e2cff9d11443 1-248
+src/commands/rules/rules-reset.acceptance.test.ts
+  69e1e2cff9d11443 1-244
+src/__tests__/test-utils/git-fixture.ts
+  69e1e2cff9d11443 1-102
+website/docs/docs/commands.md
+  69e1e2cff9d11443 1169-1171,1177-1178
+src/core/rules/state-store.test.ts
+  69e1e2cff9d11443 2,124-139
+src/commands/rules/cli.test.ts
+  69e1e2cff9d11443 1,7-12,14,19-27,287-290,292,464-809
+src/__tests__/test-utils/rules-git-fixture.ts
+  69e1e2cff9d11443 1-89
+src/agent-device-client.ts
+  69e1e2cff9d11443 84,86,424-437
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "cddbbfea6c45e22ef739e63ce62da8211d204576",
+  "prompts": {
+    "69e1e2cff9d11443": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "965d4882-8a01-4cf1-980b-b1c74667ba3f",
+        "model": "glm-5.3"
+      },
+      "human_author": "赵桂雄",
+      "messages": [],
+      "total_additions": 3759,
+      "total_deletions": 315,
+      "accepted_lines": 3466,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "packages/contracts/src/cli-flags.ts": {
+          "additions": 2,
+          "accepted_lines": 2
+        },
+        "src/commands/rules/index.ts": {
+          "additions": 8,
+          "deletions": 5,
+          "accepted_lines": 8
+        },
+        "src/commands/rules/reset.ts": {
+          "additions": 61,
+          "deletions": 6,
+          "accepted_lines": 55
+        },
+        "src/commands/cli-grammar/flag-definitions-rules.ts": {
+          "additions": 14,
+          "deletions": 4,
+          "accepted_lines": 14
+        },
+        "src/agent-device-client.ts": {
+          "additions": 16,
+          "accepted_lines": 16
+        },
+        "website/docs/docs/commands.md": {
+          "additions": 5,
+          "accepted_lines": 5
+        },
+        "src/commands/rules/output.ts": {
+          "additions": 50,
+          "deletions": 4,
+          "accepted_lines": 47
+        },
+        "src/core/rules/reset.ts": {
+          "additions": 87,
+          "deletions": 2,
+          "accepted_lines": 85
+        },
+        "src/mcp/__tests__/rules-three-surface-parity.test.ts": {
+          "additions": 73,
+          "deletions": 8,
+          "accepted_lines": 72
+        },
+        "src/core/rules/sources-registry.ts": {
+          "additions": 17,
+          "accepted_lines": 17
+        },
+        "src/core/rules/sync.ts": {
+          "additions": 422,
+          "deletions": 40,
+          "accepted_lines": 382
+        },
+        "src/__tests__/test-utils/rules-git-fixture.ts": {
+          "additions": 89,
+          "accepted_lines": 89
+        },
+        "src/commands/rules/rules-reset.acceptance.test.ts": {
+          "additions": 249,
+          "deletions": 5,
+          "accepted_lines": 244
+        },
+        ".autopilot/knowledge/index.md": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "src/core/rules/sync.test.ts": {
+          "additions": 724,
+          "deletions": 177,
+          "accepted_lines": 547
+        },
+        "src/commands/rules/cli.test.ts": {
+          "additions": 402,
+          "deletions": 36,
+          "accepted_lines": 368
+        },
+        "src/__tests__/test-utils/index.ts": {
+          "additions": 7,
+          "accepted_lines": 7
+        },
+        ".autopilot/project/dag.yaml": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        ".autopilot/project/tasks/004-rules-update-reset.handoff.md": {
+          "additions": 18,
+          "accepted_lines": 18
+        },
+        "src/commands/rules/rules-update-filters.acceptance.test.ts": {
+          "additions": 290,
+          "accepted_lines": 290
+        },
+        "src/__tests__/test-utils/git-fixture.ts": {
+          "additions": 105,
+          "deletions": 3,
+          "accepted_lines": 102
+        },
+        "src/core/command-descriptor/registry.ts": {
+          "additions": 16,
+          "accepted_lines": 16
+        },
+        "src/core/rules/state-store.ts": {
+          "additions": 9,
+          "deletions": 2,
+          "accepted_lines": 9
+        },
+        "src/commands/rules/update.ts": {
+          "additions": 55,
+          "deletions": 1,
+          "accepted_lines": 54
+        },
+        "src/__tests__/test-utils/git-fixture.test.ts": {
+          "additions": 79,
+          "deletions": 2,
+          "accepted_lines": 77
+        },
+        "src/client/client-types.ts": {
+          "additions": 10,
+          "accepted_lines": 10
+        },
+        "src/commands/rules/rules-update-reset-surface.acceptance.test.ts": {
+          "additions": 231,
+          "deletions": 3,
+          "accepted_lines": 228
+        },
+        "src/core/rules/index.ts": {
+          "additions": 16,
+          "accepted_lines": 16
+        },
+        "src/core/rules/git.ts": {
+          "additions": 179,
+          "deletions": 9,
+          "accepted_lines": 170
+        },
+        "src/core/rules/sources-registry.test.ts": {
+          "additions": 19,
+          "accepted_lines": 19
+        },
+        "src/core/rules/state-store.test.ts": {
+          "additions": 23,
+          "deletions": 6,
+          "accepted_lines": 17
+        },
+        "src/core/rules/reset.test.ts": {
+          "additions": 223,
+          "deletions": 1,
+          "accepted_lines": 222
+        },
+        ".autopilot/knowledge/patterns.md": {
+          "additions": 8,
+          "accepted_lines": 8
+        },
+        "src/commands/rules/rules-update-sync.acceptance.test.ts": {
+          "additions": 248,
+          "accepted_lines": 248
+        },
+        "src/__tests__/cli-client-commands.test.ts": {
+          "additions": 2,
+          "accepted_lines": 2
+        }
+      }
+    }
+  }
+}
