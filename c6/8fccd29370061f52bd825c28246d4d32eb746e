@@ -1,10 +1,10 @@
 docs/superpowers/specs/2026-09-01-probe-observation-design.md
-  5a51c4001d849b00 1-126
+  5a51c4001d849b00 1-129
 ---
 {
   "schema_version": "authorship/3.0.0",
   "git_ai_version": "1.2.8-ntes.9",
-  "base_commit_sha": "fc94d0e2c600d8757b02507137bce539fe3053ba",
+  "base_commit_sha": "c68fccd29370061f52bd825c28246d4d32eb746e",
   "prompts": {
     "5a51c4001d849b00": {
       "agent_id": {
@@ -14,15 +14,15 @@ docs/superpowers/specs/2026-09-01-probe-observation-design.md
       },
       "human_author": "chengwen",
       "messages": [],
-      "total_additions": 127,
-      "total_deletions": 1,
-      "accepted_lines": 126,
+      "total_additions": 138,
+      "total_deletions": 9,
+      "accepted_lines": 129,
       "overriden_lines": 0,
       "per_file_stats": {
         "docs/superpowers/specs/2026-09-01-probe-observation-design.md": {
-          "additions": 127,
-          "deletions": 1,
-          "accepted_lines": 126
+          "additions": 138,
+          "deletions": 9,
+          "accepted_lines": 137
         }
       }
     }
