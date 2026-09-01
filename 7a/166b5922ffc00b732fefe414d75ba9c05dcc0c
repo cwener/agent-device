@@ -1,0 +1,32 @@
+packages/capture-kit/src/probe/hermes-cdp/observation/sourcemap.test.ts
+  5a51c4001d849b00 82-92
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "7a166b5922ffc00b732fefe414d75ba9c05dcc0c",
+  "prompts": {
+    "5a51c4001d849b00": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "db845e66-4318-4555-b643-e05ac7713b8b",
+        "model": "glm-5.3-flash"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 12,
+      "total_deletions": 0,
+      "accepted_lines": 11,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "packages/capture-kit/src/probe/hermes-cdp/observation/sourcemap.test.ts": {
+          "additions": 11,
+          "accepted_lines": 11
+        },
+        "packages/capture-kit/src/probe/hermes-cdp/observation/sourcemap.ts": {
+          "additions": 1
+        }
+      }
+    }
+  }
+}
