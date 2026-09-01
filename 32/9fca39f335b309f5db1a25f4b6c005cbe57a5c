@@ -4,7 +4,7 @@ docs/superpowers/plans/2026-09-01-probe-observation.md
 {
   "schema_version": "authorship/3.0.0",
   "git_ai_version": "1.2.8-ntes.9",
-  "base_commit_sha": "be56a11b44714033806e867f8939696113360bcb",
+  "base_commit_sha": "329fca39f335b309f5db1a25f4b6c005cbe57a5c",
   "prompts": {
     "5a51c4001d849b00": {
       "agent_id": {
@@ -14,15 +14,15 @@ docs/superpowers/plans/2026-09-01-probe-observation.md
       },
       "human_author": "chengwen",
       "messages": [],
-      "total_additions": 1211,
-      "total_deletions": 1,
+      "total_additions": 1227,
+      "total_deletions": 17,
       "accepted_lines": 1210,
       "overriden_lines": 0,
       "per_file_stats": {
         "docs/superpowers/plans/2026-09-01-probe-observation.md": {
-          "additions": 1211,
-          "deletions": 1,
-          "accepted_lines": 1210
+          "additions": 1227,
+          "deletions": 17,
+          "accepted_lines": 1215
         }
       }
     }
