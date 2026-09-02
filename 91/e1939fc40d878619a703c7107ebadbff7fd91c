@@ -1,0 +1,95 @@
+packages/contracts/src/probe-runtime-plan.ts
+  5a51c4001d849b00 125,184-185,334,344
+src/cli/parser/cli-help.ts
+  5a51c4001d849b00 573
+packages/contracts/src/probe-runtime.ts
+  5a51c4001d849b00 76
+src/daemon/handlers/__tests__/session-probe.test.ts
+  5a51c4001d849b00 874
+src/commands/cli-grammar/flag-definitions-action.ts
+  5a51c4001d849b00 422-428
+src/daemon/handlers/session-probe.ts
+  5a51c4001d849b00 74,233
+packages/capture-kit/src/probe/hermes-cdp/runtime.ts
+  5a51c4001d849b00 788,829
+src/commands/probe/index.ts
+  5a51c4001d849b00 111-113,141,165,208
+src/commands/probe/index.test.ts
+  5a51c4001d849b00 77,84,94
+packages/capture-kit/src/probe/hermes-cdp/observation/watch-runtime.test.ts
+  5a51c4001d849b00 8-12,829-894
+packages/capture-kit/src/probe/hermes-cdp/observation/wb-runtime.ts
+  5a51c4001d849b00 551,588,652-655,660-668
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "91e1939fc40d878619a703c7107ebadbff7fd91c",
+  "prompts": {
+    "5a51c4001d849b00": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "db845e66-4318-4555-b643-e05ac7713b8b",
+        "model": "glm-5.3-flash"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 116,
+      "total_deletions": 8,
+      "accepted_lines": 115,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "packages/capture-kit/src/probe/hermes-cdp/observation/watch-runtime.test.ts": {
+          "additions": 71,
+          "deletions": 2,
+          "accepted_lines": 71
+        },
+        "src/daemon/handlers/__tests__/session-probe.test.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "packages/capture-kit/src/probe/hermes-cdp/runtime.ts": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 2
+        },
+        "packages/capture-kit/src/probe/hermes-cdp/observation/wb-runtime.ts": {
+          "additions": 16,
+          "deletions": 1,
+          "accepted_lines": 15
+        },
+        "src/cli/parser/cli-help.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "src/commands/cli-grammar/flag-definitions-action.ts": {
+          "additions": 8,
+          "accepted_lines": 8
+        },
+        "src/commands/probe/index.test.ts": {
+          "additions": 3,
+          "deletions": 1,
+          "accepted_lines": 3
+        },
+        "packages/contracts/src/probe-runtime-plan.ts": {
+          "additions": 5,
+          "accepted_lines": 5
+        },
+        "src/daemon/handlers/session-probe.ts": {
+          "additions": 2,
+          "accepted_lines": 2
+        },
+        "packages/contracts/src/probe-runtime.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "src/commands/probe/index.ts": {
+          "additions": 6,
+          "deletions": 1,
+          "accepted_lines": 6
+        }
+      }
+    }
+  }
+}
