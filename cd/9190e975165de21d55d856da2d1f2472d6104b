@@ -1,0 +1,207 @@
+src/core/rules/promote.test.ts
+  69e1e2cff9d11443 1-550
+src/commands/rules/promote.ts
+  69e1e2cff9d11443 1-74
+src/commands/rules/index.ts
+  69e1e2cff9d11443 4,18-22,35
+src/commands/rules/rules-promote.acceptance.test.ts
+  69e1e2cff9d11443 1-147
+AGENTS.md
+  69e1e2cff9d11443 78-87
+src/core/command-descriptor/registry.ts
+  69e1e2cff9d11443 1511-1517
+src/commands/rules/output.ts
+  69e1e2cff9d11443 195-217,227
+src/cli.ts
+  69e1e2cff9d11443 596-602,624-630
+.autopilot/knowledge/patterns.md
+  69e1e2cff9d11443 55-56
+src/core/rules/index.ts
+  69e1e2cff9d11443 54,139-156
+src/core/rules/git.ts
+  69e1e2cff9d11443 10-28,82-118,121-126,140-163,223-228,236-240,246-247,271-370
+src/core/rules/layout.ts
+  69e1e2cff9d11443 16,19-21,28-35
+src/__tests__/cli-client-commands.test.ts
+  69e1e2cff9d11443 1210
+src/commands/rules/rules-promote.fixtures.ts
+  69e1e2cff9d11443 9,186,188-193
+packages/contracts/src/cli-flags.ts
+  69e1e2cff9d11443 216-218
+src/commands/rules/rules-promote-gates.acceptance.test.ts
+  69e1e2cff9d11443 1-204
+src/mcp/__tests__/rules-three-surface-parity.test.ts
+  69e1e2cff9d11443 8,299-315,317-351,353-355,358-369,371-373,376-384,386-388,391-398,401-423
+src/commands/rules/rules-promote-git-flow.acceptance.test.ts
+  69e1e2cff9d11443 1-155
+src/commands/cli-grammar/flag-definitions-rules.ts
+  69e1e2cff9d11443 124-132
+.autopilot/project/dag.yaml
+  69e1e2cff9d11443 31
+src/core/rules/promote.ts
+  69e1e2cff9d11443 1-534
+.autopilot/project/tasks/007-rules-promote.handoff.md
+  69e1e2cff9d11443 1-18
+src/agent-device-client.ts
+  69e1e2cff9d11443 83,455-464
+src/commands/rules/rules-promote-source-matrix.acceptance.test.ts
+  69e1e2cff9d11443 1-164
+src/commands/rules/cli.test.ts
+  69e1e2cff9d11443 28,1317-1490
+src/client/client-types.ts
+  69e1e2cff9d11443 165-166
+website/docs/docs/commands.md
+  69e1e2cff9d11443 1179-1180,1189
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "cd9190e975165de21d55d856da2d1f2472d6104b",
+  "prompts": {
+    "69e1e2cff9d11443": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "965d4882-8a01-4cf1-980b-b1c74667ba3f",
+        "model": "glm-5.3"
+      },
+      "human_author": "赵桂雄",
+      "messages": [],
+      "total_additions": 3043,
+      "total_deletions": 299,
+      "accepted_lines": 2479,
+      "overriden_lines": 12,
+      "per_file_stats": {
+        "src/client/client-types.ts": {
+          "additions": 2,
+          "accepted_lines": 2
+        },
+        "src/commands/rules/rules-promote.fixtures.ts": {
+          "additions": 12,
+          "deletions": 6,
+          "accepted_lines": 8
+        },
+        "src/mcp/__tests__/rules-three-surface-parity.test.ts": {
+          "additions": 305,
+          "deletions": 180,
+          "accepted_lines": 115,
+          "overriden_lines": 12
+        },
+        "src/core/rules/layout.ts": {
+          "additions": 14,
+          "deletions": 3,
+          "accepted_lines": 14
+        },
+        "src/commands/rules/rules-promote-git-flow.acceptance.test.ts": {
+          "additions": 160,
+          "deletions": 5,
+          "accepted_lines": 155
+        },
+        "src/commands/rules/cli.test.ts": {
+          "additions": 180,
+          "deletions": 5,
+          "accepted_lines": 175
+        },
+        ".autopilot/project/tasks/007-rules-promote.handoff.md": {
+          "additions": 18,
+          "accepted_lines": 18
+        },
+        "src/commands/rules/__tests__/rules-promote.fixtures.ts": {
+          "additions": 276
+        },
+        "src/commands/rules/rules-promote-source-matrix.acceptance.test.ts": {
+          "additions": 170,
+          "deletions": 6,
+          "accepted_lines": 164
+        },
+        "src/commands/cli-grammar/flag-definitions-rules.ts": {
+          "additions": 9,
+          "accepted_lines": 9
+        },
+        "src/__tests__/cli-client-commands.test.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "src/core/rules/promote.ts": {
+          "additions": 563,
+          "deletions": 29,
+          "accepted_lines": 534
+        },
+        "packages/contracts/src/cli-flags.ts": {
+          "additions": 3,
+          "accepted_lines": 3
+        },
+        "src/agent-device-client.ts": {
+          "additions": 11,
+          "accepted_lines": 11
+        },
+        "src/core/command-descriptor/registry.ts": {
+          "additions": 8,
+          "accepted_lines": 8
+        },
+        ".autopilot/project/dag.yaml": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "src/core/rules/index.ts": {
+          "additions": 24,
+          "deletions": 5,
+          "accepted_lines": 19
+        },
+        "src/commands/rules/promote.ts": {
+          "additions": 74,
+          "accepted_lines": 74
+        },
+        "website/docs/docs/commands.md": {
+          "additions": 3,
+          "accepted_lines": 3
+        },
+        "src/commands/rules/rules-promote.acceptance.test.ts": {
+          "additions": 150,
+          "deletions": 3,
+          "accepted_lines": 147
+        },
+        "src/commands/rules/index.ts": {
+          "additions": 7,
+          "deletions": 4,
+          "accepted_lines": 7
+        },
+        "AGENTS.md": {
+          "additions": 10,
+          "deletions": 6,
+          "accepted_lines": 10
+        },
+        "src/cli.ts": {
+          "additions": 16,
+          "accepted_lines": 16
+        },
+        "src/core/rules/git.ts": {
+          "additions": 205,
+          "deletions": 5,
+          "accepted_lines": 204
+        },
+        "src/commands/rules/rules-promote-gates.acceptance.test.ts": {
+          "additions": 212,
+          "deletions": 8,
+          "accepted_lines": 204
+        },
+        ".autopilot/knowledge/patterns.md": {
+          "additions": 2,
+          "accepted_lines": 2
+        },
+        "src/core/rules/resolver.ts": {
+          "accepted_lines": 1
+        },
+        "src/core/rules/promote.test.ts": {
+          "additions": 583,
+          "deletions": 33,
+          "accepted_lines": 550
+        },
+        "src/commands/rules/output.ts": {
+          "additions": 24,
+          "accepted_lines": 24
+        }
+      }
+    }
+  }
+}
