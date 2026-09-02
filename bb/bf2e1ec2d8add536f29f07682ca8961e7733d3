@@ -1,0 +1,327 @@
+src/daemon/handlers/__tests__/rules-verify-show.acceptance.test.ts
+  69e1e2cff9d11443 1-99
+packages/contracts/src/client-request.ts
+  69e1e2cff9d11443 80-81
+packages/ad-script/src/index.ts
+  69e1e2cff9d11443 103-105
+src/commands/command-flags.ts
+  69e1e2cff9d11443 139
+src/agent-device-client.ts
+  69e1e2cff9d11443 400-405
+src/daemon/handlers/__tests__/rules-verify.fixtures.ts
+  69e1e2cff9d11443 1-313
+test/integration/smoke-android-emulator-coverage.test.ts
+  69e1e2cff9d11443 51,54
+.autopilot/project/tasks/006-rules-verify.md
+  69e1e2cff9d11443 14-15,21-22,28
+src/commands/cli-grammar/flag-definitions-rules.ts
+  69e1e2cff9d11443 97-107,114-115
+website/docs/docs/commands.md
+  69e1e2cff9d11443 544,554-557
+src/core/rules/distill.ts
+  69e1e2cff9d11443 339-342,344
+src/client/client-types.ts
+  69e1e2cff9d11443 215-229,331-334,341,360
+src/core/rules/verify.test.ts
+  69e1e2cff9d11443 1-613
+src/commands/rules/rules-verify-three-surface.acceptance.test.ts
+  69e1e2cff9d11443 1-152
+src/core/rules/index.ts
+  69e1e2cff9d11443 93-94,98,107-122
+src/core/rules/catalog.test.ts
+  69e1e2cff9d11443 66-71,168-173,216-219,258-262,269-270,299-301,317-342
+src/daemon/handlers/__tests__/rules-verify-errors.acceptance.test.ts
+  69e1e2cff9d11443 1-202
+src/daemon/handlers/__tests__/rules-verify-migration.acceptance.test.ts
+  69e1e2cff9d11443 1-126
+src/daemon/handlers/rules-verify.ts
+  69e1e2cff9d11443 1-442
+.autopilot/knowledge/patterns.md
+  69e1e2cff9d11443 45-54
+src/core/command-descriptor/registry.ts
+  69e1e2cff9d11443 1522-1535
+src/daemon/handlers/session.ts
+  69e1e2cff9d11443 31,536
+src/core/rules/catalog.ts
+  69e1e2cff9d11443 5,94-96,146,155-161,190-194,204-220,228,279-282
+src/core/command-descriptor/__tests__/timeout-policy.test.ts
+  69e1e2cff9d11443 107-115,173-174
+src/commands/rules/rules-verify.acceptance.test.ts
+  69e1e2cff9d11443 1-174
+.autopilot/project/dag.yaml
+  69e1e2cff9d11443 27
+src/commands/rules/output.ts
+  69e1e2cff9d11443 50-54,82-83,89-127,200
+.autopilot/knowledge/index.md
+  69e1e2cff9d11443 10
+src/core/rules/verify.ts
+  69e1e2cff9d11443 1-357
+src/core/command-descriptor/__tests__/parity.test.ts
+  69e1e2cff9d11443 69,249
+src/daemon/__tests__/request-router-rules-verify.test.ts
+  69e1e2cff9d11443 1-137
+src/__tests__/cli-client-commands.test.ts
+  69e1e2cff9d11443 1199
+packages/contracts/src/cli-flags.ts
+  69e1e2cff9d11443 205-210
+src/commands/rules/verify.ts
+  69e1e2cff9d11443 1-91
+src/cli.ts
+  69e1e2cff9d11443 581-587,596-600,612-614
+test/integration/android-emulator-e2e/coverage-manifest.ts
+  69e1e2cff9d11443 8,187-190
+test/integration/ios-simulator-e2e/coverage-manifest.ts
+  69e1e2cff9d11443 191-195
+src/daemon/handlers/__tests__/rules-verify.test.ts
+  69e1e2cff9d11443 1-648
+src/commands/rules/cli.test.ts
+  69e1e2cff9d11443 42-56,62-64,72-79,100-104,138-149,325-327,344-346,349,410-419,443-458,460,504-603,617-622,738-741,859-863,877-881,890-892,942-944,952,1034-1036,1130-1138,1168-1171,1177-1181,1219-1225,1229-1235,1243-1253,1257-1265,1269-1277,1281-1289
+src/commands/rules/index.ts
+  69e1e2cff9d11443 9,13-20,24-33
+src/__tests__/test-utils/property-arbitraries.ts
+  69e1e2cff9d11443 445-446,448-450
+src/daemon/handlers/__tests__/rules-verify.coverage.ts
+  69e1e2cff9d11443 1-16
+src/daemon/handlers/__tests__/rules-verify.acceptance.test.ts
+  69e1e2cff9d11443 1-151
+.autopilot/project/tasks/006-rules-verify.handoff.md
+  69e1e2cff9d11443 1-18
+src/daemon/handlers/__tests__/rules-verify-draft-track.acceptance.test.ts
+  69e1e2cff9d11443 1-94
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "498f5effbb3e665a563a5ba4c3133b8ba2a022fe",
+  "prompts": {
+    "69e1e2cff9d11443": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "965d4882-8a01-4cf1-980b-b1c74667ba3f",
+        "model": "glm-5.3"
+      },
+      "human_author": "赵桂雄",
+      "messages": [],
+      "total_additions": 4631,
+      "total_deletions": 459,
+      "accepted_lines": 4233,
+      "overriden_lines": 1,
+      "per_file_stats": {
+        "src/daemon/handlers/__tests__/rules-verify-draft-track.acceptance.test.ts": {
+          "additions": 94,
+          "accepted_lines": 94
+        },
+        "src/daemon/handlers/__tests__/rules-verify.acceptance.test.ts": {
+          "additions": 151,
+          "accepted_lines": 151
+        },
+        "src/core/rules/verify.test.ts": {
+          "additions": 689,
+          "deletions": 76,
+          "accepted_lines": 613
+        },
+        "src/core/rules/verify.ts": {
+          "additions": 382,
+          "deletions": 25,
+          "accepted_lines": 357
+        },
+        "src/commands/command-flags.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "src/agent-device-client.ts": {
+          "additions": 6,
+          "deletions": 2,
+          "accepted_lines": 6
+        },
+        "packages/contracts/src/client-request.ts": {
+          "additions": 2,
+          "accepted_lines": 2
+        },
+        "src/commands/rules/output.ts": {
+          "additions": 48,
+          "deletions": 1,
+          "accepted_lines": 48
+        },
+        "src/core/command-descriptor/__tests__/timeout-policy.test.ts": {
+          "additions": 12,
+          "deletions": 6,
+          "accepted_lines": 11
+        },
+        "src/daemon/handlers/__tests__/rules-verify-migration.acceptance.test.ts": {
+          "additions": 127,
+          "deletions": 1,
+          "accepted_lines": 126
+        },
+        "src/commands/rules/rules-verify.acceptance.test.ts": {
+          "additions": 174,
+          "accepted_lines": 174
+        },
+        "src/__tests__/test-utils/property-arbitraries.ts": {
+          "additions": 6,
+          "deletions": 1,
+          "accepted_lines": 6
+        },
+        ".autopilot/project/tasks/006-rules-verify.md": {
+          "additions": 5,
+          "deletions": 4,
+          "accepted_lines": 5
+        },
+        "src/core/rules/catalog.ts": {
+          "additions": 39,
+          "deletions": 16,
+          "accepted_lines": 39
+        },
+        "src/daemon/handlers/__tests__/rules-verify-show.acceptance.test.ts": {
+          "additions": 99,
+          "accepted_lines": 99
+        },
+        "src/core/rules/resolver.ts": {
+          "additions": 11,
+          "deletions": 1,
+          "overriden_lines": 1
+        },
+        "src/core/rules/distill.ts": {
+          "additions": 5,
+          "deletions": 1,
+          "accepted_lines": 5
+        },
+        "src/__tests__/cli-client-commands.test.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "src/commands/cli-grammar/flag-definitions-rules.ts": {
+          "additions": 14,
+          "deletions": 2,
+          "accepted_lines": 13
+        },
+        "src/commands/rules/index.ts": {
+          "additions": 20,
+          "deletions": 9,
+          "accepted_lines": 19
+        },
+        "test/integration/ios-simulator-e2e/coverage-manifest.ts": {
+          "additions": 5,
+          "accepted_lines": 5
+        },
+        "src/daemon/handlers/session.ts": {
+          "additions": 2,
+          "accepted_lines": 2
+        },
+        "src/commands/rules/cli.test.ts": {
+          "additions": 285,
+          "deletions": 68,
+          "accepted_lines": 278
+        },
+        "src/daemon/handlers/__tests__/rules-verify.test.ts": {
+          "additions": 698,
+          "deletions": 50,
+          "accepted_lines": 648
+        },
+        "src/daemon/handlers/__tests__/debug-verify-tmp.test.ts": {
+          "additions": 160,
+          "deletions": 116
+        },
+        "src/core/command-descriptor/registry.ts": {
+          "additions": 14,
+          "accepted_lines": 14
+        },
+        ".autopilot/knowledge/index.md": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        ".autopilot/project/dag.yaml": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "src/daemon/handlers/__tests__/rules-verify-errors.acceptance.test.ts": {
+          "additions": 214,
+          "deletions": 12,
+          "accepted_lines": 202
+        },
+        "packages/contracts/src/cli-flags.ts": {
+          "additions": 6,
+          "accepted_lines": 6
+        },
+        "src/commands/rules/rules-verify-three-surface.acceptance.test.ts": {
+          "additions": 152,
+          "accepted_lines": 152
+        },
+        ".autopilot/project/tasks/006-rules-verify.handoff.md": {
+          "additions": 18,
+          "accepted_lines": 18
+        },
+        "src/daemon/handlers/__tests__/rules-verify.fixtures.ts": {
+          "additions": 316,
+          "deletions": 3,
+          "accepted_lines": 313
+        },
+        "src/daemon/__tests__/request-router-rules-verify.test.ts": {
+          "additions": 140,
+          "deletions": 3,
+          "accepted_lines": 137
+        },
+        "src/commands/rules/verify.ts": {
+          "additions": 97,
+          "deletions": 6,
+          "accepted_lines": 91
+        },
+        "src/core/command-descriptor/__tests__/parity.test.ts": {
+          "additions": 2,
+          "accepted_lines": 2
+        },
+        "src/cli.ts": {
+          "additions": 17,
+          "accepted_lines": 17
+        },
+        "src/core/rules/catalog.test.ts": {
+          "additions": 52,
+          "deletions": 6,
+          "accepted_lines": 52
+        },
+        ".autopilot/knowledge/patterns.md": {
+          "additions": 10,
+          "accepted_lines": 10
+        },
+        "packages/ad-script/src/index.ts": {
+          "additions": 3,
+          "accepted_lines": 3
+        },
+        "website/docs/docs/commands.md": {
+          "additions": 7,
+          "deletions": 2,
+          "accepted_lines": 5
+        },
+        "src/client/client-types.ts": {
+          "additions": 21,
+          "deletions": 5,
+          "accepted_lines": 21
+        },
+        "test/integration/smoke-android-emulator-coverage.test.ts": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 2
+        },
+        "src/core/rules/index.ts": {
+          "additions": 20,
+          "deletions": 1,
+          "accepted_lines": 20
+        },
+        "src/daemon/handlers/rules-verify.ts": {
+          "additions": 481,
+          "deletions": 39,
+          "accepted_lines": 442
+        },
+        "src/daemon/handlers/__tests__/rules-verify.coverage.ts": {
+          "additions": 16,
+          "accepted_lines": 16
+        },
+        "test/integration/android-emulator-e2e/coverage-manifest.ts": {
+          "additions": 5,
+          "accepted_lines": 5
+        }
+      }
+    }
+  }
+}
