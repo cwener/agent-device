@@ -1,0 +1,70 @@
+packages/capture-kit/src/probe/hermes-cdp/discovery/discovery.test.ts
+  f2635bbc16461151 280-283,287-303
+packages/capture-kit/src/probe/hermes-cdp/discovery/expressions.test.ts
+  f2635bbc16461151 293-294,297-315,452-453,456-457
+packages/capture-kit/src/probe/hermes-cdp/runtime.test.ts
+  f2635bbc16461151 4,335-342,723-724,731-759,762,978,1082-1085,1138-1140
+packages/capture-kit/src/probe/hermes-cdp/discovery/expressions.ts
+  f2635bbc16461151 212-216,241-260,396-400,425-443
+packages/capture-kit/src/probe/hermes-cdp/discovery/invoker.ts
+  f2635bbc16461151 27-31,35-53,109,303-306
+packages/capture-kit/src/probe/hermes-cdp/runtime.ts
+  f2635bbc16461151 174-181,189
+docs/probe-turbomodule-catalog.md
+  f2635bbc16461151 69-88
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "2e921f3f34d56a16947c617449d2946f64688f52",
+  "prompts": {
+    "f2635bbc16461151": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "fa3b1001-42ce-49cf-aad9-4369253c379e",
+        "model": "glm-5.3-flash"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 224,
+      "total_deletions": 33,
+      "accepted_lines": 213,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "packages/capture-kit/src/probe/hermes-cdp/runtime.test.ts": {
+          "additions": 61,
+          "deletions": 12,
+          "accepted_lines": 59
+        },
+        "packages/capture-kit/src/probe/hermes-cdp/discovery/expressions.ts": {
+          "additions": 54,
+          "deletions": 8,
+          "accepted_lines": 50
+        },
+        "packages/capture-kit/src/probe/hermes-cdp/runtime.ts": {
+          "additions": 9,
+          "deletions": 4,
+          "accepted_lines": 9
+        },
+        "packages/capture-kit/src/probe/hermes-cdp/discovery/invoker.ts": {
+          "additions": 30,
+          "deletions": 5,
+          "accepted_lines": 29
+        },
+        "packages/capture-kit/src/probe/hermes-cdp/discovery/discovery.test.ts": {
+          "additions": 21,
+          "accepted_lines": 21
+        },
+        "packages/capture-kit/src/probe/hermes-cdp/discovery/expressions.test.ts": {
+          "additions": 25,
+          "accepted_lines": 25
+        },
+        "docs/probe-turbomodule-catalog.md": {
+          "additions": 24,
+          "deletions": 4,
+          "accepted_lines": 20
+        }
+      }
+    }
+  }
+}

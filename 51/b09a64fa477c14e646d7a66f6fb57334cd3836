@@ -1,0 +1,29 @@
+docs/ai-capability-discovery-design.md
+  f2635bbc16461151 1-343
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "51b09a64fa477c14e646d7a66f6fb57334cd3836",
+  "prompts": {
+    "f2635bbc16461151": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "fa3b1001-42ce-49cf-aad9-4369253c379e",
+        "model": "glm-5.3-flash"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 343,
+      "total_deletions": 0,
+      "accepted_lines": 343,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "docs/ai-capability-discovery-design.md": {
+          "additions": 343,
+          "accepted_lines": 343
+        }
+      }
+    }
+  }
+}
