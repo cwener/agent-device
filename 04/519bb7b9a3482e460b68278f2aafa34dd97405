@@ -1,17 +1,104 @@
-docs/superpowers/specs/2026-09-01-probe-observation-design.md
-  5a51c4001d849b00 28,125-139
 packages/capture-kit/src/probe/hermes-cdp/observation/wb-runtime.ts
   5a51c4001d849b00 271-317
 packages/capture-kit/src/probe/hermes-cdp/runtime.ts
   5a51c4001d849b00 37,882-887,890-893,903-908,916-921,927
+docs/superpowers/specs/2026-09-01-probe-observation-design.md
+  5a51c4001d849b00 28,125-139
 packages/capture-kit/src/probe/hermes-cdp/observation/watch-runtime.test.ts
   5a51c4001d849b00 66-68,729-787
 ---
 {
   "schema_version": "authorship/3.0.0",
   "git_ai_version": "1.2.8-ntes.9",
-  "base_commit_sha": "4d939c9b30484a92aaa9b8f60fc26f4d280d2f96",
+  "base_commit_sha": "04519bb7b9a3482e460b68278f2aafa34dd97405",
   "prompts": {
+    "59b644879dfaf2c6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "7a10938e-a1ce-4afe-b242-31c75a0ae9d6",
+        "model": "deepseek-v4-pro"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 49,
+      "total_deletions": 3,
+      "accepted_lines": 69,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "src/commands/command-input.ts": {
+          "additions": 8,
+          "accepted_lines": 8
+        },
+        "packages/capture-kit/src/probe/hermes-cdp/discovery/expressions.ts": {
+          "additions": 3,
+          "deletions": 1,
+          "accepted_lines": 115
+        },
+        "src/daemon/handlers/session-probe.ts": {
+          "accepted_lines": 14
+        },
+        "packages/platform-web/src/runtime.ts": {
+          "accepted_lines": 1
+        },
+        "packages/capture-kit/src/probe/hermes-cdp/discovery/expressions.test.ts": {
+          "additions": 28,
+          "accepted_lines": 101
+        },
+        "docs/probe-turbomodule-catalog.md": {
+          "additions": 6,
+          "deletions": 1,
+          "accepted_lines": 6
+        },
+        "src/agent-device-client.ts": {
+          "accepted_lines": 2
+        },
+        "packages/provider-limrun/src/app-log-runtime.ts": {
+          "accepted_lines": 1
+        },
+        "packages/provider-webdriver/src/platform-runtime.ts": {
+          "accepted_lines": 1
+        },
+        "packages/capture-kit/src/probe/hermes-cdp/discovery/invoker.ts": {
+          "accepted_lines": 45
+        },
+        "packages/contracts/src/probe-runtime-plan.ts": {
+          "accepted_lines": 13
+        },
+        "packages/contracts/src/client-observability.ts": {
+          "accepted_lines": 2
+        },
+        "packages/capture-kit/src/platform-runtime-unavailable.ts": {
+          "accepted_lines": 1
+        },
+        "packages/contracts/src/probe-runtime-plan.test.ts": {
+          "accepted_lines": 10
+        },
+        "packages/contracts/src/probe-runtime.ts": {
+          "accepted_lines": 4
+        },
+        "packages/contracts/src/probe.ts": {
+          "accepted_lines": 15
+        },
+        "packages/platform-apple/src/runtime.ts": {
+          "accepted_lines": 1
+        },
+        "packages/platform-android/src/runtime.ts": {
+          "accepted_lines": 1
+        },
+        "packages/capture-kit/src/probe/hermes-cdp/runtime.ts": {
+          "accepted_lines": 21
+        },
+        "src/commands/probe/index.ts": {
+          "additions": 2,
+          "deletions": 1,
+          "accepted_lines": 15
+        },
+        "packages/capture-kit/src/probe/hermes-cdp/runtime.test.ts": {
+          "additions": 2,
+          "accepted_lines": 2
+        }
+      }
+    },
     "5a51c4001d849b00": {
       "agent_id": {
         "tool": "claude",
@@ -29,11 +116,6 @@ packages/capture-kit/src/probe/hermes-cdp/observation/watch-runtime.test.ts
           "additions": 62,
           "accepted_lines": 62
         },
-        "packages/capture-kit/src/probe/hermes-cdp/runtime.ts": {
-          "additions": 24,
-          "deletions": 3,
-          "accepted_lines": 24
-        },
         "docs/superpowers/specs/2026-09-01-probe-observation-design.md": {
           "additions": 16,
           "accepted_lines": 16
@@ -41,6 +123,241 @@ packages/capture-kit/src/probe/hermes-cdp/observation/watch-runtime.test.ts
         "packages/capture-kit/src/probe/hermes-cdp/observation/wb-runtime.ts": {
           "additions": 48,
           "accepted_lines": 48
+        },
+        "packages/capture-kit/src/probe/hermes-cdp/runtime.ts": {
+          "additions": 24,
+          "deletions": 3,
+          "accepted_lines": 24
+        }
+      }
+    },
+    "6092245f714d2570": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "240f076e-1229-4a8c-a448-0d1d467471e9",
+        "model": "deepseek-v4-pro"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 0,
+      "total_deletions": 0,
+      "accepted_lines": 1061,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "src/commands/probe/index.ts": {
+          "accepted_lines": 1
+        }
+      }
+    },
+    "66e625a55a83ec94": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "b84fd5bc-ac63-4347-b751-39636a4b86c1",
+        "model": "glm-5.3-flash"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 272,
+      "total_deletions": 65,
+      "accepted_lines": 76,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "packages/capture-kit/src/probe/hermes-cdp/hermes-cdp-connection.ts": {
+          "additions": 99,
+          "deletions": 28,
+          "accepted_lines": 87
+        },
+        "packages/capture-kit/src/probe/hermes-cdp/runtime.ts": {
+          "additions": 32,
+          "deletions": 16,
+          "accepted_lines": 31
+        },
+        "packages/capture-kit/src/probe/hermes-cdp/runtime.test.ts": {
+          "additions": 141,
+          "deletions": 21,
+          "accepted_lines": 134
+        }
+      }
+    },
+    "750f1d9150a53900": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "36f58f36-eff7-46d8-ade0-03b762d06fe5",
+        "model": "deepseek-v4-pro"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 0,
+      "total_deletions": 0,
+      "accepted_lines": 192,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "packages/contracts/src/client-observability.ts": {
+          "accepted_lines": 2
+        },
+        "packages/provider-limrun/src/app-log-runtime.ts": {
+          "accepted_lines": 1
+        },
+        "packages/contracts/src/probe-runtime.ts": {
+          "accepted_lines": 4
+        },
+        "packages/capture-kit/src/probe/hermes-cdp/runtime.ts": {
+          "accepted_lines": 21
+        },
+        "src/commands/probe/index.ts": {
+          "accepted_lines": 9
+        },
+        "packages/platform-web/src/runtime.ts": {
+          "accepted_lines": 1
+        },
+        "src/daemon/handlers/session-probe.ts": {
+          "accepted_lines": 14
+        },
+        "packages/capture-kit/src/probe/hermes-cdp/discovery/invoker.ts": {
+          "accepted_lines": 7
+        },
+        "src/agent-device-client.ts": {
+          "accepted_lines": 2
+        },
+        "packages/contracts/src/probe-runtime-plan.test.ts": {
+          "accepted_lines": 7
+        },
+        "packages/platform-apple/src/runtime.ts": {
+          "accepted_lines": 1
+        },
+        "packages/platform-android/src/runtime.ts": {
+          "accepted_lines": 1
+        },
+        "packages/provider-webdriver/src/platform-runtime.ts": {
+          "accepted_lines": 1
+        },
+        "packages/capture-kit/src/probe/hermes-cdp/discovery/expressions.test.ts": {
+          "accepted_lines": 2
+        },
+        "packages/capture-kit/src/platform-runtime-unavailable.ts": {
+          "accepted_lines": 1
+        },
+        "packages/contracts/src/probe.ts": {
+          "accepted_lines": 15
+        },
+        "packages/contracts/src/probe-runtime-plan.ts": {
+          "accepted_lines": 12
+        }
+      }
+    },
+    "79025d1583458dd5": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "1b00dcfc-b39f-4977-8f0c-0ecd61673cbb",
+        "model": "glm-5.3"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 213,
+      "total_deletions": 58,
+      "accepted_lines": 214,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "packages/capture-kit/src/probe/hermes-cdp/runtime.test.ts": {
+          "additions": 81,
+          "deletions": 9,
+          "accepted_lines": 81
+        },
+        "packages/capture-kit/src/probe/hermes-cdp/cdp-client.ts": {
+          "additions": 25,
+          "deletions": 1,
+          "accepted_lines": 25
+        },
+        "packages/capture-kit/src/probe/hermes-cdp/runtime.ts": {
+          "additions": 54,
+          "deletions": 33,
+          "accepted_lines": 54
+        },
+        "packages/capture-kit/src/probe/hermes-cdp/hermes-cdp-connection.ts": {
+          "additions": 53,
+          "deletions": 15,
+          "accepted_lines": 53
+        }
+      }
+    },
+    "81eca9893437ccc8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "93e57ed4-9c9a-4536-911b-853d44012ee8",
+        "model": "glm-5.3-flash"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 2,
+      "total_deletions": 1011,
+      "accepted_lines": 7,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "skills/harmony-rn-local-debug/scripts/harmony-rn-stop.sh": {
+          "deletions": 98
+        },
+        "skills/harmony-rn-local-debug/scripts/harmony-rn-record.sh": {
+          "deletions": 298
+        },
+        "docs/ai-capability-discovery-design.md": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 2
+        },
+        "skills/harmony-rn-local-debug/scripts/harmony-rn-start.sh": {
+          "deletions": 219
+        },
+        "skills/harmony-rn-local-debug/SKILL.md": {
+          "deletions": 152
+        },
+        "skills/harmony-rn-local-debug/scripts/harmony-rn-setup.sh": {
+          "deletions": 242
+        }
+      }
+    },
+    "b6f7f43954645bfd": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "85e54298-eb4e-4a8a-90a5-5c0f6f18aae1",
+        "model": "kimi-k3"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 0,
+      "total_deletions": 0,
+      "accepted_lines": 177,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "packages/capture-kit/src/probe/hermes-cdp/inspector-device-session.ts": {
+          "accepted_lines": 10
+        },
+        "packages/contracts/src/probe.ts": {
+          "accepted_lines": 8
+        },
+        "packages/capture-kit/src/probe/hermes-cdp/runtime.ts": {
+          "accepted_lines": 31
+        },
+        "packages/capture-kit/src/probe/hermes-cdp/hermes-cdp-connection.ts": {
+          "accepted_lines": 13
+        }
+      }
+    },
+    "f2635bbc16461151": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "fa3b1001-42ce-49cf-aad9-4369253c379e",
+        "model": "glm-5.3-flash"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 7,
+      "total_deletions": 0,
+      "accepted_lines": 631,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "docs/probe-turbomodule-catalog.md": {
+          "additions": 7,
+          "accepted_lines": 7
         }
       }
     }
