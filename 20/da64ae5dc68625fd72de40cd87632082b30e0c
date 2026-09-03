@@ -1,0 +1,29 @@
+docs/probe-turbomodule-catalog.md
+  f2635bbc16461151 137-143
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "20da64ae5dc68625fd72de40cd87632082b30e0c",
+  "prompts": {
+    "f2635bbc16461151": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "fa3b1001-42ce-49cf-aad9-4369253c379e",
+        "model": "glm-5.3-flash"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 7,
+      "total_deletions": 0,
+      "accepted_lines": 7,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "docs/probe-turbomodule-catalog.md": {
+          "additions": 7,
+          "accepted_lines": 7
+        }
+      }
+    }
+  }
+}

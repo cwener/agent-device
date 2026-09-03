@@ -1,0 +1,29 @@
+docs/superpowers/plans/2026-08-25-probe-foreground-surface-status.md
+  6092245f714d2570 1-902
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "9dc35bba0c8ecc40ae6dd64bb595304a72dbe2ed",
+  "prompts": {
+    "6092245f714d2570": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "240f076e-1229-4a8c-a448-0d1d467471e9",
+        "model": "deepseek-v4-pro"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 902,
+      "total_deletions": 0,
+      "accepted_lines": 902,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "docs/superpowers/plans/2026-08-25-probe-foreground-surface-status.md": {
+          "additions": 902,
+          "accepted_lines": 902
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,93 @@
+packages/ad-replay/src/internal/runtime-port-types.ts
+  ce3207a0d420c43e 233-239
+src/daemon/handlers/__tests__/session-replay-repair-empty-tail.test.ts
+  ce3207a0d420c43e 26-35
+src/daemon/handlers/session-replay-runtime-engine-adapter.ts
+  ce3207a0d420c43e 5,190-197
+packages/ad-replay/src/internal/__tests__/step-loop.test.ts
+  ce3207a0d420c43e 4-5,70-71,187-189,248-445
+packages/ad-replay/src/internal/verify-dispatch.ts
+  ce3207a0d420c43e 15,47-95,191-197,288-290,292-299
+src/daemon/handlers/__tests__/session-replay-repair-acceptance.test.ts
+  ce3207a0d420c43e 9-18
+src/daemon/handlers/__tests__/session-replay-repair-record-exclusion.test.ts
+  ce3207a0d420c43e 21-30
+src/daemon/handlers/__tests__/session-replay-repair-transaction.test.ts
+  ce3207a0d420c43e 23-32
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "15bba22857db6183b215d0cb5d34454670f103a6",
+  "prompts": {
+    "ce3207a0d420c43e": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "eb9a0d1b-1311-40e1-a794-45f4038a489e",
+        "model": "deepseek-v4-pro"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 436,
+      "total_deletions": 57,
+      "accepted_lines": 392,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "src/daemon/handlers/session-replay-runtime-engine-adapter.ts": {
+          "additions": 9,
+          "accepted_lines": 9
+        },
+        "dayrec.ad": {
+          "additions": 18,
+          "accepted_lines": 18
+        },
+        "src/daemon/handlers/__tests__/session-replay-repair-transaction.test.ts": {
+          "additions": 10,
+          "accepted_lines": 10
+        },
+        "src/daemon/handlers/__tests__/session-replay-repair-empty-tail.test.ts": {
+          "additions": 10,
+          "accepted_lines": 10
+        },
+        "dayrec4.ad": {
+          "additions": 10,
+          "accepted_lines": 10
+        },
+        "packages/ad-replay/src/internal/runtime-port-types.ts": {
+          "additions": 8,
+          "accepted_lines": 8
+        },
+        "packages/ad-replay/src/internal/verify-dispatch.ts": {
+          "additions": 68,
+          "deletions": 6,
+          "accepted_lines": 68
+        },
+        "dayrec2.ad": {
+          "additions": 7,
+          "accepted_lines": 7
+        },
+        "src/daemon/handlers/__tests__/session-replay-repair-acceptance.test.ts": {
+          "additions": 10,
+          "accepted_lines": 10
+        },
+        "dayrec5.ad": {
+          "additions": 12,
+          "accepted_lines": 12
+        },
+        "src/daemon/handlers/__tests__/session-replay-repair-record-exclusion.test.ts": {
+          "additions": 10,
+          "accepted_lines": 10
+        },
+        "dayrec3.ad": {
+          "additions": 8,
+          "accepted_lines": 8
+        },
+        "packages/ad-replay/src/internal/__tests__/step-loop.test.ts": {
+          "additions": 256,
+          "deletions": 51,
+          "accepted_lines": 212
+        }
+      }
+    }
+  }
+}

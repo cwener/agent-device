@@ -1,0 +1,64 @@
+packages/platform-harmonyos/src/probe/runtime.ts
+  6092245f714d2570 1-6
+packages/capture-kit/src/index.ts
+  6092245f714d2570 24
+packages/platform-harmonyos/src/runtime.ts
+  6092245f714d2570 9,25,31,40,50,62-65,68-71
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "cf27f77fb4baf3f3c7232b436e278a439f711301",
+  "prompts": {
+    "6092245f714d2570": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "240f076e-1229-4a8c-a448-0d1d467471e9",
+        "model": "deepseek-v4-pro"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 29,
+      "total_deletions": 2,
+      "accepted_lines": 1439,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        ".superpowers/sdd/2026-08-19-runtime-probe-backend/task-2-report.md": {
+          "accepted_lines": 54
+        },
+        "packages/platform-harmonyos/src/probe/runtime.ts": {
+          "additions": 6,
+          "accepted_lines": 6
+        },
+        ".superpowers/sdd/2026-08-19-runtime-probe-backend/review-package-task1.txt": {
+          "accepted_lines": 383
+        },
+        "packages/platform-harmonyos/src/runtime.ts": {
+          "additions": 13,
+          "deletions": 2,
+          "accepted_lines": 13
+        },
+        ".superpowers/sdd/2026-08-19-runtime-probe-backend/task-3-report.md": {
+          "accepted_lines": 94
+        },
+        ".superpowers/sdd/2026-08-19-runtime-probe-backend/review-package-task2.txt": {
+          "accepted_lines": 144
+        },
+        ".superpowers/sdd/2026-08-19-runtime-probe-backend/progress.md": {
+          "additions": 9,
+          "accepted_lines": 29
+        },
+        "packages/capture-kit/src/index.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        ".superpowers/sdd/2026-08-19-runtime-probe-backend/review-package-task3.txt": {
+          "accepted_lines": 663
+        },
+        ".superpowers/sdd/2026-08-19-runtime-probe-backend/task-1-report.md": {
+          "accepted_lines": 52
+        }
+      }
+    }
+  }
+}

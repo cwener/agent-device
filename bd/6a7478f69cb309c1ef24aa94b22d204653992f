@@ -1,0 +1,435 @@
+packages/capture-kit/src/probe/hermes-cdp/discovery/foreground.test.ts
+  6092245f714d2570 1-5,7-144
+packages/provider-webdriver/src/platform-runtime.ts
+  6092245f714d2570 89
+src/daemon/handlers/__tests__/session-capabilities.test.ts
+  750f1d9150a53900 261
+website/docs/docs/commands.md
+  6092245f714d2570 221-222,233
+  750f1d9150a53900 235-247
+src/daemon/__tests__/screen-recording-resource-recovery.test.ts
+  750f1d9150a53900 61
+src/daemon/__tests__/app-log-resource-recovery.test.ts
+  750f1d9150a53900 365
+packages/platform-web/src/runtime.ts
+  6092245f714d2570 104
+test/integration/provider-scenarios/android-device-files.test.ts
+  750f1d9150a53900 150
+packages/capture-kit/src/probe/hermes-cdp/runtime.ts
+  6092245f714d2570 22-30,283-394,410,426,431-435,438-449
+packages/platform-apple/src/runtime.ts
+  6092245f714d2570 61
+src/daemon/handlers/__tests__/session-probe.test.ts
+  6092245f714d2570 186-227,443-450,501,513,529
+src/commands/cli-grammar/flag-definitions-action.ts
+  6092245f714d2570 314-320
+packages/contracts/src/probe.ts
+  6092245f714d2570 10,145-177
+packages/capture-kit/src/platform-runtime-unavailable.ts
+  6092245f714d2570 90
+src/daemon/__tests__/request-runtime-binding-router.test.ts
+  750f1d9150a53900 158
+test/integration/provider-scenarios/ios-alert-settings.test.ts
+  750f1d9150a53900 240
+packages/platform-android/src/runtime.ts
+  6092245f714d2570 57
+src/platform-runtime-gateway.test.ts
+  750f1d9150a53900 281
+packages/contracts/src/facades/platform.ts
+  750f1d9150a53900 246-268
+  6092245f714d2570 215-216,231
+src/client/client-types.ts
+  750f1d9150a53900 82,351-355
+  6092245f714d2570 349
+packages/contracts/src/probe-runtime.ts
+  6092245f714d2570 6,32-34,43
+src/daemon/handlers/__tests__/record-runtime.fixtures.ts
+  750f1d9150a53900 205
+src/commands/probe/index.ts
+  6092245f714d2570 24,32,55-58,70-71,73,125-127,177
+src/daemon/__tests__/request-runtime-binding.test.ts
+  750f1d9150a53900 384
+  6092245f714d2570 341-348
+src/daemon/__tests__/test-device-runtime-gateway.ts
+  750f1d9150a53900 48
+src/daemon/handlers/__tests__/network-runtime-harness.ts
+  750f1d9150a53900 62
+packages/contracts/src/probe-runtime-plan.ts
+  6092245f714d2570 11,25,42-48,61,124-130,134
+src/daemon/handlers/session-probe.ts
+  6092245f714d2570 51,127-136,195,197
+src/daemon/__tests__/request-router-record-runtime-lock.test.ts
+  750f1d9150a53900 174
+src/agent-device-client.ts
+  750f1d9150a53900 26-27,522-530,556-562
+  6092245f714d2570 519-520
+packages/contracts/src/probe-runtime-plan.test.ts
+  6092245f714d2570 24,26,99-116,125
+src/daemon/__tests__/device-claim-reconciliation.test.ts
+  750f1d9150a53900 75
+packages/capture-kit/src/probe/hermes-cdp/discovery/foreground.ts
+  6092245f714d2570 1-200
+packages/provider-limrun/src/app-log-runtime.ts
+  6092245f714d2570 241
+packages/contracts/src/cli-flags.ts
+  6092245f714d2570 144-145
+packages/contracts/src/client-observability.ts
+  6092245f714d2570 70-71
+  750f1d9150a53900 6,81-99
+src/daemon/handlers/__tests__/session-logs.test.ts
+  750f1d9150a53900 425
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "bd6a7478f69cb309c1ef24aa94b22d204653992f",
+  "prompts": {
+    "59b644879dfaf2c6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "7a10938e-a1ce-4afe-b242-31c75a0ae9d6",
+        "model": "deepseek-v4-pro"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 152,
+      "total_deletions": 1,
+      "accepted_lines": 152,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "docs/probe-turbomodule-catalog.md": {
+          "additions": 151,
+          "accepted_lines": 151
+        },
+        "src/daemon/handlers/session-capability.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        }
+      }
+    },
+    "6092245f714d2570": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "240f076e-1229-4a8c-a448-0d1d467471e9",
+        "model": "deepseek-v4-pro"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 735,
+      "total_deletions": 83,
+      "accepted_lines": 676,
+      "overriden_lines": 1,
+      "per_file_stats": {
+        "src/daemon/handlers/session-probe.ts": {
+          "additions": 13,
+          "deletions": 2,
+          "accepted_lines": 13
+        },
+        "packages/platform-apple/src/runtime.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "packages/capture-kit/src/platform-runtime-unavailable.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "packages/capture-kit/src/probe/hermes-cdp/discovery/foreground.test.ts": {
+          "additions": 161,
+          "deletions": 18,
+          "accepted_lines": 143,
+          "overriden_lines": 1
+        },
+        "src/daemon/__tests__/request-runtime-binding.test.ts": {
+          "additions": 8,
+          "accepted_lines": 8
+        },
+        "packages/capture-kit/src/probe/hermes-cdp/discovery/foreground.ts": {
+          "additions": 230,
+          "deletions": 30,
+          "accepted_lines": 200
+        },
+        "packages/contracts/src/probe.ts": {
+          "additions": 34,
+          "accepted_lines": 34
+        },
+        "src/daemon/handlers/__tests__/session-probe.test.ts": {
+          "additions": 53,
+          "accepted_lines": 53
+        },
+        "src/agent-device-client.ts": {
+          "additions": 2,
+          "accepted_lines": 2
+        },
+        "packages/contracts/src/cli-flags.ts": {
+          "additions": 2,
+          "accepted_lines": 2
+        },
+        "src/commands/probe/index.ts": {
+          "additions": 13,
+          "deletions": 8,
+          "accepted_lines": 13
+        },
+        "website/docs/docs/commands.md": {
+          "additions": 5,
+          "deletions": 2,
+          "accepted_lines": 3
+        },
+        "packages/contracts/src/facades/platform.ts": {
+          "additions": 6,
+          "accepted_lines": 3
+        },
+        "packages/platform-android/src/runtime.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "packages/contracts/src/probe-runtime-plan.ts": {
+          "additions": 18,
+          "deletions": 2,
+          "accepted_lines": 18
+        },
+        "packages/contracts/src/probe-runtime-plan.test.ts": {
+          "additions": 21,
+          "deletions": 1,
+          "accepted_lines": 21
+        },
+        "packages/provider-limrun/src/app-log-runtime.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "packages/contracts/src/probe-runtime.ts": {
+          "additions": 5,
+          "accepted_lines": 5
+        },
+        "src/commands/cli-grammar/flag-definitions-action.ts": {
+          "additions": 8,
+          "accepted_lines": 8
+        },
+        "packages/provider-webdriver/src/platform-runtime.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "packages/capture-kit/src/probe/hermes-cdp/runtime.ts": {
+          "additions": 147,
+          "deletions": 20,
+          "accepted_lines": 141
+        },
+        "packages/contracts/src/client-observability.ts": {
+          "additions": 2,
+          "accepted_lines": 2
+        },
+        "src/client/client-types.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "packages/platform-web/src/runtime.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        }
+      }
+    },
+    "750f1d9150a53900": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "36f58f36-eff7-46d8-ade0-03b762d06fe5",
+        "model": "deepseek-v4-pro"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 1029,
+      "total_deletions": 263,
+      "accepted_lines": 1206,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "src/daemon/handlers/__tests__/network-runtime-harness.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "src/commands/capability/index.ts": {
+          "additions": 142,
+          "deletions": 4,
+          "accepted_lines": 138
+        },
+        "packages/capture-kit/src/probe/hermes-cdp/capability.ts": {
+          "additions": 58,
+          "accepted_lines": 58
+        },
+        "packages/contracts/src/capability-runtime-plan.ts": {
+          "additions": 15,
+          "accepted_lines": 15
+        },
+        "src/daemon/handlers/__tests__/session-capabilities.test.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "packages/contracts/src/capability.ts": {
+          "additions": 26,
+          "deletions": 127,
+          "accepted_lines": 231
+        },
+        "src/__tests__/cli-client-commands.test.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "src/client/client-types.ts": {
+          "additions": 7,
+          "accepted_lines": 7
+        },
+        "src/__tests__/remote-connection.test.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "src/daemon/__tests__/app-log-resource-recovery.test.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "test/integration/provider-scenarios/ios-alert-settings.test.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "src/core/command-descriptor/registry.ts": {
+          "additions": 14,
+          "accepted_lines": 14
+        },
+        "src/daemon/__tests__/device-claim-reconciliation.test.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "src/daemon/handlers/__tests__/record-runtime.fixtures.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "src/platform-runtime-gateway.test.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "src/remote/capability-store.ts": {
+          "additions": 40,
+          "accepted_lines": 40
+        },
+        "src/remote/capability-store.test.ts": {
+          "additions": 67,
+          "accepted_lines": 67
+        },
+        "src/remote/capability-sync.test.ts": {
+          "additions": 80,
+          "accepted_lines": 80
+        },
+        "src/daemon/__tests__/screen-recording-resource-recovery.test.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "src/daemon/handlers/__tests__/session-logs.test.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "test/integration/android-emulator-e2e/coverage-manifest.ts": {
+          "additions": 4,
+          "accepted_lines": 4
+        },
+        "test/integration/ios-simulator-e2e/coverage-manifest.ts": {
+          "additions": 8,
+          "accepted_lines": 8
+        },
+        "capabilities/README.md": {
+          "additions": 47,
+          "accepted_lines": 47
+        },
+        "src/commands/family/registry.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "capabilities/get-cover-color/capability.json": {
+          "additions": 29,
+          "deletions": 29
+        },
+        "packages/capture-kit/src/probe/hermes-cdp/capability.test.ts": {
+          "additions": 52,
+          "accepted_lines": 52
+        },
+        "packages/contracts/src/capability-runtime-cutover.ts": {
+          "additions": 31,
+          "accepted_lines": 31
+        },
+        "packages/contracts/src/facades/platform.ts": {
+          "additions": 29,
+          "deletions": 9,
+          "accepted_lines": 23
+        },
+        "website/docs/docs/commands.md": {
+          "additions": 17,
+          "deletions": 3,
+          "accepted_lines": 14
+        },
+        "src/daemon/handlers/session-capability.ts": {
+          "additions": 126,
+          "deletions": 10,
+          "accepted_lines": 115
+        },
+        "src/daemon/__tests__/test-device-runtime-gateway.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "src/agent-device-client.ts": {
+          "additions": 19,
+          "accepted_lines": 19
+        },
+        "src/daemon/__tests__/request-router-record-runtime-lock.test.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "packages/contracts/src/client-observability.ts": {
+          "additions": 20,
+          "accepted_lines": 20
+        },
+        "src/__tests__/test-utils/property-arbitraries.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "src/daemon/__tests__/request-runtime-binding-router.test.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "packages/contracts/src/facades/client.ts": {
+          "additions": 41,
+          "deletions": 22,
+          "accepted_lines": 19
+        },
+        "capabilities/read-fastplay-store/capability.json": {
+          "additions": 20,
+          "accepted_lines": 20
+        },
+        "src/daemon/handlers/session.ts": {
+          "additions": 5,
+          "deletions": 2,
+          "accepted_lines": 3
+        },
+        "packages/contracts/src/capability.test.ts": {
+          "additions": 38,
+          "deletions": 57,
+          "accepted_lines": 87
+        },
+        "src/core/capabilities.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "src/remote/capability-sync.ts": {
+          "additions": 74,
+          "accepted_lines": 74
+        },
+        "packages/capture-kit/src/index.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "test/integration/provider-scenarios/android-device-files.test.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "src/daemon/__tests__/request-runtime-binding.test.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        }
+      }
+    }
+  }
+}

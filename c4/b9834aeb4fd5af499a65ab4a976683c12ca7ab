@@ -1,0 +1,73 @@
+packages/capture-kit/src/probe/hermes-cdp/cdp-client.ts
+  6092245f714d2570 69-71
+packages/capture-kit/src/probe/hermes-cdp/cdp-client.test.ts
+  6092245f714d2570 11
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "c4b9834aeb4fd5af499a65ab4a976683c12ca7ab",
+  "prompts": {
+    "6092245f714d2570": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "240f076e-1229-4a8c-a448-0d1d467471e9",
+        "model": "deepseek-v4-pro"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 14,
+      "total_deletions": 1,
+      "accepted_lines": 5883,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        ".superpowers/sdd/2026-08-19-runtime-probe-backend/review-package-task4.txt": {
+          "accepted_lines": 128
+        },
+        "packages/capture-kit/src/probe/hermes-cdp/cdp-client.test.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        ".superpowers/sdd/2026-08-19-runtime-probe-backend/progress.md": {
+          "additions": 10,
+          "accepted_lines": 88
+        },
+        ".superpowers/sdd/2026-08-19-runtime-probe-backend/review-package-task3.txt": {
+          "accepted_lines": 663
+        },
+        ".superpowers/sdd/2026-08-19-runtime-probe-backend/review-package-task2.txt": {
+          "accepted_lines": 144
+        },
+        ".superpowers/sdd/2026-08-19-runtime-probe-backend/task-1-report.md": {
+          "accepted_lines": 52
+        },
+        "packages/capture-kit/src/probe/hermes-cdp/cdp-client.ts": {
+          "additions": 3,
+          "accepted_lines": 3
+        },
+        ".superpowers/sdd/2026-08-19-runtime-probe-backend/task-4-report.md": {
+          "accepted_lines": 33
+        },
+        ".superpowers/sdd/2026-08-19-runtime-probe-backend/review-package-task5.txt": {
+          "accepted_lines": 1135
+        },
+        ".superpowers/sdd/2026-08-19-runtime-probe-backend/task-5-report.md": {
+          "accepted_lines": 59
+        },
+        ".superpowers/sdd/2026-08-19-runtime-probe-backend/review-package-final.txt": {
+          "accepted_lines": 3046
+        },
+        ".superpowers/sdd/2026-08-19-runtime-probe-backend/task-3-report.md": {
+          "accepted_lines": 94
+        },
+        ".superpowers/sdd/2026-08-19-runtime-probe-backend/review-package-task1.txt": {
+          "accepted_lines": 383
+        },
+        ".superpowers/sdd/2026-08-19-runtime-probe-backend/task-2-report.md": {
+          "accepted_lines": 54
+        }
+      }
+    }
+  }
+}

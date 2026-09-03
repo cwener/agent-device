@@ -1,0 +1,72 @@
+src/platforms/harmonyos/snapshot.ts
+  ce3207a0d420c43e 18-121,135-163
+src/platforms/harmonyos/__tests__/snapshot.test.ts
+  ce3207a0d420c43e 3-9,102-137
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "595d8b48895be512d2905c5012dc99ca8b66b27e",
+  "prompts": {
+    "ce3207a0d420c43e": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "eb9a0d1b-1311-40e1-a794-45f4038a489e",
+        "model": "deepseek-v4-pro"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 517,
+      "total_deletions": 62,
+      "accepted_lines": 475,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "src/commands/interaction/runtime/wait-deadline.ts": {
+          "additions": 45,
+          "deletions": 4,
+          "accepted_lines": 42
+        },
+        "src/platforms/harmonyos/__tests__/snapshot.test.ts": {
+          "additions": 43,
+          "deletions": 1,
+          "accepted_lines": 43
+        },
+        "src/platforms/harmonyos/snapshot.ts": {
+          "additions": 157,
+          "deletions": 30,
+          "accepted_lines": 133
+        },
+        "src/commands/interaction/runtime/wait-deadline.test.ts": {
+          "additions": 49,
+          "deletions": 6,
+          "accepted_lines": 43
+        },
+        "src/commands/interaction/runtime/wait-polling.test.ts": {
+          "additions": 34,
+          "deletions": 1,
+          "accepted_lines": 33
+        },
+        "src/daemon/handlers/__tests__/session-replay-target-guard.test.ts": {
+          "additions": 116,
+          "deletions": 1,
+          "accepted_lines": 115
+        },
+        "src/commands/interaction/runtime/wait-polling.ts": {
+          "additions": 25,
+          "deletions": 7,
+          "accepted_lines": 20
+        },
+        "dayrec5.ad": {
+          "additions": 6,
+          "deletions": 6,
+          "accepted_lines": 4
+        },
+        "src/commands/interaction/runtime/resolution.ts": {
+          "additions": 42,
+          "deletions": 6,
+          "accepted_lines": 42
+        }
+      }
+    }
+  }
+}

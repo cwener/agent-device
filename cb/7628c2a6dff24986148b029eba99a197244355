@@ -1,0 +1,36 @@
+docs/runtime-probe-architecture.md
+  6092245f714d2570 1-193
+docs/superpowers/specs/2026-08-19-probe-hermes-spike-design.md
+  6092245f714d2570 1-120
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "cb7628c2a6dff24986148b029eba99a197244355",
+  "prompts": {
+    "6092245f714d2570": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "240f076e-1229-4a8c-a448-0d1d467471e9",
+        "model": "deepseek-v4-pro"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 318,
+      "total_deletions": 5,
+      "accepted_lines": 313,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "docs/superpowers/specs/2026-08-19-probe-hermes-spike-design.md": {
+          "additions": 120,
+          "accepted_lines": 120
+        },
+        "docs/runtime-probe-architecture.md": {
+          "additions": 198,
+          "deletions": 5,
+          "accepted_lines": 193
+        }
+      }
+    }
+  }
+}

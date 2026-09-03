@@ -1,0 +1,73 @@
+packages/provider-webdriver/src/platform-runtime.ts
+  6092245f714d2570 81-84
+packages/capture-kit/src/probe/hermes-cdp/cdp-client.test.ts
+  6092245f714d2570 9,20
+packages/capture-kit/src/platform-runtime-unavailable.ts
+  6092245f714d2570 19,27,64,81-84,106
+packages/capture-kit/src/platform-runtime-unavailable.test.ts
+  6092245f714d2570 38-41
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "409d188a6e40b96d5dd463d5d04ec701900e73b1",
+  "prompts": {
+    "6092245f714d2570": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "240f076e-1229-4a8c-a448-0d1d467471e9",
+        "model": "deepseek-v4-pro"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 780,
+      "total_deletions": 3,
+      "accepted_lines": 1428,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        ".superpowers/sdd/2026-08-19-runtime-probe-backend/review-package-task1.txt": {
+          "accepted_lines": 383
+        },
+        ".superpowers/sdd/2026-08-19-runtime-probe-backend/progress.md": {
+          "additions": 5,
+          "accepted_lines": 20
+        },
+        "packages/provider-webdriver/src/platform-runtime.ts": {
+          "additions": 4,
+          "accepted_lines": 4
+        },
+        "packages/capture-kit/src/platform-runtime-unavailable.ts": {
+          "additions": 8,
+          "deletions": 1,
+          "accepted_lines": 8
+        },
+        ".superpowers/sdd/2026-08-19-runtime-probe-backend/task-3-report.md": {
+          "additions": 94,
+          "accepted_lines": 94
+        },
+        ".superpowers/sdd/2026-08-19-runtime-probe-backend/task-1-report.md": {
+          "accepted_lines": 52
+        },
+        ".superpowers/sdd/2026-08-19-runtime-probe-backend/task-2-report.md": {
+          "accepted_lines": 54
+        },
+        ".superpowers/sdd/2026-08-19-runtime-probe-backend/review-package-task3.txt": {
+          "additions": 663,
+          "accepted_lines": 663
+        },
+        "packages/capture-kit/src/probe/hermes-cdp/cdp-client.test.ts": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 2
+        },
+        "packages/capture-kit/src/platform-runtime-unavailable.test.ts": {
+          "additions": 4,
+          "accepted_lines": 4
+        },
+        ".superpowers/sdd/2026-08-19-runtime-probe-backend/review-package-task2.txt": {
+          "accepted_lines": 144
+        }
+      }
+    }
+  }
+}

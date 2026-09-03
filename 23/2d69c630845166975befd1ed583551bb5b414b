@@ -1,0 +1,81 @@
+packages/capture-kit/src/probe/hermes-cdp/runtime.ts
+  6092245f714d2570 11,21-112,118-119,130,132,139,142-146,154-162,164-165,171,173
+packages/capture-kit/src/probe/hermes-cdp/runtime.test.ts
+  6092245f714d2570 31-35,40,52-53,186-257
+packages/capture-kit/src/probe/hermes-cdp/hermes-cdp-connection.ts
+  6092245f714d2570 7-23,25-31,46-51,79-86,88-95,111-116,126-133,135-136,141-143,174-195,198,203-204
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "232d69c630845166975befd1ed583551bb5b414b",
+  "prompts": {
+    "6092245f714d2570": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "240f076e-1229-4a8c-a448-0d1d467471e9",
+        "model": "deepseek-v4-pro"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 353,
+      "total_deletions": 96,
+      "accepted_lines": 6150,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        ".superpowers/sdd/2026-08-19-runtime-probe-backend/task-3-report.md": {
+          "accepted_lines": 94
+        },
+        ".superpowers/sdd/2026-08-19-runtime-probe-backend/review-package-task4.txt": {
+          "accepted_lines": 128
+        },
+        "packages/capture-kit/src/probe/hermes-cdp/runtime.test.ts": {
+          "additions": 82,
+          "deletions": 5,
+          "accepted_lines": 80
+        },
+        ".superpowers/sdd/2026-08-19-runtime-probe-backend/progress.md": {
+          "additions": 15,
+          "accepted_lines": 71
+        },
+        ".superpowers/sdd/2026-08-19-runtime-probe-backend/task-5-report.md": {
+          "accepted_lines": 59
+        },
+        ".superpowers/sdd/2026-08-19-runtime-probe-backend/task-2-report.md": {
+          "accepted_lines": 54
+        },
+        ".superpowers/sdd/2026-08-19-runtime-probe-backend/review-package-task3.txt": {
+          "accepted_lines": 663
+        },
+        ".superpowers/sdd/2026-08-19-runtime-probe-backend/review-package-task5.txt": {
+          "accepted_lines": 1135
+        },
+        "packages/capture-kit/src/probe/hermes-cdp/runtime.ts": {
+          "additions": 125,
+          "deletions": 37,
+          "accepted_lines": 116
+        },
+        ".superpowers/sdd/2026-08-19-runtime-probe-backend/task-1-report.md": {
+          "accepted_lines": 52
+        },
+        ".superpowers/sdd/2026-08-19-runtime-probe-backend/review-package-final.txt": {
+          "accepted_lines": 3046
+        },
+        ".superpowers/sdd/2026-08-19-runtime-probe-backend/review-package-task2.txt": {
+          "accepted_lines": 144
+        },
+        ".superpowers/sdd/2026-08-19-runtime-probe-backend/review-package-task1.txt": {
+          "accepted_lines": 383
+        },
+        ".superpowers/sdd/2026-08-19-runtime-probe-backend/task-4-report.md": {
+          "accepted_lines": 33
+        },
+        "packages/capture-kit/src/probe/hermes-cdp/hermes-cdp-connection.ts": {
+          "additions": 131,
+          "deletions": 54,
+          "accepted_lines": 92
+        }
+      }
+    }
+  }
+}

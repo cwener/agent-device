@@ -1,0 +1,258 @@
+packages/contracts/src/client-request.ts
+  d6cefcfb92e07c1f 53-60
+src/commands/command-flags.ts
+  d6cefcfb92e07c1f 99-106
+packages/contracts/src/logs-runtime-cutover.test.ts
+  d6cefcfb92e07c1f 10,38
+src/daemon/handlers/session-observability.ts
+  d6cefcfb92e07c1f 26-35,359-371,400-407,446-450,460-467,473-474,515-554,611-612,625,634-635,641,664-665,681-682
+src/commands/observability/index.ts
+  6092245f714d2570 295-296
+  d6cefcfb92e07c1f 12,50-57,112-113,115-125,154-161,283,287-294
+packages/platform-android/src/logs/runtime.ts
+  d6cefcfb92e07c1f 1,25-41,113-152
+packages/contracts/src/logs.ts
+  d6cefcfb92e07c1f 1
+packages/contracts/src/logs-runtime-plan.ts
+  d6cefcfb92e07c1f 21-34,37,47-50,56-63,66-68,78-84,102-103,106-117,119-152,154
+packages/platform-android/src/logs/runtime.test.ts
+  d6cefcfb92e07c1f 75,79,92-124
+packages/contracts/src/cli-flags.ts
+  d6cefcfb92e07c1f 133-148
+packages/contracts/src/logs-runtime-cutover.ts
+  d6cefcfb92e07c1f 30
+packages/contracts/src/app-log-runtime.ts
+  d6cefcfb92e07c1f 65-68
+src/app-log-filter.ts
+  d6cefcfb92e07c1f 1-130
+src/commands/cli-grammar/flag-definitions-action.ts
+  d6cefcfb92e07c1f 292-352
+packages/platform-harmonyos/src/logs/runtime.test.ts
+  d6cefcfb92e07c1f 56-75
+packages/contracts/src/logs-runtime-plan.test.ts
+  d6cefcfb92e07c1f 13,24-25,27-32,59-71,73-86
+src/commands/observability/output.ts
+  d6cefcfb92e07c1f 16-30,37-40,110,112-119,121-122,128-147
+packages/platform-harmonyos/src/logs/runtime.ts
+  6092245f714d2570 127
+  d6cefcfb92e07c1f 2,29,46,81-126
+src/daemon/app-log.ts
+  d6cefcfb92e07c1f 29-39
+packages/contracts/src/client-observability.ts
+  d6cefcfb92e07c1f 28-43
+src/app-log-filter.test.ts
+  d6cefcfb92e07c1f 1-108
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "f78140b10c5587e7ee2e4857aabed13ed1fb2892",
+  "prompts": {
+    "3626e93621de2a55": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "4fd3adc4-5028-4dd7-a11c-6e8fb6dc58bf",
+        "model": "deepseek-v4-pro"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 950,
+      "total_deletions": 68,
+      "accepted_lines": 882,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "spikes/probe-arkts-cdp/run.js": {
+          "additions": 276,
+          "deletions": 65,
+          "accepted_lines": 211
+        },
+        "spikes/probe-arkts-cdp/README.md": {
+          "additions": 50,
+          "accepted_lines": 50
+        },
+        "spikes/probe-arkts-cdp/probe-eval2.js": {
+          "additions": 86,
+          "accepted_lines": 86
+        },
+        "spikes/probe-arkts-cdp/probe-methods.js": {
+          "additions": 151,
+          "accepted_lines": 151
+        },
+        "spikes/probe-arkts-cdp/src/cdp-client.js": {
+          "additions": 59,
+          "accepted_lines": 59
+        },
+        "spikes/probe-arkts-cdp/src/hdc.js": {
+          "additions": 110,
+          "deletions": 3,
+          "accepted_lines": 107
+        },
+        "spikes/probe-arkts-cdp/test/cdp-client.test.js": {
+          "additions": 38,
+          "accepted_lines": 38
+        },
+        "spikes/probe-arkts-cdp/probe-props.js": {
+          "additions": 89,
+          "accepted_lines": 89
+        },
+        "spikes/probe-arkts-cdp/package.json": {
+          "additions": 8,
+          "accepted_lines": 8
+        },
+        "spikes/probe-arkts-cdp/probe-eval.js": {
+          "additions": 83,
+          "accepted_lines": 83
+        }
+      }
+    },
+    "6092245f714d2570": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "240f076e-1229-4a8c-a448-0d1d467471e9",
+        "model": "deepseek-v4-pro"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 0,
+      "total_deletions": 0,
+      "accepted_lines": 388,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "packages/platform-harmonyos/src/logs/runtime.ts": {
+          "accepted_lines": 12
+        },
+        "packages/contracts/src/client-request.ts": {
+          "accepted_lines": 8
+        },
+        "packages/contracts/src/client-observability.ts": {
+          "accepted_lines": 16
+        },
+        "packages/contracts/src/app-log-runtime.ts": {
+          "accepted_lines": 4
+        },
+        "packages/platform-harmonyos/src/logs/runtime.test.ts": {
+          "accepted_lines": 20
+        },
+        "packages/contracts/src/logs-runtime-plan.test.ts": {
+          "accepted_lines": 31
+        },
+        "src/commands/command-flags.ts": {
+          "accepted_lines": 8
+        },
+        "src/daemon/app-log.ts": {
+          "accepted_lines": 11
+        },
+        "packages/platform-android/src/logs/runtime.ts": {
+          "accepted_lines": 3
+        },
+        "src/commands/cli-grammar/flag-definitions-action.ts": {
+          "accepted_lines": 30
+        },
+        "src/commands/observability/index.ts": {
+          "accepted_lines": 33
+        },
+        "packages/contracts/src/logs-runtime-plan.ts": {
+          "accepted_lines": 26
+        },
+        "packages/contracts/src/cli-flags.ts": {
+          "accepted_lines": 16
+        },
+        "packages/platform-android/src/logs/runtime.test.ts": {
+          "accepted_lines": 34
+        },
+        "src/commands/observability/output.ts": {
+          "accepted_lines": 49
+        },
+        "src/daemon/handlers/session-observability.ts": {
+          "accepted_lines": 87
+        }
+      }
+    },
+    "d6cefcfb92e07c1f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "9b31eeef-012d-4713-95df-dbae84ec1a70",
+        "model": "deepseek-v4-pro"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 25,
+      "total_deletions": 12,
+      "accepted_lines": 857,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "packages/contracts/src/client-request.ts": {
+          "accepted_lines": 8
+        },
+        "packages/contracts/src/logs-runtime-plan.test.ts": {
+          "accepted_lines": 37
+        },
+        "src/commands/cli-grammar/flag-definitions-action.ts": {
+          "accepted_lines": 62
+        },
+        "packages/contracts/src/client-observability.ts": {
+          "accepted_lines": 16
+        },
+        "src/commands/command-flags.ts": {
+          "accepted_lines": 8
+        },
+        "src/commands/observability/output.ts": {
+          "accepted_lines": 52
+        },
+        "packages/contracts/src/logs.ts": {
+          "accepted_lines": 1
+        },
+        "src/app-log-filter.ts": {
+          "additions": 3,
+          "deletions": 3,
+          "accepted_lines": 130
+        },
+        "src/daemon/handlers/session-observability.ts": {
+          "accepted_lines": 96
+        },
+        "packages/contracts/src/app-log-runtime.ts": {
+          "accepted_lines": 4
+        },
+        "packages/platform-harmonyos/src/logs/runtime.ts": {
+          "additions": 13,
+          "deletions": 3,
+          "accepted_lines": 65
+        },
+        "src/app-log-filter.test.ts": {
+          "additions": 8,
+          "deletions": 5,
+          "accepted_lines": 108
+        },
+        "packages/contracts/src/logs-runtime-cutover.ts": {
+          "accepted_lines": 1
+        },
+        "packages/contracts/src/logs-runtime-plan.ts": {
+          "accepted_lines": 86
+        },
+        "packages/contracts/src/cli-flags.ts": {
+          "accepted_lines": 16
+        },
+        "packages/contracts/src/logs-runtime-cutover.test.ts": {
+          "accepted_lines": 2
+        },
+        "src/commands/observability/index.ts": {
+          "accepted_lines": 41
+        },
+        "packages/platform-android/src/logs/runtime.test.ts": {
+          "accepted_lines": 35
+        },
+        "packages/platform-android/src/logs/runtime.ts": {
+          "accepted_lines": 58
+        },
+        "src/daemon/app-log.ts": {
+          "accepted_lines": 11
+        },
+        "packages/platform-harmonyos/src/logs/runtime.test.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 20
+        }
+      }
+    }
+  }
+}

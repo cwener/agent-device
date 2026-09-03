@@ -1,0 +1,764 @@
+src/daemon/handlers/__tests__/interaction-settle.test.ts
+  f2635bbc16461151 219-224,294-296
+scripts/layering/session-state.ts
+  f2635bbc16461151 44-46,54-62
+src/daemon/__tests__/settle-ref-pins.test.ts
+  f2635bbc16461151 1-55
+src/daemon/snapshot-runtime.ts
+  f2635bbc16461151 15-16,69-86,88-92
+src/daemon/handlers/__tests__/readonly-ref-fallback.acceptance.test.ts
+  f2635bbc16461151 1-559
+src/daemon/session-snapshot.ts
+  f2635bbc16461151 4,187-193,203,216-225
+src/daemon/handlers/__tests__/readonly-ref-fallback-wait.acceptance.test.ts
+  f2635bbc16461151 1-185
+src/platforms/harmonyos/__tests__/snapshot-focus-page.test.ts
+  f2635bbc16461151 1-120
+src/commands/interaction/runtime/stable-capture.ts
+  f2635bbc16461151 30-35,49-50,76-79,125-148
+src/daemon/__tests__/session-owner-recycle.acceptance.test.ts
+  f2635bbc16461151 1-272
+src/daemon/types.ts
+  f2635bbc16461151 32,171-177,349-361,365-395
+test/integration/cli-direct-entry-single-dispatch.test.ts
+  f2635bbc16461151 1-67
+src/daemon/adapters/maestro/daemon-runtime-public-operation.ts
+  f2635bbc16461151 138-141,158
+src/__tests__/client-normalizers.test.ts
+  f2635bbc16461151 4,155-175
+src/daemon/page-health-guard.ts
+  f2635bbc16461151 1-81
+src/commands/capture/runtime/snapshot.test.ts
+  f2635bbc16461151 614-658
+src/daemon/handlers/snapshot-capture.ts
+  f2635bbc16461151 33,114,123-130
+src/commands/interaction/runtime/interactions.ts
+  f2635bbc16461151 103-108,198-204
+CHANGELOG.md
+  f2635bbc16461151 3-16,19-24
+.autopilot/knowledge/index.md
+  f2635bbc16461151 1-5
+src/daemon/handlers/interaction-touch.ts
+  f2635bbc16461151 286,302,687
+src/commands/interaction/runtime/settle.ts
+  f2635bbc16461151 153,369,374-379
+src/runtime-contract.ts
+  f2635bbc16461151 26-34
+src/daemon/settle-ref-pins.ts
+  f2635bbc16461151 1-50
+src/daemon/handlers/__tests__/session-open-dead-owner-reclaim.test.ts
+  f2635bbc16461151 1-158
+src/commands/interaction/runtime/stable-capture-degrade.test.ts
+  f2635bbc16461151 1-121
+packages/contracts/src/client-capture.ts
+  f2635bbc16461151 59-65
+test/integration/provider-scenarios/versioned-refs.test.ts
+  f2635bbc16461151 74-75,121-123,131-132
+packages/selectors/src/internal/find.ts
+  f2635bbc16461151 158-162,165,225-228
+src/utils/ax-digest.ts
+  f2635bbc16461151 28-29,54,61-62,103-134,141
+src/utils/__tests__/scroll-edge-state.acceptance.test.ts
+  f2635bbc16461151 1-84
+src/commands/interaction/runtime/selector-wait.ts
+  f2635bbc16461151 24,155-159,193-203,205-207
+package.json
+  f2635bbc16461151 3
+src/daemon/ref-frame.ts
+  f2635bbc16461151 133-141
+src/daemon/__tests__/generic-settle.test.ts
+  f2635bbc16461151 203
+src/daemon/__tests__/page-health-guard.test.ts
+  f2635bbc16461151 1-130
+server.json
+  f2635bbc16461151 10,15
+src/commands/interaction/runtime/selector-read.ts
+  f2635bbc16461151 35,37,187-202,205,211,214
+src/daemon/request-generic-dispatch.ts
+  f2635bbc16461151 10,30-32,59-66,364-366,388-395
+src/utils/result-serialization.ts
+  f2635bbc16461151 198-202
+src/commands/interaction/runtime/selector-read-prior-frame.test.ts
+  f2635bbc16461151 1-233
+src/daemon/handlers/__tests__/find.test.ts
+  f2635bbc16461151 2,24-35,37-40,43-45,47-51,56-57,177-205,567-595
+website/docs/docs/commands.md
+  f2635bbc16461151 482-517,526,533
+src/core/command-descriptor/__tests__/scroll-back-timeout-policy.acceptance.test.ts
+  f2635bbc16461151 1-53
+src/commands/interaction/runtime/resolution.test.ts
+  f2635bbc16461151 627-630
+src/commands/react-native/bundle-failure.ts
+  f2635bbc16461151 1
+src/daemon/handlers/__tests__/find-args.test.ts
+  f2635bbc16461151 9-12,16-17,65-67,98
+src/daemon/handlers/__tests__/find-default-action.acceptance.test.ts
+  f2635bbc16461151 1-217
+src/daemon/__tests__/session-snapshot.test.ts
+  f2635bbc16461151 211-278
+src/commands/interaction/runtime/__tests__/stable-capture-settle.acceptance.test.ts
+  f2635bbc16461151 1-102
+src/daemon/handlers/session.ts
+  f2635bbc16461151 513-521,533-534
+src/daemon/harmony-snapshot-freshness.ts
+  f2635bbc16461151 1-89
+src/commands/interaction/runtime/selector-read-shared.ts
+  f2635bbc16461151 12,21-22,37,45-57,133,141-145,148-193
+src/platforms/harmonyos/snapshot.ts
+  f2635bbc16461151 10,14,26-27,39-49,89-125
+src/commands/interaction/index.ts
+  f2635bbc16461151 61-62
+src/bin.ts
+  f2635bbc16461151 1,8-28
+src/daemon/__tests__/ref-frame.test.ts
+  f2635bbc16461151 5,132-197
+src/platforms/harmonyos/__tests__/harmony-snapshot-freshness.acceptance.test.ts
+  f2635bbc16461151 1-72
+src/client/client-normalizers.ts
+  f2635bbc16461151 327-329,342-356
+.autopilot/knowledge/patterns.md
+  f2635bbc16461151 1-17
+test/integration/provider-scenarios/settle-observation.test.ts
+  f2635bbc16461151 183-184,186,267-269,272-274,277,371-372,374,432-434,444-445,450,708,710,770,772-775,783-784,789
+src/daemon/generic-settle.ts
+  f2635bbc16461151 10,101-105
+src/daemon/handlers/interaction-ref-policy.ts
+  f2635bbc16461151 74
+src/daemon/handlers/__tests__/find-ambiguous-match.acceptance.test.ts
+  f2635bbc16461151 1-90
+packages/contracts/src/interaction.ts
+  f2635bbc16461151 186-193,202-207,252-258,272
+src/daemon/client/daemon-client-timeout.ts
+  f2635bbc16461151 26-56,143,145-150,162,174,187,191,197,199-212,214
+src/daemon/handlers/session-open.ts
+  f2635bbc16461151 74-79,103-117,444-448,543-546,550-553,557-587,589-592,595,597,600,652-653,665-672,757-758,896-897
+src/commands/interaction/runtime/post-action-observation.ts
+  f2635bbc16461151 3,29-36,39-42,51-56,60-61,67-68,71-72,77-81,90-91,120-128,157-185,189-198,200-201,204-217,251-276,278-280
+test/integration/interaction-contract/direct-ios-selector.contract.test.ts
+  f2635bbc16461151 141,145-146,155-158
+src/daemon/__tests__/harmony-snapshot-freshness.test.ts
+  f2635bbc16461151 1-118
+src/daemon/selector-runtime.ts
+  f2635bbc16461151 183-185,192,306-308,319
+src/utils/scroll-edge-state.ts
+  f2635bbc16461151 21-27,37-44,58,65,74,78-103,129,138-147,158-162,167-177
+src/daemon/runtime-session.ts
+  f2635bbc16461151 34-43
+src/commands/interaction/runtime/selector-read-utils.ts
+  f2635bbc16461151 8-17
+src/core/react-native-bundle-failure.ts
+  f2635bbc16461151 1-83
+src/daemon/__tests__/page-health-guard-admission.test.ts
+  f2635bbc16461151 1-122
+src/daemon/__tests__/screenshot-overlay-desync-warning.test.ts
+  f2635bbc16461151 1-78
+src/daemon/adapters/maestro/__tests__/daemon-runtime-public-operation.test.ts
+  f2635bbc16461151 86,96-100
+src/daemon/__tests__/session-request-event-log.acceptance.test.ts
+  f2635bbc16461151 1-174
+packages/contracts/src/client-request.ts
+  f2635bbc16461151 46
+.autopilot/knowledge/decisions.md
+  f2635bbc16461151 1-13
+src/core/dispatch-interactions.ts
+  f2635bbc16461151 545,552-558,586-590,602,617,623
+src/platforms/harmonyos/__tests__/snapshot-freshness.test.ts
+  f2635bbc16461151 1-42
+src/global.d.ts
+  f2635bbc16461151 7-15
+bin/agent-device.mjs
+  f2635bbc16461151 18-25
+test/integration/provider-scenarios/ios-world.ts
+  f2635bbc16461151 57-60
+src/core/command-descriptor/__tests__/timeout-policy.test.ts
+  f2635bbc16461151 156-196
+src/daemon/handlers/session-close.ts
+  f2635bbc16461151 376-414
+src/utils/output.ts
+  f2635bbc16461151 497-501
+src/commands/interaction/runtime/post-action-observation.test.ts
+  f2635bbc16461151 1-130
+src/core/__tests__/react-native-bundle-failure.test.ts
+  f2635bbc16461151 1-101
+src/daemon/__tests__/session-event-log-request-events.test.ts
+  f2635bbc16461151 1-93
+scripts/layering/daemon-modularity.ts
+  f2635bbc16461151 16-25
+src/daemon/handlers/__tests__/interaction.test.ts
+  f2635bbc16461151 3988-4052
+packages/contracts/src/cli-flags.ts
+  f2635bbc16461151 108-109
+src/utils/scroll-edge-state-pass-orchestration.test.ts
+  f2635bbc16461151 1,312-411
+src/__tests__/cli-find-help.acceptance.test.ts
+  f2635bbc16461151 1-58
+src/utils/__tests__/daemon-client-timeout-platform.test.ts
+  f2635bbc16461151 1-121
+src/commands/interaction/runtime/interactions.test.ts
+  f2635bbc16461151 696-699
+src/commands/cli-grammar/flag-definitions-action.ts
+  f2635bbc16461151 134-140
+packages/kernel/src/contracts.ts
+  f2635bbc16461151 85-86
+src/agent-device-client.ts
+  f2635bbc16461151 60,659-660,671-676,713-718
+src/daemon/handlers/interaction.ts
+  f2635bbc16461151 14-16,26-33
+src/platforms/harmonyos/snapshot-freshness.ts
+  f2635bbc16461151 1-50
+src/commands/interaction/metadata.ts
+  f2635bbc16461151 72-73
+src/commands/interaction/runtime/settle.test.ts
+  f2635bbc16461151 168-173
+src/daemon/client/daemon-client-transport.ts
+  f2635bbc16461151 15,325,440
+src/platforms/harmonyos/__tests__/harmony-scroll-gestures.acceptance.test.ts
+  f2635bbc16461151 1-160
+test/wire-compat/ledger.json
+  f2635bbc16461151 16,161-165
+src/commands/capture/runtime/snapshot.ts
+  f2635bbc16461151 26,46-49,91-100,259-260
+test/integration/provider-scenarios/stale-ref-warning.test.ts
+  f2635bbc16461151 90-91,95,129-131,145,161-162
+src/daemon/handlers/interaction-touch-response.ts
+  f2635bbc16461151 11,252-254
+packages/kernel/src/snapshot.ts
+  f2635bbc16461151 244-259
+src/daemon/handlers/find.ts
+  f2635bbc16461151 311-317
+src/daemon/client/__tests__/daemon-client-timeout-hint.acceptance.test.ts
+  f2635bbc16461151 1-103
+src/commands/interaction/interactions.ts
+  f2635bbc16461151 48,57,67,99
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "51a6d25c2932517673df968f4b2384218e109407",
+  "prompts": {
+    "f2635bbc16461151": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "fa3b1001-42ce-49cf-aad9-4369253c379e",
+        "model": "glm-5.3-flash"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 5966,
+      "total_deletions": 142,
+      "accepted_lines": 5966,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "src/daemon/__tests__/page-health-guard-admission.test.ts": {
+          "additions": 122,
+          "accepted_lines": 122
+        },
+        "src/daemon/handlers/session-open.ts": {
+          "additions": 86,
+          "deletions": 5,
+          "accepted_lines": 86
+        },
+        "src/commands/react-native/bundle-failure.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "src/daemon/__tests__/page-health-guard.test.ts": {
+          "additions": 130,
+          "accepted_lines": 130
+        },
+        "src/commands/interaction/interactions.ts": {
+          "additions": 4,
+          "accepted_lines": 4
+        },
+        "src/daemon/runtime-session.ts": {
+          "additions": 10,
+          "deletions": 1,
+          "accepted_lines": 10
+        },
+        "src/commands/interaction/runtime/resolution.test.ts": {
+          "additions": 4,
+          "accepted_lines": 4
+        },
+        "src/__tests__/cli-find-help.acceptance.test.ts": {
+          "additions": 58,
+          "accepted_lines": 58
+        },
+        "src/daemon/client/__tests__/daemon-client-timeout-hint.acceptance.test.ts": {
+          "additions": 103,
+          "accepted_lines": 103
+        },
+        "src/commands/interaction/runtime/post-action-observation.ts": {
+          "additions": 133,
+          "deletions": 8,
+          "accepted_lines": 133
+        },
+        "src/utils/scroll-edge-state-pass-orchestration.test.ts": {
+          "additions": 102,
+          "deletions": 1,
+          "accepted_lines": 102
+        },
+        "src/daemon/types.ts": {
+          "additions": 53,
+          "accepted_lines": 53
+        },
+        "src/commands/interaction/runtime/selector-wait.ts": {
+          "additions": 20,
+          "deletions": 5,
+          "accepted_lines": 20
+        },
+        "src/daemon/adapters/maestro/daemon-runtime-public-operation.ts": {
+          "additions": 5,
+          "accepted_lines": 5
+        },
+        "src/daemon/__tests__/generic-settle.test.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "package.json": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "test/integration/provider-scenarios/ios-world.ts": {
+          "additions": 4,
+          "accepted_lines": 4
+        },
+        "src/daemon/__tests__/session-owner-recycle.acceptance.test.ts": {
+          "additions": 272,
+          "accepted_lines": 272
+        },
+        "src/commands/interaction/runtime/interactions.test.ts": {
+          "additions": 4,
+          "accepted_lines": 4
+        },
+        "src/global.d.ts": {
+          "additions": 9,
+          "accepted_lines": 9
+        },
+        "src/platforms/harmonyos/__tests__/snapshot-focus-page.test.ts": {
+          "additions": 120,
+          "accepted_lines": 120
+        },
+        "test/integration/cli-direct-entry-single-dispatch.test.ts": {
+          "additions": 67,
+          "accepted_lines": 67
+        },
+        "src/daemon/client/daemon-client-transport.ts": {
+          "additions": 3,
+          "deletions": 1,
+          "accepted_lines": 3
+        },
+        "src/agent-device-client.ts": {
+          "additions": 15,
+          "deletions": 1,
+          "accepted_lines": 15
+        },
+        "website/docs/docs/commands.md": {
+          "additions": 38,
+          "deletions": 1,
+          "accepted_lines": 38
+        },
+        "src/commands/interaction/index.ts": {
+          "additions": 2,
+          "deletions": 1,
+          "accepted_lines": 2
+        },
+        "test/integration/provider-scenarios/stale-ref-warning.test.ts": {
+          "additions": 9,
+          "deletions": 3,
+          "accepted_lines": 9
+        },
+        "src/daemon/handlers/__tests__/interaction-settle.test.ts": {
+          "additions": 9,
+          "deletions": 2,
+          "accepted_lines": 9
+        },
+        "src/platforms/harmonyos/__tests__/harmony-scroll-gestures.acceptance.test.ts": {
+          "additions": 160,
+          "accepted_lines": 160
+        },
+        "src/commands/interaction/runtime/__tests__/stable-capture-settle.acceptance.test.ts": {
+          "additions": 102,
+          "accepted_lines": 102
+        },
+        "scripts/layering/daemon-modularity.ts": {
+          "additions": 10,
+          "deletions": 2,
+          "accepted_lines": 10
+        },
+        "src/daemon/handlers/snapshot-capture.ts": {
+          "additions": 10,
+          "deletions": 2,
+          "accepted_lines": 10
+        },
+        "src/daemon/selector-runtime.ts": {
+          "additions": 8,
+          "deletions": 2,
+          "accepted_lines": 8
+        },
+        "src/daemon/handlers/__tests__/find-default-action.acceptance.test.ts": {
+          "additions": 217,
+          "accepted_lines": 217
+        },
+        "src/daemon/ref-frame.ts": {
+          "additions": 9,
+          "accepted_lines": 9
+        },
+        "src/daemon/session-snapshot.ts": {
+          "additions": 20,
+          "accepted_lines": 20
+        },
+        "server.json": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 2
+        },
+        "src/client/client-normalizers.ts": {
+          "additions": 19,
+          "accepted_lines": 19
+        },
+        "src/core/command-descriptor/__tests__/scroll-back-timeout-policy.acceptance.test.ts": {
+          "additions": 53,
+          "accepted_lines": 53
+        },
+        "src/commands/interaction/metadata.ts": {
+          "additions": 2,
+          "deletions": 1,
+          "accepted_lines": 2
+        },
+        "src/utils/output.ts": {
+          "additions": 5,
+          "accepted_lines": 5
+        },
+        "src/daemon/request-generic-dispatch.ts": {
+          "additions": 25,
+          "deletions": 1,
+          "accepted_lines": 25
+        },
+        "src/daemon/snapshot-runtime.ts": {
+          "additions": 25,
+          "deletions": 1,
+          "accepted_lines": 25
+        },
+        "src/daemon/__tests__/session-snapshot.test.ts": {
+          "additions": 68,
+          "accepted_lines": 68
+        },
+        "src/daemon/handlers/interaction-touch-response.ts": {
+          "additions": 4,
+          "deletions": 1,
+          "accepted_lines": 4
+        },
+        "src/daemon/client/daemon-client-timeout.ts": {
+          "additions": 58,
+          "deletions": 9,
+          "accepted_lines": 58
+        },
+        "src/daemon/__tests__/screenshot-overlay-desync-warning.test.ts": {
+          "additions": 78,
+          "accepted_lines": 78
+        },
+        "src/daemon/page-health-guard.ts": {
+          "additions": 81,
+          "accepted_lines": 81
+        },
+        "src/platforms/harmonyos/snapshot.ts": {
+          "additions": 54,
+          "deletions": 2,
+          "accepted_lines": 54
+        },
+        "src/daemon/handlers/interaction.ts": {
+          "additions": 12,
+          "accepted_lines": 12
+        },
+        "src/utils/__tests__/scroll-edge-state.acceptance.test.ts": {
+          "additions": 84,
+          "accepted_lines": 84
+        },
+        "src/daemon/handlers/__tests__/find-args.test.ts": {
+          "additions": 10,
+          "deletions": 4,
+          "accepted_lines": 10
+        },
+        "src/commands/capture/runtime/snapshot.test.ts": {
+          "additions": 45,
+          "accepted_lines": 45
+        },
+        "src/daemon/handlers/session.ts": {
+          "additions": 11,
+          "deletions": 1,
+          "accepted_lines": 11
+        },
+        "test/integration/interaction-contract/direct-ios-selector.contract.test.ts": {
+          "additions": 8,
+          "deletions": 2,
+          "accepted_lines": 8
+        },
+        "src/__tests__/client-normalizers.test.ts": {
+          "additions": 23,
+          "accepted_lines": 23
+        },
+        "src/daemon/__tests__/session-event-log-request-events.test.ts": {
+          "additions": 93,
+          "accepted_lines": 93
+        },
+        ".autopilot/knowledge/index.md": {
+          "additions": 5,
+          "accepted_lines": 5
+        },
+        "test/integration/provider-scenarios/versioned-refs.test.ts": {
+          "additions": 7,
+          "deletions": 2,
+          "accepted_lines": 7
+        },
+        "src/platforms/harmonyos/__tests__/harmony-snapshot-freshness.acceptance.test.ts": {
+          "additions": 72,
+          "accepted_lines": 72
+        },
+        "packages/kernel/src/snapshot.ts": {
+          "additions": 16,
+          "accepted_lines": 16
+        },
+        "src/core/react-native-bundle-failure.ts": {
+          "additions": 83,
+          "accepted_lines": 83
+        },
+        "scripts/layering/session-state.ts": {
+          "additions": 12,
+          "accepted_lines": 12
+        },
+        "packages/contracts/src/interaction.ts": {
+          "additions": 22,
+          "deletions": 1,
+          "accepted_lines": 22
+        },
+        "src/daemon/handlers/interaction-ref-policy.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "src/commands/cli-grammar/flag-definitions-action.ts": {
+          "additions": 8,
+          "accepted_lines": 8
+        },
+        "src/daemon/harmony-snapshot-freshness.ts": {
+          "additions": 89,
+          "accepted_lines": 89
+        },
+        "src/daemon/generic-settle.ts": {
+          "additions": 6,
+          "deletions": 1,
+          "accepted_lines": 6
+        },
+        "src/commands/capture/runtime/snapshot.ts": {
+          "additions": 18,
+          "accepted_lines": 18
+        },
+        "packages/contracts/src/client-capture.ts": {
+          "additions": 7,
+          "accepted_lines": 7
+        },
+        "src/daemon/__tests__/ref-frame.test.ts": {
+          "additions": 68,
+          "accepted_lines": 68
+        },
+        "src/daemon/handlers/session-close.ts": {
+          "additions": 39,
+          "accepted_lines": 39
+        },
+        "bin/agent-device.mjs": {
+          "additions": 8,
+          "accepted_lines": 8
+        },
+        "packages/contracts/src/client-request.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "src/utils/ax-digest.ts": {
+          "additions": 38,
+          "deletions": 3,
+          "accepted_lines": 38
+        },
+        "src/daemon/handlers/interaction-touch.ts": {
+          "additions": 3,
+          "accepted_lines": 3
+        },
+        "src/commands/interaction/runtime/selector-read-prior-frame.test.ts": {
+          "additions": 233,
+          "accepted_lines": 233
+        },
+        "src/commands/interaction/runtime/settle.ts": {
+          "additions": 8,
+          "deletions": 1,
+          "accepted_lines": 8
+        },
+        "src/core/dispatch-interactions.ts": {
+          "additions": 16,
+          "deletions": 3,
+          "accepted_lines": 16
+        },
+        "src/bin.ts": {
+          "additions": 22,
+          "deletions": 8,
+          "accepted_lines": 22
+        },
+        "test/integration/provider-scenarios/settle-observation.test.ts": {
+          "additions": 29,
+          "deletions": 17,
+          "accepted_lines": 29
+        },
+        "packages/contracts/src/cli-flags.ts": {
+          "additions": 2,
+          "accepted_lines": 2
+        },
+        "src/commands/interaction/runtime/selector-read-utils.ts": {
+          "additions": 10,
+          "accepted_lines": 10
+        },
+        "src/daemon/__tests__/settle-ref-pins.test.ts": {
+          "additions": 55,
+          "accepted_lines": 55
+        },
+        ".autopilot/knowledge/decisions.md": {
+          "additions": 13,
+          "accepted_lines": 13
+        },
+        "src/core/__tests__/react-native-bundle-failure.test.ts": {
+          "additions": 101,
+          "accepted_lines": 101
+        },
+        "packages/selectors/src/internal/find.ts": {
+          "additions": 10,
+          "deletions": 7,
+          "accepted_lines": 10
+        },
+        "src/commands/interaction/runtime/post-action-observation.test.ts": {
+          "additions": 130,
+          "accepted_lines": 130
+        },
+        "src/daemon/__tests__/harmony-snapshot-freshness.test.ts": {
+          "additions": 118,
+          "accepted_lines": 118
+        },
+        "src/utils/__tests__/daemon-client-timeout-platform.test.ts": {
+          "additions": 121,
+          "accepted_lines": 121
+        },
+        "src/platforms/harmonyos/__tests__/snapshot-freshness.test.ts": {
+          "additions": 42,
+          "accepted_lines": 42
+        },
+        "src/daemon/handlers/__tests__/find.test.ts": {
+          "additions": 87,
+          "deletions": 9,
+          "accepted_lines": 87
+        },
+        "test/wire-compat/ledger.json": {
+          "additions": 6,
+          "deletions": 1,
+          "accepted_lines": 6
+        },
+        "src/daemon/handlers/__tests__/interaction.test.ts": {
+          "additions": 65,
+          "accepted_lines": 65
+        },
+        "src/daemon/handlers/__tests__/readonly-ref-fallback.acceptance.test.ts": {
+          "additions": 559,
+          "accepted_lines": 559
+        },
+        "src/commands/interaction/runtime/settle.test.ts": {
+          "additions": 6,
+          "deletions": 1,
+          "accepted_lines": 6
+        },
+        "src/commands/interaction/runtime/interactions.ts": {
+          "additions": 13,
+          "deletions": 2,
+          "accepted_lines": 13
+        },
+        "src/commands/interaction/runtime/selector-read.ts": {
+          "additions": 21,
+          "deletions": 9,
+          "accepted_lines": 21
+        },
+        "src/daemon/handlers/__tests__/readonly-ref-fallback-wait.acceptance.test.ts": {
+          "additions": 185,
+          "accepted_lines": 185
+        },
+        "src/platforms/harmonyos/snapshot-freshness.ts": {
+          "additions": 50,
+          "accepted_lines": 50
+        },
+        "src/runtime-contract.ts": {
+          "additions": 9,
+          "accepted_lines": 9
+        },
+        ".autopilot/knowledge/patterns.md": {
+          "additions": 17,
+          "accepted_lines": 17
+        },
+        "src/daemon/adapters/maestro/__tests__/daemon-runtime-public-operation.test.ts": {
+          "additions": 6,
+          "deletions": 1,
+          "accepted_lines": 6
+        },
+        "src/daemon/settle-ref-pins.ts": {
+          "additions": 50,
+          "accepted_lines": 50
+        },
+        "packages/kernel/src/contracts.ts": {
+          "additions": 2,
+          "accepted_lines": 2
+        },
+        "src/utils/scroll-edge-state.ts": {
+          "additions": 73,
+          "deletions": 1,
+          "accepted_lines": 73
+        },
+        "src/utils/result-serialization.ts": {
+          "additions": 5,
+          "accepted_lines": 5
+        },
+        "src/daemon/handlers/find.ts": {
+          "additions": 7,
+          "deletions": 1,
+          "accepted_lines": 7
+        },
+        "src/core/command-descriptor/__tests__/timeout-policy.test.ts": {
+          "additions": 41,
+          "accepted_lines": 41
+        },
+        "src/daemon/handlers/__tests__/session-open-dead-owner-reclaim.test.ts": {
+          "additions": 158,
+          "accepted_lines": 158
+        },
+        "src/commands/interaction/runtime/stable-capture.ts": {
+          "additions": 36,
+          "deletions": 9,
+          "accepted_lines": 36
+        },
+        "src/commands/interaction/runtime/selector-read-shared.ts": {
+          "additions": 70,
+          "deletions": 4,
+          "accepted_lines": 70
+        },
+        "CHANGELOG.md": {
+          "additions": 21,
+          "accepted_lines": 21
+        },
+        "src/daemon/handlers/__tests__/find-ambiguous-match.acceptance.test.ts": {
+          "additions": 90,
+          "accepted_lines": 90
+        },
+        "src/daemon/__tests__/session-request-event-log.acceptance.test.ts": {
+          "additions": 174,
+          "accepted_lines": 174
+        },
+        "src/commands/interaction/runtime/stable-capture-degrade.test.ts": {
+          "additions": 121,
+          "accepted_lines": 121
+        }
+      }
+    }
+  }
+}

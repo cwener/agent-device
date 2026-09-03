@@ -1,0 +1,28 @@
+src/commands/probe/index.ts
+  f2635bbc16461151 162,176,180-191,200
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "546af7136c9faad98f412b737aa6df4d72cebe3c",
+  "prompts": {
+    "f2635bbc16461151": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "fa3b1001-42ce-49cf-aad9-4369253c379e",
+        "model": "glm-5.3-flash"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 0,
+      "total_deletions": 0,
+      "accepted_lines": 15,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "src/commands/probe/index.ts": {
+          "accepted_lines": 15
+        }
+      }
+    }
+  }
+}
