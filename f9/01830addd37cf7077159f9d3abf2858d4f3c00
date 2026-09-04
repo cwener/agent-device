@@ -1,34 +1,34 @@
-src/__tests__/rn-debug-three-surface-parity.test.ts
-  3fdc258a0f848d4c 132-147
-src/commands/rn-debug/output.ts
-  3fdc258a0f848d4c 9-10,34,37-42
+src/daemon/handlers/rn-debug.ts
+  3fdc258a0f848d4c 15-19,22-27,31-32,37,43-47,52-57,61-71,75-76,85-105
 src/daemon/__tests__/session-selector.test.ts
   3fdc258a0f848d4c 179-257
-src/daemon/request-router.ts
-  3fdc258a0f848d4c 21,161-165
-src/daemon/__tests__/session-routing.test.ts
-  3fdc258a0f848d4c 6,114-172
 src/daemon/__tests__/request-router-session-namespace-hint.test.ts
   3fdc258a0f848d4c 1-87
+src/daemon/__tests__/session-namespace-hints.test.ts
+  3fdc258a0f848d4c 1-149
+src/daemon/__tests__/session-routing.test.ts
+  3fdc258a0f848d4c 6,114-172
 src/daemon/request-handler-chain.ts
   3fdc258a0f848d4c 210-214
 src/daemon/session-namespace-hints.ts
   3fdc258a0f848d4c 1-44
-src/daemon/session-routing.ts
-  3fdc258a0f848d4c 62-75
+src/daemon/request-router.ts
+  3fdc258a0f848d4c 21,161-165
+src/daemon/handlers/__tests__/rn-debug.test.ts
+  3fdc258a0f848d4c 2-4,27-28,30,39-45,62-77,82,90,94,98-99,104,117-118,135,138-139,149,152-153,162,167-168,177,184-185,193,202-203,210-419
+src/commands/rn-debug/output.ts
+  3fdc258a0f848d4c 9-10,34,37-42
 src/daemon/session-selector.ts
   3fdc258a0f848d4c 8,70,100-118
-src/daemon/__tests__/session-namespace-hints.test.ts
-  3fdc258a0f848d4c 1-149
-src/daemon/handlers/__tests__/rn-debug.test.ts
-  3fdc258a0f848d4c 2-4,27-28,30,39-45,62-77,82,90,94,98-99,104,117-118,135,138-139,149,152-153,162,167-168,177,184-185,193,202-203,210-371
-src/daemon/handlers/rn-debug.ts
-  3fdc258a0f848d4c 15-19,22-27,31-32,37,43-47,52-57,65-66,75-95
+src/__tests__/rn-debug-three-surface-parity.test.ts
+  3fdc258a0f848d4c 132-142
+src/daemon/session-routing.ts
+  3fdc258a0f848d4c 62-75
 ---
 {
   "schema_version": "authorship/3.0.0",
   "git_ai_version": "1.2.8-ntes.9",
-  "base_commit_sha": "57b015c681cfd0a160e90975572980e99ab5cdaf",
+  "base_commit_sha": "f901830addd37cf7077159f9d3abf2858d4f3c00",
   "prompts": {
     "3fdc258a0f848d4c": {
       "agent_id": {
@@ -38,81 +38,85 @@ src/daemon/handlers/rn-debug.ts
       },
       "human_author": "赵桂雄",
       "messages": [],
-      "total_additions": 838,
-      "total_deletions": 110,
-      "accepted_lines": 777,
+      "total_additions": 928,
+      "total_deletions": 124,
+      "accepted_lines": 1259,
       "overriden_lines": 0,
       "per_file_stats": {
-        "src/daemon/handlers/rn-debug.ts": {
-          "additions": 49,
-          "deletions": 14,
-          "accepted_lines": 48
-        },
-        "src/daemon/__tests__/session-selector.test.ts": {
-          "additions": 82,
-          "deletions": 3,
-          "accepted_lines": 79
-        },
-        "src/daemon/session-namespace-hints.ts": {
-          "additions": 44,
-          "accepted_lines": 44
-        },
-        "src/daemon/__tests__/request-router-session-namespace-hint.test.ts": {
-          "additions": 124,
-          "deletions": 37,
-          "accepted_lines": 87
-        },
-        ".autopilot-conflict-knowledge-patterns.md-1788335460756": {
-          "accepted_lines": 17
-        },
-        "src/daemon/request-handler-chain.ts": {
-          "additions": 5,
-          "deletions": 1,
-          "accepted_lines": 5
-        },
-        "src/daemon/session-routing.ts": {
-          "additions": 14,
-          "accepted_lines": 14
+        "src/daemon/handlers/__tests__/rn-debug.test.ts": {
+          "additions": 265,
+          "deletions": 9,
+          "accepted_lines": 265
         },
         "src/daemon/__tests__/session-namespace-hints.test.ts": {
           "additions": 190,
           "deletions": 41,
           "accepted_lines": 149
         },
-        "src/daemon/session-selector.ts": {
-          "additions": 22,
-          "deletions": 2,
-          "accepted_lines": 21
-        },
-        "src/__tests__/rn-debug-three-surface-parity.test.ts": {
-          "additions": 16,
-          "accepted_lines": 16
-        },
-        "src/commands/rn-debug/output.ts": {
-          "additions": 9,
-          "deletions": 1,
-          "accepted_lines": 9
-        },
-        "local-config.json": {
-          "accepted_lines": 1
+        "src/daemon/__tests__/request-router-session-namespace-hint.test.ts": {
+          "additions": 124,
+          "deletions": 37,
+          "accepted_lines": 87
         },
         ".autopilot-conflict-knowledge-index.md-1788335460977": {
-          "accepted_lines": 5
+          "additions": 5,
+          "accepted_lines": 10
         },
-        "src/daemon/request-router.ts": {
-          "additions": 6,
-          "deletions": 1,
-          "accepted_lines": 6
+        "src/__tests__/rn-debug-three-surface-parity.test.ts": {
+          "additions": 22,
+          "deletions": 11,
+          "accepted_lines": 21
+        },
+        "src/daemon/session-routing.ts": {
+          "additions": 14,
+          "accepted_lines": 14
+        },
+        "src/daemon/handlers/rn-debug.ts": {
+          "additions": 61,
+          "deletions": 16,
+          "accepted_lines": 60
+        },
+        "src/daemon/session-namespace-hints.ts": {
+          "additions": 44,
+          "accepted_lines": 44
+        },
+        "local-config.json": {
+          "additions": 1,
+          "accepted_lines": 2
+        },
+        "src/daemon/__tests__/session-selector.test.ts": {
+          "additions": 82,
+          "deletions": 3,
+          "accepted_lines": 79
+        },
+        ".autopilot-conflict-knowledge-patterns.md-1788335460756": {
+          "additions": 17,
+          "accepted_lines": 34
         },
         "src/daemon/__tests__/session-routing.test.ts": {
           "additions": 61,
           "deletions": 2,
           "accepted_lines": 60
         },
-        "src/daemon/handlers/__tests__/rn-debug.test.ts": {
-          "additions": 216,
-          "deletions": 8,
-          "accepted_lines": 216
+        "src/daemon/request-handler-chain.ts": {
+          "additions": 5,
+          "deletions": 1,
+          "accepted_lines": 5
+        },
+        "src/daemon/session-selector.ts": {
+          "additions": 22,
+          "deletions": 2,
+          "accepted_lines": 21
+        },
+        "src/commands/rn-debug/output.ts": {
+          "additions": 9,
+          "deletions": 1,
+          "accepted_lines": 9
+        },
+        "src/daemon/request-router.ts": {
+          "additions": 6,
+          "deletions": 1,
+          "accepted_lines": 6
         }
       }
     }
