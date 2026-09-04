@@ -1,0 +1,45 @@
+packages/kernel/src/redaction.ts
+  3fdc258a0f848d4c 8-12,56-58
+packages/kernel/src/redaction.test.ts
+  3fdc258a0f848d4c 1-33
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "01495642a076adb8a56c88c70214fb6bc04e06d6",
+  "prompts": {
+    "3fdc258a0f848d4c": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "273252be-a288-4735-8a07-64eede1adf9f",
+        "model": "glm-5.3-flash"
+      },
+      "human_author": "赵桂雄",
+      "messages": [],
+      "total_additions": 41,
+      "total_deletions": 1,
+      "accepted_lines": 64,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "packages/kernel/src/redaction.ts": {
+          "additions": 8,
+          "deletions": 1,
+          "accepted_lines": 8
+        },
+        ".autopilot-conflict-knowledge-patterns.md-1788335460756": {
+          "accepted_lines": 17
+        },
+        ".autopilot-conflict-knowledge-index.md-1788335460977": {
+          "accepted_lines": 5
+        },
+        "packages/kernel/src/redaction.test.ts": {
+          "additions": 33,
+          "accepted_lines": 33
+        },
+        "local-config.json": {
+          "accepted_lines": 1
+        }
+      }
+    }
+  }
+}
