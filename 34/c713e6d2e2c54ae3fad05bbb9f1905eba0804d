@@ -1,0 +1,29 @@
+test/integration/provider-scenarios/apple-platform-output-guard.test.ts
+  24fdf143cfc21c0c 157-158
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "34c713e6d2e2c54ae3fad05bbb9f1905eba0804d",
+  "prompts": {
+    "24fdf143cfc21c0c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0179c-68a5-7391-befa-d8dc4bb600d8",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "XieHaojie",
+      "messages": [],
+      "total_additions": 2,
+      "total_deletions": 0,
+      "accepted_lines": 2,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "test/integration/provider-scenarios/apple-platform-output-guard.test.ts": {
+          "additions": 2,
+          "accepted_lines": 2
+        }
+      }
+    }
+  }
+}
