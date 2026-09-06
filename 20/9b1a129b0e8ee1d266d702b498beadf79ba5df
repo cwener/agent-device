@@ -1,0 +1,736 @@
+.autopilot/knowledge/index.md
+  69e1e2cff9d11443 9
+src/commands/rules/cli.test.ts
+  69e1e2cff9d11443 1,7-12,14,19-27,287-290,292,464-809
+.autopilot/project/dag.yaml
+  69e1e2cff9d11443 19
+src/commands/rules/update.ts
+  69e1e2cff9d11443 1-54
+src/core/command-descriptor/registry.ts
+  69e1e2cff9d11443 1487-1498
+src/core/rules/sources-registry.test.ts
+  69e1e2cff9d11443 225-243
+src/commands/rules/reset.ts
+  69e1e2cff9d11443 1-55
+src/__tests__/cli-client-commands.test.ts
+  69e1e2cff9d11443 1206-1207
+src/commands/rules/index.ts
+  69e1e2cff9d11443 3,7,10,13-16,20
+src/commands/rules/rules-update-filters.acceptance.test.ts
+  69e1e2cff9d11443 1-290
+src/core/rules/reset.test.ts
+  69e1e2cff9d11443 1-222
+src/core/rules/sources-registry.ts
+  69e1e2cff9d11443 36-45,158-164
+src/core/rules/sync.test.ts
+  69e1e2cff9d11443 1-547
+src/client/client-types.ts
+  69e1e2cff9d11443 163-164,167-168,346-351
+src/mcp/__tests__/rules-three-surface-parity.test.ts
+  69e1e2cff9d11443 29,42-47,51-52,77-99,103,113-119,139-142,158,160,164,230-254
+src/core/rules/reset.ts
+  69e1e2cff9d11443 1-85
+src/commands/rules/rules-update-reset-surface.acceptance.test.ts
+  69e1e2cff9d11443 1-228
+src/__tests__/test-utils/git-fixture.test.ts
+  69e1e2cff9d11443 1-77
+.autopilot/project/tasks/004-rules-update-reset.handoff.md
+  69e1e2cff9d11443 1-18
+src/commands/rules/rules-update-sync.acceptance.test.ts
+  69e1e2cff9d11443 1-248
+src/core/rules/index.ts
+  69e1e2cff9d11443 64,91-105
+src/commands/cli-grammar/flag-definitions-rules.ts
+  69e1e2cff9d11443 5-8,14,63-71
+AGENTS.md
+  69e1e2cff9d11443 78
+website/docs/docs/commands.md
+  69e1e2cff9d11443 1169-1171,1177-1178
+src/commands/rules/rules-reset.acceptance.test.ts
+  69e1e2cff9d11443 1-244
+src/core/rules/state-store.ts
+  69e1e2cff9d11443 1,115,118-120,147-150
+package.json
+  69e1e2cff9d11443 3
+src/__tests__/test-utils/rules-git-fixture.ts
+  69e1e2cff9d11443 1-89
+src/commands/rules/output.ts
+  69e1e2cff9d11443 1-8,19-20,82-116,122-123
+src/core/rules/git.ts
+  69e1e2cff9d11443 1-170
+.autopilot/knowledge/patterns.md
+  69e1e2cff9d11443 42-49
+server.json
+  69e1e2cff9d11443 10,15
+packages/contracts/src/cli-flags.ts
+  69e1e2cff9d11443 192-193
+src/core/rules/sync.ts
+  69e1e2cff9d11443 1-382
+src/agent-device-client.ts
+  69e1e2cff9d11443 84,86,424-437
+src/__tests__/test-utils/index.ts
+  69e1e2cff9d11443 33-39
+src/__tests__/test-utils/git-fixture.ts
+  69e1e2cff9d11443 1-102
+src/core/rules/state-store.test.ts
+  69e1e2cff9d11443 2,124-139
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "209b1a129b0e8ee1d266d702b498beadf79ba5df",
+  "prompts": {
+    "0ebd2c2896040b54": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "466cb203-7d8a-4fbc-86b1-76b3988cdb68",
+        "model": "glm-5.3"
+      },
+      "human_author": "赵桂雄",
+      "messages": [],
+      "total_additions": 1566,
+      "total_deletions": 189,
+      "accepted_lines": 67,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        ".autopilot/knowledge/decisions.md": {
+          "additions": 13,
+          "accepted_lines": 13
+        },
+        "src/commands/interaction/runtime/selector-read-shared.ts": {
+          "additions": 77,
+          "deletions": 11,
+          "accepted_lines": 70
+        },
+        "src/daemon/ref-frame.ts": {
+          "additions": 9,
+          "accepted_lines": 9
+        },
+        "CHANGELOG.md": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "src/daemon/__tests__/ref-frame.test.ts": {
+          "additions": 68,
+          "accepted_lines": 68
+        },
+        "src/daemon/session-snapshot.ts": {
+          "additions": 20,
+          "accepted_lines": 20
+        },
+        "package.json": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "src/commands/interaction/runtime/selector-read-prior-frame.test.ts": {
+          "additions": 240,
+          "deletions": 7,
+          "accepted_lines": 233
+        },
+        "src/commands/interaction/runtime/selector-wait.ts": {
+          "additions": 21,
+          "deletions": 6,
+          "accepted_lines": 20
+        },
+        ".autopilot/knowledge/patterns.md": {
+          "additions": 17,
+          "accepted_lines": 17
+        },
+        "src/daemon/handlers/__tests__/__redteam-debug.test.ts": {
+          "additions": 175,
+          "deletions": 122
+        },
+        "scripts/layering/session-state.ts": {
+          "additions": 3,
+          "accepted_lines": 3
+        },
+        "scripts/layering/daemon-modularity.ts": {
+          "additions": 6,
+          "deletions": 3,
+          "accepted_lines": 6
+        },
+        "src/commands/interaction/runtime/selector-read-utils.ts": {
+          "additions": 10,
+          "accepted_lines": 10
+        },
+        "server.json": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 2
+        },
+        ".autopilot/knowledge/index.md": {
+          "additions": 5,
+          "accepted_lines": 5
+        },
+        "src/daemon/selector-runtime.ts": {
+          "additions": 8,
+          "deletions": 2,
+          "accepted_lines": 8
+        },
+        "src/daemon/runtime-session.ts": {
+          "additions": 10,
+          "deletions": 1,
+          "accepted_lines": 10
+        },
+        "src/daemon/handlers/__tests__/__redteam-readonly-ref-fallback.acceptance.test.ts": {
+          "additions": 568,
+          "deletions": 9
+        },
+        "src/daemon/types.ts": {
+          "additions": 13,
+          "accepted_lines": 13
+        },
+        "src/daemon/__tests__/session-snapshot.test.ts": {
+          "additions": 68,
+          "accepted_lines": 68
+        },
+        "src/runtime-contract.ts": {
+          "additions": 12,
+          "deletions": 3,
+          "accepted_lines": 9
+        },
+        "src/daemon/handlers/__tests__/__redteam-readonly-ref-fallback-wait.acceptance.test.ts": {
+          "additions": 198,
+          "deletions": 13
+        },
+        "src/commands/interaction/runtime/selector-read.ts": {
+          "additions": 21,
+          "deletions": 9,
+          "accepted_lines": 21
+        }
+      }
+    },
+    "3b462a8a74822ba5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fd9e8-bd4c-7213-a4b0-ffc5b584c981",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "dongdongzhang",
+      "messages": [],
+      "total_additions": 3,
+      "total_deletions": 3,
+      "accepted_lines": 20,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "package.json": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "server.json": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 2
+        }
+      }
+    },
+    "5e77bbc3864144d9": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "4a5f4741-38ef-4ba6-8461-ea0c6aef4a23",
+        "model": "glm-5.3"
+      },
+      "human_author": "赵桂雄",
+      "messages": [],
+      "total_additions": 2235,
+      "total_deletions": 403,
+      "accepted_lines": 10,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "src/platforms/harmonyos/snapshot.ts": {
+          "additions": 7,
+          "deletions": 1,
+          "accepted_lines": 5
+        },
+        "src/core/command-descriptor/__tests__/timeout-policy.test.ts": {
+          "additions": 43,
+          "deletions": 2,
+          "accepted_lines": 41
+        },
+        "src/utils/scroll-edge-state-pass-orchestration.test.ts": {
+          "additions": 108,
+          "deletions": 7,
+          "accepted_lines": 102
+        },
+        "src/daemon/harmony-snapshot-freshness.ts": {
+          "additions": 116,
+          "deletions": 27,
+          "accepted_lines": 89
+        },
+        "src/daemon/handlers/__tests__/session-open-dead-owner-reclaim.test.ts": {
+          "additions": 170,
+          "deletions": 12,
+          "accepted_lines": 158
+        },
+        "test/wire-compat/ledger.json": {
+          "additions": 6,
+          "deletions": 1,
+          "accepted_lines": 6
+        },
+        "src/daemon/snapshot-runtime.ts": {
+          "additions": 42,
+          "deletions": 32,
+          "accepted_lines": 11
+        },
+        "src/daemon/handlers/snapshot-capture.ts": {
+          "additions": 13,
+          "deletions": 5,
+          "accepted_lines": 10
+        },
+        "src/daemon/__tests__/session-owner-recycle.acceptance.test.ts": {
+          "additions": 25,
+          "deletions": 10,
+          "accepted_lines": 22
+        },
+        "src/daemon/handlers/__tests__/find-default-action.acceptance.test.ts": {
+          "additions": 79,
+          "deletions": 44,
+          "accepted_lines": 74
+        },
+        "src/utils/scroll-edge-state.ts": {
+          "additions": 114,
+          "deletions": 42,
+          "accepted_lines": 80
+        },
+        "src/commands/capture/runtime/snapshot.ts": {
+          "additions": 22,
+          "deletions": 8,
+          "accepted_lines": 14
+        },
+        "src/utils/output.ts": {
+          "additions": 7,
+          "deletions": 2,
+          "accepted_lines": 7
+        },
+        "src/platforms/harmonyos/__tests__/snapshot-freshness.test.ts": {
+          "additions": 44,
+          "deletions": 2,
+          "accepted_lines": 42
+        },
+        "src/commands/interaction/runtime/settle.test.ts": {
+          "additions": 6,
+          "deletions": 1,
+          "accepted_lines": 6
+        },
+        "src/daemon/client/daemon-client-timeout.ts": {
+          "additions": 59,
+          "deletions": 10,
+          "accepted_lines": 58
+        },
+        "packages/contracts/src/interaction.ts": {
+          "additions": 7,
+          "accepted_lines": 7
+        },
+        "src/core/command-descriptor/__tests__/scroll-back-timeout-policy.acceptance.test.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "src/commands/interaction/runtime/stable-capture.ts": {
+          "additions": 36,
+          "deletions": 9,
+          "accepted_lines": 36
+        },
+        "src/daemon/handlers/session-close.ts": {
+          "additions": 39,
+          "accepted_lines": 39
+        },
+        "src/commands/interaction/index.ts": {
+          "additions": 2,
+          "deletions": 1,
+          "accepted_lines": 2
+        },
+        "src/daemon/client/__tests__/daemon-client-timeout-hint.acceptance.test.ts": {
+          "additions": 8,
+          "deletions": 4,
+          "accepted_lines": 8
+        },
+        "src/agent-device-client.ts": {
+          "additions": 13,
+          "deletions": 5,
+          "accepted_lines": 8
+        },
+        "packages/contracts/src/client-capture.ts": {
+          "additions": 7,
+          "accepted_lines": 7
+        },
+        "src/client/client-normalizers.ts": {
+          "additions": 3,
+          "accepted_lines": 3
+        },
+        "src/daemon/request-router.ts": {
+          "additions": 2
+        },
+        "src/utils/__tests__/daemon-client-timeout-platform.test.ts": {
+          "additions": 121,
+          "accepted_lines": 121
+        },
+        "src/daemon/__tests__/tmp-diagnose-owner.test.ts": {
+          "additions": 108,
+          "deletions": 12
+        },
+        "server.json": {
+          "additions": 22,
+          "deletions": 22,
+          "accepted_lines": 21
+        },
+        "src/bin.ts": {
+          "additions": 22,
+          "deletions": 8,
+          "accepted_lines": 22
+        },
+        "CHANGELOG.md": {
+          "additions": 13,
+          "accepted_lines": 13
+        },
+        "src/daemon/handlers/__tests__/find.test.ts": {
+          "additions": 91,
+          "deletions": 13,
+          "accepted_lines": 86
+        },
+        "src/daemon/__tests__/session-request-event-log.acceptance.test.ts": {
+          "additions": 39,
+          "deletions": 22,
+          "accepted_lines": 20
+        },
+        "src/daemon/handlers/__tests__/find-args.test.ts": {
+          "additions": 10,
+          "deletions": 6,
+          "accepted_lines": 9
+        },
+        "src/core/dispatch-interactions.ts": {
+          "additions": 16,
+          "deletions": 3,
+          "accepted_lines": 16
+        },
+        "src/commands/interaction/runtime/stable-capture-degrade.test.ts": {
+          "additions": 156,
+          "deletions": 35,
+          "accepted_lines": 121
+        },
+        "src/daemon/request-generic-dispatch.ts": {
+          "additions": 12,
+          "deletions": 1,
+          "accepted_lines": 12
+        },
+        "src/platforms/harmonyos/__tests__/harmony-scroll-gestures.acceptance.test.ts": {
+          "additions": 16,
+          "deletions": 5,
+          "accepted_lines": 16
+        },
+        "website/docs/docs/commands.md": {
+          "additions": 2,
+          "deletions": 1,
+          "accepted_lines": 2
+        },
+        "src/platforms/harmonyos/__tests__/harmony-snapshot-freshness.acceptance.test.ts": {
+          "additions": 3,
+          "deletions": 2,
+          "accepted_lines": 3
+        },
+        "src/daemon/__tests__/screenshot-overlay-desync-warning.test.ts": {
+          "additions": 78,
+          "accepted_lines": 78
+        },
+        "src/utils/result-serialization.ts": {
+          "additions": 5,
+          "accepted_lines": 5
+        },
+        "packages/selectors/src/internal/find.ts": {
+          "additions": 11,
+          "deletions": 8,
+          "accepted_lines": 10
+        },
+        "src/daemon/__tests__/harmony-snapshot-freshness.test.ts": {
+          "additions": 119,
+          "deletions": 1,
+          "accepted_lines": 118
+        },
+        "src/daemon/handlers/session.ts": {
+          "additions": 11,
+          "deletions": 1,
+          "accepted_lines": 11
+        },
+        "test/integration/cli-direct-entry-single-dispatch.test.ts": {
+          "additions": 67,
+          "accepted_lines": 67
+        },
+        "src/global.d.ts": {
+          "additions": 13,
+          "deletions": 4,
+          "accepted_lines": 9
+        },
+        "bin/agent-device.mjs": {
+          "additions": 8,
+          "accepted_lines": 8
+        },
+        "package.json": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "src/daemon/__tests__/session-event-log-request-events.test.ts": {
+          "additions": 93,
+          "accepted_lines": 93
+        },
+        "scripts/layering/session-state.ts": {
+          "additions": 7,
+          "accepted_lines": 7
+        },
+        "src/daemon/handlers/session-open.ts": {
+          "additions": 89,
+          "deletions": 8,
+          "accepted_lines": 86
+        },
+        "packages/kernel/src/contracts.ts": {
+          "additions": 2,
+          "accepted_lines": 2
+        },
+        "src/daemon/client/daemon-client-transport.ts": {
+          "additions": 3,
+          "deletions": 1,
+          "accepted_lines": 3
+        },
+        "src/commands/interaction/runtime/settle.ts": {
+          "additions": 8,
+          "deletions": 1,
+          "accepted_lines": 8
+        },
+        "packages/platform-harmonyos/src/device-files.test.ts": {
+          "additions": 12,
+          "deletions": 2,
+          "accepted_lines": 12
+        },
+        "src/commands/interaction/metadata.ts": {
+          "additions": 2,
+          "deletions": 1,
+          "accepted_lines": 2
+        },
+        "scripts/layering/daemon-modularity.ts": {
+          "additions": 5,
+          "deletions": 2,
+          "accepted_lines": 2
+        },
+        "src/daemon/types.ts": {
+          "additions": 29,
+          "deletions": 6,
+          "accepted_lines": 23
+        },
+        "src/daemon/handlers/__tests__/find-ambiguous-match.acceptance.test.ts": {
+          "additions": 7,
+          "deletions": 6,
+          "accepted_lines": 5
+        },
+        "src/platforms/harmonyos/snapshot-freshness.ts": {
+          "additions": 55,
+          "deletions": 5,
+          "accepted_lines": 50
+        }
+      }
+    },
+    "69e1e2cff9d11443": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "965d4882-8a01-4cf1-980b-b1c74667ba3f",
+        "model": "glm-5.3"
+      },
+      "human_author": "赵桂雄",
+      "messages": [],
+      "total_additions": 3763,
+      "total_deletions": 319,
+      "accepted_lines": 5406,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        ".autopilot/project/dag.yaml": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        ".autopilot/knowledge/patterns.md": {
+          "additions": 8,
+          "accepted_lines": 8
+        },
+        "src/agent-device-client.ts": {
+          "additions": 16,
+          "accepted_lines": 16
+        },
+        "server.json": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 2
+        },
+        "packages/contracts/src/cli-flags.ts": {
+          "additions": 2,
+          "accepted_lines": 2
+        },
+        "src/__tests__/cli-client-commands.test.ts": {
+          "additions": 2,
+          "accepted_lines": 2
+        },
+        "src/mcp/__tests__/rules-three-surface-parity.test.ts": {
+          "additions": 73,
+          "deletions": 8,
+          "accepted_lines": 72
+        },
+        "src/commands/rules/output.ts": {
+          "additions": 50,
+          "deletions": 4,
+          "accepted_lines": 47
+        },
+        "src/core/rules/sync.ts": {
+          "additions": 422,
+          "deletions": 40,
+          "accepted_lines": 382
+        },
+        "src/core/rules/state-store.ts": {
+          "additions": 9,
+          "deletions": 2,
+          "accepted_lines": 9
+        },
+        "website/docs/docs/commands.md": {
+          "additions": 5,
+          "accepted_lines": 5
+        },
+        "src/commands/rules/cli.test.ts": {
+          "additions": 402,
+          "deletions": 36,
+          "accepted_lines": 368
+        },
+        "src/core/rules/reset.test.ts": {
+          "additions": 223,
+          "deletions": 1,
+          "accepted_lines": 222
+        },
+        "src/commands/rules/rules-update-reset-surface.acceptance.test.ts": {
+          "additions": 231,
+          "deletions": 3,
+          "accepted_lines": 228
+        },
+        "src/commands/rules/index.ts": {
+          "additions": 8,
+          "deletions": 5,
+          "accepted_lines": 8
+        },
+        "src/client/client-types.ts": {
+          "additions": 10,
+          "accepted_lines": 10
+        },
+        "src/commands/cli-grammar/flag-definitions-rules.ts": {
+          "additions": 14,
+          "deletions": 4,
+          "accepted_lines": 14
+        },
+        "src/core/rules/reset.ts": {
+          "additions": 87,
+          "deletions": 2,
+          "accepted_lines": 85
+        },
+        "src/commands/rules/update.ts": {
+          "additions": 55,
+          "deletions": 1,
+          "accepted_lines": 54
+        },
+        "src/__tests__/test-utils/index.ts": {
+          "additions": 7,
+          "accepted_lines": 7
+        },
+        "package.json": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "src/__tests__/test-utils/git-fixture.test.ts": {
+          "additions": 79,
+          "deletions": 2,
+          "accepted_lines": 77
+        },
+        "src/commands/rules/rules-reset.acceptance.test.ts": {
+          "additions": 249,
+          "deletions": 5,
+          "accepted_lines": 244
+        },
+        "src/commands/rules/rules-update-sync.acceptance.test.ts": {
+          "additions": 248,
+          "accepted_lines": 248
+        },
+        ".autopilot/project/tasks/004-rules-update-reset.handoff.md": {
+          "additions": 18,
+          "accepted_lines": 18
+        },
+        "src/core/rules/index.ts": {
+          "additions": 16,
+          "accepted_lines": 16
+        },
+        ".autopilot/knowledge/index.md": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "src/core/rules/git.ts": {
+          "additions": 179,
+          "deletions": 9,
+          "accepted_lines": 170
+        },
+        "src/core/rules/state-store.test.ts": {
+          "additions": 23,
+          "deletions": 6,
+          "accepted_lines": 17
+        },
+        "src/core/rules/sources-registry.test.ts": {
+          "additions": 19,
+          "accepted_lines": 19
+        },
+        "src/core/command-descriptor/registry.ts": {
+          "additions": 16,
+          "accepted_lines": 16
+        },
+        "src/core/rules/sources-registry.ts": {
+          "additions": 17,
+          "accepted_lines": 17
+        },
+        "AGENTS.md": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "src/commands/rules/reset.ts": {
+          "additions": 61,
+          "deletions": 6,
+          "accepted_lines": 55
+        },
+        "src/__tests__/test-utils/rules-git-fixture.ts": {
+          "additions": 89,
+          "accepted_lines": 89
+        },
+        "src/core/rules/sync.test.ts": {
+          "additions": 724,
+          "deletions": 177,
+          "accepted_lines": 547
+        },
+        "src/commands/rules/rules-update-filters.acceptance.test.ts": {
+          "additions": 290,
+          "accepted_lines": 290
+        },
+        "src/__tests__/test-utils/git-fixture.ts": {
+          "additions": 105,
+          "deletions": 3,
+          "accepted_lines": 102
+        }
+      }
+    },
+    "f036a9ce13df6224": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "da9ac19c-fb15-45ac-b1a3-9a52712d6084",
+        "model": "glm-5.2"
+      },
+      "human_author": "赵桂雄",
+      "messages": [],
+      "total_additions": 0,
+      "total_deletions": 0,
+      "accepted_lines": 6,
+      "overriden_lines": 0
+    }
+  }
+}

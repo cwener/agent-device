@@ -1,0 +1,57 @@
+AGENTS.md
+  69e1e2cff9d11443 88-93
+README.md
+  69e1e2cff9d11443 82-109
+CONTEXT.md
+  69e1e2cff9d11443 14,270-301
+CHANGELOG.md
+  69e1e2cff9d11443 3-16
+.autopilot/knowledge/patterns.md
+  69e1e2cff9d11443 55-56
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "1f76c02b7bad8faa4a54e633134d366091faf996",
+  "prompts": {
+    "69e1e2cff9d11443": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "965d4882-8a01-4cf1-980b-b1c74667ba3f",
+        "model": "glm-5.3"
+      },
+      "human_author": "赵桂雄",
+      "messages": [],
+      "total_additions": 84,
+      "total_deletions": 1,
+      "accepted_lines": 84,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "CONTEXT.md": {
+          "additions": 33,
+          "accepted_lines": 33
+        },
+        "README.md": {
+          "additions": 28,
+          "accepted_lines": 28
+        },
+        "AGENTS.md": {
+          "additions": 7,
+          "deletions": 1,
+          "accepted_lines": 6
+        },
+        ".autopilot/knowledge/patterns.md": {
+          "additions": 2,
+          "accepted_lines": 2
+        },
+        "CHANGELOG.md": {
+          "additions": 14,
+          "accepted_lines": 14
+        },
+        "src/core/rules/resolver.ts": {
+          "accepted_lines": 1
+        }
+      }
+    }
+  }
+}
