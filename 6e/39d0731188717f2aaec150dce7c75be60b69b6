@@ -1,0 +1,30 @@
+test/integration/provider-scenarios/android-world.ts
+  24fdf143cfc21c0c 800-803
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "6e39d0731188717f2aaec150dce7c75be60b69b6",
+  "prompts": {
+    "24fdf143cfc21c0c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0179c-68a5-7391-befa-d8dc4bb600d8",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "XieHaojie",
+      "messages": [],
+      "total_additions": 4,
+      "total_deletions": 1,
+      "accepted_lines": 4,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "test/integration/provider-scenarios/android-world.ts": {
+          "additions": 4,
+          "deletions": 1,
+          "accepted_lines": 4
+        }
+      }
+    }
+  }
+}
