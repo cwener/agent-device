@@ -1,0 +1,30 @@
+test/integration/provider-scenarios/daemon-transport.test.ts
+  24fdf143cfc21c0c 33,37,57-59,82
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "44ca2faa6aa3680f82ac3a2aab567096727528a0",
+  "prompts": {
+    "24fdf143cfc21c0c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0179c-68a5-7391-befa-d8dc4bb600d8",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "XieHaojie",
+      "messages": [],
+      "total_additions": 6,
+      "total_deletions": 6,
+      "accepted_lines": 6,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "test/integration/provider-scenarios/daemon-transport.test.ts": {
+          "additions": 6,
+          "deletions": 6,
+          "accepted_lines": 6
+        }
+      }
+    }
+  }
+}
