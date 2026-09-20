@@ -1,0 +1,76 @@
+packages/capture-kit/src/probe/hermes-cdp/hermes-cdp-connection.ts
+  13cca3f17721fab6 275-286,396-405
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "b8998f64e62b5884ad53e6ed2a1943a7a08fdf96",
+  "prompts": {
+    "13cca3f17721fab6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "a7def4ec-14bd-45e0-9f7d-04fdb7e29073",
+        "model": "deepseek-flash"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 285,
+      "total_deletions": 369,
+      "accepted_lines": 234,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "src/cli/parser/cli-help.ts": {
+          "additions": 29,
+          "deletions": 26,
+          "accepted_lines": 26
+        },
+        "src/cli/parser/__tests__/cli-help-topics.test.ts": {
+          "additions": 9,
+          "deletions": 4,
+          "accepted_lines": 8
+        },
+        "src/daemon/handlers/__tests__/session-probe.test.ts": {
+          "additions": 87,
+          "deletions": 160,
+          "accepted_lines": 87
+        },
+        "packages/contracts/src/probe.ts": {
+          "additions": 14,
+          "deletions": 2,
+          "accepted_lines": 14
+        },
+        "packages/contracts/src/probe-runtime-plan.test.ts": {
+          "additions": 11,
+          "deletions": 32,
+          "accepted_lines": 11
+        },
+        "packages/contracts/src/probe-runtime-plan.ts": {
+          "additions": 5,
+          "deletions": 25,
+          "accepted_lines": 5
+        },
+        "src/agent-device-client.ts": {
+          "deletions": 4
+        },
+        "packages/capture-kit/src/probe/hermes-cdp/hermes-cdp-connection.ts": {
+          "additions": 22,
+          "deletions": 2,
+          "accepted_lines": 22
+        },
+        "src/commands/probe/index.ts": {
+          "additions": 63,
+          "deletions": 88,
+          "accepted_lines": 16
+        },
+        "src/client/client-types.ts": {
+          "deletions": 2
+        },
+        "src/daemon/handlers/session-probe.ts": {
+          "additions": 45,
+          "deletions": 24,
+          "accepted_lines": 45
+        }
+      }
+    }
+  }
+}
