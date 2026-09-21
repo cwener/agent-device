@@ -1,0 +1,1671 @@
+src/commands/rn-debug/index.ts
+  06a5ea6f7ee00332 1-90
+src/commands/interaction/runtime/post-action-observation.test.ts
+  06a5ea6f7ee00332 94-97,110-112
+src/core/command-descriptor/__tests__/timeout-policy.test.ts
+  06a5ea6f7ee00332 106-115,173-174
+src/utils/__tests__/scroll-edge-state.acceptance.test.ts
+  06a5ea6f7ee00332 19
+src/core/command-descriptor/__tests__/parity.test.ts
+  06a5ea6f7ee00332 68-69,248-249
+src/commands/rules/index.test.ts
+  06a5ea6f7ee00332 1-364
+src/core/__tests__/batch.test.ts
+  06a5ea6f7ee00332 31-41
+src/daemon/handlers/system-surface-disclosure.ts
+  06a5ea6f7ee00332 4,19,25-28
+packages/contracts/src/facades/client.ts
+  06a5ea6f7ee00332 38,159
+src/commands/rn-debug/index.test.ts
+  06a5ea6f7ee00332 1-64
+src/daemon/request-router.ts
+  06a5ea6f7ee00332 17-21,100,131,161-173
+src/commands/interaction/metadata.ts
+  06a5ea6f7ee00332 72
+src/core/rules/errors.test.ts
+  06a5ea6f7ee00332 1-110
+src/daemon/handlers/session-inventory.ts
+  06a5ea6f7ee00332 4-7,23,29,109-137,144-156,158-173
+src/utils/__tests__/daemon-client-timeout-platform.test.ts
+  06a5ea6f7ee00332 3-6,36-40,104-107
+src/daemon/__tests__/session-owner-recycle.acceptance.test.ts
+  06a5ea6f7ee00332 61
+src/commands/rn-debug/rn-debug-parity.acceptance.test.ts
+  06a5ea6f7ee00332 1-470
+package.json
+  06a5ea6f7ee00332 3
+src/commands/interaction/runtime/selector-wait.ts
+  06a5ea6f7ee00332 205-211
+src/mcp/tool-result.ts
+  06a5ea6f7ee00332 24-41,48
+examples/sdk/client-session.ts
+  06a5ea6f7ee00332 23
+src/core/rules/verify.ts
+  06a5ea6f7ee00332 1-362
+.autopilot/project/tasks/008-rules-repo-template.handoff.md
+  06a5ea6f7ee00332 1-15
+packages/kernel/src/redaction.test.ts
+  06a5ea6f7ee00332 1-33
+src/commands/rules/run.ts
+  06a5ea6f7ee00332 1-102
+.autopilot/project/tasks/005-rules-distill.md
+  06a5ea6f7ee00332 1-30
+src/core/rules/verify.test.ts
+  06a5ea6f7ee00332 1-645
+src/daemon/__tests__/request-router-rules-run.test.ts
+  06a5ea6f7ee00332 1-123
+src/daemon/handlers/session-replay-runtime-plan.ts
+  06a5ea6f7ee00332 3,247-250,254-269
+src/commands/cli-grammar/flag-registry.ts
+  06a5ea6f7ee00332 3,13
+src/daemon/handlers/session-replay-runtime.ts
+  06a5ea6f7ee00332 2,12-13,17,20-23,34-35,39-42,46-47,50-77,79-187,190,205,209-211,223,231-235
+src/daemon/__tests__/session-selector.test.ts
+  06a5ea6f7ee00332 179-257
+.autopilot/project/tasks/007-rules-promote.handoff.md
+  06a5ea6f7ee00332 1-18
+src/commands/cli-grammar/flag-definitions-target.ts
+  06a5ea6f7ee00332 29,43
+src/commands/rules/list.ts
+  06a5ea6f7ee00332 1-55
+.autopilot/project/tasks/009-rules-docs-closeout.md
+  06a5ea6f7ee00332 1-25
+CONTEXT.md
+  06a5ea6f7ee00332 14,270-300
+src/core/__tests__/dispatch-resolve-fallback.test.ts
+  06a5ea6f7ee00332 1-155
+src/core/capabilities.ts
+  06a5ea6f7ee00332 62
+src/daemon/__tests__/session-request-event-log.acceptance.test.ts
+  06a5ea6f7ee00332 68-71,133,137
+docs/rules-repo-template/scripts/check.mjs
+  06a5ea6f7ee00332 1-312
+src/daemon/handlers/__tests__/find-ambiguous-match.acceptance.test.ts
+  06a5ea6f7ee00332 64-66
+src/daemon/handlers/__tests__/rules-run-router.acceptance.test.ts
+  06a5ea6f7ee00332 1-98
+src/daemon/handlers/__tests__/rules-verify-draft-track.acceptance.test.ts
+  06a5ea6f7ee00332 1-114
+src/commands/interaction/runtime/stable-capture-degrade.test.ts
+  06a5ea6f7ee00332 41
+src/daemon/__tests__/session-routing.test.ts
+  06a5ea6f7ee00332 6,114-171
+src/commands/rules/update.ts
+  06a5ea6f7ee00332 1-54
+src/daemon/handlers/__tests__/rules-run-errors.acceptance.test.ts
+  06a5ea6f7ee00332 1-139
+packages/kernel/src/device.ts
+  06a5ea6f7ee00332 287,290-294,321-326,330,336-379,461-469
+src/agent-device-client.ts
+  06a5ea6f7ee00332 2,83-93,105,168-180,229,241-248,406-475
+src/daemon/handlers/__tests__/rules-verify.acceptance.test.ts
+  06a5ea6f7ee00332 1-172
+packages/ad-script/src/index.ts
+  06a5ea6f7ee00332 103-105
+test/integration/provider-scenarios/web-desktop.test.ts
+  06a5ea6f7ee00332 24
+src/commands/rules/rules-promote-source-matrix.acceptance.test.ts
+  06a5ea6f7ee00332 1-197
+scripts/integration-progress-model.ts
+  06a5ea6f7ee00332 199,221-237,386-393,540-554,556-559
+src/commands/rules/rules-distill-three-surface.acceptance.test.ts
+  06a5ea6f7ee00332 1-112
+src/commands/rules/rules-list.acceptance.test.ts
+  06a5ea6f7ee00332 1-362
+src/commands/rules/rules-distill-guardrails.acceptance.test.ts
+  06a5ea6f7ee00332 1-336
+src/core/rules/reset.test.ts
+  06a5ea6f7ee00332 1-218
+packages/contracts/src/client-device-view.ts
+  06a5ea6f7ee00332 43-58
+.autopilot/knowledge/patterns.md
+  06a5ea6f7ee00332 18-94
+src/daemon/handlers/rules-verify.ts
+  06a5ea6f7ee00332 1-417
+src/commands/rn-debug/output.ts
+  06a5ea6f7ee00332 1-49
+server.json
+  06a5ea6f7ee00332 10,15
+src/__tests__/test-utils/git-fixture.ts
+  06a5ea6f7ee00332 1-101
+src/daemon/__tests__/page-health-guard-admission.test.ts
+  06a5ea6f7ee00332 7
+docs/rules-repo-template/README.md
+  06a5ea6f7ee00332 1-132
+src/commands/rules/distill.ts
+  06a5ea6f7ee00332 1-71
+src/daemon/handlers/__tests__/devices-advisory.test.ts
+  06a5ea6f7ee00332 1-99
+src/platforms/harmonyos/__tests__/rn-debug-platform.acceptance.test.ts
+  06a5ea6f7ee00332 1-292
+src/core/batch-policy.ts
+  06a5ea6f7ee00332 32-37
+src/daemon/session-routing.ts
+  06a5ea6f7ee00332 62-75
+src/commands/rules/rules-distill-fixture.ts
+  06a5ea6f7ee00332 1-203
+src/core/rules/rules-manifest.acceptance.test.ts
+  06a5ea6f7ee00332 1-220
+src/core/rules/rules-state-store.acceptance.test.ts
+  06a5ea6f7ee00332 1-116
+src/daemon/handlers/__tests__/rules-run.fixtures.ts
+  06a5ea6f7ee00332 1-184
+docs/rules-repo-template/rules/generic.navigation/back-to-root/manifest.json
+  06a5ea6f7ee00332 1-31
+docs/rules-repo-template/rules/android.system/permission-dialog/main.android.ad
+  06a5ea6f7ee00332 1-9
+src/__tests__/test-utils/property-arbitraries.ts
+  06a5ea6f7ee00332 444,447-454
+src/daemon/handlers/__tests__/rules-run.test.ts
+  06a5ea6f7ee00332 1-553
+src/daemon/session-namespace-hints.ts
+  06a5ea6f7ee00332 1-44
+.autopilot/project/tasks/001-rules-foundation.handoff.md
+  06a5ea6f7ee00332 1-19
+src/daemon/handlers/__tests__/readonly-ref-fallback.acceptance.test.ts
+  06a5ea6f7ee00332 47-48,56-57,169,434
+src/daemon/handlers/devices-advisory.ts
+  06a5ea6f7ee00332 1-32
+src/platforms/harmonyos/__tests__/snapshot-freshness.test.ts
+  06a5ea6f7ee00332 2,37-39
+src/platforms/harmonyos/__tests__/rn-debug-app-side.acceptance.test.ts
+  06a5ea6f7ee00332 1-234
+src/core/rules/distill.test.ts
+  06a5ea6f7ee00332 1-517
+src/commands/rules/rules-promote.fixtures.ts
+  06a5ea6f7ee00332 1-340
+docs/rules-repo-template/.github/workflows/ci.yml
+  06a5ea6f7ee00332 1-43
+.autopilot/project/tasks/001-rules-foundation.md
+  06a5ea6f7ee00332 1-31
+src/daemon/handlers/__tests__/rules-verify.fixtures.ts
+  06a5ea6f7ee00332 1-359
+docs/rules-repo-template/rules/android.settings/toggle-wifi/main.android.ad
+  06a5ea6f7ee00332 1-14
+.autopilot/project/tasks/003-rules-run.md
+  06a5ea6f7ee00332 1-28
+src/commands/rules/rules-promote-gates.acceptance.test.ts
+  06a5ea6f7ee00332 1-220
+src/daemon/handlers/rules-run.ts
+  06a5ea6f7ee00332 1-566
+src/platforms/harmonyos/__tests__/harmony-scroll-gestures.acceptance.test.ts
+  06a5ea6f7ee00332 72
+packages/contracts/src/client-system.ts
+  06a5ea6f7ee00332 80-86
+src/core/rules/catalog.test.ts
+  06a5ea6f7ee00332 1-342
+test/integration/provider-scenarios/remote-daemon-client.test.ts
+  06a5ea6f7ee00332 752
+src/commands/rules/rules-verify-three-surface.acceptance.test.ts
+  06a5ea6f7ee00332 1-165
+.autopilot/project/tasks/002-rules-cli-local.handoff.md
+  06a5ea6f7ee00332 1-19
+src/core/rules/promote.test.ts
+  06a5ea6f7ee00332 1-624
+.autopilot/project/tasks/002-rules-cli-local.md
+  06a5ea6f7ee00332 1-34
+src/platforms/harmonyos/snapshot.ts
+  06a5ea6f7ee00332 111
+src/mcp/__tests__/rules-three-surface-parity.test.ts
+  06a5ea6f7ee00332 1-466
+src/commands/rules/rules-run.acceptance.test.ts
+  06a5ea6f7ee00332 1-163
+src/core/rules/errors.ts
+  06a5ea6f7ee00332 1-133
+src/__tests__/rn-debug-three-surface-parity.test.ts
+  06a5ea6f7ee00332 1-143
+src/core/rules/ids.ts
+  06a5ea6f7ee00332 1-36
+src/daemon/handlers/__tests__/session-inventory-appleos.test.ts
+  06a5ea6f7ee00332 114-158
+CHANGELOG.md
+  06a5ea6f7ee00332 3-28
+src/commands/rules/rules-source.acceptance.test.ts
+  06a5ea6f7ee00332 1-216
+src/daemon/handlers/__tests__/rules-verify-migration.acceptance.test.ts
+  06a5ea6f7ee00332 1-171
+src/commands/cli-grammar/flag-definitions-rules.ts
+  06a5ea6f7ee00332 1-133
+.autopilot/project/tasks/004-rules-update-reset.md
+  06a5ea6f7ee00332 1-27
+src/core/rules/manifest.ts
+  06a5ea6f7ee00332 1-303
+src/core/command-descriptor/__tests__/scroll-back-timeout-policy.acceptance.test.ts
+  06a5ea6f7ee00332 24
+website/docs/docs/commands.md
+  06a5ea6f7ee00332 576-595,932-945,1214-1242
+src/core/__tests__/react-native-bundle-failure.test.ts
+  06a5ea6f7ee00332 37-40,48-51
+src/core/rules/sources-registry.ts
+  06a5ea6f7ee00332 1-280
+src/commands/rules/show.ts
+  06a5ea6f7ee00332 1-51
+.autopilot/project/tasks/006-rules-verify.md
+  06a5ea6f7ee00332 1-30
+src/commands/rules/rules-reset.acceptance.test.ts
+  06a5ea6f7ee00332 1-287
+src/platforms/harmonyos/rn-debug.ts
+  06a5ea6f7ee00332 1-130
+src/daemon/handlers/session-replay-runtime-session.ts
+  06a5ea6f7ee00332 2,220-253
+src/core/rules/git.ts
+  06a5ea6f7ee00332 1-362
+packages/ad-script/src/internal/__tests__/vars.test.ts
+  06a5ea6f7ee00332 84,90,92,94-99,108-123
+packages/contracts/src/rn-debug-protocol.ts
+  06a5ea6f7ee00332 1-290
+src/commands/rules/verify.ts
+  06a5ea6f7ee00332 1-97
+src/__tests__/rules-repo-template.test.ts
+  06a5ea6f7ee00332 1-328
+src/daemon/handlers/__tests__/find-default-action.acceptance.test.ts
+  06a5ea6f7ee00332 38,207-208
+src/daemon/request-handler-chain.ts
+  06a5ea6f7ee00332 73-76,203-213
+src/core/rules/sync.test.ts
+  06a5ea6f7ee00332 1-566
+fallow-baselines/health.json
+  06a5ea6f7ee00332 3-9,12-48,50-72,74-78,81-90,95,97-101,110,134,137-140,194-197,202,207-208,210-213,217-218,222,227,232,236-237,243-244,248,253-260,264-265,267-270,274,276,279,284,292-298,302-311,314,317,344-346,351,356-357,363,391,409,412-414,441-442,466,488,513-514,534,565,574-576,599,604,607-608,612,638,640-642,644-651,653,656-661,663-665,667,669,672-676,679-688,690-698,700-701,703-704,706-707,709-710,713
+src/core/rules/rules-resolver-layers.acceptance.test.ts
+  06a5ea6f7ee00332 1-259
+src/daemon/__tests__/session-snapshot.test.ts
+  06a5ea6f7ee00332 239-244,251-256,263-268,283-288,296-301
+src/core/rules/layout.ts
+  06a5ea6f7ee00332 1-119
+scripts/layering/package-boundaries.test.ts
+  06a5ea6f7ee00332 60
+src/core/rules/reset.ts
+  06a5ea6f7ee00332 1-84
+src/commands/rules/source.ts
+  06a5ea6f7ee00332 1-75
+src/utils/scroll-edge-state-pass-orchestration.test.ts
+  06a5ea6f7ee00332 372
+src/daemon/__tests__/request-router-session-namespace-hint.test.ts
+  06a5ea6f7ee00332 1-87
+packages/ad-script/src/internal/vars.ts
+  06a5ea6f7ee00332 20-27,56
+src/commands/capture/runtime/snapshot.ts
+  06a5ea6f7ee00332 96-99
+src/daemon/handlers/__tests__/rules-run.acceptance.test.ts
+  06a5ea6f7ee00332 1-129
+src/utils/__tests__/device.test.ts
+  06a5ea6f7ee00332 52-55,112,120,128-199,320-323
+src/core/__tests__/rn-debug-protocol.acceptance.test.ts
+  06a5ea6f7ee00332 1-365
+.autopilot/project/tasks/006-rules-verify.handoff.md
+  06a5ea6f7ee00332 1-18
+test/integration/ios-simulator-e2e/coverage-manifest.ts
+  06a5ea6f7ee00332 202-219
+src/commands/rules/rules-promote.acceptance.test.ts
+  06a5ea6f7ee00332 1-190
+README.md
+  06a5ea6f7ee00332 82-113
+src/mcp/mcp-output-schemas.ts
+  06a5ea6f7ee00332 23
+src/commands/rules/cli.test.ts
+  06a5ea6f7ee00332 1-1538
+src/daemon/__tests__/device-not-found-hints.test.ts
+  06a5ea6f7ee00332 1-108
+src/commands/rules/promote.ts
+  06a5ea6f7ee00332 1-74
+src/core/rules/ids.test.ts
+  06a5ea6f7ee00332 1-50
+.autopilot/project/tasks/007-rules-promote.md
+  06a5ea6f7ee00332 1-26
+src/commands/command-flags.ts
+  06a5ea6f7ee00332 6,14-29,144-147,173
+src/daemon/handlers/__tests__/rules-verify.coverage.ts
+  06a5ea6f7ee00332 1-16
+src/core/rules/rules-errors.acceptance.test.ts
+  06a5ea6f7ee00332 1-195
+src/commands/rules/rules-show.acceptance.test.ts
+  06a5ea6f7ee00332 1-253
+src/daemon/handlers/__tests__/find.test.ts
+  06a5ea6f7ee00332 48-50,177-198,200-205
+src/core/rules/rules-sources.acceptance.test.ts
+  06a5ea6f7ee00332 1-147
+src/utils/ax-digest.ts
+  06a5ea6f7ee00332 62
+.autopilot/project/tasks/005-rules-distill.handoff.md
+  06a5ea6f7ee00332 1-19
+src/commands/rules/rules-verify.acceptance.test.ts
+  06a5ea6f7ee00332 1-198
+src/daemon/handlers/session.ts
+  06a5ea6f7ee00332 30-31,541-542
+src/commands/rules/output.ts
+  06a5ea6f7ee00332 1-232
+src/cli/commands/connection-runtime.ts
+  06a5ea6f7ee00332 880
+.autopilot/project/tasks/003-rules-run.handoff.md
+  06a5ea6f7ee00332 1-19
+src/core/__tests__/capability-plugin-routing-parity.test.ts
+  06a5ea6f7ee00332 214,314
+src/__tests__/cli-find-help.acceptance.test.ts
+  06a5ea6f7ee00332 19-21,23-30
+src/commands/interaction/runtime/interactions.ts
+  06a5ea6f7ee00332 106-112
+src/commands/management/output.ts
+  06a5ea6f7ee00332 4,42-53
+src/core/rules/manifest.test.ts
+  06a5ea6f7ee00332 1-215
+src/commands/interaction/runtime/__tests__/stable-capture-settle.acceptance.test.ts
+  06a5ea6f7ee00332 16
+src/core/rules/state-store.ts
+  06a5ea6f7ee00332 1-170
+src/core/rules/rules-resolver.acceptance.test.ts
+  06a5ea6f7ee00332 1-252
+docs/rules-repo-template/CONTRIBUTING.md
+  06a5ea6f7ee00332 1-120
+src/commands/rules/reset.ts
+  06a5ea6f7ee00332 1-55
+src/commands/interaction/runtime/settle.test.ts
+  06a5ea6f7ee00332 170
+test/integration/provider-scenarios/ios-lifecycle.test.ts
+  06a5ea6f7ee00332 22
+src/core/rules/sync.ts
+  06a5ea6f7ee00332 1-390
+src/commands/rules/rules-distill.acceptance.test.ts
+  06a5ea6f7ee00332 1-277
+src/core/rules/index.ts
+  06a5ea6f7ee00332 1-155
+src/platforms/harmonyos/__tests__/snapshot-focus-page.test.ts
+  06a5ea6f7ee00332 3,42-47,68-71,81-88,105-108
+.autopilot/knowledge/index.md
+  06a5ea6f7ee00332 6-14
+src/commands/interaction/index.ts
+  06a5ea6f7ee00332 61
+src/commands/rules/rules-update-filters.acceptance.test.ts
+  06a5ea6f7ee00332 1-334
+src/commands/rules/index.ts
+  06a5ea6f7ee00332 1-37
+src/daemon/handlers/response.ts
+  06a5ea6f7ee00332 9-30
+src/commands/rn-debug/rn-debug-facet.acceptance.test.ts
+  06a5ea6f7ee00332 1-430
+src/__tests__/test-utils/index.ts
+  06a5ea6f7ee00332 33-39
+packages/contracts/src/client-request.ts
+  06a5ea6f7ee00332 82-89
+docs/rules-repo-template/rules/android.settings/toggle-wifi/manifest.json
+  06a5ea6f7ee00332 1-30
+packages/contracts/package.json
+  06a5ea6f7ee00332 74-77
+src/commands/management/output.test.ts
+  06a5ea6f7ee00332 294-352
+src/__tests__/remote-connection.test.ts
+  06a5ea6f7ee00332 90-103,115,738-751
+src/daemon/handlers/__tests__/rules-verify-errors.acceptance.test.ts
+  06a5ea6f7ee00332 1-246
+src/__tests__/test-utils/rules-git-fixture.ts
+  06a5ea6f7ee00332 1-89
+src/platforms/harmonyos/__tests__/rn-debug.test.ts
+  06a5ea6f7ee00332 1-234
+src/platforms/harmonyos/hdc.ts
+  06a5ea6f7ee00332 25-33,35-36,38,40-41,51,59-70,72
+src/__tests__/rules-repo-template.acceptance.test.ts
+  06a5ea6f7ee00332 1-338
+src/__tests__/cli-client-commands.test.ts
+  06a5ea6f7ee00332 1155,1196-1211
+src/daemon/handlers/__tests__/session-open-dead-owner-reclaim.test.ts
+  06a5ea6f7ee00332 31-34
+src/client/client-types.ts
+  06a5ea6f7ee00332 56,119,161-176,202-218,220-234,256,294,336-381
+src/daemon/handlers/__tests__/rules-verify.test.ts
+  06a5ea6f7ee00332 1-698
+.autopilot/project/tasks/008-rules-repo-template.md
+  06a5ea6f7ee00332 1-25
+src/daemon/handlers/interaction.ts
+  06a5ea6f7ee00332 13
+packages/contracts/src/rn-debug-protocol.test.ts
+  06a5ea6f7ee00332 1-386
+src/cli.ts
+  06a5ea6f7ee00332 572-630
+src/core/rules/resolver.ts
+  06a5ea6f7ee00332 1-226
+src/core/rules/rules-ids.acceptance.test.ts
+  06a5ea6f7ee00332 1-44
+.autopilot/project/design.md
+  06a5ea6f7ee00332 1-173
+src/daemon/request-generic-dispatch.ts
+  06a5ea6f7ee00332 29
+src/__tests__/test-utils/git-fixture.test.ts
+  06a5ea6f7ee00332 1-82
+packages/contracts/src/cli-flags.ts
+  06a5ea6f7ee00332 85-90,246-288
+src/daemon/device-not-found-hints.ts
+  06a5ea6f7ee00332 1-58
+src/commands/rules/rules-update-reset-surface.acceptance.test.ts
+  06a5ea6f7ee00332 1-247
+src/core/rules/distill-rewrite.ts
+  06a5ea6f7ee00332 1-272
+src/core/rules/distill.ts
+  06a5ea6f7ee00332 1-370
+src/core/rules/resolver.test.ts
+  06a5ea6f7ee00332 1-298
+src/daemon/settle-ref-pins.ts
+  06a5ea6f7ee00332 44
+src/core/rules/state-store.test.ts
+  06a5ea6f7ee00332 1-139
+src/daemon/handlers/rn-debug.ts
+  06a5ea6f7ee00332 1-133
+.autopilot/project/tasks/004-rules-update-reset.handoff.md
+  06a5ea6f7ee00332 1-18
+src/mcp/__tests__/command-tools-parity.test.ts
+  06a5ea6f7ee00332 26-37
+src/daemon/route-owner-files.ts
+  06a5ea6f7ee00332 25
+test/integration/provider-scenarios/android-lifecycle.test.ts
+  06a5ea6f7ee00332 468,476
+src/core/rules/promote.ts
+  06a5ea6f7ee00332 1-509
+src/commands/cli-grammar/flag-definitions-workflow.ts
+  06a5ea6f7ee00332 283-302
+src/commands/interaction/runtime/post-action-observation.ts
+  06a5ea6f7ee00332 261-265
+src/daemon/handlers/__tests__/rules-run-draft.acceptance.test.ts
+  06a5ea6f7ee00332 1-82
+AGENTS.md
+  06a5ea6f7ee00332 76-93,114-117
+docs/rules-repo-template/rules/generic.navigation/back-to-root/main.ad
+  06a5ea6f7ee00332 1-7
+src/daemon/__tests__/session-namespace-hints.test.ts
+  06a5ea6f7ee00332 1-149
+src/daemon/handlers/__tests__/rules-run-fallback.acceptance.test.ts
+  06a5ea6f7ee00332 1-203
+test/integration/provider-scenarios/settle-observation.test.ts
+  06a5ea6f7ee00332 433-438
+src/daemon/handlers/__tests__/rn-debug.test.ts
+  06a5ea6f7ee00332 1-420
+src/daemon/server/daemon-runtime.ts
+  06a5ea6f7ee00332 222,277-282,404
+src/core/rules/sources-registry.test.ts
+  06a5ea6f7ee00332 1-248
+test/integration/provider-scenarios/linux-desktop.test.ts
+  06a5ea6f7ee00332 22
+docs/rules-repo-template/rules/android.system/permission-dialog/manifest.json
+  06a5ea6f7ee00332 1-31
+src/commands/command-input.ts
+  06a5ea6f7ee00332 620-623,625-628
+src/core/dispatch-resolve.ts
+  06a5ea6f7ee00332 10,203-240,280-295
+src/daemon/__tests__/settle-ref-pins.test.ts
+  06a5ea6f7ee00332 15-22
+src/core/rules/catalog.ts
+  06a5ea6f7ee00332 1-323
+src/daemon/harmony-snapshot-freshness.ts
+  06a5ea6f7ee00332 40-42,72-74
+src/commands/rules/rules-executor.acceptance.test.ts
+  06a5ea6f7ee00332 1-305
+.autopilot/project/dag.yaml
+  06a5ea6f7ee00332 1-39
+src/commands/rules/rules-promote-git-flow.acceptance.test.ts
+  06a5ea6f7ee00332 1-190
+src/daemon/handlers/__tests__/rules-run.coverage.ts
+  06a5ea6f7ee00332 1-15
+src/core/command-descriptor/registry.ts
+  06a5ea6f7ee00332 997-1019,1512-1592
+src/daemon/__tests__/page-health-guard.test.ts
+  06a5ea6f7ee00332 110
+test/integration/android-emulator-e2e/coverage-manifest.ts
+  06a5ea6f7ee00332 7-8,191-201
+src/commands/rules/rules-update-sync.acceptance.test.ts
+  06a5ea6f7ee00332 1-264
+src/daemon/session-selector.ts
+  06a5ea6f7ee00332 8,70,100-116
+src/daemon/__tests__/request-router-rules-verify.test.ts
+  06a5ea6f7ee00332 1-137
+src/daemon/handlers/__tests__/rules-verify-show.acceptance.test.ts
+  06a5ea6f7ee00332 1-136
+src/core/rules/layout.test.ts
+  06a5ea6f7ee00332 1-40
+fallow-baselines/dead-code.json
+  06a5ea6f7ee00332 2-95,113-115
+packages/kernel/src/redaction.ts
+  06a5ea6f7ee00332 8-12,56-58
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "7bc8ddfb9017c90f37e67edf434c88d307f31faf",
+  "prompts": {
+    "06a5ea6f7ee00332": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "a959fc21-2bfe-424c-949d-3ac50e5e537b",
+        "model": "deepseek-flash"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 31439,
+      "total_deletions": 569,
+      "accepted_lines": 31439,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "src/daemon/__tests__/device-not-found-hints.test.ts": {
+          "additions": 108,
+          "accepted_lines": 108
+        },
+        "src/core/command-descriptor/__tests__/timeout-policy.test.ts": {
+          "additions": 12,
+          "deletions": 5,
+          "accepted_lines": 12
+        },
+        "src/platforms/harmonyos/snapshot.ts": {
+          "additions": 1,
+          "deletions": 3,
+          "accepted_lines": 1
+        },
+        "src/daemon/handlers/session-replay-runtime-plan.ts": {
+          "additions": 23,
+          "accepted_lines": 23
+        },
+        "src/daemon/request-handler-chain.ts": {
+          "additions": 19,
+          "accepted_lines": 19
+        },
+        "src/commands/cli-grammar/flag-definitions-workflow.ts": {
+          "additions": 21,
+          "accepted_lines": 21
+        },
+        "src/commands/interaction/runtime/settle.test.ts": {
+          "additions": 1,
+          "deletions": 4,
+          "accepted_lines": 1
+        },
+        "docs/rules-repo-template/rules/android.system/permission-dialog/manifest.json": {
+          "additions": 31,
+          "accepted_lines": 31
+        },
+        "src/commands/rules/rules-promote.fixtures.ts": {
+          "additions": 340,
+          "accepted_lines": 340
+        },
+        "src/platforms/harmonyos/rn-debug.ts": {
+          "additions": 130,
+          "accepted_lines": 130
+        },
+        "src/utils/__tests__/daemon-client-timeout-platform.test.ts": {
+          "additions": 13,
+          "deletions": 7,
+          "accepted_lines": 13
+        },
+        "src/core/rules/distill-rewrite.ts": {
+          "additions": 272,
+          "accepted_lines": 272
+        },
+        "src/daemon/handlers/__tests__/rules-run-errors.acceptance.test.ts": {
+          "additions": 139,
+          "accepted_lines": 139
+        },
+        "packages/contracts/src/client-device-view.ts": {
+          "additions": 16,
+          "accepted_lines": 16
+        },
+        "src/core/rules/index.ts": {
+          "additions": 155,
+          "accepted_lines": 155
+        },
+        "src/daemon/__tests__/session-selector.test.ts": {
+          "additions": 79,
+          "accepted_lines": 79
+        },
+        "src/core/rules/promote.test.ts": {
+          "additions": 624,
+          "accepted_lines": 624
+        },
+        "src/core/rules/layout.ts": {
+          "additions": 119,
+          "accepted_lines": 119
+        },
+        "packages/contracts/src/cli-flags.ts": {
+          "additions": 49,
+          "accepted_lines": 49
+        },
+        "src/daemon/handlers/__tests__/rules-verify.test.ts": {
+          "additions": 698,
+          "accepted_lines": 698
+        },
+        "src/daemon/handlers/__tests__/find-ambiguous-match.acceptance.test.ts": {
+          "additions": 3,
+          "deletions": 3,
+          "accepted_lines": 3
+        },
+        "src/core/rules/rules-sources.acceptance.test.ts": {
+          "additions": 147,
+          "accepted_lines": 147
+        },
+        "docs/rules-repo-template/CONTRIBUTING.md": {
+          "additions": 120,
+          "accepted_lines": 120
+        },
+        "src/platforms/harmonyos/__tests__/snapshot-freshness.test.ts": {
+          "additions": 4,
+          "deletions": 5,
+          "accepted_lines": 4
+        },
+        "src/daemon/handlers/__tests__/rules-run-router.acceptance.test.ts": {
+          "additions": 98,
+          "accepted_lines": 98
+        },
+        "src/core/rules/state-store.ts": {
+          "additions": 170,
+          "accepted_lines": 170
+        },
+        "src/core/__tests__/batch.test.ts": {
+          "additions": 11,
+          "accepted_lines": 11
+        },
+        "src/commands/rn-debug/index.ts": {
+          "additions": 90,
+          "accepted_lines": 90
+        },
+        "src/commands/rules/rules-update-filters.acceptance.test.ts": {
+          "additions": 334,
+          "accepted_lines": 334
+        },
+        "src/commands/rn-debug/rn-debug-parity.acceptance.test.ts": {
+          "additions": 470,
+          "accepted_lines": 470
+        },
+        ".autopilot/project/tasks/008-rules-repo-template.handoff.md": {
+          "additions": 15,
+          "accepted_lines": 15
+        },
+        "src/daemon/handlers/__tests__/rules-run.coverage.ts": {
+          "additions": 15,
+          "accepted_lines": 15
+        },
+        "src/commands/management/output.ts": {
+          "additions": 13,
+          "deletions": 3,
+          "accepted_lines": 13
+        },
+        "src/daemon/__tests__/session-namespace-hints.test.ts": {
+          "additions": 149,
+          "accepted_lines": 149
+        },
+        "src/commands/rules/update.ts": {
+          "additions": 54,
+          "accepted_lines": 54
+        },
+        "src/commands/interaction/metadata.ts": {
+          "additions": 1,
+          "deletions": 2,
+          "accepted_lines": 1
+        },
+        "src/daemon/__tests__/request-router-rules-run.test.ts": {
+          "additions": 123,
+          "accepted_lines": 123
+        },
+        ".autopilot/project/tasks/003-rules-run.md": {
+          "additions": 28,
+          "accepted_lines": 28
+        },
+        "src/platforms/harmonyos/__tests__/rn-debug-app-side.acceptance.test.ts": {
+          "additions": 234,
+          "accepted_lines": 234
+        },
+        "packages/kernel/src/device.ts": {
+          "additions": 67,
+          "deletions": 6,
+          "accepted_lines": 67
+        },
+        "src/client/client-types.ts": {
+          "additions": 100,
+          "deletions": 2,
+          "accepted_lines": 100
+        },
+        "src/core/command-descriptor/registry.ts": {
+          "additions": 106,
+          "accepted_lines": 106
+        },
+        "src/core/capabilities.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "src/daemon/handlers/rules-verify.ts": {
+          "additions": 417,
+          "accepted_lines": 417
+        },
+        "src/daemon/__tests__/page-health-guard-admission.test.ts": {
+          "additions": 1,
+          "deletions": 4,
+          "accepted_lines": 1
+        },
+        "src/core/rules/manifest.test.ts": {
+          "additions": 215,
+          "accepted_lines": 215
+        },
+        "src/commands/rules/rules-executor.acceptance.test.ts": {
+          "additions": 305,
+          "accepted_lines": 305
+        },
+        "src/commands/rules/cli.test.ts": {
+          "additions": 1538,
+          "accepted_lines": 1538
+        },
+        ".autopilot/project/tasks/006-rules-verify.md": {
+          "additions": 30,
+          "accepted_lines": 30
+        },
+        "src/core/rules/rules-resolver.acceptance.test.ts": {
+          "additions": 252,
+          "accepted_lines": 252
+        },
+        "src/core/rules/sources-registry.ts": {
+          "additions": 280,
+          "accepted_lines": 280
+        },
+        "src/platforms/harmonyos/__tests__/snapshot-focus-page.test.ts": {
+          "additions": 23,
+          "deletions": 11,
+          "accepted_lines": 23
+        },
+        "src/core/rules/sources-registry.test.ts": {
+          "additions": 248,
+          "accepted_lines": 248
+        },
+        "src/daemon/handlers/__tests__/find-default-action.acceptance.test.ts": {
+          "additions": 3,
+          "deletions": 6,
+          "accepted_lines": 3
+        },
+        "src/daemon/handlers/__tests__/rn-debug.test.ts": {
+          "additions": 420,
+          "accepted_lines": 420
+        },
+        "src/core/rules/ids.test.ts": {
+          "additions": 50,
+          "accepted_lines": 50
+        },
+        "src/__tests__/cli-find-help.acceptance.test.ts": {
+          "additions": 11,
+          "deletions": 5,
+          "accepted_lines": 11
+        },
+        "src/__tests__/test-utils/property-arbitraries.ts": {
+          "additions": 9,
+          "accepted_lines": 9
+        },
+        "src/core/rules/distill.ts": {
+          "additions": 370,
+          "accepted_lines": 370
+        },
+        "src/core/rules/rules-manifest.acceptance.test.ts": {
+          "additions": 220,
+          "accepted_lines": 220
+        },
+        "test/integration/provider-scenarios/remote-daemon-client.test.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "src/daemon/handlers/session-inventory.ts": {
+          "additions": 65,
+          "deletions": 10,
+          "accepted_lines": 65
+        },
+        ".autopilot/project/tasks/006-rules-verify.handoff.md": {
+          "additions": 18,
+          "accepted_lines": 18
+        },
+        "src/core/rules/ids.ts": {
+          "additions": 36,
+          "accepted_lines": 36
+        },
+        "src/commands/rules/output.ts": {
+          "additions": 232,
+          "accepted_lines": 232
+        },
+        "src/daemon/handlers/__tests__/readonly-ref-fallback.acceptance.test.ts": {
+          "additions": 6,
+          "deletions": 10,
+          "accepted_lines": 6
+        },
+        "src/daemon/handlers/__tests__/rules-verify-show.acceptance.test.ts": {
+          "additions": 136,
+          "accepted_lines": 136
+        },
+        ".autopilot/project/tasks/009-rules-docs-closeout.md": {
+          "additions": 25,
+          "accepted_lines": 25
+        },
+        ".autopilot/knowledge/patterns.md": {
+          "additions": 77,
+          "accepted_lines": 77
+        },
+        "src/daemon/handlers/session-replay-runtime.ts": {
+          "additions": 166,
+          "deletions": 121,
+          "accepted_lines": 166
+        },
+        "src/daemon/handlers/__tests__/rules-verify.acceptance.test.ts": {
+          "additions": 172,
+          "accepted_lines": 172
+        },
+        "src/core/rules/verify.ts": {
+          "additions": 362,
+          "accepted_lines": 362
+        },
+        "src/daemon/session-routing.ts": {
+          "additions": 14,
+          "accepted_lines": 14
+        },
+        "src/commands/rules/rules-distill-fixture.ts": {
+          "additions": 203,
+          "accepted_lines": 203
+        },
+        "src/daemon/handlers/response.ts": {
+          "additions": 22,
+          "accepted_lines": 22
+        },
+        "src/daemon/__tests__/session-snapshot.test.ts": {
+          "additions": 30,
+          "deletions": 5,
+          "accepted_lines": 30
+        },
+        "src/daemon/handlers/__tests__/rules-run.test.ts": {
+          "additions": 553,
+          "accepted_lines": 553
+        },
+        "src/daemon/__tests__/request-router-rules-verify.test.ts": {
+          "additions": 137,
+          "accepted_lines": 137
+        },
+        ".autopilot/project/design.md": {
+          "additions": 173,
+          "accepted_lines": 173
+        },
+        "src/core/rules/distill.test.ts": {
+          "additions": 517,
+          "accepted_lines": 517
+        },
+        "fallow-baselines/dead-code.json": {
+          "additions": 97,
+          "deletions": 4,
+          "accepted_lines": 97
+        },
+        "src/cli.ts": {
+          "additions": 59,
+          "deletions": 1,
+          "accepted_lines": 59
+        },
+        "src/commands/rules/rules-promote-git-flow.acceptance.test.ts": {
+          "additions": 190,
+          "accepted_lines": 190
+        },
+        "packages/contracts/src/facades/client.ts": {
+          "additions": 2,
+          "accepted_lines": 2
+        },
+        "src/commands/interaction/runtime/__tests__/stable-capture-settle.acceptance.test.ts": {
+          "additions": 1,
+          "deletions": 4,
+          "accepted_lines": 1
+        },
+        "src/daemon/handlers/interaction.ts": {
+          "additions": 1,
+          "deletions": 4,
+          "accepted_lines": 1
+        },
+        "src/daemon/handlers/__tests__/rules-verify-errors.acceptance.test.ts": {
+          "additions": 246,
+          "accepted_lines": 246
+        },
+        "src/daemon/handlers/__tests__/find.test.ts": {
+          "additions": 31,
+          "deletions": 31,
+          "accepted_lines": 31
+        },
+        "src/daemon/handlers/__tests__/rules-verify.coverage.ts": {
+          "additions": 16,
+          "accepted_lines": 16
+        },
+        "src/core/command-descriptor/__tests__/scroll-back-timeout-policy.acceptance.test.ts": {
+          "additions": 1,
+          "deletions": 3,
+          "accepted_lines": 1
+        },
+        "test/integration/provider-scenarios/settle-observation.test.ts": {
+          "additions": 6,
+          "deletions": 1,
+          "accepted_lines": 6
+        },
+        ".autopilot/project/tasks/007-rules-promote.md": {
+          "additions": 26,
+          "accepted_lines": 26
+        },
+        "src/__tests__/rules-repo-template.test.ts": {
+          "additions": 328,
+          "accepted_lines": 328
+        },
+        "src/core/rules/promote.ts": {
+          "additions": 509,
+          "accepted_lines": 509
+        },
+        "src/commands/rn-debug/index.test.ts": {
+          "additions": 64,
+          "accepted_lines": 64
+        },
+        "src/daemon/device-not-found-hints.ts": {
+          "additions": 58,
+          "accepted_lines": 58
+        },
+        "packages/ad-script/src/index.ts": {
+          "additions": 3,
+          "accepted_lines": 3
+        },
+        "src/commands/rules/rules-source.acceptance.test.ts": {
+          "additions": 216,
+          "accepted_lines": 216
+        },
+        "src/commands/rules/rules-distill.acceptance.test.ts": {
+          "additions": 277,
+          "accepted_lines": 277
+        },
+        "src/core/command-descriptor/__tests__/parity.test.ts": {
+          "additions": 4,
+          "accepted_lines": 4
+        },
+        "src/core/dispatch-resolve.ts": {
+          "additions": 55,
+          "deletions": 4,
+          "accepted_lines": 55
+        },
+        "src/agent-device-client.ts": {
+          "additions": 107,
+          "deletions": 1,
+          "accepted_lines": 107
+        },
+        "src/__tests__/remote-connection.test.ts": {
+          "additions": 29,
+          "deletions": 24,
+          "accepted_lines": 29
+        },
+        "src/core/rules/git.ts": {
+          "additions": 362,
+          "accepted_lines": 362
+        },
+        ".autopilot/project/dag.yaml": {
+          "additions": 39,
+          "accepted_lines": 39
+        },
+        "src/commands/rules/run.ts": {
+          "additions": 102,
+          "accepted_lines": 102
+        },
+        "src/cli/commands/connection-runtime.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "website/docs/docs/commands.md": {
+          "additions": 65,
+          "accepted_lines": 65
+        },
+        "src/commands/rules/rules-show.acceptance.test.ts": {
+          "additions": 253,
+          "accepted_lines": 253
+        },
+        "test/integration/ios-simulator-e2e/coverage-manifest.ts": {
+          "additions": 18,
+          "accepted_lines": 18
+        },
+        "src/core/rules/reset.ts": {
+          "additions": 84,
+          "accepted_lines": 84
+        },
+        "test/integration/provider-scenarios/linux-desktop.test.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "src/core/__tests__/capability-plugin-routing-parity.test.ts": {
+          "additions": 2,
+          "accepted_lines": 2
+        },
+        "src/core/rules/rules-errors.acceptance.test.ts": {
+          "additions": 195,
+          "accepted_lines": 195
+        },
+        "docs/rules-repo-template/rules/android.system/permission-dialog/main.android.ad": {
+          "additions": 9,
+          "accepted_lines": 9
+        },
+        "src/daemon/session-namespace-hints.ts": {
+          "additions": 44,
+          "accepted_lines": 44
+        },
+        "src/mcp/tool-result.ts": {
+          "additions": 19,
+          "deletions": 3,
+          "accepted_lines": 19
+        },
+        "src/commands/rn-debug/output.ts": {
+          "additions": 49,
+          "accepted_lines": 49
+        },
+        "src/__tests__/test-utils/git-fixture.ts": {
+          "additions": 101,
+          "accepted_lines": 101
+        },
+        "src/core/rules/layout.test.ts": {
+          "additions": 40,
+          "accepted_lines": 40
+        },
+        "src/utils/scroll-edge-state-pass-orchestration.test.ts": {
+          "additions": 1,
+          "deletions": 2,
+          "accepted_lines": 1
+        },
+        "CHANGELOG.md": {
+          "additions": 26,
+          "accepted_lines": 26
+        },
+        "src/daemon/handlers/__tests__/rules-run-draft.acceptance.test.ts": {
+          "additions": 82,
+          "accepted_lines": 82
+        },
+        "src/core/rules/resolver.ts": {
+          "additions": 226,
+          "accepted_lines": 226
+        },
+        "src/commands/rules/rules-update-reset-surface.acceptance.test.ts": {
+          "additions": 247,
+          "accepted_lines": 247
+        },
+        "src/daemon/harmony-snapshot-freshness.ts": {
+          "additions": 6,
+          "deletions": 2,
+          "accepted_lines": 6
+        },
+        "packages/contracts/src/rn-debug-protocol.ts": {
+          "additions": 290,
+          "accepted_lines": 290
+        },
+        "packages/kernel/src/redaction.test.ts": {
+          "additions": 33,
+          "accepted_lines": 33
+        },
+        "src/core/rules/rules-resolver-layers.acceptance.test.ts": {
+          "additions": 259,
+          "accepted_lines": 259
+        },
+        "src/commands/rules/verify.ts": {
+          "additions": 97,
+          "accepted_lines": 97
+        },
+        "src/commands/rules/index.ts": {
+          "additions": 37,
+          "accepted_lines": 37
+        },
+        "src/daemon/handlers/__tests__/rules-run.acceptance.test.ts": {
+          "additions": 129,
+          "accepted_lines": 129
+        },
+        "src/commands/rules/rules-list.acceptance.test.ts": {
+          "additions": 362,
+          "accepted_lines": 362
+        },
+        "src/__tests__/rules-repo-template.acceptance.test.ts": {
+          "additions": 338,
+          "accepted_lines": 338
+        },
+        "src/commands/rules/show.ts": {
+          "additions": 51,
+          "accepted_lines": 51
+        },
+        "src/commands/rules/rules-update-sync.acceptance.test.ts": {
+          "additions": 264,
+          "accepted_lines": 264
+        },
+        "src/daemon/handlers/__tests__/rules-run.fixtures.ts": {
+          "additions": 184,
+          "accepted_lines": 184
+        },
+        "test/integration/provider-scenarios/web-desktop.test.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "server.json": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 2
+        },
+        "src/core/rules/verify.test.ts": {
+          "additions": 645,
+          "accepted_lines": 645
+        },
+        "src/commands/cli-grammar/flag-registry.ts": {
+          "additions": 2,
+          "accepted_lines": 2
+        },
+        "src/commands/rules/rules-run.acceptance.test.ts": {
+          "additions": 163,
+          "accepted_lines": 163
+        },
+        "src/core/rules/resolver.test.ts": {
+          "additions": 298,
+          "accepted_lines": 298
+        },
+        "README.md": {
+          "additions": 32,
+          "accepted_lines": 32
+        },
+        "src/daemon/__tests__/session-routing.test.ts": {
+          "additions": 60,
+          "deletions": 1,
+          "accepted_lines": 60
+        },
+        "src/platforms/harmonyos/__tests__/rn-debug-platform.acceptance.test.ts": {
+          "additions": 292,
+          "accepted_lines": 292
+        },
+        "src/core/rules/errors.ts": {
+          "additions": 133,
+          "accepted_lines": 133
+        },
+        "src/daemon/handlers/__tests__/session-inventory-appleos.test.ts": {
+          "additions": 45,
+          "accepted_lines": 45
+        },
+        "src/utils/ax-digest.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "src/commands/rules/distill.ts": {
+          "additions": 71,
+          "accepted_lines": 71
+        },
+        "packages/contracts/src/client-system.ts": {
+          "additions": 7,
+          "accepted_lines": 7
+        },
+        "src/daemon/server/daemon-runtime.ts": {
+          "additions": 8,
+          "deletions": 1,
+          "accepted_lines": 8
+        },
+        "fallow-baselines/health.json": {
+          "additions": 259,
+          "deletions": 165,
+          "accepted_lines": 259
+        },
+        "package.json": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        ".autopilot/project/tasks/005-rules-distill.md": {
+          "additions": 30,
+          "accepted_lines": 30
+        },
+        "src/commands/cli-grammar/flag-definitions-target.ts": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 2
+        },
+        "src/daemon/__tests__/settle-ref-pins.test.ts": {
+          "additions": 8,
+          "deletions": 1,
+          "accepted_lines": 8
+        },
+        "src/daemon/__tests__/page-health-guard.test.ts": {
+          "additions": 1,
+          "deletions": 4,
+          "accepted_lines": 1
+        },
+        "src/commands/management/output.test.ts": {
+          "additions": 59,
+          "accepted_lines": 59
+        },
+        "src/core/__tests__/react-native-bundle-failure.test.ts": {
+          "additions": 8,
+          "deletions": 2,
+          "accepted_lines": 8
+        },
+        "src/mcp/__tests__/command-tools-parity.test.ts": {
+          "additions": 12,
+          "deletions": 10,
+          "accepted_lines": 12
+        },
+        "src/daemon/handlers/__tests__/rules-verify-draft-track.acceptance.test.ts": {
+          "additions": 114,
+          "accepted_lines": 114
+        },
+        "src/commands/capture/runtime/snapshot.ts": {
+          "additions": 4,
+          "deletions": 1,
+          "accepted_lines": 4
+        },
+        "docs/rules-repo-template/rules/android.settings/toggle-wifi/manifest.json": {
+          "additions": 30,
+          "accepted_lines": 30
+        },
+        "src/mcp/mcp-output-schemas.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "src/__tests__/test-utils/git-fixture.test.ts": {
+          "additions": 82,
+          "accepted_lines": 82
+        },
+        "packages/ad-script/src/internal/vars.ts": {
+          "additions": 9,
+          "accepted_lines": 9
+        },
+        "src/daemon/settle-ref-pins.ts": {
+          "additions": 1,
+          "deletions": 4,
+          "accepted_lines": 1
+        },
+        "src/commands/interaction/runtime/interactions.ts": {
+          "additions": 7,
+          "deletions": 1,
+          "accepted_lines": 7
+        },
+        "src/commands/rules/rules-distill-guardrails.acceptance.test.ts": {
+          "additions": 336,
+          "accepted_lines": 336
+        },
+        "src/core/batch-policy.ts": {
+          "additions": 6,
+          "deletions": 1,
+          "accepted_lines": 6
+        },
+        "docs/rules-repo-template/.github/workflows/ci.yml": {
+          "additions": 43,
+          "accepted_lines": 43
+        },
+        "src/commands/rules/list.ts": {
+          "additions": 55,
+          "accepted_lines": 55
+        },
+        ".autopilot/project/tasks/001-rules-foundation.handoff.md": {
+          "additions": 19,
+          "accepted_lines": 19
+        },
+        "src/commands/interaction/index.ts": {
+          "additions": 1,
+          "deletions": 2,
+          "accepted_lines": 1
+        },
+        "src/commands/rules/rules-promote-gates.acceptance.test.ts": {
+          "additions": 220,
+          "accepted_lines": 220
+        },
+        "docs/rules-repo-template/rules/android.settings/toggle-wifi/main.android.ad": {
+          "additions": 14,
+          "accepted_lines": 14
+        },
+        "src/commands/command-flags.ts": {
+          "additions": 22,
+          "accepted_lines": 22
+        },
+        ".autopilot/project/tasks/008-rules-repo-template.md": {
+          "additions": 25,
+          "accepted_lines": 25
+        },
+        "src/__tests__/test-utils/index.ts": {
+          "additions": 7,
+          "accepted_lines": 7
+        },
+        "src/daemon/handlers/session.ts": {
+          "additions": 4,
+          "accepted_lines": 4
+        },
+        "src/core/__tests__/dispatch-resolve-fallback.test.ts": {
+          "additions": 155,
+          "accepted_lines": 155
+        },
+        "scripts/layering/package-boundaries.test.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "src/commands/rules/source.ts": {
+          "additions": 75,
+          "accepted_lines": 75
+        },
+        "src/daemon/request-generic-dispatch.ts": {
+          "additions": 1,
+          "deletions": 4,
+          "accepted_lines": 1
+        },
+        "src/core/rules/reset.test.ts": {
+          "additions": 218,
+          "accepted_lines": 218
+        },
+        ".autopilot/knowledge/index.md": {
+          "additions": 9,
+          "accepted_lines": 9
+        },
+        "src/commands/rules/rules-reset.acceptance.test.ts": {
+          "additions": 287,
+          "accepted_lines": 287
+        },
+        "src/core/rules/state-store.test.ts": {
+          "additions": 139,
+          "accepted_lines": 139
+        },
+        "CONTEXT.md": {
+          "additions": 33,
+          "accepted_lines": 33
+        },
+        "scripts/integration-progress-model.ts": {
+          "additions": 46,
+          "deletions": 1,
+          "accepted_lines": 46
+        },
+        "docs/rules-repo-template/scripts/check.mjs": {
+          "additions": 312,
+          "accepted_lines": 312
+        },
+        "src/commands/interaction/runtime/post-action-observation.test.ts": {
+          "additions": 7,
+          "deletions": 6,
+          "accepted_lines": 7
+        },
+        "src/core/rules/errors.test.ts": {
+          "additions": 110,
+          "accepted_lines": 110
+        },
+        "src/core/rules/sync.ts": {
+          "additions": 390,
+          "accepted_lines": 390
+        },
+        "src/daemon/handlers/rn-debug.ts": {
+          "additions": 133,
+          "accepted_lines": 133
+        },
+        "src/commands/rules/rules-distill-three-surface.acceptance.test.ts": {
+          "additions": 112,
+          "accepted_lines": 112
+        },
+        "src/commands/rules/rules-promote.acceptance.test.ts": {
+          "additions": 190,
+          "accepted_lines": 190
+        },
+        "src/daemon/handlers/__tests__/devices-advisory.test.ts": {
+          "additions": 99,
+          "accepted_lines": 99
+        },
+        "src/daemon/handlers/rules-run.ts": {
+          "additions": 566,
+          "accepted_lines": 566
+        },
+        "src/core/rules/catalog.ts": {
+          "additions": 323,
+          "accepted_lines": 323
+        },
+        ".autopilot/project/tasks/007-rules-promote.handoff.md": {
+          "additions": 18,
+          "accepted_lines": 18
+        },
+        "src/daemon/handlers/__tests__/rules-run-fallback.acceptance.test.ts": {
+          "additions": 203,
+          "accepted_lines": 203
+        },
+        "src/commands/command-input.ts": {
+          "additions": 8,
+          "deletions": 2,
+          "accepted_lines": 8
+        },
+        "src/utils/__tests__/scroll-edge-state.acceptance.test.ts": {
+          "additions": 1,
+          "deletions": 4,
+          "accepted_lines": 1
+        },
+        "src/commands/cli-grammar/flag-definitions-rules.ts": {
+          "additions": 133,
+          "accepted_lines": 133
+        },
+        "src/utils/__tests__/device.test.ts": {
+          "additions": 82,
+          "deletions": 1,
+          "accepted_lines": 82
+        },
+        ".autopilot/project/tasks/004-rules-update-reset.handoff.md": {
+          "additions": 18,
+          "accepted_lines": 18
+        },
+        "src/commands/rules/reset.ts": {
+          "additions": 55,
+          "accepted_lines": 55
+        },
+        "src/commands/rules/promote.ts": {
+          "additions": 74,
+          "accepted_lines": 74
+        },
+        "src/core/rules/catalog.test.ts": {
+          "additions": 342,
+          "accepted_lines": 342
+        },
+        "src/core/rules/rules-ids.acceptance.test.ts": {
+          "additions": 44,
+          "accepted_lines": 44
+        },
+        "src/daemon/session-selector.ts": {
+          "additions": 21,
+          "deletions": 1,
+          "accepted_lines": 21
+        },
+        "test/integration/provider-scenarios/ios-lifecycle.test.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "src/core/rules/rules-state-store.acceptance.test.ts": {
+          "additions": 116,
+          "accepted_lines": 116
+        },
+        "packages/contracts/package.json": {
+          "additions": 4,
+          "accepted_lines": 4
+        },
+        "src/commands/rules/rules-verify.acceptance.test.ts": {
+          "additions": 198,
+          "accepted_lines": 198
+        },
+        ".autopilot/project/tasks/002-rules-cli-local.handoff.md": {
+          "additions": 19,
+          "accepted_lines": 19
+        },
+        "src/core/rules/manifest.ts": {
+          "additions": 303,
+          "accepted_lines": 303
+        },
+        "src/daemon/handlers/__tests__/session-open-dead-owner-reclaim.test.ts": {
+          "additions": 4,
+          "deletions": 1,
+          "accepted_lines": 4
+        },
+        "src/daemon/handlers/__tests__/rules-verify.fixtures.ts": {
+          "additions": 359,
+          "accepted_lines": 359
+        },
+        "src/commands/interaction/runtime/post-action-observation.ts": {
+          "additions": 5,
+          "deletions": 1,
+          "accepted_lines": 5
+        },
+        "src/platforms/harmonyos/hdc.ts": {
+          "additions": 28,
+          "deletions": 8,
+          "accepted_lines": 28
+        },
+        "src/daemon/request-router.ts": {
+          "additions": 20,
+          "deletions": 2,
+          "accepted_lines": 20
+        },
+        "test/integration/android-emulator-e2e/coverage-manifest.ts": {
+          "additions": 14,
+          "accepted_lines": 14
+        },
+        "src/__tests__/rn-debug-three-surface-parity.test.ts": {
+          "additions": 143,
+          "accepted_lines": 143
+        },
+        "src/daemon/handlers/system-surface-disclosure.ts": {
+          "additions": 6,
+          "deletions": 8,
+          "accepted_lines": 6
+        },
+        "src/mcp/__tests__/rules-three-surface-parity.test.ts": {
+          "additions": 466,
+          "accepted_lines": 466
+        },
+        "packages/contracts/src/rn-debug-protocol.test.ts": {
+          "additions": 386,
+          "accepted_lines": 386
+        },
+        "src/commands/rn-debug/rn-debug-facet.acceptance.test.ts": {
+          "additions": 430,
+          "accepted_lines": 430
+        },
+        "src/commands/rules/rules-promote-source-matrix.acceptance.test.ts": {
+          "additions": 197,
+          "accepted_lines": 197
+        },
+        "docs/rules-repo-template/rules/generic.navigation/back-to-root/manifest.json": {
+          "additions": 31,
+          "accepted_lines": 31
+        },
+        "src/commands/rules/index.test.ts": {
+          "additions": 364,
+          "accepted_lines": 364
+        },
+        "src/core/rules/sync.test.ts": {
+          "additions": 566,
+          "accepted_lines": 566
+        },
+        "src/__tests__/cli-client-commands.test.ts": {
+          "additions": 17,
+          "deletions": 1,
+          "accepted_lines": 17
+        },
+        ".autopilot/project/tasks/005-rules-distill.handoff.md": {
+          "additions": 19,
+          "accepted_lines": 19
+        },
+        "src/daemon/route-owner-files.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        ".autopilot/project/tasks/001-rules-foundation.md": {
+          "additions": 31,
+          "accepted_lines": 31
+        },
+        "docs/rules-repo-template/rules/generic.navigation/back-to-root/main.ad": {
+          "additions": 7,
+          "accepted_lines": 7
+        },
+        "src/platforms/harmonyos/__tests__/harmony-scroll-gestures.acceptance.test.ts": {
+          "additions": 1,
+          "deletions": 4,
+          "accepted_lines": 1
+        },
+        "docs/rules-repo-template/README.md": {
+          "additions": 132,
+          "accepted_lines": 132
+        },
+        "src/daemon/handlers/devices-advisory.ts": {
+          "additions": 32,
+          "accepted_lines": 32
+        },
+        "packages/contracts/src/client-request.ts": {
+          "additions": 8,
+          "accepted_lines": 8
+        },
+        "src/core/__tests__/rn-debug-protocol.acceptance.test.ts": {
+          "additions": 365,
+          "accepted_lines": 365
+        },
+        "src/daemon/handlers/__tests__/rules-verify-migration.acceptance.test.ts": {
+          "additions": 171,
+          "accepted_lines": 171
+        },
+        "src/daemon/__tests__/request-router-session-namespace-hint.test.ts": {
+          "additions": 87,
+          "accepted_lines": 87
+        },
+        "packages/kernel/src/redaction.ts": {
+          "additions": 8,
+          "deletions": 1,
+          "accepted_lines": 8
+        },
+        ".autopilot/project/tasks/004-rules-update-reset.md": {
+          "additions": 27,
+          "accepted_lines": 27
+        },
+        "src/commands/interaction/runtime/stable-capture-degrade.test.ts": {
+          "additions": 1,
+          "deletions": 3,
+          "accepted_lines": 1
+        },
+        "AGENTS.md": {
+          "additions": 23,
+          "deletions": 1,
+          "accepted_lines": 23
+        },
+        "src/commands/interaction/runtime/selector-wait.ts": {
+          "additions": 7,
+          "deletions": 3,
+          "accepted_lines": 7
+        },
+        "src/commands/rules/rules-verify-three-surface.acceptance.test.ts": {
+          "additions": 165,
+          "accepted_lines": 165
+        },
+        "src/daemon/handlers/session-replay-runtime-session.ts": {
+          "additions": 36,
+          "deletions": 1,
+          "accepted_lines": 36
+        },
+        "src/__tests__/test-utils/rules-git-fixture.ts": {
+          "additions": 89,
+          "accepted_lines": 89
+        },
+        "src/daemon/__tests__/session-owner-recycle.acceptance.test.ts": {
+          "additions": 1,
+          "deletions": 4,
+          "accepted_lines": 1
+        },
+        "test/integration/provider-scenarios/android-lifecycle.test.ts": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 2
+        },
+        "src/daemon/__tests__/session-request-event-log.acceptance.test.ts": {
+          "additions": 6,
+          "deletions": 7,
+          "accepted_lines": 6
+        },
+        "src/platforms/harmonyos/__tests__/rn-debug.test.ts": {
+          "additions": 234,
+          "accepted_lines": 234
+        },
+        "packages/ad-script/src/internal/__tests__/vars.test.ts": {
+          "additions": 28,
+          "deletions": 2,
+          "accepted_lines": 28
+        },
+        "examples/sdk/client-session.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        ".autopilot/project/tasks/003-rules-run.handoff.md": {
+          "additions": 19,
+          "accepted_lines": 19
+        },
+        ".autopilot/project/tasks/002-rules-cli-local.md": {
+          "additions": 34,
+          "accepted_lines": 34
+        }
+      }
+    }
+  }
+}
