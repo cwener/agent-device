@@ -1,0 +1,250 @@
+scripts/integration-progress-model.ts
+  3fdc258a0f848d4c 367-374
+src/platforms/harmonyos/rn-debug.ts
+  3fdc258a0f848d4c 1-130
+src/commands/rn-debug/rn-debug-parity.acceptance.test.ts
+  3fdc258a0f848d4c 20-23,199-202,258-262,268-273,311-315,344-348
+src/platforms/harmonyos/__tests__/rn-debug-app-side.acceptance.test.ts
+  3fdc258a0f848d4c 51-65,168,178-179
+src/platforms/harmonyos/__tests__/rn-debug.test.ts
+  3fdc258a0f848d4c 1-234
+src/agent-device-client.ts
+  3fdc258a0f848d4c 199
+src/core/capabilities.ts
+  3fdc258a0f848d4c 60
+scripts/layering/package-boundaries.test.ts
+  3fdc258a0f848d4c 60
+packages/contracts/src/client-system.ts
+  3fdc258a0f848d4c 80-86
+src/platforms/harmonyos/__tests__/rn-debug-platform.acceptance.test.ts
+  3fdc258a0f848d4c 19-24,72-75,79-85,99-102,123-126,130-137,142-143,145-149,155
+packages/contracts/package.json
+  3fdc258a0f848d4c 74-77
+src/core/__tests__/rn-debug-protocol.acceptance.test.ts
+  3fdc258a0f848d4c 14-15,28-29,66-69,73,184,198,333,345-346
+src/daemon/route-owner-files.ts
+  3fdc258a0f848d4c 25
+packages/contracts/src/facades/client.ts
+  3fdc258a0f848d4c 120
+src/core/__tests__/capability-plugin-routing-parity.test.ts
+  3fdc258a0f848d4c 212,310
+src/commands/rn-debug/rn-debug-facet.acceptance.test.ts
+  3fdc258a0f848d4c 35-38,60-63,70-73,87-91,158-165,209-216,223-234,354-358,369-372,383-387
+website/docs/docs/commands.md
+  3fdc258a0f848d4c 876-890
+packages/contracts/src/rn-debug-protocol.test.ts
+  3fdc258a0f848d4c 1-384
+test/integration/ios-simulator-e2e/coverage-manifest.ts
+  3fdc258a0f848d4c 186-193
+src/commands/cli-grammar/flag-definitions-workflow.ts
+  3fdc258a0f848d4c 283-302
+packages/contracts/src/cli-flags.ts
+  3fdc258a0f848d4c 85-90
+src/client/client-types.ts
+  3fdc258a0f848d4c 117,205
+packages/contracts/src/rn-debug-protocol.ts
+  3fdc258a0f848d4c 189-191,214-216,241-244,247-250,254-257
+src/__tests__/rn-debug-three-surface-parity.test.ts
+  3fdc258a0f848d4c 1-130
+src/daemon/request-handler-chain.ts
+  3fdc258a0f848d4c 73-76,203-213
+test/integration/android-emulator-e2e/coverage-manifest.ts
+  3fdc258a0f848d4c 181-184
+src/commands/family/registry.ts
+  3fdc258a0f848d4c 14,35
+src/commands/rn-debug/output.ts
+  3fdc258a0f848d4c 1-41
+src/core/command-descriptor/registry.ts
+  3fdc258a0f848d4c 971-993
+src/daemon/handlers/rn-debug.ts
+  3fdc258a0f848d4c 1-88
+src/commands/rn-debug/index.ts
+  3fdc258a0f848d4c 1-90
+src/commands/rn-debug/index.test.ts
+  3fdc258a0f848d4c 1-64
+src/daemon/handlers/__tests__/rn-debug.test.ts
+  3fdc258a0f848d4c 1-164
+src/__tests__/test-utils/property-arbitraries.ts
+  3fdc258a0f848d4c 442
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "65631befaefbb2ee3592107cc09fe6c09155bb2a",
+  "prompts": {
+    "3fdc258a0f848d4c": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "273252be-a288-4735-8a07-64eede1adf9f",
+        "model": "glm-5.3-flash"
+      },
+      "human_author": "赵桂雄",
+      "messages": [],
+      "total_additions": 2390,
+      "total_deletions": 198,
+      "accepted_lines": 1628,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "src/agent-device-client.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "test/integration/ios-simulator-e2e/coverage-manifest.ts": {
+          "additions": 8,
+          "accepted_lines": 8
+        },
+        "packages/contracts/src/rn-debug-protocol.test.ts": {
+          "additions": 396,
+          "deletions": 12,
+          "accepted_lines": 384
+        },
+        "test/integration/android-emulator-e2e/coverage-manifest.ts": {
+          "additions": 4,
+          "accepted_lines": 4
+        },
+        "src/platforms/harmonyos/rn-debug.ts": {
+          "additions": 144,
+          "deletions": 14,
+          "accepted_lines": 130
+        },
+        "src/platforms/harmonyos/__tests__/rn-debug-platform.acceptance.test.ts": {
+          "additions": 41,
+          "deletions": 13,
+          "accepted_lines": 41
+        },
+        "packages/contracts/src/client-system.ts": {
+          "additions": 7,
+          "accepted_lines": 7
+        },
+        "src/core/__tests__/capability-plugin-routing-parity.test.ts": {
+          "additions": 2,
+          "accepted_lines": 2
+        },
+        "src/daemon/handlers/__tests__/rn-debug.test.ts": {
+          "additions": 179,
+          "deletions": 15,
+          "accepted_lines": 164
+        },
+        "scripts/integration-progress-model.ts": {
+          "additions": 8,
+          "accepted_lines": 8
+        },
+        "packages/contracts/src/rn-debug-protocol.ts": {
+          "additions": 18,
+          "deletions": 5,
+          "accepted_lines": 18
+        },
+        "src/commands/rn-debug/index.test.ts": {
+          "additions": 79,
+          "deletions": 15,
+          "accepted_lines": 64
+        },
+        "src/core/__tests__/rn-debug-protocol.test.ts": {
+          "additions": 363,
+          "deletions": 3
+        },
+        "packages/contracts/package.json": {
+          "additions": 4,
+          "accepted_lines": 4
+        },
+        "src/client/client-types.ts": {
+          "additions": 2,
+          "accepted_lines": 2
+        },
+        "src/daemon/request-handler-chain.ts": {
+          "additions": 15,
+          "accepted_lines": 15
+        },
+        "src/daemon/route-owner-files.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "src/core/__tests__/rn-debug-protocol.acceptance.test.ts": {
+          "additions": 14,
+          "deletions": 23,
+          "accepted_lines": 14
+        },
+        "src/commands/cli-grammar/flag-definitions-workflow.ts": {
+          "additions": 21,
+          "accepted_lines": 21
+        },
+        "website/docs/docs/commands.md": {
+          "additions": 15,
+          "accepted_lines": 15
+        },
+        "src/commands/rn-debug/index.ts": {
+          "additions": 113,
+          "deletions": 23,
+          "accepted_lines": 90
+        },
+        "src/commands/rn-debug/rn-debug-parity.acceptance.test.ts": {
+          "additions": 29,
+          "deletions": 8,
+          "accepted_lines": 29
+        },
+        "src/platforms/harmonyos/__tests__/rn-debug-app-side.acceptance.test.ts": {
+          "additions": 18,
+          "deletions": 12,
+          "accepted_lines": 18
+        },
+        "src/__tests__/test-utils/property-arbitraries.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "src/core/rn-debug-protocol.ts": {
+          "additions": 276
+        },
+        "packages/contracts/src/cli-flags.ts": {
+          "additions": 6,
+          "accepted_lines": 6
+        },
+        "src/platforms/harmonyos/__tests__/rn-debug.test.ts": {
+          "additions": 254,
+          "deletions": 20,
+          "accepted_lines": 234
+        },
+        "src/core/command-descriptor/registry.ts": {
+          "additions": 29,
+          "deletions": 5,
+          "accepted_lines": 24
+        },
+        "packages/contracts/src/facades/client.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "scripts/layering/package-boundaries.test.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "src/commands/family/registry.ts": {
+          "additions": 2,
+          "accepted_lines": 2
+        },
+        "src/commands/rn-debug/output.ts": {
+          "additions": 44,
+          "deletions": 3,
+          "accepted_lines": 41
+        },
+        "src/daemon/handlers/rn-debug.ts": {
+          "additions": 91,
+          "deletions": 3,
+          "accepted_lines": 88
+        },
+        "src/commands/rn-debug/rn-debug-facet.acceptance.test.ts": {
+          "additions": 59,
+          "deletions": 11,
+          "accepted_lines": 59
+        },
+        "src/core/capabilities.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "src/__tests__/rn-debug-three-surface-parity.test.ts": {
+          "additions": 143,
+          "deletions": 13,
+          "accepted_lines": 130
+        }
+      }
+    }
+  }
+}
