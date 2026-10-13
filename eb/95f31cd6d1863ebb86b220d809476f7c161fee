@@ -1,0 +1,73 @@
+src/platform-runtime-screen-recording-apple-simulator-host.ts
+  fda5606e6a7bc02c 28-30,32,35-37
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "eb95f31cd6d1863ebb86b220d809476f7c161fee",
+  "prompts": {
+    "b49360c360dfcc7c": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "0769d917-bf04-467f-a053-dab6175c4003",
+        "model": "glm-5.2"
+      },
+      "human_author": "hzmajianming",
+      "messages": [],
+      "total_additions": 450,
+      "total_deletions": 10,
+      "accepted_lines": 0,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "docs/superpowers/specs/2026-07-30-harmony-jank-tooling-design.md": {
+          "additions": 450,
+          "deletions": 10
+        }
+      }
+    },
+    "e527666e10196785": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "892deb30-674e-4155-8530-6f6ffa8e2e81",
+        "model": "glm-5.2"
+      },
+      "human_author": "hzmajianming",
+      "messages": [],
+      "total_additions": 7,
+      "total_deletions": 1,
+      "accepted_lines": 1,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "src/utils/parsing.ts": {
+          "additions": 2,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "src/core/platform-inventory.ts": {
+          "additions": 5
+        }
+      }
+    },
+    "fda5606e6a7bc02c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a12df8-31b2-7c11-863a-e5a0e27fbafd",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "hzmajianming",
+      "messages": [],
+      "total_additions": 7,
+      "total_deletions": 4,
+      "accepted_lines": 7,
+      "overriden_lines": 1,
+      "per_file_stats": {
+        "src/platform-runtime-screen-recording-apple-simulator-host.ts": {
+          "additions": 7,
+          "deletions": 4,
+          "accepted_lines": 7,
+          "overriden_lines": 1
+        }
+      }
+    }
+  }
+}
