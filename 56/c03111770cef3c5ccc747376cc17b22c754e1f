@@ -1,0 +1,42 @@
+scripts/integration-progress-model.ts
+  b03a97466a61b8c9 199,221-248,559-581,583-586
+test/integration/provider-scenarios/apple-platform-output-guard.test.ts
+  b03a97466a61b8c9 159-162
+scripts/integration-progress-model.test.ts
+  b03a97466a61b8c9 35-42
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "56c03111770cef3c5ccc747376cc17b22c754e1f",
+  "prompts": {
+    "b03a97466a61b8c9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0a00f-c645-7843-a04e-c524c6028c72",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "XieHaojie",
+      "messages": [],
+      "total_additions": 69,
+      "total_deletions": 1,
+      "accepted_lines": 69,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "scripts/integration-progress-model.ts": {
+          "additions": 57,
+          "deletions": 1,
+          "accepted_lines": 57
+        },
+        "scripts/integration-progress-model.test.ts": {
+          "additions": 8,
+          "accepted_lines": 8
+        },
+        "test/integration/provider-scenarios/apple-platform-output-guard.test.ts": {
+          "additions": 4,
+          "accepted_lines": 4
+        }
+      }
+    }
+  }
+}
