@@ -1,0 +1,184 @@
+src/agent-device-client.ts
+  5a51c4001d849b00 513,520-529,562-571
+packages/provider-webdriver/src/platform-runtime.ts
+  5a51c4001d849b00 89-100
+packages/provider-limrun/src/app-log-runtime.ts
+  5a51c4001d849b00 235-246
+src/daemon/handlers/__tests__/session-capabilities.test.ts
+  5a51c4001d849b00 260-271
+packages/capture-kit/src/platform-runtime-unavailable.ts
+  5a51c4001d849b00 90-101
+src/daemon/__tests__/app-log-resource-recovery.test.ts
+  5a51c4001d849b00 364-375
+src/daemon/__tests__/screen-recording-resource-recovery.test.ts
+  5a51c4001d849b00 60-71
+src/daemon/handlers/__tests__/session-probe.test.ts
+  5a51c4001d849b00 160-168,182-190,199-207,503-514,604-605
+src/daemon/handlers/__tests__/record-runtime.fixtures.ts
+  5a51c4001d849b00 204-215
+src/platform-runtime-gateway.test.ts
+  5a51c4001d849b00 280-291
+test/integration/provider-scenarios/android-device-files.test.ts
+  5a51c4001d849b00 149-160
+packages/platform-web/src/runtime.ts
+  5a51c4001d849b00 104-115
+test/integration/provider-scenarios/ios-alert-settings.test.ts
+  5a51c4001d849b00 239-250
+src/daemon/__tests__/request-router-record-runtime-lock.test.ts
+  5a51c4001d849b00 173-184
+src/daemon/__tests__/request-runtime-binding.test.ts
+  5a51c4001d849b00 346-381,410-421
+src/daemon/__tests__/test-device-runtime-gateway.ts
+  5a51c4001d849b00 47-58
+packages/capture-kit/src/platform-runtime-unavailable.test.ts
+  5a51c4001d849b00 42-48,52-54,56-57
+src/daemon/__tests__/device-claim-reconciliation.test.ts
+  5a51c4001d849b00 74-85
+src/daemon/handlers/__tests__/network-runtime-harness.ts
+  5a51c4001d849b00 61-72
+packages/capture-kit/src/probe/hermes-cdp/runtime.ts
+  5a51c4001d849b00 19,391,465-548,565-576,690,795-798,811-825
+src/daemon/handlers/__tests__/session-logs.test.ts
+  5a51c4001d849b00 424-435
+src/daemon/handlers/session-probe.ts
+  5a51c4001d849b00 60-61,159-165
+packages/platform-android/src/runtime.ts
+  5a51c4001d849b00 54-65
+src/daemon/__tests__/request-runtime-binding-router.test.ts
+  5a51c4001d849b00 157-168
+packages/contracts/src/client-observability.ts
+  5a51c4001d849b00 102
+packages/platform-apple/src/runtime.ts
+  5a51c4001d849b00 62-73
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "96ee20f4b686163498edc8f1f50e9d574c069b84",
+  "prompts": {
+    "5a51c4001d849b00": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "db845e66-4318-4555-b643-e05ac7713b8b",
+        "model": "glm-5.3-flash"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 478,
+      "total_deletions": 41,
+      "accepted_lines": 478,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "src/daemon/__tests__/device-claim-reconciliation.test.ts": {
+          "additions": 12,
+          "accepted_lines": 12
+        },
+        "src/daemon/__tests__/request-runtime-binding.test.ts": {
+          "additions": 48,
+          "accepted_lines": 48
+        },
+        "packages/provider-limrun/src/app-log-runtime.ts": {
+          "additions": 12,
+          "accepted_lines": 12
+        },
+        "src/daemon/handlers/session-probe.ts": {
+          "additions": 9,
+          "deletions": 1,
+          "accepted_lines": 9
+        },
+        "src/daemon/__tests__/app-log-resource-recovery.test.ts": {
+          "additions": 12,
+          "accepted_lines": 12
+        },
+        "src/daemon/handlers/__tests__/session-logs.test.ts": {
+          "additions": 12,
+          "accepted_lines": 12
+        },
+        "packages/capture-kit/src/platform-runtime-unavailable.test.ts": {
+          "additions": 12,
+          "accepted_lines": 12
+        },
+        "src/daemon/__tests__/screen-recording-resource-recovery.test.ts": {
+          "additions": 12,
+          "accepted_lines": 12
+        },
+        "packages/capture-kit/src/probe/hermes-cdp/runtime.ts": {
+          "additions": 118,
+          "deletions": 32,
+          "accepted_lines": 118
+        },
+        "test/integration/provider-scenarios/ios-alert-settings.test.ts": {
+          "additions": 12,
+          "accepted_lines": 12
+        },
+        "packages/platform-web/src/runtime.ts": {
+          "additions": 12,
+          "accepted_lines": 12
+        },
+        "src/daemon/handlers/__tests__/session-capabilities.test.ts": {
+          "additions": 12,
+          "accepted_lines": 12
+        },
+        "src/platform-runtime-gateway.test.ts": {
+          "additions": 12,
+          "accepted_lines": 12
+        },
+        "src/daemon/handlers/__tests__/session-probe.test.ts": {
+          "additions": 41,
+          "deletions": 4,
+          "accepted_lines": 41
+        },
+        "src/agent-device-client.ts": {
+          "additions": 21,
+          "deletions": 3,
+          "accepted_lines": 21
+        },
+        "packages/platform-apple/src/runtime.ts": {
+          "additions": 12,
+          "accepted_lines": 12
+        },
+        "test/integration/provider-scenarios/android-device-files.test.ts": {
+          "additions": 12,
+          "accepted_lines": 12
+        },
+        "src/daemon/__tests__/request-router-record-runtime-lock.test.ts": {
+          "additions": 12,
+          "accepted_lines": 12
+        },
+        "packages/capture-kit/src/platform-runtime-unavailable.ts": {
+          "additions": 12,
+          "accepted_lines": 12
+        },
+        "src/daemon/__tests__/request-runtime-binding-router.test.ts": {
+          "additions": 12,
+          "accepted_lines": 12
+        },
+        "packages/provider-webdriver/src/platform-runtime.ts": {
+          "additions": 12,
+          "accepted_lines": 12
+        },
+        "packages/contracts/src/client-observability.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "packages/platform-android/src/runtime.ts": {
+          "additions": 12,
+          "accepted_lines": 12
+        },
+        "src/daemon/__tests__/test-device-runtime-gateway.ts": {
+          "additions": 12,
+          "accepted_lines": 12
+        },
+        "src/daemon/handlers/__tests__/network-runtime-harness.ts": {
+          "additions": 12,
+          "accepted_lines": 12
+        },
+        "src/daemon/handlers/__tests__/record-runtime.fixtures.ts": {
+          "additions": 12,
+          "accepted_lines": 12
+        }
+      }
+    }
+  }
+}

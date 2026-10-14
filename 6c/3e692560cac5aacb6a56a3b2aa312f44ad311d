@@ -1,0 +1,111 @@
+packages/capture-kit/src/probe/hermes-cdp/observation/watch-runtime.test.ts
+  5a51c4001d849b00 397-399,409,423-425,432-462
+packages/capture-kit/src/probe/hermes-cdp/observation/logpoint.test.ts
+  5a51c4001d849b00 9-14,331-337,350-352,357-361,429-430,453-455,523-584,610,695-698,724
+src/commands/probe/index.ts
+  5a51c4001d849b00 124,212,365-370,374,378-384
+src/cli/parser/__tests__/cli-help-topics.test.ts
+  5a51c4001d849b00 598,600,613-619
+src/commands/probe/index.test.ts
+  5a51c4001d849b00 196-199,219-224,241-273
+packages/capture-kit/src/probe/hermes-cdp/observation/wb-runtime.test.ts
+  5a51c4001d849b00 80,85-86,92,99-102,105-121,313-322,609-612,747-753,781-787,799-805,858-864,872-878,892-894,1004-1006
+src/daemon/handlers/session-probe.ts
+  5a51c4001d849b00 414-420,424-427
+src/daemon/handlers/__tests__/session-probe.test.ts
+  5a51c4001d849b00 1147-1161
+packages/capture-kit/src/probe/hermes-cdp/observation/wb-runtime.ts
+  5a51c4001d849b00 19-22,117-120,127,130,135,153-156,166-169,216-222,231-233,274-276
+src/cli/parser/cli-help.ts
+  5a51c4001d849b00 582,610
+packages/capture-kit/src/probe/hermes-cdp/runtime.ts
+  5a51c4001d849b00 733-740,749,760-764,768-769,977-980,1075-1081
+packages/capture-kit/src/probe/hermes-cdp/observation/logpoint.ts
+  5a51c4001d849b00 10,35-38,120-127,246-248,294-302,304-306,361-362,438-443,449-454,471-473,507-560,876-879,895-899
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "6c3e692560cac5aacb6a56a3b2aa312f44ad311d",
+  "prompts": {
+    "5a51c4001d849b00": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "db845e66-4318-4555-b643-e05ac7713b8b",
+        "model": "glm-5.3-flash"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 496,
+      "total_deletions": 91,
+      "accepted_lines": 482,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "packages/capture-kit/src/probe/hermes-cdp/observation/logpoint.ts": {
+          "additions": 114,
+          "deletions": 14,
+          "accepted_lines": 109
+        },
+        "packages/capture-kit/src/probe/hermes-cdp/observation/wb-runtime.test.ts": {
+          "additions": 80,
+          "deletions": 15,
+          "accepted_lines": 80
+        },
+        "docs/superpowers/specs/2026-09-01-probe-observation-design.md": {
+          "additions": 4,
+          "deletions": 4,
+          "accepted_lines": 4
+        },
+        "src/cli/parser/cli-help.ts": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 2
+        },
+        "packages/capture-kit/src/probe/hermes-cdp/observation/watch-runtime.test.ts": {
+          "additions": 43,
+          "deletions": 5,
+          "accepted_lines": 40
+        },
+        "src/commands/probe/index.ts": {
+          "additions": 16,
+          "deletions": 7,
+          "accepted_lines": 16
+        },
+        "src/daemon/handlers/__tests__/session-probe.test.ts": {
+          "additions": 15,
+          "accepted_lines": 15
+        },
+        "packages/capture-kit/src/probe/hermes-cdp/observation/logpoint.test.ts": {
+          "additions": 94,
+          "deletions": 16,
+          "accepted_lines": 94
+        },
+        "packages/capture-kit/src/probe/hermes-cdp/observation/wb-runtime.ts": {
+          "additions": 34,
+          "deletions": 12,
+          "accepted_lines": 32
+        },
+        "src/daemon/handlers/session-probe.ts": {
+          "additions": 11,
+          "deletions": 2,
+          "accepted_lines": 11
+        },
+        "src/cli/parser/__tests__/cli-help-topics.test.ts": {
+          "additions": 10,
+          "deletions": 2,
+          "accepted_lines": 9
+        },
+        "src/commands/probe/index.test.ts": {
+          "additions": 46,
+          "deletions": 5,
+          "accepted_lines": 43
+        },
+        "packages/capture-kit/src/probe/hermes-cdp/runtime.ts": {
+          "additions": 27,
+          "deletions": 7,
+          "accepted_lines": 27
+        }
+      }
+    }
+  }
+}

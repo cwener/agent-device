@@ -1,0 +1,56 @@
+packages/contracts/src/probe.ts
+  5a51c4001d849b00 327-330
+src/cli/parser/cli-help.ts
+  5a51c4001d849b00 575
+packages/capture-kit/src/probe/hermes-cdp/observation/logpoint.ts
+  5a51c4001d849b00 256-257,316-317,603-606,647-650,653-659
+skills/agent-device/SKILL.md
+  5a51c4001d849b00 26
+packages/capture-kit/src/probe/hermes-cdp/observation/logpoint.test.ts
+  5a51c4001d849b00 21,66,340-352,372-411
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "9250e44d99bce24213bf89d742700a46619d90c5",
+  "prompts": {
+    "5a51c4001d849b00": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "db845e66-4318-4555-b643-e05ac7713b8b",
+        "model": "glm-5.3-flash"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 80,
+      "total_deletions": 15,
+      "accepted_lines": 80,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "packages/capture-kit/src/probe/hermes-cdp/observation/logpoint.ts": {
+          "additions": 19,
+          "deletions": 6,
+          "accepted_lines": 19
+        },
+        "src/cli/parser/cli-help.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "skills/agent-device/SKILL.md": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "packages/contracts/src/probe.ts": {
+          "additions": 4,
+          "accepted_lines": 4
+        },
+        "packages/capture-kit/src/probe/hermes-cdp/observation/logpoint.test.ts": {
+          "additions": 55,
+          "deletions": 8,
+          "accepted_lines": 55
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+docs/superpowers/specs/2026-09-02-probe-stable-addressing-design.md
+  5a51c4001d849b00 123-145
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "ac54a2fce2fe7ab460e79b0406a444ba5c61cc3f",
+  "prompts": {
+    "5a51c4001d849b00": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "db845e66-4318-4555-b643-e05ac7713b8b",
+        "model": "glm-5.3-flash"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 23,
+      "total_deletions": 0,
+      "accepted_lines": 23,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "docs/superpowers/specs/2026-09-02-probe-stable-addressing-design.md": {
+          "additions": 23,
+          "accepted_lines": 23
+        }
+      }
+    }
+  }
+}

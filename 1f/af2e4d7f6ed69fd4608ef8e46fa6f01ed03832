@@ -1,0 +1,59 @@
+spikes/probe-observe/package.json
+  5a51c4001d849b00 1-7
+spikes/probe-observe/src/breakpoint-spike.js
+  5a51c4001d849b00 1-39
+spikes/probe-observe/RUNBOOK.md
+  5a51c4001d849b00 1-142
+spikes/probe-observe/src/wb-spike.js
+  5a51c4001d849b00 1-33
+spikes/probe-observe/src/cdp-client.js
+  5a51c4001d849b00 1-36
+spikes/probe-observe/src/observe-spike.js
+  5a51c4001d849b00 1-44
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "1faf2e4d7f6ed69fd4608ef8e46fa6f01ed03832",
+  "prompts": {
+    "5a51c4001d849b00": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "db845e66-4318-4555-b643-e05ac7713b8b",
+        "model": "glm-5.3-flash"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 301,
+      "total_deletions": 0,
+      "accepted_lines": 301,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "spikes/probe-observe/src/breakpoint-spike.js": {
+          "additions": 39,
+          "accepted_lines": 39
+        },
+        "spikes/probe-observe/src/observe-spike.js": {
+          "additions": 44,
+          "accepted_lines": 44
+        },
+        "spikes/probe-observe/src/wb-spike.js": {
+          "additions": 33,
+          "accepted_lines": 33
+        },
+        "spikes/probe-observe/package.json": {
+          "additions": 7,
+          "accepted_lines": 7
+        },
+        "spikes/probe-observe/src/cdp-client.js": {
+          "additions": 36,
+          "accepted_lines": 36
+        },
+        "spikes/probe-observe/RUNBOOK.md": {
+          "additions": 142,
+          "accepted_lines": 142
+        }
+      }
+    }
+  }
+}

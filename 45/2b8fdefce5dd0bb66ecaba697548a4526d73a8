@@ -1,0 +1,75 @@
+src/client/client-types.ts
+  5a51c4001d849b00 348-352
+packages/contracts/src/probe-runtime.ts
+  5a51c4001d849b00 6-10,13-15,18-19,62-97,107-118
+packages/contracts/src/probe-runtime-plan.test.ts
+  5a51c4001d849b00 6-8,10-11,137-141,151-170,200-344
+packages/contracts/src/facades/platform.ts
+  5a51c4001d849b00 211-218,222,228-231,233-234,240,242-247,254-258,285
+packages/contracts/src/probe.ts
+  5a51c4001d849b00 11-15,235-327
+packages/contracts/src/probe-runtime-cutover.test.ts
+  5a51c4001d849b00 4-8,15,30-34
+packages/contracts/src/probe-runtime-plan.ts
+  5a51c4001d849b00 12-16,31-35,63-113,134-165,244-380,384,398-417
+packages/contracts/src/client-observability.ts
+  5a51c4001d849b00 82-109
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "452b8fdefce5dd0bb66ecaba697548a4526d73a8",
+  "prompts": {
+    "5a51c4001d849b00": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "db845e66-4318-4555-b643-e05ac7713b8b",
+        "model": "glm-5.3-flash"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 661,
+      "total_deletions": 11,
+      "accepted_lines": 657,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "packages/contracts/src/client-observability.ts": {
+          "additions": 28,
+          "accepted_lines": 28
+        },
+        "packages/contracts/src/probe-runtime-plan.ts": {
+          "additions": 254,
+          "deletions": 3,
+          "accepted_lines": 252
+        },
+        "packages/contracts/src/probe-runtime-cutover.test.ts": {
+          "additions": 13,
+          "deletions": 2,
+          "accepted_lines": 13
+        },
+        "src/client/client-types.ts": {
+          "additions": 5,
+          "accepted_lines": 5
+        },
+        "packages/contracts/src/probe-runtime.ts": {
+          "additions": 60,
+          "deletions": 2,
+          "accepted_lines": 58
+        },
+        "packages/contracts/src/probe.ts": {
+          "additions": 98,
+          "accepted_lines": 98
+        },
+        "packages/contracts/src/facades/platform.ts": {
+          "additions": 28,
+          "deletions": 4,
+          "accepted_lines": 28
+        },
+        "packages/contracts/src/probe-runtime-plan.test.ts": {
+          "additions": 175,
+          "accepted_lines": 175
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,118 @@
+packages/capture-kit/src/probe/hermes-cdp/runtime.ts
+  5a51c4001d849b00 6,28-36,213-248,365-388,536-591,593-629,631-664
+packages/contracts/src/facades/platform.ts
+  5a51c4001d849b00 202
+src/commands/cli-grammar/flag-definitions-action.ts
+  5a51c4001d849b00 360-412
+packages/contracts/src/probe-runtime-plan.ts
+  5a51c4001d849b00 12-14
+packages/contracts/src/probe-runtime-plan.test.ts
+  5a51c4001d849b00 152
+packages/contracts/src/probe.ts
+  5a51c4001d849b00 237-244
+src/daemon/handlers/session-probe.ts
+  5a51c4001d849b00 63-68,79-89,176-203,205-206,236-261
+src/commands/probe/index.ts
+  5a51c4001d849b00 2,26,34,78-96,107-111,123-128,153-158,194-195,219-248,309
+src/daemon/handlers/__tests__/session-probe.test.ts
+  5a51c4001d849b00 456-471,542-544,561-563,632-774
+src/commands/cli-grammar/flag-definitions-target.ts
+  5a51c4001d849b00 4,102-106,109
+src/cli/parser/__tests__/args-parse-probe.test.ts
+  5a51c4001d849b00 1-35
+packages/capture-kit/src/probe/hermes-cdp/observation/watch-runtime.test.ts
+  5a51c4001d849b00 1-435
+packages/contracts/src/cli-flags.ts
+  5a51c4001d849b00 156-165
+src/commands/probe/index.test.ts
+  5a51c4001d849b00 36-71
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "25f7a4181e08076a551a9bad1ba750883590f338",
+  "prompts": {
+    "5a51c4001d849b00": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "db845e66-4318-4555-b643-e05ac7713b8b",
+        "model": "glm-5.3-flash"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 1197,
+      "total_deletions": 130,
+      "accepted_lines": 1098,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "src/commands/cli-grammar/flag-definitions-target.ts": {
+          "additions": 7,
+          "deletions": 2,
+          "accepted_lines": 7
+        },
+        "src/daemon/handlers/session-probe.ts": {
+          "additions": 74,
+          "deletions": 3,
+          "accepted_lines": 73
+        },
+        "src/daemon/handlers/__tests__/session-probe.test.ts": {
+          "additions": 168,
+          "deletions": 3,
+          "accepted_lines": 165
+        },
+        "src/commands/probe/index.test.ts": {
+          "additions": 36,
+          "accepted_lines": 36
+        },
+        "src/cli/parser/__tests__/args-parse-probe.test.ts": {
+          "additions": 38,
+          "deletions": 3,
+          "accepted_lines": 35
+        },
+        "packages/contracts/src/probe-runtime-plan.ts": {
+          "additions": 3,
+          "deletions": 1,
+          "accepted_lines": 3
+        },
+        "packages/capture-kit/src/probe/hermes-cdp/observation/watch-runtime.test.ts": {
+          "additions": 526,
+          "deletions": 91,
+          "accepted_lines": 435
+        },
+        "packages/capture-kit/src/probe/hermes-cdp/runtime.ts": {
+          "additions": 198,
+          "deletions": 18,
+          "accepted_lines": 198
+        },
+        "packages/contracts/src/cli-flags.ts": {
+          "additions": 10,
+          "accepted_lines": 10
+        },
+        "src/commands/probe/index.ts": {
+          "additions": 73,
+          "deletions": 6,
+          "accepted_lines": 72
+        },
+        "packages/contracts/src/facades/platform.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "src/commands/cli-grammar/flag-definitions-action.ts": {
+          "additions": 54,
+          "accepted_lines": 54
+        },
+        "packages/contracts/src/probe.ts": {
+          "additions": 8,
+          "deletions": 1,
+          "accepted_lines": 8
+        },
+        "packages/contracts/src/probe-runtime-plan.test.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        }
+      }
+    }
+  }
+}

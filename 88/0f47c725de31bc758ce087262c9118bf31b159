@@ -1,0 +1,45 @@
+docs/ai-capability-discovery-design.md
+  81eca9893437ccc8 4,41
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "880f47c725de31bc758ce087262c9118bf31b159",
+  "prompts": {
+    "81eca9893437ccc8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "93e57ed4-9c9a-4536-911b-853d44012ee8",
+        "model": "glm-5.3-flash"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 2,
+      "total_deletions": 1011,
+      "accepted_lines": 2,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "docs/ai-capability-discovery-design.md": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 2
+        },
+        "skills/harmony-rn-local-debug/scripts/harmony-rn-setup.sh": {
+          "deletions": 242
+        },
+        "skills/harmony-rn-local-debug/scripts/harmony-rn-record.sh": {
+          "deletions": 298
+        },
+        "skills/harmony-rn-local-debug/scripts/harmony-rn-stop.sh": {
+          "deletions": 98
+        },
+        "skills/harmony-rn-local-debug/SKILL.md": {
+          "deletions": 152
+        },
+        "skills/harmony-rn-local-debug/scripts/harmony-rn-start.sh": {
+          "deletions": 219
+        }
+      }
+    }
+  }
+}

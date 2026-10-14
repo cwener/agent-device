@@ -1,0 +1,63 @@
+skills/agent-device/SKILL.md
+  5a51c4001d849b00 20-26
+src/cli/parser/__tests__/cli-help-topics.test.ts
+  5a51c4001d849b00 579-620
+scripts/__tests__/help-conformance-topic-coverage.test.ts
+  5a51c4001d849b00 19-22
+src/cli/parser/cli-help.ts
+  5a51c4001d849b00 565-617
+capabilities/store-read/capability.json
+  5a51c4001d849b00 1-43
+src/cli/parser/cli-help-overview.ts
+  5a51c4001d849b00 56
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "99bc43126dc5e4fef4e3fe9b8e139b737a3307b8",
+  "prompts": {
+    "5a51c4001d849b00": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "db845e66-4318-4555-b643-e05ac7713b8b",
+        "model": "glm-5.3-flash"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 160,
+      "total_deletions": 11,
+      "accepted_lines": 150,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "src/cli/parser/cli-help-overview.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "src/cli/parser/__tests__/cli-help-topics.test.ts": {
+          "additions": 47,
+          "deletions": 5,
+          "accepted_lines": 42
+        },
+        "skills/agent-device/SKILL.md": {
+          "additions": 7,
+          "accepted_lines": 7
+        },
+        "scripts/__tests__/help-conformance-topic-coverage.test.ts": {
+          "additions": 4,
+          "accepted_lines": 4
+        },
+        "src/cli/parser/cli-help.ts": {
+          "additions": 55,
+          "deletions": 2,
+          "accepted_lines": 53
+        },
+        "capabilities/store-read/capability.json": {
+          "additions": 46,
+          "deletions": 3,
+          "accepted_lines": 43
+        }
+      }
+    }
+  }
+}

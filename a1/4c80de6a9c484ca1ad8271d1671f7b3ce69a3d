@@ -1,0 +1,35 @@
+packages/capture-kit/src/probe/hermes-cdp/module-locate.test.ts
+  5a51c4001d849b00 1-157
+packages/capture-kit/src/probe/hermes-cdp/module-locate.ts
+  5a51c4001d849b00 1-154
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "a14c80de6a9c484ca1ad8271d1671f7b3ce69a3d",
+  "prompts": {
+    "5a51c4001d849b00": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "db845e66-4318-4555-b643-e05ac7713b8b",
+        "model": "glm-5.3-flash"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 311,
+      "total_deletions": 0,
+      "accepted_lines": 311,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "packages/capture-kit/src/probe/hermes-cdp/module-locate.test.ts": {
+          "additions": 157,
+          "accepted_lines": 157
+        },
+        "packages/capture-kit/src/probe/hermes-cdp/module-locate.ts": {
+          "additions": 154,
+          "accepted_lines": 154
+        }
+      }
+    }
+  }
+}

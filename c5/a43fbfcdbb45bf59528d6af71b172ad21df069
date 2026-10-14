@@ -1,0 +1,513 @@
+src/daemon/handlers/__tests__/rules-run.test.ts
+  69e1e2cff9d11443 68-85,108-111,246-249,293
+src/__tests__/test-utils/git-fixture.ts
+  69e1e2cff9d11443 17-22,55
+src/core/rules/rules-resolver.acceptance.test.ts
+  69e1e2cff9d11443 58-62,74-78,97-101,106-109,152-160,189-191,220-222
+src/daemon/handlers/__tests__/rules-verify-draft-track.acceptance.test.ts
+  69e1e2cff9d11443 44-46,56-63,69-73,91-95,109-112
+src/commands/rules/rules-update-filters.acceptance.test.ts
+  69e1e2cff9d11443 38-43,71-75,150-152,172-174,177-180,199-201,241-244,251-254,267-272,274-276,308-312,325-329
+src/daemon/handlers/rules-run.ts
+  69e1e2cff9d11443 112-119,169,291-292,385-391
+src/commands/rules/verify.ts
+  69e1e2cff9d11443 2
+src/core/rules/distill.test.ts
+  69e1e2cff9d11443 147,175,224,260,288,300,304,438-443,490-493,510-513
+src/commands/rules/rules-distill.acceptance.test.ts
+  69e1e2cff9d11443 41-47,88-90,99-104,171-175,198-203,222-227
+src/core/rules/errors.ts
+  69e1e2cff9d11443 82-85
+docs/rules-repo-template/scripts/check.mjs
+  69e1e2cff9d11443 181-184,204,249,265-267,289-291
+src/core/rules/resolver.ts
+  69e1e2cff9d11443 6-10
+src/core/rules/sync.ts
+  69e1e2cff9d11443 75-76
+src/core/rules/sources-registry.ts
+  69e1e2cff9d11443 253-255
+src/commands/rules/rules-promote.fixtures.ts
+  69e1e2cff9d11443 18-21,30-35,46-52,103-109,137-141,152-160,172-176,178-181,251-256,281-285,306-309,318-321,330-334
+src/commands/rules/source.ts
+  69e1e2cff9d11443 29-31
+scripts/integration-progress-model.ts
+  69e1e2cff9d11443 222-223,234-235,550-551,559
+src/daemon/handlers/__tests__/rules-run-fallback.acceptance.test.ts
+  69e1e2cff9d11443 86-93
+src/commands/rules/promote.ts
+  69e1e2cff9d11443 33-34,36,67
+.autopilot/project/dag.yaml
+  69e1e2cff9d11443 1-2,4-5,8-10,12-14,16-18,20-22,24-26,28-30,32-34,36-38
+src/daemon/handlers/session-inventory.ts
+  69e1e2cff9d11443 113
+src/commands/rules/rules-reset.acceptance.test.ts
+  69e1e2cff9d11443 60-64,67-73,90-95,103-105,122-124,137-139,147-152,192-194,196-200,215-217,225-227,232-235,252-254,273-275
+src/core/rules/reset.ts
+  69e1e2cff9d11443 50,54
+src/commands/rules/rules-update-sync.acceptance.test.ts
+  69e1e2cff9d11443 146-150,197-202,212-215,251-255
+src/commands/rules/index.test.ts
+  69e1e2cff9d11443 70-72,130-135,203-206,215-220,272-275,342,350
+src/commands/rules/rules-update-reset-surface.acceptance.test.ts
+  69e1e2cff9d11443 51-55,59-61,89-93,126-128,140-145,196-197,219-222,231-233
+src/commands/rules/rules-list.acceptance.test.ts
+  69e1e2cff9d11443 105-110,112-117,175-179,219,249-252,260-263,281-284
+src/daemon/handlers/__tests__/rules-run.fixtures.ts
+  69e1e2cff9d11443 152-155,170-174
+src/commands/rules/rules-promote-git-flow.acceptance.test.ts
+  69e1e2cff9d11443 14,32-44,46-73,75-91,93-114,116-129,131-153,155-190
+src/commands/rules/rules-run.acceptance.test.ts
+  69e1e2cff9d11443 48-52,137-144,160
+src/commands/rules/rules-distill-guardrails.acceptance.test.ts
+  69e1e2cff9d11443 47-56,74-83,169-171,178-188,193-195,210-214,257-265,297-307,317-325,330-333
+src/commands/rules/rules-executor.acceptance.test.ts
+  69e1e2cff9d11443 37-43,45,85-87,93-98,109-111,123-126,141-146,154-156,159-161,169-174,199-202,230-235,241-246,258-263,266-267,270-273
+src/commands/rules/rules-verify.acceptance.test.ts
+  69e1e2cff9d11443 27-32,40-45,97-106,132-135,167-170
+src/commands/rules/rules-source.acceptance.test.ts
+  69e1e2cff9d11443 19-24,45-47,61-64,104-107,123-126,134-137,140-143,148-151,189-191
+fallow-baselines/health.json
+  69e1e2cff9d11443 3-9,12-48,50-72,74-78,81-90,95,97-101,110,134,137-140,194-197,202,207-208,210-213,217-218,222,227,232,236-237,243-244,248,253-260,264-265,267-270,274,276,279,284,292-298,302-311,314,317,344-346,351,356-357,363,391,409,412-414,441-442,466,488,513-514,534,565,574-576,599,604,607-608,612,638,640-642,644-651,653,656-661,663-665,667,669,672-676,679-688,690-698,700-701,703-704,706-707,709-710,713
+src/commands/rules/rules-show.acceptance.test.ts
+  69e1e2cff9d11443 87-92,94-99,135-137,149-152,163-166,176-179,194-197,236-239
+src/__tests__/rules-repo-template.test.ts
+  69e1e2cff9d11443 187,325
+src/daemon/handlers/__tests__/rules-verify.acceptance.test.ts
+  69e1e2cff9d11443 43-45,51-54,64-69,83-87,127-129,141-145,159-161
+src/core/batch-policy.ts
+  69e1e2cff9d11443 32-37
+src/commands/rules/rules-distill-three-surface.acceptance.test.ts
+  69e1e2cff9d11443 59-62,107-109
+src/core/rules/reset.test.ts
+  69e1e2cff9d11443 170,187
+src/core/rules/sources-registry.test.ts
+  69e1e2cff9d11443 174-176,242-245
+src/core/rules/promote.test.ts
+  69e1e2cff9d11443 146-148,171,191-194,204-208,239-245,253-256,260-264,286-290,308-312,353,358,486-491,499-504,511-515,527-532,544-547,554-559,563-568,582-587,591-596,613-618
+src/commands/rules/list.ts
+  69e1e2cff9d11443 23-25
+src/__tests__/rules-repo-template.acceptance.test.ts
+  69e1e2cff9d11443 69-70,91-94,102-105,109-113,122-125,134-141,161-165,195-199,208-212,221-225,245-249,268-271,274-285,288-291,302-309,313-316,319-326
+src/commands/rules/rules-verify-three-surface.acceptance.test.ts
+  69e1e2cff9d11443 39-44,52-57,133-136
+src/daemon/handlers/__tests__/rules-verify-errors.acceptance.test.ts
+  69e1e2cff9d11443 52-57,67-72,82-86,92-96,149-151,155-159,177-182,185-190,198-200,209-213,240-244
+src/core/rules/promote.ts
+  69e1e2cff9d11443 22,373-379
+src/core/rules/verify.ts
+  69e1e2cff9d11443 328-329
+src/commands/rules/rules-promote.acceptance.test.ts
+  69e1e2cff9d11443 41-59,61-66,68-80,82-88,90-104,106-109,111-124,126-190
+src/daemon/handlers/__tests__/rules-verify.fixtures.ts
+  69e1e2cff9d11443 15-20,67-70,76-80,123-127,164-168,179-181,264-270,275-282,294-297,306-307,310-316,355-358
+src/commands/rules/rules-promote-source-matrix.acceptance.test.ts
+  69e1e2cff9d11443 32-52,54-71,73-85,87,90-96,98-99,101-107,109-130,132-168,170-197
+src/commands/rules/rules-distill-fixture.ts
+  69e1e2cff9d11443 82-84,146-148,154-157
+src/commands/rules/run.ts
+  69e1e2cff9d11443 43-45,94
+src/commands/rules/cli.test.ts
+  69e1e2cff9d11443 956,1388-1391,1399-1407,1414-1420,1434-1436,1450-1452,1470-1472,1474-1477,1491-1494,1513-1515
+src/__tests__/test-utils/git-fixture.test.ts
+  69e1e2cff9d11443 39-41,49-52
+src/core/rules/rules-state-store.acceptance.test.ts
+  69e1e2cff9d11443 31-34,106-109
+src/core/rules/index.ts
+  69e1e2cff9d11443 155
+src/core/rules/sync.test.ts
+  69e1e2cff9d11443 355-358,438-440,530-533,539-542
+src/core/rules/rules-sources.acceptance.test.ts
+  69e1e2cff9d11443 15-19,24-28,66-69,93-96
+src/daemon/handlers/__tests__/rules-run.acceptance.test.ts
+  69e1e2cff9d11443 111-115
+src/daemon/handlers/__tests__/rules-verify-migration.acceptance.test.ts
+  69e1e2cff9d11443 48-50,57-60,69-75,81-85,96-98,104-107,114-115,125-131,135-138,140-144,151-155,160-163,166-170
+src/core/rules/rules-manifest.acceptance.test.ts
+  69e1e2cff9d11443 102-104,190-193,199-203
+src/mcp/__tests__/rules-three-surface-parity.test.ts
+  69e1e2cff9d11443 165-169,218-227,325-329,333-340,401-409,436-459
+src/core/rules/rules-resolver-layers.acceptance.test.ts
+  69e1e2cff9d11443 91-95,114-118,123-126,135-137,140-143,148-151,187-193,195-198,216-219,221-224,232-240,242-245,249-252,254-257
+test/integration/smoke-android-emulator-coverage.test.ts
+  69e1e2cff9d11443 50,54
+src/commands/rules/rules-promote-gates.acceptance.test.ts
+  69e1e2cff9d11443 127-129,151-152,185-193,195-220
+src/core/rules/git.ts
+  69e1e2cff9d11443 117,200-204,231,312-318
+src/core/rules/rules-errors.acceptance.test.ts
+  69e1e2cff9d11443 63-67,83-86,109-112
+src/daemon/handlers/__tests__/rules-verify-show.acceptance.test.ts
+  69e1e2cff9d11443 58-63,68-76,83-89,93-97,106-111,114-118,126-132
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "c5a43fbfcdbb45bf59528d6af71b172ad21df069",
+  "prompts": {
+    "69e1e2cff9d11443": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "965d4882-8a01-4cf1-980b-b1c74667ba3f",
+        "model": "glm-5.3"
+      },
+      "human_author": "赵桂雄",
+      "messages": [],
+      "total_additions": 2325,
+      "total_deletions": 1095,
+      "accepted_lines": 2325,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "src/commands/rules/rules-verify-three-surface.acceptance.test.ts": {
+          "additions": 16,
+          "deletions": 3,
+          "accepted_lines": 16
+        },
+        "src/core/rules/resolver.ts": {
+          "additions": 5,
+          "deletions": 1,
+          "accepted_lines": 5
+        },
+        "src/commands/rules/run.ts": {
+          "additions": 4,
+          "deletions": 2,
+          "accepted_lines": 4
+        },
+        "src/core/rules/reset.test.ts": {
+          "additions": 2,
+          "deletions": 6,
+          "accepted_lines": 2
+        },
+        "src/daemon/handlers/session-inventory.ts": {
+          "additions": 1,
+          "deletions": 3,
+          "accepted_lines": 1
+        },
+        "scripts/integration-progress-model.ts": {
+          "additions": 7,
+          "deletions": 6,
+          "accepted_lines": 7
+        },
+        "src/commands/rules/cli.test.ts": {
+          "additions": 43,
+          "deletions": 13,
+          "accepted_lines": 43
+        },
+        "src/daemon/handlers/__tests__/rules-run.acceptance.test.ts": {
+          "additions": 5,
+          "deletions": 1,
+          "accepted_lines": 5
+        },
+        "src/commands/rules/rules-distill-fixture.ts": {
+          "additions": 10,
+          "deletions": 3,
+          "accepted_lines": 10
+        },
+        "src/commands/rules/rules-promote-git-flow.acceptance.test.ts": {
+          "additions": 154,
+          "deletions": 119,
+          "accepted_lines": 154
+        },
+        "src/core/rules/rules-state-store.acceptance.test.ts": {
+          "additions": 8,
+          "deletions": 2,
+          "accepted_lines": 8
+        },
+        "src/commands/rules/rules-executor.acceptance.test.ts": {
+          "additions": 70,
+          "deletions": 21,
+          "accepted_lines": 70
+        },
+        "src/commands/rules/rules-update-reset-surface.acceptance.test.ts": {
+          "additions": 31,
+          "deletions": 12,
+          "accepted_lines": 31
+        },
+        "src/core/rules/rules-manifest.acceptance.test.ts": {
+          "additions": 12,
+          "deletions": 4,
+          "accepted_lines": 12
+        },
+        "src/commands/rules/rules-promote.fixtures.ts": {
+          "additions": 71,
+          "deletions": 13,
+          "accepted_lines": 71
+        },
+        "src/daemon/handlers/__tests__/rules-run.fixtures.ts": {
+          "additions": 9,
+          "deletions": 2,
+          "accepted_lines": 9
+        },
+        "src/commands/rules/rules-promote-source-matrix.acceptance.test.ts": {
+          "additions": 157,
+          "deletions": 124,
+          "accepted_lines": 157
+        },
+        "docs/rules-repo-template/scripts/check.mjs": {
+          "additions": 12,
+          "deletions": 8,
+          "accepted_lines": 12
+        },
+        "src/core/rules/distill.test.ts": {
+          "additions": 21,
+          "deletions": 29,
+          "accepted_lines": 21
+        },
+        "src/commands/rules/rules-list.acceptance.test.ts": {
+          "additions": 30,
+          "deletions": 10,
+          "accepted_lines": 30
+        },
+        "src/daemon/handlers/__tests__/rules-verify-errors.acceptance.test.ts": {
+          "additions": 55,
+          "deletions": 11,
+          "accepted_lines": 55
+        },
+        "src/commands/rules/rules-verify.acceptance.test.ts": {
+          "additions": 30,
+          "deletions": 6,
+          "accepted_lines": 30
+        },
+        "src/commands/rules/rules-promote.acceptance.test.ts": {
+          "additions": 143,
+          "deletions": 100,
+          "accepted_lines": 143
+        },
+        "src/commands/rules/rules-update-sync.acceptance.test.ts": {
+          "additions": 20,
+          "deletions": 4,
+          "accepted_lines": 20
+        },
+        "src/__tests__/rules-repo-template.acceptance.test.ts": {
+          "additions": 92,
+          "deletions": 26,
+          "accepted_lines": 92
+        },
+        "src/core/batch-policy.ts": {
+          "additions": 6,
+          "deletions": 1,
+          "accepted_lines": 6
+        },
+        "src/core/rules/rules-errors.acceptance.test.ts": {
+          "additions": 13,
+          "deletions": 3,
+          "accepted_lines": 13
+        },
+        "src/daemon/handlers/rules-run.ts": {
+          "additions": 18,
+          "deletions": 11,
+          "accepted_lines": 18
+        },
+        "src/daemon/handlers/__tests__/rules-verify-migration.acceptance.test.ts": {
+          "additions": 58,
+          "deletions": 13,
+          "accepted_lines": 58
+        },
+        "src/daemon/handlers/__tests__/rules-verify-draft-track.acceptance.test.ts": {
+          "additions": 26,
+          "deletions": 6,
+          "accepted_lines": 26
+        },
+        "src/commands/rules/list.ts": {
+          "additions": 3,
+          "deletions": 1,
+          "accepted_lines": 3
+        },
+        "src/__tests__/test-utils/git-fixture.ts": {
+          "additions": 7,
+          "deletions": 8,
+          "accepted_lines": 7
+        },
+        "src/commands/rules/rules-distill.acceptance.test.ts": {
+          "additions": 33,
+          "deletions": 12,
+          "accepted_lines": 33
+        },
+        "src/core/rules/promote.test.ts": {
+          "additions": 99,
+          "deletions": 25,
+          "accepted_lines": 99
+        },
+        "src/commands/rules/index.test.ts": {
+          "additions": 25,
+          "deletions": 14,
+          "accepted_lines": 25
+        },
+        "src/core/rules/rules-resolver.acceptance.test.ts": {
+          "additions": 34,
+          "deletions": 9,
+          "accepted_lines": 34
+        },
+        "src/core/rules/sources-registry.test.ts": {
+          "additions": 7,
+          "deletions": 2,
+          "accepted_lines": 7
+        },
+        "src/core/rules/rules-sources.acceptance.test.ts": {
+          "additions": 18,
+          "deletions": 7,
+          "accepted_lines": 18
+        },
+        "src/core/rules/verify.ts": {
+          "additions": 2,
+          "deletions": 1,
+          "accepted_lines": 2
+        },
+        "src/commands/rules/rules-promote-gates.acceptance.test.ts": {
+          "additions": 40,
+          "deletions": 24,
+          "accepted_lines": 40
+        },
+        ".autopilot/project/dag.yaml": {
+          "additions": 28,
+          "deletions": 28,
+          "accepted_lines": 28
+        },
+        "src/commands/rules/verify.ts": {
+          "additions": 1,
+          "deletions": 6,
+          "accepted_lines": 1
+        },
+        "src/commands/rules/promote.ts": {
+          "additions": 4,
+          "deletions": 4,
+          "accepted_lines": 4
+        },
+        "fallow-baselines/health.json": {
+          "additions": 259,
+          "deletions": 165,
+          "accepted_lines": 259
+        },
+        "src/__tests__/test-utils/git-fixture.test.ts": {
+          "additions": 7,
+          "deletions": 2,
+          "accepted_lines": 7
+        },
+        "src/core/rules/sync.test.ts": {
+          "additions": 15,
+          "deletions": 4,
+          "accepted_lines": 15
+        },
+        "test/integration/smoke-android-emulator-coverage.test.ts": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 2
+        },
+        "src/commands/rules/rules-reset.acceptance.test.ts": {
+          "additions": 57,
+          "deletions": 14,
+          "accepted_lines": 57
+        },
+        "src/core/rules/index.ts": {
+          "additions": 1,
+          "deletions": 5,
+          "accepted_lines": 1
+        },
+        "src/core/rules/sources-registry.ts": {
+          "additions": 3,
+          "deletions": 5,
+          "accepted_lines": 3
+        },
+        "src/daemon/handlers/__tests__/rules-verify.acceptance.test.ts": {
+          "additions": 29,
+          "deletions": 8,
+          "accepted_lines": 29
+        },
+        "src/core/rules/sync.ts": {
+          "additions": 2,
+          "deletions": 1,
+          "accepted_lines": 2
+        },
+        "src/core/rules/errors.ts": {
+          "additions": 4,
+          "deletions": 1,
+          "accepted_lines": 4
+        },
+        "src/__tests__/rules-repo-template.test.ts": {
+          "additions": 2,
+          "deletions": 10,
+          "accepted_lines": 2
+        },
+        "src/commands/rules/rules-distill-guardrails.acceptance.test.ts": {
+          "additions": 75,
+          "deletions": 10,
+          "accepted_lines": 75
+        },
+        "src/daemon/handlers/__tests__/rules-run-fallback.acceptance.test.ts": {
+          "additions": 8,
+          "deletions": 2,
+          "accepted_lines": 8
+        },
+        "src/core/rules/reset.ts": {
+          "additions": 2,
+          "deletions": 3,
+          "accepted_lines": 2
+        },
+        "src/daemon/handlers/__tests__/rules-run.test.ts": {
+          "additions": 27,
+          "deletions": 21,
+          "accepted_lines": 27
+        },
+        "src/commands/rules/rules-update-filters.acceptance.test.ts": {
+          "additions": 51,
+          "deletions": 12,
+          "accepted_lines": 51
+        },
+        "src/commands/rules/rules-distill-three-surface.acceptance.test.ts": {
+          "additions": 7,
+          "deletions": 2,
+          "accepted_lines": 7
+        },
+        "src/daemon/handlers/__tests__/rules-verify.fixtures.ts": {
+          "additions": 60,
+          "deletions": 14,
+          "accepted_lines": 60
+        },
+        "src/core/rules/git.ts": {
+          "additions": 14,
+          "deletions": 22,
+          "accepted_lines": 14
+        },
+        "src/core/rules/rules-resolver-layers.acceptance.test.ts": {
+          "additions": 66,
+          "deletions": 17,
+          "accepted_lines": 66
+        },
+        "src/commands/rules/rules-source.acceptance.test.ts": {
+          "additions": 37,
+          "deletions": 11,
+          "accepted_lines": 37
+        },
+        "src/core/rules/promote.ts": {
+          "additions": 8,
+          "deletions": 12,
+          "accepted_lines": 8
+        },
+        "src/daemon/handlers/__tests__/rules-verify-show.acceptance.test.ts": {
+          "additions": 45,
+          "deletions": 8,
+          "accepted_lines": 45
+        },
+        "src/commands/rules/rules-run.acceptance.test.ts": {
+          "additions": 14,
+          "deletions": 12,
+          "accepted_lines": 14
+        },
+        "src/mcp/__tests__/rules-three-surface-parity.test.ts": {
+          "additions": 61,
+          "deletions": 19,
+          "accepted_lines": 61
+        },
+        "src/commands/rules/rules-show.acceptance.test.ts": {
+          "additions": 36,
+          "deletions": 8,
+          "accepted_lines": 36
+        },
+        "src/commands/rules/source.ts": {
+          "additions": 3,
+          "deletions": 1,
+          "accepted_lines": 3
+        }
+      }
+    }
+  }
+}
