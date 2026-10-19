@@ -1,52 +1,52 @@
-packages/platform-android/src/recording/recovery.ts
-  3259da617d8411e8 7-8,10,111,132,175,178,193-198
 test/integration/provider-scenarios/android-recording.test.ts
   3259da617d8411e8 57-152,266,292-294,296-297,299-301
-docs/android-recording-ownership-investigation.md
-  3259da617d8411e8 1-86
 packages/platform-android/src/recording/cleanup.test.ts
   3259da617d8411e8 52-61,63-68,71-76
-src/daemon/durable-capture-resource-recovery.ts
-  3259da617d8411e8 19-20,22,171
-packages/platform-android/src/recording/chunks.test.ts
-  3259da617d8411e8 118-125,206-212,214-225,227-233
-src/daemon/__tests__/screen-recording-resource-recovery.test.ts
-  3259da617d8411e8 12,84-89,91-97,99-105,107-114,116-131
-src/platform-runtime-screen-recording-android-host.ts
-  3259da617d8411e8 148-149,151-155,157,162-164,166,170-190,213,221-222
 packages/platform-android/src/recording/chunks.ts
   3259da617d8411e8 2,209,212,238,245-258
-packages/platform-android/src/recording/cleanup.ts
-  3259da617d8411e8 14,28-30,37-39,41-42,46-52
-packages/platform-android/src/recording/runtime.ts
-  3259da617d8411e8 75,156,186-189,191
-website/docs/docs/commands.md
-  3259da617d8411e8 990
-src/daemon/__tests__/screen-recording-recovery.fixtures.ts
-  3259da617d8411e8 1-152
-src/platform-runtime-screen-recording-android-host.test.ts
-  3259da617d8411e8 181-292
 packages/platform-android/src/recording/runtime.test.ts
   3259da617d8411e8 67-68,80-84,126,162-164,245
+src/daemon/__tests__/screen-recording-recovery.fixtures.ts
+  3259da617d8411e8 1-152
+website/docs/docs/commands.md
+  3259da617d8411e8 990
+packages/platform-android/src/recording/runtime.ts
+  3259da617d8411e8 75,156,186-189,191
 packages/platform-android/src/recording/recovery.test.ts
   3259da617d8411e8 180-200,202-204,206-210,212-218
-packages/capture-kit/src/durable-resource-envelope.ts
-  3259da617d8411e8 27-37
-src/daemon/__tests__/durable-capture-resource-transitions.test.ts
-  3259da617d8411e8 105-110,112-114,116-123,125-126
-src/daemon/durable-capture-resource-transitions.ts
-  3259da617d8411e8 8,64,192,214,274-277,279-284
-src/daemon/__tests__/durable-capture-resource.test.ts
-  3259da617d8411e8 114-117
 packages/capture-kit/src/index.ts
   3259da617d8411e8 6
+packages/capture-kit/src/durable-resource-envelope.ts
+  3259da617d8411e8 27-37
+src/platform-runtime-screen-recording-android-host.ts
+  3259da617d8411e8 148-149,151-155,157,162-164,166,170-190,213,221-222
+packages/platform-android/src/recording/recovery.ts
+  3259da617d8411e8 7-8,10,111,132,175,178,193-198
 src/daemon/durable-capture-resource-finish-recovered.ts
   3259da617d8411e8 20,54-63
+src/daemon/durable-capture-resource-recovery.ts
+  3259da617d8411e8 19-20,22,171
+src/daemon/__tests__/screen-recording-resource-recovery.test.ts
+  3259da617d8411e8 12,84-89,91-97,99-105,107-114,116-131
+src/daemon/durable-capture-resource-transitions.ts
+  3259da617d8411e8 8,64,192,214,274-277,279-284
+packages/platform-android/src/recording/chunks.test.ts
+  3259da617d8411e8 118-125,206-212,214-225,227-233
+src/daemon/__tests__/durable-capture-resource.test.ts
+  3259da617d8411e8 114-117
+src/daemon/__tests__/durable-capture-resource-transitions.test.ts
+  3259da617d8411e8 105-110,112-114,116-123,125-126
+docs/android-recording-ownership-investigation.md
+  3259da617d8411e8 1-88
+src/platform-runtime-screen-recording-android-host.test.ts
+  3259da617d8411e8 181-292
+packages/platform-android/src/recording/cleanup.ts
+  3259da617d8411e8 14,28-30,37-39,41-42,46-52
 ---
 {
   "schema_version": "authorship/3.0.0",
   "git_ai_version": "1.2.8-ntes.9",
-  "base_commit_sha": "d8b2d9dce91a5a15054942140e04bb81588ef385",
+  "base_commit_sha": "f3e00a4e80883b9085bb5f6b4aa65a17a17d9790",
   "prompts": {
     "3259da617d8411e8": {
       "agent_id": {
@@ -56,15 +56,99 @@ src/daemon/durable-capture-resource-finish-recovered.ts
       },
       "human_author": "hzmajianming",
       "messages": [],
-      "total_additions": 839,
+      "total_additions": 841,
       "total_deletions": 183,
-      "accepted_lines": 765,
-      "overriden_lines": 22,
+      "accepted_lines": 761,
+      "overriden_lines": 0,
       "per_file_stats": {
+        "packages/platform-android/src/recording/recovery.test.ts": {
+          "additions": 24,
+          "accepted_lines": 36,
+          "overriden_lines": 3
+        },
+        "docs/android-recording-ownership-investigation.md": {
+          "additions": 93,
+          "deletions": 5,
+          "accepted_lines": 88
+        },
+        "packages/platform-android/src/recording/cleanup.test.ts": {
+          "additions": 11,
+          "accepted_lines": 22,
+          "overriden_lines": 3
+        },
+        "packages/platform-android/src/recording/chunks.ts": {
+          "additions": 21,
+          "deletions": 8,
+          "accepted_lines": 20
+        },
+        "src/daemon/__tests__/screen-recording-recovery.fixtures.ts": {
+          "additions": 224,
+          "deletions": 72,
+          "accepted_lines": 152
+        },
+        "src/daemon/durable-capture-resource-finish-recovered.ts": {
+          "additions": 11,
+          "deletions": 1,
+          "accepted_lines": 11
+        },
+        "src/daemon/durable-capture-resource-recovery.ts": {
+          "additions": 2,
+          "deletions": 9,
+          "accepted_lines": 4,
+          "overriden_lines": 1
+        },
+        "packages/capture-kit/src/durable-resource-envelope.ts": {
+          "additions": 11,
+          "accepted_lines": 11
+        },
+        "website/docs/docs/commands.md": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "test/integration/provider-scenarios/android-recording.test.ts": {
+          "additions": 113,
+          "deletions": 14,
+          "accepted_lines": 105,
+          "overriden_lines": 2
+        },
+        "packages/platform-android/src/recording/cleanup.ts": {
+          "additions": 20,
+          "deletions": 5,
+          "accepted_lines": 17,
+          "overriden_lines": 1
+        },
+        "packages/platform-android/src/recording/recovery.ts": {
+          "additions": 26,
+          "deletions": 17,
+          "accepted_lines": 13,
+          "overriden_lines": 1
+        },
+        "src/daemon/__tests__/screen-recording-resource-recovery.test.ts": {
+          "additions": 41,
+          "accepted_lines": 46,
+          "overriden_lines": 4
+        },
+        "src/daemon/__tests__/durable-capture-resource.test.ts": {
+          "additions": 4,
+          "deletions": 1,
+          "accepted_lines": 4
+        },
+        "packages/platform-android/src/recording/runtime.ts": {
+          "additions": 3,
+          "deletions": 1,
+          "accepted_lines": 7,
+          "overriden_lines": 1
+        },
         "src/daemon/durable-capture-resource-transitions.ts": {
           "additions": 13,
           "deletions": 4,
           "accepted_lines": 14
+        },
+        "packages/platform-android/src/recording/chunks.test.ts": {
+          "additions": 31,
+          "deletions": 4,
+          "accepted_lines": 34,
+          "overriden_lines": 2
         },
         "src/daemon/__tests__/durable-capture-resource-transitions.test.ts": {
           "additions": 13,
@@ -76,104 +160,20 @@ src/daemon/durable-capture-resource-finish-recovered.ts
           "deletions": 20,
           "accepted_lines": 112
         },
-        "packages/platform-android/src/recording/chunks.ts": {
-          "additions": 21,
-          "deletions": 8,
-          "accepted_lines": 20
-        },
-        "src/platform-runtime-screen-recording-android-host.ts": {
-          "additions": 35,
-          "deletions": 11,
-          "accepted_lines": 38,
-          "overriden_lines": 1
-        },
-        "src/daemon/__tests__/screen-recording-recovery.fixtures.ts": {
-          "additions": 224,
-          "deletions": 72,
-          "accepted_lines": 152
-        },
-        "website/docs/docs/commands.md": {
-          "additions": 1,
-          "accepted_lines": 1
-        },
-        "packages/platform-android/src/recording/runtime.ts": {
-          "additions": 3,
-          "deletions": 1,
-          "accepted_lines": 7,
-          "overriden_lines": 1
-        },
-        "packages/platform-android/src/recording/cleanup.test.ts": {
-          "additions": 11,
-          "accepted_lines": 22,
-          "overriden_lines": 3
-        },
-        "packages/capture-kit/src/durable-resource-envelope.ts": {
-          "additions": 11,
-          "accepted_lines": 11
-        },
-        "packages/platform-android/src/recording/recovery.ts": {
-          "additions": 26,
-          "deletions": 17,
-          "accepted_lines": 13,
-          "overriden_lines": 1
-        },
-        "packages/platform-android/src/recording/cleanup.ts": {
-          "additions": 20,
-          "deletions": 5,
-          "accepted_lines": 17,
-          "overriden_lines": 1
-        },
-        "docs/android-recording-ownership-investigation.md": {
-          "additions": 91,
-          "deletions": 5,
-          "accepted_lines": 86
-        },
-        "src/daemon/durable-capture-resource-recovery.ts": {
-          "additions": 2,
-          "deletions": 9,
-          "accepted_lines": 4,
-          "overriden_lines": 1
-        },
-        "test/integration/provider-scenarios/android-recording.test.ts": {
-          "additions": 113,
-          "deletions": 14,
-          "accepted_lines": 105,
-          "overriden_lines": 2
-        },
-        "src/daemon/__tests__/screen-recording-resource-recovery.test.ts": {
-          "additions": 41,
-          "accepted_lines": 46,
-          "overriden_lines": 4
-        },
         "packages/capture-kit/src/index.ts": {
           "additions": 1,
           "accepted_lines": 1
-        },
-        "src/daemon/durable-capture-resource-finish-recovered.ts": {
-          "additions": 11,
-          "deletions": 1,
-          "accepted_lines": 11
         },
         "packages/platform-android/src/recording/runtime.test.ts": {
           "additions": 13,
           "deletions": 11,
           "accepted_lines": 12
         },
-        "packages/platform-android/src/recording/recovery.test.ts": {
-          "additions": 24,
-          "accepted_lines": 36,
-          "overriden_lines": 3
-        },
-        "packages/platform-android/src/recording/chunks.test.ts": {
-          "additions": 31,
-          "deletions": 4,
-          "accepted_lines": 34,
-          "overriden_lines": 2
-        },
-        "src/daemon/__tests__/durable-capture-resource.test.ts": {
-          "additions": 4,
-          "deletions": 1,
-          "accepted_lines": 4
+        "src/platform-runtime-screen-recording-android-host.ts": {
+          "additions": 35,
+          "deletions": 11,
+          "accepted_lines": 38,
+          "overriden_lines": 1
         }
       }
     }
