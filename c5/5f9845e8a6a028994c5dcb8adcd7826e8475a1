@@ -1,0 +1,82 @@
+src/cli/parser/cli-help.ts
+  413196369904dcef 1200,1204-1206
+scripts/check-package.ts
+  413196369904dcef 22,26,188,197,200-203,205-208,210
+src/cli/workflows/android-source-switch.ts
+  413196369904dcef 3,13-15
+src/cli/parser/__tests__/cli-help-workflows.test.ts
+  413196369904dcef 42
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "c55f9845e8a6a028994c5dcb8adcd7826e8475a1",
+  "prompts": {
+    "413196369904dcef": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a15318-bc0e-7ac1-a3ee-b1931349cd55",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 18,
+      "total_deletions": 13,
+      "accepted_lines": 22,
+      "overriden_lines": 2,
+      "per_file_stats": {
+        "src/cli/parser/cli-help.ts": {
+          "additions": 4,
+          "deletions": 3,
+          "accepted_lines": 4
+        },
+        "src/cli/parser/__tests__/cli-help-workflows.test.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "src/cli/workflows/android-source-switch.ts": {
+          "additions": 4,
+          "deletions": 2,
+          "accepted_lines": 4
+        },
+        "scripts/check-package.ts": {
+          "additions": 9,
+          "deletions": 7,
+          "accepted_lines": 13,
+          "overriden_lines": 2
+        }
+      }
+    },
+    "75fe95d1c46f586b": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "612ba583-789d-4e73-afd6-285b28bd625d",
+        "model": "deepseek-flash"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 0,
+      "total_deletions": 0,
+      "accepted_lines": 173,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "work/sol-raven/20261016-160220-81012302/task.json": {
+          "accepted_lines": 26
+        },
+        "work/sol-raven/libra-raven-docs-review.json": {
+          "accepted_lines": 26
+        },
+        "work/sol-raven/20261016-160220-81012302/prompt.txt": {
+          "accepted_lines": 39
+        },
+        "work/sol-raven/20261016-160220-81012302/result.json": {
+          "accepted_lines": 22
+        },
+        "work/sol-raven/20261016-160220-81012302/stdout.json": {
+          "accepted_lines": 60
+        }
+      }
+    }
+  }
+}
