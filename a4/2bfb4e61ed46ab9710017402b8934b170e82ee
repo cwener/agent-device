@@ -1,0 +1,38 @@
+src/contracts/runtime-transport.ts
+  a1afbc6e53954aaf 4-13,18-37,39-46,53-71,73-85,87
+src/lumen-ios-assets.ts
+  a1afbc6e53954aaf 11-12,28-31,33-36,38-90,92-95,97-99,101-109,111
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "a42bfb4e61ed46ab9710017402b8934b170e82ee",
+  "prompts": {
+    "a1afbc6e53954aaf": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "e69f0ac7-8c37-4961-bb1c-a14927b7d2cb",
+        "model": "unknown"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 153,
+      "total_deletions": 101,
+      "accepted_lines": 156,
+      "overriden_lines": 1,
+      "per_file_stats": {
+        "src/contracts/runtime-transport.ts": {
+          "additions": 72,
+          "deletions": 39,
+          "accepted_lines": 72
+        },
+        "src/lumen-ios-assets.ts": {
+          "additions": 81,
+          "deletions": 62,
+          "accepted_lines": 84,
+          "overriden_lines": 1
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,26 @@
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "c9769e4029f0a62f98aa4fe951aa6dba5be570a5",
+  "prompts": {
+    "13cca3f17721fab6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "a7def4ec-14bd-45e0-9f7d-04fdb7e29073",
+        "model": "deepseek-flash"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 5,
+      "total_deletions": 0,
+      "accepted_lines": 0,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "src/core/capabilities.ts": {
+          "additions": 5
+        }
+      }
+    }
+  }
+}
