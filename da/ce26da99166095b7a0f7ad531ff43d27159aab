@@ -1,0 +1,30 @@
+src/contracts/runtime-transport.test.ts
+  202f0a4453584466 1-62,64-161,163-165
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "dace26da99166095b7a0f7ad531ff43d27159aab",
+  "prompts": {
+    "202f0a4453584466": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "5d1a7e29-afe4-48f0-9e88-ab7579f40b8b",
+        "model": "unknown"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 172,
+      "total_deletions": 0,
+      "accepted_lines": 163,
+      "overriden_lines": 2,
+      "per_file_stats": {
+        "src/contracts/runtime-transport.test.ts": {
+          "additions": 172,
+          "accepted_lines": 163,
+          "overriden_lines": 2
+        }
+      }
+    }
+  }
+}
