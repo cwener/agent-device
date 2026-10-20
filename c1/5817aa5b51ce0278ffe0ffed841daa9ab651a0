@@ -1,0 +1,53 @@
+scripts/lumen-eval-ios/cases.json
+  257c03318e74134a 1-74
+docs/ios-capability-evaluation.md
+  257c03318e74134a 1-146
+scripts/lumen-eval-ios/execute_plan.py
+  257c03318e74134a 1-105
+src/cli/workflows/ios-debug.ts
+  257c03318e74134a 25-26
+scripts/lumen-eval-ios/README.md
+  257c03318e74134a 1-38
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "c15817aa5b51ce0278ffe0ffed841daa9ab651a0",
+  "prompts": {
+    "257c03318e74134a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "5635b61f-3fe2-4935-85b6-27994c86caf5",
+        "model": "deepseek-flash"
+      },
+      "human_author": "chenbowen",
+      "messages": [],
+      "total_additions": 365,
+      "total_deletions": 0,
+      "accepted_lines": 365,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "scripts/lumen-eval-ios/README.md": {
+          "additions": 38,
+          "accepted_lines": 38
+        },
+        "docs/ios-capability-evaluation.md": {
+          "additions": 146,
+          "accepted_lines": 146
+        },
+        "src/cli/workflows/ios-debug.ts": {
+          "additions": 2,
+          "accepted_lines": 2
+        },
+        "scripts/lumen-eval-ios/cases.json": {
+          "additions": 74,
+          "accepted_lines": 74
+        },
+        "scripts/lumen-eval-ios/execute_plan.py": {
+          "additions": 105,
+          "accepted_lines": 105
+        }
+      }
+    }
+  }
+}

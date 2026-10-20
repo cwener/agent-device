@@ -1,0 +1,51 @@
+src/lumen-declaration-summary.ts
+  257c03318e74134a 4,28,31-35
+src/lumen-static.test.ts
+  257c03318e74134a 19-20
+pnpm-workspace.yaml
+  257c03318e74134a 15,21
+docs/lumen-ios-integration.md
+  257c03318e74134a 25,41
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "6c56d609a6bae2d078edf979c1d672438532287d",
+  "prompts": {
+    "257c03318e74134a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "5635b61f-3fe2-4935-85b6-27994c86caf5",
+        "model": "deepseek-flash"
+      },
+      "human_author": "chenbowen",
+      "messages": [],
+      "total_additions": 15,
+      "total_deletions": 13,
+      "accepted_lines": 13,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "src/lumen-static.test.ts": {
+          "additions": 2,
+          "deletions": 1,
+          "accepted_lines": 2
+        },
+        "pnpm-workspace.yaml": {
+          "additions": 3,
+          "deletions": 3,
+          "accepted_lines": 2
+        },
+        "docs/lumen-ios-integration.md": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 2
+        },
+        "src/lumen-declaration-summary.ts": {
+          "additions": 8,
+          "deletions": 7,
+          "accepted_lines": 7
+        }
+      }
+    }
+  }
+}
