@@ -1,0 +1,30 @@
+docs/lumen-ios-integration.md
+  257c03318e74134a 58
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "2ac6bda70edb65a8aba20b9a84d34eef2664187d",
+  "prompts": {
+    "257c03318e74134a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "5635b61f-3fe2-4935-85b6-27994c86caf5",
+        "model": "deepseek-flash"
+      },
+      "human_author": "chenbowen",
+      "messages": [],
+      "total_additions": 1,
+      "total_deletions": 1,
+      "accepted_lines": 1,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "docs/lumen-ios-integration.md": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        }
+      }
+    }
+  }
+}
