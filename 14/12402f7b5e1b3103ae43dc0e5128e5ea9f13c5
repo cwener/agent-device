@@ -1,0 +1,56 @@
+src/cli/workflows/ios-debug.ts
+  257c03318e74134a 25
+docs/ios-capability-evaluation.md
+  257c03318e74134a 42,84-85,101,103-105,107-109,134-143,146-147,153-154
+src/platform-runtime-lumen-ios-cleanup.ts
+  257c03318e74134a 4,20-22,36-46
+src/platform-runtime-lumen-ios-cleanup.test.ts
+  257c03318e74134a 132-171
+src/platform-runtime-lumen-ios-restart.ts
+  257c03318e74134a 1-111
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "1412402f7b5e1b3103ae43dc0e5128e5ea9f13c5",
+  "prompts": {
+    "257c03318e74134a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "5635b61f-3fe2-4935-85b6-27994c86caf5",
+        "model": "deepseek-flash"
+      },
+      "human_author": "chenbowen",
+      "messages": [],
+      "total_additions": 192,
+      "total_deletions": 18,
+      "accepted_lines": 191,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "src/cli/workflows/ios-debug.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "src/platform-runtime-lumen-ios-cleanup.test.ts": {
+          "additions": 40,
+          "accepted_lines": 40
+        },
+        "src/platform-runtime-lumen-ios-cleanup.ts": {
+          "additions": 15,
+          "deletions": 3,
+          "accepted_lines": 15
+        },
+        "docs/ios-capability-evaluation.md": {
+          "additions": 25,
+          "deletions": 14,
+          "accepted_lines": 24
+        },
+        "src/platform-runtime-lumen-ios-restart.ts": {
+          "additions": 111,
+          "accepted_lines": 111
+        }
+      }
+    }
+  }
+}
