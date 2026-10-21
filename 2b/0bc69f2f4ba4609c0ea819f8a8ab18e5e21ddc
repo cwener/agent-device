@@ -1,0 +1,131 @@
+vitest.config.ts
+  413196369904dcef 75
+scripts/__tests__/help-conformance-workflow-cases.test.ts
+  413196369904dcef 1-10,12-14,16-32,34,36-41,43-46,48-49,51
+src/lumen-ide.fixtures.ts
+  413196369904dcef 38,107,149
+src/cli/workflows/android-debug.ts
+  413196369904dcef 11,13,45-46
+docs/android-source-deploy-review.md
+  413196369904dcef 1-39
+src/cli/workflows/android-deploy.ts
+  413196369904dcef 1-22
+scripts/help-conformance-workflow-cases.mjs
+  413196369904dcef 115-147,149-165,168-169
+src/commands/runtime/help-contexts.ts
+  413196369904dcef 11
+README.md
+  413196369904dcef 87-90
+src/platform-runtime-lumen-apply.test.ts
+  413196369904dcef 33,45,65-144
+src/cli/workflows/registry.ts
+  413196369904dcef 6,50,63-70,79
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "2b0bc69f2f4ba4609c0ea819f8a8ab18e5e21ddc",
+  "prompts": {
+    "413196369904dcef": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a15318-bc0e-7ac1-a3ee-b1931349cd55",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 255,
+      "total_deletions": 14,
+      "accepted_lines": 268,
+      "overriden_lines": 10,
+      "per_file_stats": {
+        "src/cli/workflows/android-debug.ts": {
+          "additions": 4,
+          "deletions": 1,
+          "accepted_lines": 4
+        },
+        "src/lumen-ide.fixtures.ts": {
+          "additions": 3,
+          "deletions": 1,
+          "accepted_lines": 3
+        },
+        "src/cli/workflows/android-deploy.ts": {
+          "additions": 22,
+          "accepted_lines": 22
+        },
+        "docs/android-source-deploy-review.md": {
+          "additions": 39,
+          "accepted_lines": 39
+        },
+        "package.json": {
+          "accepted_lines": 1
+        },
+        "server.json": {
+          "accepted_lines": 2
+        },
+        "scripts/__tests__/help-conformance-workflow-cases.test.ts": {
+          "additions": 27,
+          "accepted_lines": 44,
+          "overriden_lines": 7
+        },
+        "src/commands/runtime/help-contexts.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "scripts/help-conformance-workflow-cases.mjs": {
+          "additions": 49,
+          "accepted_lines": 53,
+          "overriden_lines": 3
+        },
+        "src/platform-runtime-lumen-apply.test.ts": {
+          "additions": 93,
+          "deletions": 11,
+          "accepted_lines": 82
+        },
+        "vitest.config.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "README.md": {
+          "additions": 4,
+          "accepted_lines": 4
+        },
+        "src/cli/workflows/registry.ts": {
+          "additions": 12,
+          "deletions": 1,
+          "accepted_lines": 12
+        }
+      }
+    },
+    "75fe95d1c46f586b": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "612ba583-789d-4e73-afd6-285b28bd625d",
+        "model": "deepseek-flash"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 0,
+      "total_deletions": 0,
+      "accepted_lines": 173,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "work/sol-raven/20261016-160220-81012302/stdout.json": {
+          "accepted_lines": 60
+        },
+        "work/sol-raven/libra-raven-docs-review.json": {
+          "accepted_lines": 26
+        },
+        "work/sol-raven/20261016-160220-81012302/task.json": {
+          "accepted_lines": 26
+        },
+        "work/sol-raven/20261016-160220-81012302/result.json": {
+          "accepted_lines": 22
+        },
+        "work/sol-raven/20261016-160220-81012302/prompt.txt": {
+          "accepted_lines": 39
+        }
+      }
+    }
+  }
+}
