@@ -1,0 +1,74 @@
+docs/lumen-frida-reliability-review.md
+  413196369904dcef 26-27,41-65,67-73
+src/platform-runtime-lumen-frida-diagnosis.ts
+  413196369904dcef 1,10-24,33-34
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "81a0abe2425cc7db8f369607c8a25901b6065cc6",
+  "prompts": {
+    "413196369904dcef": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a15318-bc0e-7ac1-a3ee-b1931349cd55",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 71,
+      "total_deletions": 33,
+      "accepted_lines": 56,
+      "overriden_lines": 1,
+      "per_file_stats": {
+        "src/platform-runtime-lumen-frida-diagnosis.ts": {
+          "additions": 35,
+          "deletions": 29,
+          "accepted_lines": 18,
+          "overriden_lines": 1
+        },
+        "docs/lumen-frida-reliability-review.md": {
+          "additions": 36,
+          "deletions": 4,
+          "accepted_lines": 35
+        },
+        "server.json": {
+          "accepted_lines": 2
+        },
+        "package.json": {
+          "accepted_lines": 1
+        }
+      }
+    },
+    "75fe95d1c46f586b": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "612ba583-789d-4e73-afd6-285b28bd625d",
+        "model": "deepseek-flash"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 0,
+      "total_deletions": 0,
+      "accepted_lines": 173,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "work/sol-raven/libra-raven-docs-review.json": {
+          "accepted_lines": 26
+        },
+        "work/sol-raven/20261016-160220-81012302/stdout.json": {
+          "accepted_lines": 60
+        },
+        "work/sol-raven/20261016-160220-81012302/result.json": {
+          "accepted_lines": 22
+        },
+        "work/sol-raven/20261016-160220-81012302/task.json": {
+          "accepted_lines": 26
+        },
+        "work/sol-raven/20261016-160220-81012302/prompt.txt": {
+          "accepted_lines": 39
+        }
+      }
+    }
+  }
+}
