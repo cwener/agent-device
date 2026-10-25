@@ -1,0 +1,43 @@
+docs/device-workflow-skills.md
+  e119aaa570513328 7,22,25-36,59,61,68-73
+website/docs/docs/agent-setup.md
+  e119aaa570513328 37,40,43
+docs/ios-skill-migration.md
+  e119aaa570513328 3-4
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "df777d66585f111161cab8b10f263a4ca69abecf",
+  "prompts": {
+    "e119aaa570513328": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a16882-0e66-7050-b958-56add0fcf4c4",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 27,
+      "total_deletions": 9,
+      "accepted_lines": 27,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "docs/ios-skill-migration.md": {
+          "additions": 2,
+          "accepted_lines": 2
+        },
+        "docs/device-workflow-skills.md": {
+          "additions": 22,
+          "deletions": 4,
+          "accepted_lines": 22
+        },
+        "website/docs/docs/agent-setup.md": {
+          "additions": 3,
+          "deletions": 5,
+          "accepted_lines": 3
+        }
+      }
+    }
+  }
+}
