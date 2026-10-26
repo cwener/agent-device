@@ -1,0 +1,293 @@
+src/cli/workflows/debug.ts
+  413196369904dcef 3-9,12
+src/commands/management/session.ts
+  413196369904dcef 13,17,35
+src/daemon/handlers/session-close-lumen.ts
+  413196369904dcef 1-34,36-38,40-56
+src/commands/runtime/index.test.ts
+  413196369904dcef 118-119,121,131
+src/client/client-normalizers.ts
+  413196369904dcef 4,143-154
+src/cli/workflows/android-debug.ts
+  413196369904dcef 14-25,38
+src/daemon/__tests__/durable-capture-resource-transitions.test.ts
+  413196369904dcef 11-16,18-22,34-36,38-43
+README.md
+  413196369904dcef 28,129-134
+src/commands/management/app.ts
+  413196369904dcef 82
+docs/superpowers/specs/2026-10-19-single-entry-workflows-design.md
+  413196369904dcef 7,13,17,29,170
+src/agent-device-client.ts
+  413196369904dcef 52,143,146-150,271-272
+src/__tests__/client-session-inventory.test.ts
+  413196369904dcef 1-44,48-51
+src/daemon/handlers/__tests__/session-close-retry.test.ts
+  413196369904dcef 1-58,60-64
+src/commands/runtime/help.ts
+  413196369904dcef 24-25,36,55
+src/daemon/durable-capture-runtime-recovery.ts
+  413196369904dcef 35
+src/__tests__/cli-client-commands.test.ts
+  413196369904dcef 1162
+packages/contracts/src/client-session.ts
+  413196369904dcef 6-21
+src/daemon/handlers/session-inventory.ts
+  413196369904dcef 37,73
+src/daemon/lumen-session-recovery.ts
+  413196369904dcef 1-214
+src/daemon/session-teardown.ts
+  413196369904dcef 3,130,135,156
+scripts/help-conformance-workflow-cases.mjs
+  413196369904dcef 4-34,36-63
+src/cli/parser/cli-help.ts
+  413196369904dcef 443
+src/daemon/handlers/session-close.ts
+  413196369904dcef 42-43,302,306-307,371-375,377-381,430,448-455
+scripts/__tests__/help-conformance-bench.test.ts
+  413196369904dcef 17,22,525
+docs/lumen-android-integration.md
+  413196369904dcef 221,232,239
+src/lumen-static.test.ts
+  413196369904dcef 1-2,4-5,9-11,14-19,22,25-26
+website/docs/docs/agent-setup.md
+  413196369904dcef 37,40-42,45
+src/daemon/__tests__/lumen-session-recovery.test.ts
+  413196369904dcef 1-80,84-118,120-121,123-197
+docs/lumen-android-guidance-review.md
+  413196369904dcef 1-27,36-37
+src/commands/management/output.ts
+  413196369904dcef 6,92,94-95,106-107,109
+packages/contracts/src/facades/client.ts
+  413196369904dcef 108-109
+src/cli/workflows/android-probes.ts
+  413196369904dcef 5-10,21,39
+src/client/client-types.ts
+  413196369904dcef 62,306
+src/daemon/lumen-app-session-resource.ts
+  413196369904dcef 28
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "8f97873033652e4a5622efc813695b18e0857e6b",
+  "prompts": {
+    "413196369904dcef": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a15318-bc0e-7ac1-a3ee-b1931349cd55",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 960,
+      "total_deletions": 179,
+      "accepted_lines": 848,
+      "overriden_lines": 35,
+      "per_file_stats": {
+        "scripts/__tests__/help-conformance-bench.test.ts": {
+          "additions": 3,
+          "deletions": 3,
+          "accepted_lines": 3
+        },
+        "docs/superpowers/specs/2026-10-19-single-entry-workflows-design.md": {
+          "additions": 5,
+          "deletions": 5,
+          "accepted_lines": 5
+        },
+        "src/daemon/handlers/session-close.ts": {
+          "additions": 34,
+          "deletions": 23,
+          "accepted_lines": 24,
+          "overriden_lines": 1
+        },
+        "src/client/client-normalizers.ts": {
+          "additions": 12,
+          "accepted_lines": 16
+        },
+        "src/daemon/session-teardown.ts": {
+          "additions": 4,
+          "deletions": 1,
+          "accepted_lines": 4
+        },
+        "src/agent-device-client.ts": {
+          "additions": 14,
+          "deletions": 8,
+          "accepted_lines": 9
+        },
+        "src/cli/workflows/android-debug.ts": {
+          "additions": 18,
+          "deletions": 2,
+          "accepted_lines": 13
+        },
+        "src/commands/runtime/help.ts": {
+          "additions": 6,
+          "deletions": 1,
+          "accepted_lines": 4,
+          "overriden_lines": 1
+        },
+        "docs/lumen-android-integration.md": {
+          "additions": 4,
+          "deletions": 2,
+          "accepted_lines": 4
+        },
+        "src/cli/parser/cli-help.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "src/daemon/lumen-session-recovery.ts": {
+          "additions": 283,
+          "deletions": 69,
+          "accepted_lines": 214
+        },
+        "docs/lumen-android-guidance-review.md": {
+          "additions": 30,
+          "accepted_lines": 29,
+          "overriden_lines": 5
+        },
+        "packages/contracts/src/client-session.ts": {
+          "additions": 16,
+          "accepted_lines": 16
+        },
+        "scripts/help-conformance-workflow-cases.mjs": {
+          "additions": 61,
+          "deletions": 3,
+          "accepted_lines": 60,
+          "overriden_lines": 1
+        },
+        "README.md": {
+          "additions": 8,
+          "deletions": 1,
+          "accepted_lines": 8
+        },
+        "src/__tests__/client-session-inventory.test.ts": {
+          "additions": 49,
+          "deletions": 6,
+          "accepted_lines": 48,
+          "overriden_lines": 3
+        },
+        "src/daemon/__tests__/durable-capture-resource-transitions.test.ts": {
+          "additions": 17,
+          "accepted_lines": 20,
+          "overriden_lines": 7
+        },
+        "packages/contracts/src/facades/client.ts": {
+          "additions": 2,
+          "accepted_lines": 2
+        },
+        "src/daemon/handlers/session-inventory.ts": {
+          "additions": 2,
+          "accepted_lines": 2
+        },
+        "src/lumen-static.test.ts": {
+          "additions": 17,
+          "accepted_lines": 16,
+          "overriden_lines": 8
+        },
+        "src/commands/management/app.ts": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 1
+        },
+        "src/commands/runtime/index.test.ts": {
+          "additions": 2,
+          "accepted_lines": 4,
+          "overriden_lines": 1
+        },
+        "src/daemon/lumen-app-session-resource.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "src/cli/workflows/android-probes.ts": {
+          "additions": 9,
+          "deletions": 4,
+          "accepted_lines": 8,
+          "overriden_lines": 1
+        },
+        "src/client/client-types.ts": {
+          "additions": 2,
+          "accepted_lines": 2
+        },
+        "src/daemon/handlers/session-close-lumen.ts": {
+          "additions": 61,
+          "deletions": 9,
+          "accepted_lines": 54,
+          "overriden_lines": 2
+        },
+        "src/commands/management/output.ts": {
+          "additions": 3,
+          "deletions": 2,
+          "accepted_lines": 7,
+          "overriden_lines": 2
+        },
+        "src/daemon/__tests__/lumen-session-recovery.test.ts": {
+          "additions": 210,
+          "deletions": 21,
+          "accepted_lines": 192,
+          "overriden_lines": 2
+        },
+        "src/cli/workflows/debug.ts": {
+          "additions": 8,
+          "deletions": 2,
+          "accepted_lines": 8
+        },
+        "src/daemon/handlers/__tests__/session-close-retry.test.ts": {
+          "additions": 65,
+          "deletions": 6,
+          "accepted_lines": 63,
+          "overriden_lines": 1
+        },
+        "src/daemon/durable-capture-runtime-recovery.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "src/__tests__/cli-client-commands.test.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "website/docs/docs/agent-setup.md": {
+          "additions": 5,
+          "deletions": 3,
+          "accepted_lines": 5
+        },
+        "src/commands/management/session.ts": {
+          "additions": 4,
+          "deletions": 4,
+          "accepted_lines": 3
+        }
+      }
+    },
+    "75fe95d1c46f586b": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "612ba583-789d-4e73-afd6-285b28bd625d",
+        "model": "deepseek-flash"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 0,
+      "total_deletions": 0,
+      "accepted_lines": 173,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "work/sol-raven/20261016-160220-81012302/result.json": {
+          "accepted_lines": 22
+        },
+        "work/sol-raven/20261016-160220-81012302/stdout.json": {
+          "accepted_lines": 60
+        },
+        "work/sol-raven/20261016-160220-81012302/task.json": {
+          "accepted_lines": 26
+        },
+        "work/sol-raven/libra-raven-docs-review.json": {
+          "accepted_lines": 26
+        },
+        "work/sol-raven/20261016-160220-81012302/prompt.txt": {
+          "accepted_lines": 39
+        }
+      }
+    }
+  }
+}

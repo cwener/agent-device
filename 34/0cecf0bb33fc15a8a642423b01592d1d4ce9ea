@@ -1,0 +1,73 @@
+src/platform-runtime-lumen-app.fixtures.ts
+  413196369904dcef 17-23
+src/platform-runtime-lumen-app-cleanup.ts
+  413196369904dcef 81,98-102
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "340cecf0bb33fc15a8a642423b01592d1d4ce9ea",
+  "prompts": {
+    "413196369904dcef": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a15318-bc0e-7ac1-a3ee-b1931349cd55",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 14,
+      "total_deletions": 19,
+      "accepted_lines": 17,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "src/platform-runtime-lumen-app.fixtures.ts": {
+          "additions": 7,
+          "deletions": 11,
+          "accepted_lines": 7
+        },
+        "src/platform-runtime-lumen-app-cleanup.ts": {
+          "additions": 7,
+          "deletions": 8,
+          "accepted_lines": 7
+        },
+        "server.json": {
+          "accepted_lines": 2
+        },
+        "package.json": {
+          "accepted_lines": 1
+        }
+      }
+    },
+    "75fe95d1c46f586b": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "612ba583-789d-4e73-afd6-285b28bd625d",
+        "model": "deepseek-flash"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 0,
+      "total_deletions": 0,
+      "accepted_lines": 173,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "work/sol-raven/20261016-160220-81012302/stdout.json": {
+          "accepted_lines": 60
+        },
+        "work/sol-raven/libra-raven-docs-review.json": {
+          "accepted_lines": 26
+        },
+        "work/sol-raven/20261016-160220-81012302/task.json": {
+          "accepted_lines": 26
+        },
+        "work/sol-raven/20261016-160220-81012302/prompt.txt": {
+          "accepted_lines": 39
+        },
+        "work/sol-raven/20261016-160220-81012302/result.json": {
+          "accepted_lines": 22
+        }
+      }
+    }
+  }
+}

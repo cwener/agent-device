@@ -1,0 +1,169 @@
+src/cli/workflows/android-probes.ts
+  413196369904dcef 33
+src/cli/workflows/android-debug.ts
+  413196369904dcef 4,33
+src/cli/parser/__tests__/cli-help-overview.test.ts
+  413196369904dcef 13,15,27
+scripts/help-conformance-capability-cases.mjs
+  413196369904dcef 1-50,62-81,83-116,118-127,129-173
+  7585010d374d316c 51-61,82
+src/cli/parser/cli-help-overview.ts
+  413196369904dcef 9,12,16,22,31,46,49,55
+scripts/lumen-eval/raven-observed.py
+  aaf3286d52592fdb 1,4,11,19,27-29,31-33,38
+docs/lumen-migration-evaluation.md
+  413196369904dcef 1-135
+src/daemon/handlers/__tests__/session-lumen-app.test.ts
+  7585010d374d316c 148-156,158-178,180-190
+test/integration/smoke-cli.test.ts
+  7585010d374d316c 17-18,40
+src/commands/runtime/help.ts
+  413196369904dcef 7-10,88
+  7585010d374d316c 75
+README.md
+  413196369904dcef 28,30
+src/__tests__/cli-exit-paths.test.ts
+  413196369904dcef 134
+src/cli/parser/__tests__/cli-help-topics.test.ts
+  413196369904dcef 84
+scripts/help-conformance-cases.mjs
+  413196369904dcef 2,50
+src/__tests__/cli-help.test.ts
+  413196369904dcef 208,218
+src/daemon/handlers/session-lumen-app.ts
+  7585010d374d316c 118-124,129,137-138
+scripts/lumen-eval/task.template.json
+  413196369904dcef 1-18
+skills/raven-device/SKILL.md
+  413196369904dcef 13
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "cbdd099814994b5255373bfbd9b45631b8c702dc",
+  "prompts": {
+    "257c03318e74134a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "5635b61f-3fe2-4935-85b6-27994c86caf5",
+        "model": "deepseek-flash"
+      },
+      "human_author": "chenbowen",
+      "messages": [],
+      "total_additions": 0,
+      "total_deletions": 0,
+      "accepted_lines": 3,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "skills/raven-device/SKILL.md": {
+          "accepted_lines": 3
+        }
+      }
+    },
+    "413196369904dcef": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a15318-bc0e-7ac1-a3ee-b1931349cd55",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 0,
+      "total_deletions": 0,
+      "accepted_lines": 340,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "skills/raven-device/SKILL.md": {
+          "accepted_lines": 1
+        },
+        "scripts/help-conformance-capability-cases.mjs": {
+          "accepted_lines": 159
+        },
+        "src/cli/workflows/android-debug.ts": {
+          "accepted_lines": 2
+        },
+        "src/cli/parser/__tests__/cli-help-overview.test.ts": {
+          "accepted_lines": 3
+        },
+        "scripts/lumen-eval/task.template.json": {
+          "accepted_lines": 18
+        },
+        "src/__tests__/cli-help.test.ts": {
+          "accepted_lines": 2
+        },
+        "src/cli/workflows/android-probes.ts": {
+          "accepted_lines": 1
+        },
+        "scripts/help-conformance-cases.mjs": {
+          "accepted_lines": 2
+        },
+        "src/commands/runtime/help.ts": {
+          "accepted_lines": 5
+        },
+        "src/__tests__/cli-exit-paths.test.ts": {
+          "accepted_lines": 1
+        },
+        "README.md": {
+          "accepted_lines": 2
+        },
+        "src/cli/parser/cli-help-overview.ts": {
+          "accepted_lines": 8
+        },
+        "docs/lumen-migration-evaluation.md": {
+          "accepted_lines": 135
+        },
+        "src/cli/parser/__tests__/cli-help-topics.test.ts": {
+          "accepted_lines": 1
+        }
+      }
+    },
+    "7585010d374d316c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a15834-f8d5-7343-a2cf-d4c0b1436a8c",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 0,
+      "total_deletions": 0,
+      "accepted_lines": 67,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "scripts/help-conformance-capability-cases.mjs": {
+          "accepted_lines": 12
+        },
+        "src/daemon/handlers/session-lumen-app.ts": {
+          "accepted_lines": 10
+        },
+        "src/daemon/handlers/__tests__/session-lumen-app.test.ts": {
+          "accepted_lines": 41
+        },
+        "test/integration/smoke-cli.test.ts": {
+          "accepted_lines": 3
+        },
+        "src/commands/runtime/help.ts": {
+          "accepted_lines": 1
+        }
+      }
+    },
+    "aaf3286d52592fdb": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "dccdaa8d-974f-4681-85cf-445cf9a5641c",
+        "model": "unknown"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 0,
+      "total_deletions": 0,
+      "accepted_lines": 11,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "scripts/lumen-eval/raven-observed.py": {
+          "accepted_lines": 11
+        }
+      }
+    }
+  }
+}

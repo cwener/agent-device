@@ -1,0 +1,37 @@
+src/cli/workflows/ios-debug.ts
+  257c03318e74134a 20
+docs/ios-capability-evaluation.md
+  257c03318e74134a 144-153,159,163-165
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "ebfa043bf2e230d13e673600b5324b75db484e39",
+  "prompts": {
+    "257c03318e74134a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "5635b61f-3fe2-4935-85b6-27994c86caf5",
+        "model": "deepseek-flash"
+      },
+      "human_author": "chenbowen",
+      "messages": [],
+      "total_additions": 15,
+      "total_deletions": 5,
+      "accepted_lines": 15,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "src/cli/workflows/ios-debug.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "docs/ios-capability-evaluation.md": {
+          "additions": 14,
+          "deletions": 4,
+          "accepted_lines": 14
+        }
+      }
+    }
+  }
+}

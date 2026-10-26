@@ -1,0 +1,96 @@
+docs/lumen-android-integration.md
+  ba6c23a3242dd600 4,48,110-127,129-131,144-146,159
+src/commands/runtime/index.ts
+  ba6c23a3242dd600 234,260-261
+src/daemon/__tests__/lumen-libra.test.ts
+  ba6c23a3242dd600 9-14,19-20,22-35,38-58,60-62,64-72
+website/docs/docs/commands.md
+  ba6c23a3242dd600 831,862,884,1328-1348,1351-1352
+README.md
+  ba6c23a3242dd600 73,79-86,91
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "1a5d5e2d9dde8705df690943b67dacced5f88d51",
+  "prompts": {
+    "75fe95d1c46f586b": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "612ba583-789d-4e73-afd6-285b28bd625d",
+        "model": "deepseek-flash"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 114,
+      "total_deletions": 0,
+      "accepted_lines": 173,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "work/sol-raven/20261016-160220-81012302/result.json": {
+          "additions": 22,
+          "accepted_lines": 22
+        },
+        "work/sol-raven/20261016-160220-81012302/stdout.json": {
+          "additions": 1,
+          "accepted_lines": 60
+        },
+        "work/sol-raven/libra-raven-docs-review.json": {
+          "additions": 26,
+          "accepted_lines": 26
+        },
+        "work/sol-raven/20261016-160220-81012302/prompt.txt": {
+          "additions": 39,
+          "accepted_lines": 39
+        },
+        "work/sol-raven/20261016-160220-81012302/task.json": {
+          "additions": 26,
+          "accepted_lines": 26
+        }
+      }
+    },
+    "ba6c23a3242dd600": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "459db3b9-6b0f-4386-b3e8-a062223fdfcc",
+        "model": "unknown"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 128,
+      "total_deletions": 27,
+      "accepted_lines": 121,
+      "overriden_lines": 7,
+      "per_file_stats": {
+        "src/commands/runtime/index.ts": {
+          "additions": 4,
+          "deletions": 2,
+          "accepted_lines": 3,
+          "overriden_lines": 1
+        },
+        "README.md": {
+          "additions": 10,
+          "deletions": 3,
+          "accepted_lines": 10
+        },
+        "src/daemon/__tests__/lumen-libra.test.ts": {
+          "additions": 55,
+          "deletions": 14,
+          "accepted_lines": 55
+        },
+        "docs/lumen-android-integration.md": {
+          "additions": 31,
+          "deletions": 5,
+          "accepted_lines": 27,
+          "overriden_lines": 4
+        },
+        "website/docs/docs/commands.md": {
+          "additions": 28,
+          "deletions": 3,
+          "accepted_lines": 26,
+          "overriden_lines": 2
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,73 @@
+docs/lumen-remote-verification-2026-10-19.md
+  c69e4e1bb58e6a62 17
+docs/lumen-pocket-real-device-verification-2026-10-19.md
+  c69e4e1bb58e6a62 1-57
+docs/lumen-android-integration.md
+  c69e4e1bb58e6a62 261
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "2aedc881a6a0a8e81ed82637226bb660b8ab6c8c",
+  "prompts": {
+    "75fe95d1c46f586b": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "612ba583-789d-4e73-afd6-285b28bd625d",
+        "model": "deepseek-flash"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 0,
+      "total_deletions": 0,
+      "accepted_lines": 173,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "work/sol-raven/libra-raven-docs-review.json": {
+          "accepted_lines": 26
+        },
+        "work/sol-raven/20261016-160220-81012302/prompt.txt": {
+          "accepted_lines": 39
+        },
+        "work/sol-raven/20261016-160220-81012302/stdout.json": {
+          "accepted_lines": 60
+        },
+        "work/sol-raven/20261016-160220-81012302/result.json": {
+          "accepted_lines": 22
+        },
+        "work/sol-raven/20261016-160220-81012302/task.json": {
+          "accepted_lines": 26
+        }
+      }
+    },
+    "c69e4e1bb58e6a62": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a12f84-1b9d-7e03-b1b7-70278a82e550",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 59,
+      "total_deletions": 2,
+      "accepted_lines": 59,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "docs/lumen-android-integration.md": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "docs/lumen-pocket-real-device-verification-2026-10-19.md": {
+          "additions": 57,
+          "accepted_lines": 57
+        },
+        "docs/lumen-remote-verification-2026-10-19.md": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,113 @@
+src/cli/workflows/android-probes.ts
+  413196369904dcef 48
+src/platform-runtime-lumen-app-cleanup.ts
+  64a1a9b1eae543b1 105-110
+  413196369904dcef 85,103-104,111-112
+src/platform-runtime-lumen-app-cleanup.test.ts
+  413196369904dcef 11,74,111
+  64a1a9b1eae543b1 113-115,195-206
+pnpm-workspace.yaml
+  64a1a9b1eae543b1 21
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "bd6a31a4b7991dc20d91e38805bbde1c9782b4dc",
+  "prompts": {
+    "413196369904dcef": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a15318-bc0e-7ac1-a3ee-b1931349cd55",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 12,
+      "total_deletions": 5,
+      "accepted_lines": 13,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "src/platform-runtime-lumen-app-cleanup.test.ts": {
+          "additions": 4,
+          "deletions": 3,
+          "accepted_lines": 3
+        },
+        "src/cli/workflows/android-probes.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "src/platform-runtime-lumen-app-cleanup.ts": {
+          "additions": 7,
+          "deletions": 2,
+          "accepted_lines": 6
+        },
+        "server.json": {
+          "accepted_lines": 2
+        },
+        "package.json": {
+          "accepted_lines": 1
+        }
+      }
+    },
+    "64a1a9b1eae543b1": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "8cccd945-f947-4352-9158-1c7c922b37e7",
+        "model": "unknown"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 22,
+      "total_deletions": 3,
+      "accepted_lines": 22,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "pnpm-workspace.yaml": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "src/platform-runtime-lumen-app-cleanup.ts": {
+          "additions": 6,
+          "deletions": 1,
+          "accepted_lines": 6
+        },
+        "src/platform-runtime-lumen-app-cleanup.test.ts": {
+          "additions": 15,
+          "deletions": 1,
+          "accepted_lines": 15
+        }
+      }
+    },
+    "75fe95d1c46f586b": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "612ba583-789d-4e73-afd6-285b28bd625d",
+        "model": "deepseek-flash"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 0,
+      "total_deletions": 0,
+      "accepted_lines": 173,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "work/sol-raven/20261016-160220-81012302/task.json": {
+          "accepted_lines": 26
+        },
+        "work/sol-raven/20261016-160220-81012302/prompt.txt": {
+          "accepted_lines": 39
+        },
+        "work/sol-raven/20261016-160220-81012302/result.json": {
+          "accepted_lines": 22
+        },
+        "work/sol-raven/libra-raven-docs-review.json": {
+          "accepted_lines": 26
+        },
+        "work/sol-raven/20261016-160220-81012302/stdout.json": {
+          "accepted_lines": 60
+        }
+      }
+    }
+  }
+}

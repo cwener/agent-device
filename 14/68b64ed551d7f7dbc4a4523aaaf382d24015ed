@@ -1,0 +1,229 @@
+scripts/help-conformance-cases.mjs
+  413196369904dcef 79,88-89
+vitest.config.ts
+  413196369904dcef 74
+website/docs/docs/commands.md
+  413196369904dcef 827-829,832
+src/cli/workflows/android-debug.ts
+  413196369904dcef 4,31
+scripts/lumen-eval/cases.json
+  413196369904dcef 3-15
+src/commands/runtime/index.ts
+  413196369904dcef 18-24,27,30
+docs/lumen-ios-integration.md
+  413196369904dcef 9
+README.md
+  413196369904dcef 97-101,104,137-141
+src/commands/runtime/output.ts
+  413196369904dcef 17
+docs/lumen-migration-evaluation.md
+  413196369904dcef 37-42
+src/lumen-catalog.test.ts
+  413196369904dcef 42-87
+src/lumen-static.test.ts
+  413196369904dcef 28-32,34-38,40-44,46-47,49-50,52-58,60-67,70-71,73,75
+src/lumen-ios-assets.test.ts
+  413196369904dcef 3-45
+src/cli/workflows/ios-debug.ts
+  413196369904dcef 4-5,22
+src/commands/runtime/capabilities.test.ts
+  413196369904dcef 8,62-67,69-75,77-78,80,83-108
+src/lumen-ios-assets.ts
+  413196369904dcef 43-56,91-108,146-150
+src/contracts/runtime-assets.ts
+  413196369904dcef 20-25
+scripts/__tests__/help-conformance-capability-cases.test.ts
+  413196369904dcef 1-27,29-36,38-41
+src/lumen-catalog.ts
+  413196369904dcef 2,31,52-54,56
+src/commands/runtime/help.ts
+  413196369904dcef 2-4,6-7,28-31,45,48
+scripts/help-conformance-capability-cases.mjs
+  413196369904dcef 51-63,66-75,83-125
+src/lumen-static.ts
+  413196369904dcef 3,47,55-58,71-74,76,80
+src/commands/runtime/contracts.ts
+  413196369904dcef 26-27,29
+src/lumen-declaration-selection.ts
+  413196369904dcef 1-26,28-30
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "1468b64ed551d7f7dbc4a4523aaaf382d24015ed",
+  "prompts": {
+    "413196369904dcef": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a15318-bc0e-7ac1-a3ee-b1931349cd55",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 436,
+      "total_deletions": 113,
+      "accepted_lines": 438,
+      "overriden_lines": 21,
+      "per_file_stats": {
+        "src/commands/runtime/capabilities.test.ts": {
+          "additions": 41,
+          "deletions": 26,
+          "accepted_lines": 43,
+          "overriden_lines": 3
+        },
+        "src/commands/runtime/output.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "src/cli/workflows/ios-debug.ts": {
+          "additions": 3,
+          "deletions": 1,
+          "accepted_lines": 3
+        },
+        "src/cli/workflows/android-debug.ts": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 2
+        },
+        "server.json": {
+          "accepted_lines": 2
+        },
+        "src/lumen-static.ts": {
+          "additions": 8,
+          "deletions": 4,
+          "accepted_lines": 12,
+          "overriden_lines": 1
+        },
+        "src/lumen-declaration-selection.ts": {
+          "additions": 26,
+          "accepted_lines": 29,
+          "overriden_lines": 1
+        },
+        "src/lumen-ios-assets.ts": {
+          "additions": 40,
+          "deletions": 6,
+          "accepted_lines": 38
+        },
+        "src/commands/runtime/help.ts": {
+          "additions": 11,
+          "deletions": 9,
+          "accepted_lines": 11
+        },
+        "vitest.config.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "src/lumen-catalog.ts": {
+          "additions": 11,
+          "deletions": 15,
+          "accepted_lines": 6,
+          "overriden_lines": 1
+        },
+        "scripts/__tests__/help-conformance-capability-cases.test.ts": {
+          "additions": 34,
+          "accepted_lines": 39,
+          "overriden_lines": 2
+        },
+        "src/commands/runtime/contracts.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 3,
+          "overriden_lines": 1
+        },
+        "scripts/help-conformance-cases.mjs": {
+          "additions": 3,
+          "deletions": 3,
+          "accepted_lines": 3
+        },
+        "src/lumen-static.test.ts": {
+          "additions": 21,
+          "accepted_lines": 38,
+          "overriden_lines": 10
+        },
+        "docs/lumen-ios-integration.md": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "scripts/help-conformance-capability-cases.mjs": {
+          "additions": 70,
+          "deletions": 6,
+          "accepted_lines": 66,
+          "overriden_lines": 2
+        },
+        "src/commands/runtime/index.ts": {
+          "additions": 9,
+          "deletions": 5,
+          "accepted_lines": 9
+        },
+        "src/lumen-catalog.test.ts": {
+          "additions": 52,
+          "deletions": 6,
+          "accepted_lines": 46
+        },
+        "website/docs/docs/commands.md": {
+          "additions": 4,
+          "deletions": 2,
+          "accepted_lines": 4
+        },
+        "src/lumen-ios-assets.test.ts": {
+          "additions": 60,
+          "deletions": 17,
+          "accepted_lines": 43
+        },
+        "scripts/lumen-eval/cases.json": {
+          "additions": 14,
+          "accepted_lines": 14
+        },
+        "package.json": {
+          "accepted_lines": 1
+        },
+        "src/contracts/runtime-assets.ts": {
+          "additions": 6,
+          "deletions": 2,
+          "accepted_lines": 6
+        },
+        "docs/lumen-migration-evaluation.md": {
+          "additions": 6,
+          "accepted_lines": 6
+        },
+        "README.md": {
+          "additions": 11,
+          "deletions": 6,
+          "accepted_lines": 11
+        }
+      }
+    },
+    "75fe95d1c46f586b": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "612ba583-789d-4e73-afd6-285b28bd625d",
+        "model": "deepseek-flash"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 0,
+      "total_deletions": 0,
+      "accepted_lines": 173,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "work/sol-raven/libra-raven-docs-review.json": {
+          "accepted_lines": 26
+        },
+        "work/sol-raven/20261016-160220-81012302/stdout.json": {
+          "accepted_lines": 60
+        },
+        "work/sol-raven/20261016-160220-81012302/task.json": {
+          "accepted_lines": 26
+        },
+        "work/sol-raven/20261016-160220-81012302/prompt.txt": {
+          "accepted_lines": 39
+        },
+        "work/sol-raven/20261016-160220-81012302/result.json": {
+          "accepted_lines": 22
+        }
+      }
+    }
+  }
+}
