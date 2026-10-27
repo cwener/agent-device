@@ -1,0 +1,26 @@
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "b68e51ddd2b655d010b6a94f94130ee3052894d2",
+  "prompts": {
+    "72a86198c25cedd6": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a15e95-26e0-7cd0-9b0c-76820df909c0",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "hzmajianming",
+      "messages": [],
+      "total_additions": 0,
+      "total_deletions": 0,
+      "accepted_lines": 1,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "src/daemon/handlers/session-open-surface.ts": {
+          "accepted_lines": 1
+        }
+      }
+    }
+  }
+}
