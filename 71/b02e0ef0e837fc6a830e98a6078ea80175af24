@@ -1,0 +1,137 @@
+src/platforms/apple/core/runner/runner-disposal.ts
+  69e736e5fc23d0df 2-4,42,73-75,83,88-93,184-199
+src/daemon/handlers/snapshot-capture.ts
+  69e736e5fc23d0df 78-83,85
+src/platforms/apple/core/runner/runner-simulator-architecture.ts
+  69e736e5fc23d0df 1,11-26
+src/platforms/apple/core/__tests__/runner-request-cancellation.test.ts
+  69e736e5fc23d0df 107-108,111-119,143-144
+src/platforms/apple/core/runner/runner-session.ts
+  69e736e5fc23d0df 17-18,341,369-375
+src/platforms/apple/core/__tests__/runner-disposal.test.ts
+  69e736e5fc23d0df 50-51,53,125,133-150,152-157
+src/daemon/gesture-no-effect.ts
+  69e736e5fc23d0df 28,30-34,36-38
+src/platforms/apple/core/runner/runner-session-types.ts
+  69e736e5fc23d0df 27-28
+apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/RunnerTests+Snapshot.swift
+  69e736e5fc23d0df 897-904,1549-1602,1605
+src/platforms/apple/core/__tests__/runner-session.test.ts
+  69e736e5fc23d0df 119-122,147-148,151-154,156-159,2082-2098
+apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/RunnerTests+CommandExecution.swift
+  69e736e5fc23d0df 1166-1170,1295-1300
+src/daemon/post-gesture-stability.ts
+  69e736e5fc23d0df 46,61,106,119,121,123-126,128-132,162-163,168,202,205,217-218,220,229-259,264,266
+src/platforms/apple/core/runner/runner-adoption.ts
+  69e736e5fc23d0df 2-3,89,137,139-144,146
+src/platforms/apple/core/__tests__/runner-simulator-architecture.test.ts
+  69e736e5fc23d0df 1-35,37-41,43-45
+src/daemon/__tests__/post-gesture-stabilization.test.ts
+  69e736e5fc23d0df 526-579
+src/daemon/deferred-interaction-outcome.ts
+  69e736e5fc23d0df 3-5,7,159,240,260-262,264,291,297-299,301,307,313,318,332,350-351
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "71b02e0ef0e837fc6a830e98a6078ea80175af24",
+  "prompts": {
+    "69e736e5fc23d0df": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1783a-5e4a-7420-9b2c-4be626516789",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "hzmajianming",
+      "messages": [],
+      "total_additions": 427,
+      "total_deletions": 67,
+      "accepted_lines": 409,
+      "overriden_lines": 16,
+      "per_file_stats": {
+        "src/platforms/apple/core/runner/runner-adoption.ts": {
+          "additions": 8,
+          "deletions": 3,
+          "accepted_lines": 11,
+          "overriden_lines": 1
+        },
+        "src/daemon/deferred-interaction-outcome.ts": {
+          "additions": 11,
+          "deletions": 8,
+          "accepted_lines": 21,
+          "overriden_lines": 3
+        },
+        "src/platforms/apple/core/__tests__/runner-simulator-architecture.test.ts": {
+          "additions": 34,
+          "accepted_lines": 43,
+          "overriden_lines": 2
+        },
+        "src/platforms/apple/core/runner/runner-session-types.ts": {
+          "additions": 2,
+          "accepted_lines": 2
+        },
+        "apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/RunnerTests+Snapshot.swift": {
+          "additions": 65,
+          "accepted_lines": 65
+        },
+        "src/platforms/apple/core/__tests__/runner-session.test.ts": {
+          "additions": 31,
+          "accepted_lines": 31,
+          "overriden_lines": 1
+        },
+        "src/platforms/apple/core/runner/runner-session.ts": {
+          "additions": 11,
+          "deletions": 4,
+          "accepted_lines": 10
+        },
+        "src/platforms/apple/core/__tests__/runner-request-cancellation.test.ts": {
+          "additions": 14,
+          "deletions": 2,
+          "accepted_lines": 13
+        },
+        "src/daemon/post-gesture-stability.ts": {
+          "additions": 95,
+          "deletions": 40,
+          "accepted_lines": 56,
+          "overriden_lines": 5
+        },
+        "src/platforms/apple/core/runner/runner-simulator-architecture.ts": {
+          "additions": 15,
+          "deletions": 1,
+          "accepted_lines": 17
+        },
+        "apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/RunnerTests+CommandExecution.swift": {
+          "additions": 11,
+          "accepted_lines": 11
+        },
+        "src/platforms/apple/core/__tests__/runner-disposal.test.ts": {
+          "additions": 26,
+          "deletions": 1,
+          "accepted_lines": 29,
+          "overriden_lines": 2
+        },
+        "src/daemon/handlers/snapshot-capture.ts": {
+          "additions": 4,
+          "deletions": 1,
+          "accepted_lines": 7,
+          "overriden_lines": 1
+        },
+        "src/daemon/gesture-no-effect.ts": {
+          "additions": 8,
+          "accepted_lines": 9,
+          "overriden_lines": 1
+        },
+        "src/platforms/apple/core/runner/runner-disposal.ts": {
+          "additions": 36,
+          "deletions": 5,
+          "accepted_lines": 30
+        },
+        "src/daemon/__tests__/post-gesture-stabilization.test.ts": {
+          "additions": 56,
+          "deletions": 2,
+          "accepted_lines": 54
+        }
+      }
+    }
+  }
+}
