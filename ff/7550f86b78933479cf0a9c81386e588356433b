@@ -1,0 +1,146 @@
+scripts/__tests__/help-conformance-topic-coverage.test.ts
+  e119aaa570513328 5,30
+scripts/check-package.ts
+  e119aaa570513328 168,183-214,217-240
+src/cli/resolve-cli-options.ts
+  e119aaa570513328 17-23
+README.md
+  e119aaa570513328 24-43
+src/cli/commands/skills.test.ts
+  e119aaa570513328 1-36,38-96
+src/cli.ts
+  e119aaa570513328 27,116-119
+scripts/help-conformance-workflow-cases.mjs
+  e119aaa570513328 4-11,14-15
+src/core/command-descriptor/registry.ts
+  e119aaa570513328 1488-1495
+src/cli-schema/command-overrides.ts
+  e119aaa570513328 157-183
+src/cli/parser/args.ts
+  e119aaa570513328 61-65
+src/cli/commands/skills.ts
+  e119aaa570513328 1-37
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "ff7550f86b78933479cf0a9c81386e588356433b",
+  "prompts": {
+    "413196369904dcef": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a15318-bc0e-7ac1-a3ee-b1931349cd55",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 0,
+      "total_deletions": 0,
+      "accepted_lines": 3,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "server.json": {
+          "accepted_lines": 2
+        },
+        "package.json": {
+          "accepted_lines": 1
+        }
+      }
+    },
+    "75fe95d1c46f586b": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "612ba583-789d-4e73-afd6-285b28bd625d",
+        "model": "deepseek-flash"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 0,
+      "total_deletions": 0,
+      "accepted_lines": 173,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "work/sol-raven/20261016-160220-81012302/task.json": {
+          "accepted_lines": 26
+        },
+        "work/sol-raven/libra-raven-docs-review.json": {
+          "accepted_lines": 26
+        },
+        "work/sol-raven/20261016-160220-81012302/prompt.txt": {
+          "accepted_lines": 39
+        },
+        "work/sol-raven/20261016-160220-81012302/result.json": {
+          "accepted_lines": 22
+        },
+        "work/sol-raven/20261016-160220-81012302/stdout.json": {
+          "accepted_lines": 60
+        }
+      }
+    },
+    "e119aaa570513328": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a16882-0e66-7050-b958-56add0fcf4c4",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 275,
+      "total_deletions": 20,
+      "accepted_lines": 275,
+      "overriden_lines": 5,
+      "per_file_stats": {
+        "src/cli-schema/command-overrides.ts": {
+          "additions": 27,
+          "accepted_lines": 27
+        },
+        "README.md": {
+          "additions": 20,
+          "accepted_lines": 20
+        },
+        "scripts/__tests__/help-conformance-topic-coverage.test.ts": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 2
+        },
+        "src/cli/resolve-cli-options.ts": {
+          "additions": 7,
+          "accepted_lines": 7
+        },
+        "src/core/command-descriptor/registry.ts": {
+          "additions": 9,
+          "accepted_lines": 9
+        },
+        "src/cli/commands/skills.test.ts": {
+          "additions": 108,
+          "deletions": 17,
+          "accepted_lines": 95,
+          "overriden_lines": 1
+        },
+        "scripts/check-package.ts": {
+          "additions": 46,
+          "accepted_lines": 57,
+          "overriden_lines": 2
+        },
+        "src/cli.ts": {
+          "additions": 5,
+          "accepted_lines": 5
+        },
+        "src/cli/parser/args.ts": {
+          "additions": 5,
+          "accepted_lines": 5
+        },
+        "scripts/help-conformance-workflow-cases.mjs": {
+          "additions": 8,
+          "accepted_lines": 11,
+          "overriden_lines": 2
+        },
+        "src/cli/commands/skills.ts": {
+          "additions": 38,
+          "deletions": 1,
+          "accepted_lines": 37
+        }
+      }
+    }
+  }
+}
