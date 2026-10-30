@@ -1,0 +1,47 @@
+apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/RunnerTests+Transport.swift
+  1fee97a270b7c6e1 134,142-150,258-272
+apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/RunnerTests+CommandExecution.swift
+  1fee97a270b7c6e1 939,949-952
+apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/RunnerTests+CommandJournal.swift
+  1fee97a270b7c6e1 34-37,39-43,46-54,66,209-222
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "519127b70a0156c027c5590fa01a1851dd93df5f",
+  "prompts": {
+    "1fee97a270b7c6e1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1863f-b46d-74d0-9236-042d032c13c3",
+        "model": "gpt-6.1-terra"
+      },
+      "human_author": "hzmajianming",
+      "messages": [],
+      "total_additions": 66,
+      "total_deletions": 6,
+      "accepted_lines": 67,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "src/daemon/handlers/interaction-touch-response.ts": {
+          "accepted_lines": 2
+        },
+        "apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/RunnerTests+CommandJournal.swift": {
+          "additions": 33,
+          "deletions": 2,
+          "accepted_lines": 33
+        },
+        "apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/RunnerTests+Transport.swift": {
+          "additions": 26,
+          "deletions": 3,
+          "accepted_lines": 25
+        },
+        "apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/RunnerTests+CommandExecution.swift": {
+          "additions": 7,
+          "deletions": 1,
+          "accepted_lines": 7
+        }
+      }
+    }
+  }
+}
