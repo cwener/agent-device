@@ -1,51 +1,301 @@
-src/platform-runtime-lumen-lifecycle.test.ts
-  db11fbefd1ea26d9 1-103
-server.json
-  db11fbefd1ea26d9 10,15
-packages/contracts/src/lumen-app-runtime.ts
-  db11fbefd1ea26d9 36,65
-src/commands/runtime/index.ts
-  db11fbefd1ea26d9 72-75,97-101,168,185
-src/contracts/runtime.ts
-  db11fbefd1ea26d9 25,37,88-109,149-154,166,202-210,212-218
-src/commands/runtime/contracts.ts
-  db11fbefd1ea26d9 112-113,117,123,127-132
-src/platform-runtime-lumen-app-cleanup.ts
-  db11fbefd1ea26d9 4,14-28,32,34-41,43-52,54-57,59-62,67-85,87,92,94-123
 pnpm-workspace.yaml
   db11fbefd1ea26d9 15
-src/platform-runtime-lumen-apply.test.ts
-  db11fbefd1ea26d9 8-67,69,86,94
+src/daemon/handlers/__tests__/session-lumen-app.test.ts
+  db11fbefd1ea26d9 7,39-59,215-247
 src/daemon/handlers/session-lumen-app-admission.ts
   db11fbefd1ea26d9 73-77,90
-README.md
-  db11fbefd1ea26d9 139-145,153
 src/platform-runtime-lumen-app-handle.ts
   db11fbefd1ea26d9 1,74-80,87-123,131-146,148-156,168-175,178-180,183-187,196-198,202-203,209,239-250
 src/platform-runtime-lumen-apply.ts
   db11fbefd1ea26d9 34-41,54,67
-src/daemon/handlers/__tests__/session-lumen-app.test.ts
-  db11fbefd1ea26d9 7,39-59,215-247
-CHANGELOG.md
-  db11fbefd1ea26d9 3-8
-src/daemon/lumen-request-planning.ts
-  db11fbefd1ea26d9 71,86,92-99
-package.json
-  db11fbefd1ea26d9 3,264
 src/commands/runtime/index.test.ts
   db11fbefd1ea26d9 299-317
+src/platform-runtime-lumen-lifecycle.test.ts
+  db11fbefd1ea26d9 1-103
 src/daemon/lumen-task-routing.ts
   db11fbefd1ea26d9 17-21
-src/daemon/handlers/session-lumen-app.ts
-  db11fbefd1ea26d9 53,92-94,136-143,193
+src/commands/runtime/contracts.ts
+  db11fbefd1ea26d9 112-113,117,123,127-132
 src/platform-runtime-lumen-app-context.ts
   db11fbefd1ea26d9 1-2,6,34-35,45-46,59,65-79,81-100
+package.json
+  db11fbefd1ea26d9 3,264
+README.md
+  db11fbefd1ea26d9 139-145,153
+src/daemon/handlers/session-lumen-app.ts
+  db11fbefd1ea26d9 53,92-94,136-143,193
+src/commands/runtime/index.ts
+  db11fbefd1ea26d9 72-75,97-101,168,185
+src/platform-runtime-lumen-apply.test.ts
+  db11fbefd1ea26d9 8-67,69,86,94
+src/daemon/lumen-request-planning.ts
+  db11fbefd1ea26d9 71,86,92-99
+src/contracts/runtime.ts
+  db11fbefd1ea26d9 25,37,88-109,149-154,166,202-210,212-218
+packages/contracts/src/lumen-app-runtime.ts
+  db11fbefd1ea26d9 36,65
+CHANGELOG.md
+  db11fbefd1ea26d9 3-8
+src/platform-runtime-lumen-app-cleanup.ts
+  db11fbefd1ea26d9 4,14-28,32,34-41,43-52,54-57,59-62,67-85,87,92,94-123
+server.json
+  db11fbefd1ea26d9 10,15
 ---
 {
   "schema_version": "authorship/3.0.0",
   "git_ai_version": "1.2.8-ntes.9",
-  "base_commit_sha": "abc9c9f22f31ef9f2815a7423795196e23477309",
+  "base_commit_sha": "1aec529171624fa3a22390c9070b5029ab7e1a15",
   "prompts": {
+    "257c03318e74134a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "5635b61f-3fe2-4935-85b6-27994c86caf5",
+        "model": "deepseek-flash"
+      },
+      "human_author": "chenbowen",
+      "messages": [],
+      "total_additions": 0,
+      "total_deletions": 0,
+      "accepted_lines": 3,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "skills/raven-device/SKILL.md": {
+          "accepted_lines": 3
+        }
+      }
+    },
+    "413196369904dcef": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a15318-bc0e-7ac1-a3ee-b1931349cd55",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 0,
+      "total_deletions": 0,
+      "accepted_lines": 3,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "server.json": {
+          "accepted_lines": 2
+        },
+        "package.json": {
+          "accepted_lines": 1
+        }
+      }
+    },
+    "64a1a9b1eae543b1": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "8cccd945-f947-4352-9158-1c7c922b37e7",
+        "model": "unknown"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 22,
+      "total_deletions": 3,
+      "accepted_lines": 22,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "src/platform-runtime-lumen-app-cleanup.test.ts": {
+          "additions": 15,
+          "deletions": 1,
+          "accepted_lines": 15
+        },
+        "pnpm-workspace.yaml": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "src/platform-runtime-lumen-app-cleanup.ts": {
+          "additions": 6,
+          "deletions": 1,
+          "accepted_lines": 6
+        }
+      }
+    },
+    "7585010d374d316c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a15834-f8d5-7343-a2cf-d4c0b1436a8c",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 0,
+      "total_deletions": 0,
+      "accepted_lines": 67,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "test/integration/smoke-cli.test.ts": {
+          "accepted_lines": 3
+        },
+        "src/daemon/handlers/session-lumen-app.ts": {
+          "accepted_lines": 10
+        },
+        "scripts/help-conformance-capability-cases.mjs": {
+          "accepted_lines": 12
+        },
+        "src/daemon/handlers/__tests__/session-lumen-app.test.ts": {
+          "accepted_lines": 41
+        },
+        "src/commands/runtime/help.ts": {
+          "accepted_lines": 1
+        }
+      }
+    },
+    "ba6c23a3242dd600": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "459db3b9-6b0f-4386-b3e8-a062223fdfcc",
+        "model": "unknown"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 128,
+      "total_deletions": 27,
+      "accepted_lines": 26,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "README.md": {
+          "additions": 10,
+          "deletions": 3,
+          "accepted_lines": 10
+        },
+        "docs/lumen-android-integration.md": {
+          "additions": 31,
+          "deletions": 5,
+          "accepted_lines": 27,
+          "overriden_lines": 4
+        },
+        "website/docs/docs/commands.md": {
+          "additions": 28,
+          "deletions": 3,
+          "accepted_lines": 26,
+          "overriden_lines": 2
+        },
+        "src/commands/runtime/index.ts": {
+          "additions": 4,
+          "deletions": 2,
+          "accepted_lines": 3,
+          "overriden_lines": 1
+        },
+        "src/daemon/__tests__/lumen-libra.test.ts": {
+          "additions": 55,
+          "deletions": 14,
+          "accepted_lines": 55
+        }
+      }
+    },
+    "c69e4e1bb58e6a62": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a12f84-1b9d-7e03-b1b7-70278a82e550",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 49,
+      "total_deletions": 0,
+      "accepted_lines": 49,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "docs/lumen-android-integration.md": {
+          "additions": 4,
+          "accepted_lines": 4
+        },
+        "docs/lumen-frida-cold-install-verification-2026-10-19.md": {
+          "additions": 45,
+          "accepted_lines": 45
+        }
+      }
+    },
+    "c6fecb705d7bf672": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "0350c7a0-cffb-40a2-99bc-34e3405b5826",
+        "model": "unknown"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 599,
+      "total_deletions": 246,
+      "accepted_lines": 102,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "src/daemon/handlers/session-lumen-engineering.ts": {
+          "additions": 73,
+          "deletions": 38,
+          "accepted_lines": 70,
+          "overriden_lines": 1
+        },
+        "src/daemon/request-admission.ts": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 2
+        },
+        "src/platform-runtime-lumen-app-handle.ts": {
+          "additions": 20,
+          "deletions": 6,
+          "accepted_lines": 19,
+          "overriden_lines": 2
+        },
+        "src/daemon/handlers/session-lumen-app.ts": {
+          "additions": 4,
+          "deletions": 1
+        },
+        "src/core/command-descriptor/registry.ts": {
+          "additions": 6,
+          "deletions": 1,
+          "accepted_lines": 6
+        },
+        "src/contracts/runtime.ts": {
+          "additions": 15,
+          "deletions": 10,
+          "accepted_lines": 10
+        },
+        "src/lumen-ide.fixtures.ts": {
+          "additions": 213,
+          "deletions": 61,
+          "accepted_lines": 147,
+          "overriden_lines": 1
+        },
+        "src/daemon/lumen-request-planning.ts": {
+          "additions": 47,
+          "deletions": 29,
+          "accepted_lines": 45
+        },
+        "src/platform-runtime-lumen-apply.test.ts": {
+          "additions": 63,
+          "deletions": 3,
+          "accepted_lines": 61,
+          "overriden_lines": 1
+        },
+        "src/daemon/daemon-command-registry.ts": {
+          "additions": 6,
+          "deletions": 3,
+          "accepted_lines": 6
+        },
+        "src/lumen-library.ts": {
+          "additions": 30,
+          "deletions": 16,
+          "accepted_lines": 26,
+          "overriden_lines": 1
+        },
+        "src/commands/runtime/index.ts": {
+          "additions": 114,
+          "deletions": 70,
+          "accepted_lines": 92,
+          "overriden_lines": 3
+        },
+        "README.md": {
+          "additions": 6,
+          "deletions": 6,
+          "accepted_lines": 6
+        }
+      }
+    },
     "db11fbefd1ea26d9": {
       "agent_id": {
         "tool": "codex",
@@ -59,38 +309,73 @@ src/platform-runtime-lumen-app-context.ts
       "accepted_lines": 637,
       "overriden_lines": 0,
       "per_file_stats": {
-        "src/daemon/handlers/__tests__/session-lumen-app.test.ts": {
-          "additions": 68,
-          "deletions": 11,
-          "accepted_lines": 57
+        "src/platform-runtime-lumen-apply.test.ts": {
+          "additions": 65,
+          "deletions": 62,
+          "accepted_lines": 63
+        },
+        "src/platform-runtime-lumen-apply.ts": {
+          "additions": 11,
+          "deletions": 4,
+          "accepted_lines": 10
+        },
+        "src/commands/runtime/contracts.ts": {
+          "additions": 18,
+          "deletions": 10,
+          "accepted_lines": 11
         },
         "src/commands/runtime/index.ts": {
           "additions": 12,
           "deletions": 2,
           "accepted_lines": 11
         },
+        "src/daemon/lumen-request-planning.ts": {
+          "additions": 13,
+          "deletions": 7,
+          "accepted_lines": 12
+        },
         "src/platform-runtime-lumen-app-context.ts": {
           "additions": 55,
           "deletions": 26,
           "accepted_lines": 43
         },
-        "packages/contracts/src/lumen-app-runtime.ts": {
+        "src/commands/runtime/index.test.ts": {
+          "additions": 23,
+          "deletions": 4,
+          "accepted_lines": 19
+        },
+        "src/platform-runtime-lumen-app-cleanup.ts": {
+          "additions": 193,
+          "deletions": 142,
+          "accepted_lines": 110
+        },
+        "server.json": {
           "additions": 2,
+          "deletions": 2,
           "accepted_lines": 2
         },
-        "src/daemon/lumen-request-planning.ts": {
-          "additions": 13,
-          "deletions": 7,
-          "accepted_lines": 12
+        "src/platform-runtime-lumen-lifecycle.test.ts": {
+          "additions": 159,
+          "deletions": 56,
+          "accepted_lines": 103
+        },
+        "src/daemon/handlers/session-lumen-app-admission.ts": {
+          "additions": 7,
+          "deletions": 3,
+          "accepted_lines": 6
         },
         "package.json": {
           "additions": 2,
           "deletions": 2,
           "accepted_lines": 2
         },
-        "server.json": {
+        "src/daemon/handlers/__tests__/session-lumen-app.test.ts": {
+          "additions": 68,
+          "deletions": 11,
+          "accepted_lines": 57
+        },
+        "packages/contracts/src/lumen-app-runtime.ts": {
           "additions": 2,
-          "deletions": 2,
           "accepted_lines": 2
         },
         "src/platform-runtime-lumen-app-handle.ts": {
@@ -103,64 +388,49 @@ src/platform-runtime-lumen-app-context.ts
           "deletions": 1,
           "accepted_lines": 8
         },
-        "src/daemon/handlers/session-lumen-app.ts": {
-          "additions": 14,
-          "deletions": 3,
-          "accepted_lines": 13
-        },
-        "src/commands/runtime/index.test.ts": {
-          "additions": 23,
-          "deletions": 4,
-          "accepted_lines": 19
-        },
         "src/contracts/runtime.ts": {
           "additions": 52,
           "deletions": 6,
           "accepted_lines": 48
-        },
-        "CHANGELOG.md": {
-          "additions": 6,
-          "accepted_lines": 6
-        },
-        "src/platform-runtime-lumen-apply.test.ts": {
-          "additions": 65,
-          "deletions": 62,
-          "accepted_lines": 63
-        },
-        "src/daemon/handlers/session-lumen-app-admission.ts": {
-          "additions": 7,
-          "deletions": 3,
-          "accepted_lines": 6
         },
         "pnpm-workspace.yaml": {
           "additions": 4,
           "deletions": 5,
           "accepted_lines": 1
         },
-        "src/platform-runtime-lumen-app-cleanup.ts": {
-          "additions": 193,
-          "deletions": 142,
-          "accepted_lines": 110
-        },
         "src/daemon/lumen-task-routing.ts": {
           "additions": 6,
           "deletions": 2,
           "accepted_lines": 5
         },
-        "src/platform-runtime-lumen-apply.ts": {
-          "additions": 11,
-          "deletions": 4,
-          "accepted_lines": 10
+        "CHANGELOG.md": {
+          "additions": 6,
+          "accepted_lines": 6
         },
-        "src/platform-runtime-lumen-lifecycle.test.ts": {
-          "additions": 159,
-          "deletions": 56,
-          "accepted_lines": 103
-        },
-        "src/commands/runtime/contracts.ts": {
-          "additions": 18,
-          "deletions": 10,
-          "accepted_lines": 11
+        "src/daemon/handlers/session-lumen-app.ts": {
+          "additions": 14,
+          "deletions": 3,
+          "accepted_lines": 13
+        }
+      }
+    },
+    "e119aaa570513328": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a16882-0e66-7050-b958-56add0fcf4c4",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 2,
+      "total_deletions": 2,
+      "accepted_lines": 2,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "docs/superpowers/specs/2026-10-25-lumen-cross-platform-insight-design.md": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 2
         }
       }
     }
