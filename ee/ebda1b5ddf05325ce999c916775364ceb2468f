@@ -1,0 +1,42 @@
+scripts/layering/session-authority-overlay.ts
+  a91815acf57c3f1a 2-3,10,24-44,49,58,70-74
+scripts/layering/session-authority-overlay.test.ts
+  a91815acf57c3f1a 75-117
+scripts/layering/ratchet-reference.test.ts
+  a91815acf57c3f1a 171
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "eeebda1b5ddf05325ce999c916775364ceb2468f",
+  "prompts": {
+    "a91815acf57c3f1a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a19b0c-cd22-7dc2-8035-1f375bc96301",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 75,
+      "total_deletions": 5,
+      "accepted_lines": 75,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "scripts/layering/ratchet-reference.test.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "scripts/layering/session-authority-overlay.ts": {
+          "additions": 31,
+          "deletions": 5,
+          "accepted_lines": 31
+        },
+        "scripts/layering/session-authority-overlay.test.ts": {
+          "additions": 43,
+          "accepted_lines": 43
+        }
+      }
+    }
+  }
+}
