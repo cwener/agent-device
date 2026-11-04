@@ -1,0 +1,200 @@
+packages/platform-android/src/recording/chunks.ts
+  a5a8a520cb12c70b 41-45,61,178-180,184
+src/platform-runtime-screen-recording-finalizer-host.ts
+  a5a8a520cb12c70b 2-3,31-32,37-43
+packages/contracts/src/facades/recording.ts
+  a5a8a520cb12c70b 12-13
+src/platform-runtime-screen-recording-finalizer-host.test.ts
+  a5a8a520cb12c70b 3-5,37-56
+packages/platform-android/src/recording/manifest.ts
+  a5a8a520cb12c70b 2,33
+src/daemon/__tests__/screen-recording-recovery.fixtures.ts
+  a5a8a520cb12c70b 33
+src/daemon/handlers/__tests__/record-runtime-response.test.ts
+  a5a8a520cb12c70b 20,32,48-55,63-67
+packages/platform-android/src/recording/completion.ts
+  a5a8a520cb12c70b 9,14,27,37-39,47,61,64,77
+packages/platform-android/src/recording/manifest.test.ts
+  a5a8a520cb12c70b 41-50
+packages/platform-android/src/recording/chunks.test.ts
+  a5a8a520cb12c70b 20-47
+packages/platform-android/src/recording/timing.ts
+  a5a8a520cb12c70b 1-51
+packages/platform-android/src/recording/manifest-validation.ts
+  a5a8a520cb12c70b 6,118-119,164
+packages/platform-android/src/recording/recovery.ts
+  a5a8a520cb12c70b 176-177
+packages/contracts/src/screen-recording-runtime.ts
+  a5a8a520cb12c70b 2-6,82,100
+src/platform-runtime-screen-recording-android-host.ts
+  a5a8a520cb12c70b 7,30,32,47,139-180
+src/daemon/handlers/record-runtime-response.ts
+  a5a8a520cb12c70b 27,96
+src/platform-runtime-screen-recording-android-host.test.ts
+  a5a8a520cb12c70b 29-95,122,128
+packages/contracts/src/recording.ts
+  a5a8a520cb12c70b 4-27,42,58
+packages/platform-android/src/recording/fixtures.ts
+  a5a8a520cb12c70b 34,38-40
+packages/platform-android/src/recording/runtime.test.ts
+  a5a8a520cb12c70b 112-114
+test/integration/provider-scenarios/daemon-command-policy.test.ts
+  a5a8a520cb12c70b 151
+packages/contracts/src/screen-recording-runtime-host.ts
+  a5a8a520cb12c70b 9,114-117,199,203-210
+docs/android-recording-timing.md
+  a5a8a520cb12c70b 1-26
+packages/platform-android/src/recording/timing.test.ts
+  a5a8a520cb12c70b 1-79
+packages/platform-android/src/recording/runtime.ts
+  a5a8a520cb12c70b 154-155
+packages/platform-android/src/recording/finalize.ts
+  a5a8a520cb12c70b 29,44-58,62,65
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "1da682b0fddd60de2def3e226235ec72d349eccc",
+  "prompts": {
+    "a5a8a520cb12c70b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a6e1-1b49-70f0-b2e0-bd515ddd3d7d",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "hzmajianming",
+      "messages": [],
+      "total_additions": 717,
+      "total_deletions": 268,
+      "accepted_lines": 529,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "src/daemon/handlers/__tests__/record-runtime-response.test.ts": {
+          "additions": 18,
+          "deletions": 3,
+          "accepted_lines": 15
+        },
+        "src/daemon/handlers/record-runtime-response.ts": {
+          "additions": 2,
+          "accepted_lines": 2
+        },
+        "packages/contracts/src/facades/recording.ts": {
+          "additions": 2,
+          "accepted_lines": 2
+        },
+        "docs/android-recording-timing.md": {
+          "additions": 27,
+          "deletions": 1,
+          "accepted_lines": 26
+        },
+        "packages/platform-android/src/recording/completion.ts": {
+          "additions": 11,
+          "deletions": 3,
+          "accepted_lines": 10
+        },
+        "packages/platform-android/src/recording/manifest.test.ts": {
+          "additions": 13,
+          "deletions": 3,
+          "accepted_lines": 10
+        },
+        "packages/platform-android/src/recording/manifest-validation.ts": {
+          "additions": 4,
+          "deletions": 1,
+          "accepted_lines": 4
+        },
+        "packages/platform-android/src/recording/timing.ts": {
+          "additions": 66,
+          "deletions": 15,
+          "accepted_lines": 51
+        },
+        "test/integration/provider-scenarios/daemon-command-policy.test.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "src/platform-runtime-screen-recording-finalizer-host.test.ts": {
+          "additions": 29,
+          "deletions": 5,
+          "accepted_lines": 24
+        },
+        "packages/platform-android/src/recording/timing.test.ts": {
+          "additions": 102,
+          "deletions": 23,
+          "accepted_lines": 79
+        },
+        "packages/platform-android/src/recording/chunks.ts": {
+          "additions": 11,
+          "deletions": 6,
+          "accepted_lines": 10
+        },
+        "src/daemon/__tests__/screen-recording-recovery.fixtures.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "src/platform-runtime-screen-recording-android-host.ts": {
+          "additions": 55,
+          "deletions": 9,
+          "accepted_lines": 47
+        },
+        "packages/platform-android/src/recording/runtime.test.ts": {
+          "additions": 3,
+          "deletions": 3,
+          "accepted_lines": 3
+        },
+        "src/platform-runtime-screen-recording-android-host.test.ts": {
+          "additions": 97,
+          "deletions": 28,
+          "accepted_lines": 69
+        },
+        "packages/platform-android/src/recording/chunks.test.ts": {
+          "additions": 31,
+          "deletions": 3,
+          "accepted_lines": 28
+        },
+        "packages/contracts/src/recording.ts": {
+          "additions": 26,
+          "accepted_lines": 26
+        },
+        "packages/platform-android/src/recording/runtime.ts": {
+          "additions": 88,
+          "deletions": 87,
+          "accepted_lines": 39
+        },
+        "packages/platform-android/src/recording/finalize.ts": {
+          "additions": 27,
+          "deletions": 11,
+          "accepted_lines": 18
+        },
+        "packages/contracts/src/screen-recording-runtime.ts": {
+          "additions": 8,
+          "deletions": 2,
+          "accepted_lines": 7
+        },
+        "packages/platform-android/src/recording/manifest.ts": {
+          "additions": 2,
+          "accepted_lines": 2
+        },
+        "packages/platform-android/src/recording/fixtures.ts": {
+          "additions": 5,
+          "deletions": 2,
+          "accepted_lines": 4
+        },
+        "packages/contracts/src/screen-recording-runtime-host.ts": {
+          "additions": 16,
+          "deletions": 4,
+          "accepted_lines": 14
+        },
+        "src/platform-runtime-screen-recording-finalizer-host.ts": {
+          "additions": 21,
+          "deletions": 8,
+          "accepted_lines": 13
+        },
+        "packages/platform-android/src/recording/recovery.ts": {
+          "additions": 51,
+          "deletions": 50,
+          "accepted_lines": 24
+        }
+      }
+    }
+  }
+}
