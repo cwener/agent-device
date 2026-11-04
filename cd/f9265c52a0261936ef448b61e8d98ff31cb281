@@ -1,0 +1,1058 @@
+packages/command-registry/src/flag-definitions-workflow.ts
+  a91815acf57c3f1a 474-633
+vitest.config.ts
+  a91815acf57c3f1a 167-168
+packages/daemon/src/sessions/lumen-task-routing.ts
+  a91815acf57c3f1a 12-13,20,36-42
+packages/daemon/src/sessions/handlers/session-rules-replay.ts
+  a91815acf57c3f1a 13,20-30
+packages/rules/src/rules-manifest.acceptance.test.ts
+  a91815acf57c3f1a 14-15
+packages/platform-harmonyos/src/hdc.ts
+  a91815acf57c3f1a 59
+scripts/__tests__/eager-source-reference.ts
+  a91815acf57c3f1a 1-130
+packages/command-runtime/src/commands/capture/runtime/snapshot.test.ts
+  a91815acf57c3f1a 51-66
+packages/rules/src/git.ts
+  a91815acf57c3f1a 363-373
+packages/daemon/src/resources/app-capability/__tests__/store.test.ts
+  a91815acf57c3f1a 236-259
+packages/daemon/src/server/__tests__/request-router-managed-runtime.test.ts
+  a91815acf57c3f1a 17
+packages/daemon/src/core/__tests__/session-owner-recycle.acceptance.test.ts
+  a91815acf57c3f1a 14
+scripts/__tests__/fallow-source-audit.test.ts
+  a91815acf57c3f1a 1-88
+packages/daemon/src/sessions/handlers/__tests__/rules-run-router.acceptance.test.ts
+  a91815acf57c3f1a 21
+scripts/layering/ratchet-reference.ts
+  a91815acf57c3f1a 32,121-141,145
+packages/capture-kit/src/png-diagnostic-process.ts
+  a91815acf57c3f1a 1-12
+packages/platform-apple/src/core/ios-app-health.ts
+  a91815acf57c3f1a 8,145-146
+packages/rules/src/resolver.ts
+  a91815acf57c3f1a 4,221
+packages/apple-runner/src/runner-durable-tap.ts
+  a91815acf57c3f1a 18,39,57,65-128
+packages/daemon/src/resources/app-capability/runtime.ts
+  a91815acf57c3f1a 16-17
+scripts/fallow-source-audit.ts
+  a91815acf57c3f1a 1-44
+scripts/__tests__/source-baselines.test.ts
+  a91815acf57c3f1a 1-169
+packages/rules/src/promote.ts
+  a91815acf57c3f1a 13,300
+packages/daemon/src/server/http/daemon-runtime.ts
+  a91815acf57c3f1a 195-201,212
+.fallowrc.json
+  a91815acf57c3f1a 36
+scripts/lib/fallow-source-findings.ts
+  a91815acf57c3f1a 1-84
+src/__tests__/rules-repo-template.test.ts
+  a91815acf57c3f1a 28
+packages/daemon/src/sessions/handlers/rules-run.ts
+  a91815acf57c3f1a 5,22,67-69
+packages/platform-apple/src/core/__tests__/ios-app-health.test.ts
+  a91815acf57c3f1a 5,11,127
+packages/platform-android/src/runtime.ts
+  a91815acf57c3f1a 1,296-299,308-310,462-464
+packages/daemon/src/sessions/handlers/rules-verify.ts
+  a91815acf57c3f1a 32,82-85,147-149,154-159,200-244,246-247
+packages/command-surface/src/runtime/index.ts
+  a91815acf57c3f1a 11,107
+packages/rules/src/verify.ts
+  a91815acf57c3f1a 60
+packages/contracts/src/lumen-app-runtime.ts
+  a91815acf57c3f1a 6-10,123-138
+packages/daemon/src/core/__tests__/session-request-event-log.acceptance.test.ts
+  a91815acf57c3f1a 23
+packages/platform-apple/package.json
+  a91815acf57c3f1a 17,94-95
+packages/daemon/src/server/__tests__/request-router-rules-run.test.ts
+  a91815acf57c3f1a 20
+packages/apple-runner/src/apple-runner-platform.ts
+  a91815acf57c3f1a 246-248
+packages/client/src/__tests__/index-auth.test.ts
+  a91815acf57c3f1a 34-52
+packages/command-runtime/src/commands/capture/runtime/snapshot.ts
+  a91815acf57c3f1a 39,271-272
+packages/replay-port/src/daemon-port/native-pipeline.ts
+  a91815acf57c3f1a 3,5,44-47
+packages/client/src/index.ts
+  a91815acf57c3f1a 55,105-111
+packages/rules/src/index.ts
+  a91815acf57c3f1a 1,3,5,7,19,29,31,33,45
+packages/contracts/src/lumen-app-runtime.test.ts
+  a91815acf57c3f1a 1-47
+packages/daemon-contracts/src/device-claim-cleanup.ts
+  a91815acf57c3f1a 6,14
+packages/apple-runner/src/runner-tap-journal.ts
+  a91815acf57c3f1a 116,174-184
+packages/capture-kit/package.json
+  a91815acf57c3f1a 360-363
+scripts/__tests__/eager-closure-budgets.test.ts
+  a91815acf57c3f1a 17,727,732-733,735,754-755,767
+upstream-source.json
+  a91815acf57c3f1a 1-5
+package.json
+  a91815acf57c3f1a 148,392-393,403
+packages/replay-port/src/__tests__/script-source-bundle.test.ts
+  a91815acf57c3f1a 4-5
+packages/command-registry/src/flag-registry.ts
+  a91815acf57c3f1a 3,5
+packages/platform-apple/src/runtime.ts
+  a91815acf57c3f1a 1,287-290,296-298,376-378
+src/cli/commands/device-cleanup.ts
+  a91815acf57c3f1a 39,122-132
+packages/capture-kit/src/png-diagnostic.ts
+  a91815acf57c3f1a 1-33
+scripts/build-entries.ts
+  a91815acf57c3f1a 21
+scripts/__tests__/committed-source-tree.ts
+  a91815acf57c3f1a 146-164,183
+scripts/lib/source-baselines.ts
+  a91815acf57c3f1a 1-33
+packages/daemon/src/server/__tests__/request-router-rules-verify.test.ts
+  a91815acf57c3f1a 20
+src/__tests__/rules-repo-template.acceptance.test.ts
+  a91815acf57c3f1a 25-26
+packages/rules/src/rules-state-store.acceptance.test.ts
+  a91815acf57c3f1a 9
+packages/rules/src/sync.ts
+  a91815acf57c3f1a 9,253
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "cdf9265c52a0261936ef448b61e8d98ff31cb281",
+  "prompts": {
+    "a91815acf57c3f1a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a19b0c-cd22-7dc2-8035-1f375bc96301",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 1520,
+      "total_deletions": 1237,
+      "accepted_lines": 38961,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "packages/daemon/src/sessions/handlers/__tests__/session-replay-command-resume.test.ts": {
+          "accepted_lines": 194
+        },
+        "src/commands/__tests__/post-action-observation-client-options-descriptor.test.ts": {
+          "accepted_lines": 277
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/session-replay-repair-transaction.fixtures.ts": {
+          "accepted_lines": 85
+        },
+        "packages/daemon-contracts/src/__tests__/device-claim-owner-recovery-durable-resources.test.ts": {
+          "accepted_lines": 275
+        },
+        "packages/apple-runner/src/runner-durable-tap.ts": {
+          "additions": 69,
+          "deletions": 46,
+          "accepted_lines": 69
+        },
+        "packages/lumen-host/src/__tests__/lumen-catalog.test.ts": {
+          "accepted_lines": 87
+        },
+        "packages/lumen-host/src/__tests__/platform-runtime-lumen-app.fixtures.ts": {
+          "accepted_lines": 52
+        },
+        "packages/command-runtime/src/commands/interaction/runtime/selector-read-utils.ts": {
+          "deletions": 10
+        },
+        "src/cli/connection/__tests__/connect-provider-adapters-profile-fields.test.ts": {
+          "accepted_lines": 97
+        },
+        "scripts/__tests__/committed-source-tree.ts": {
+          "additions": 20,
+          "deletions": 11,
+          "accepted_lines": 20
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/session-files.coverage.ts": {
+          "deletions": 7
+        },
+        "packages/capture-kit/package.json": {
+          "additions": 4,
+          "accepted_lines": 4
+        },
+        "packages/platform-android/src/runtime.ts": {
+          "additions": 14,
+          "deletions": 32,
+          "accepted_lines": 11
+        },
+        "packages/daemon/src/resources/app-capability/runtime.ts": {
+          "additions": 2,
+          "deletions": 1,
+          "accepted_lines": 2
+        },
+        "src/cli/commands/__tests__/connection-lease-provider-profile-fields.test.ts": {
+          "accepted_lines": 112
+        },
+        "packages/daemon/src/server/http/__tests__/http-server-tenant-trust.test.ts": {
+          "accepted_lines": 536
+        },
+        "scripts/layering/apple-runner-package-policy.test.ts": {
+          "accepted_lines": 4
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/session-replay-command-maestro-error-projection.test.ts": {
+          "accepted_lines": 63
+        },
+        "scripts/__tests__/eager-closure-budgets.test.ts": {
+          "additions": 12,
+          "deletions": 43,
+          "accepted_lines": 11
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/session-replay-command-runtime-maestro-targeting.test.ts": {
+          "accepted_lines": 605
+        },
+        "packages/daemon/src/execution/interaction/__tests__/index-readonly-ref-fallback-wait.test.ts": {
+          "accepted_lines": 1
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/session-app-source-deployment-install.test.ts": {
+          "accepted_lines": 577
+        },
+        "packages/daemon/src/sessions/session-lifecycle/internal/__tests__/session-close-teardown-resources.test.ts": {
+          "accepted_lines": 334
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/session-replay-command-repair-acceptance.test.ts": {
+          "accepted_lines": 219
+        },
+        "packages/daemon/src/server/__tests__/request-router-managed-runtime.test.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "scripts/__tests__/eager-source-reference.ts": {
+          "additions": 215,
+          "deletions": 85,
+          "accepted_lines": 130
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/session-replay-command-dispatch-selector-miss.test.ts": {
+          "accepted_lines": 351
+        },
+        "scripts/fallow-source-audit.ts": {
+          "additions": 52,
+          "deletions": 8,
+          "accepted_lines": 44
+        },
+        "test/support/hermetic-signal-setup.test.ts": {
+          "accepted_lines": 94
+        },
+        "packages/platform-apple/src/runtime.ts": {
+          "additions": 14,
+          "deletions": 30,
+          "accepted_lines": 11
+        },
+        "packages/daemon/src/server/__tests__/request-router-rules-verify.test.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "packages/command-registry/src/flag-definitions-rules.ts": {
+          "deletions": 322
+        },
+        "packages/daemon-client/src/__tests__/daemon-client-transport-boundary-fault-transport.test.ts": {
+          "accepted_lines": 281
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/replay-command-fixture.ts": {
+          "accepted_lines": 43
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/rules-run-draft.acceptance.test.ts": {
+          "accepted_lines": 1
+        },
+        "packages/lumen-host/src/__tests__/lumen-libra-mws.test.ts": {
+          "accepted_lines": 63
+        },
+        "packages/test-kit/src/fixtures/android-qs-shade-capture.raw.json": {
+          "accepted_lines": 1792
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/session-replay-command-runtime-maestro-run-flow.test.ts": {
+          "accepted_lines": 240
+        },
+        "src/__tests__/cli-rules-distill.test.ts": {
+          "accepted_lines": 341
+        },
+        "packages/daemon/src/sessions/handlers/session-rules-replay.ts": {
+          "additions": 12,
+          "deletions": 7,
+          "accepted_lines": 12
+        },
+        "packages/device-selection/src/__tests__/dispatch-resolve-fallback.test.ts": {
+          "accepted_lines": 204
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/session-replay-runtime-maestro.fixtures.ts": {
+          "accepted_lines": 173
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/session-replay-command-runtime-keep-session.test.ts": {
+          "accepted_lines": 220
+        },
+        "packages/platform-apple/src/foldable/runner-panel.test.ts": {
+          "accepted_lines": 1
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/session-replay-command-suite-runner.test.ts": {
+          "accepted_lines": 483
+        },
+        "packages/daemon/src/sessions/session-lifecycle/internal/__tests__/inventory-capabilities-install-projection.test.ts": {
+          "accepted_lines": 177
+        },
+        "packages/command-surface/src/schema/__tests__/command-schema-script-flag-admission.test.ts": {
+          "accepted_lines": 91
+        },
+        "packages/daemon/src/core/__tests__/session-owner-recycle.acceptance.test.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/rules-verify.coverage.ts": {
+          "deletions": 16
+        },
+        "test/support/registered-daemon-fixture.ts": {
+          "accepted_lines": 37
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/session-runtime-command-ios.fixtures.ts": {
+          "accepted_lines": 1
+        },
+        "packages/lumen-host/src/__tests__/platform-runtime-lumen-app-process.test.ts": {
+          "accepted_lines": 157
+        },
+        "test/repo-guards/command-descriptor-platform-execution-cli-route.test.ts": {
+          "accepted_lines": 254
+        },
+        "packages/host-kit/src/__tests__/code-signature-daemon-import-graph.test.ts": {
+          "accepted_lines": 83
+        },
+        "packages/command-runtime/src/__tests__/runtime-presented-surface-carriage.test.ts": {
+          "accepted_lines": 71
+        },
+        "test/support/registered-daemon-fixture.test.ts": {
+          "accepted_lines": 81
+        },
+        "packages/test-kit/src/snapshot-chrome.fixtures.ts": {
+          "accepted_lines": 109
+        },
+        "test/integration/contracts/runtime-transport.test.ts": {
+          "accepted_lines": 165
+        },
+        "packages/capture-kit/src/lumen-app-runtime.ts": {
+          "deletions": 23
+        },
+        "packages/daemon/src/server/http/__tests__/http-server-rpc-validation.test.ts": {
+          "accepted_lines": 517
+        },
+        "packages/daemon/src/core/__tests__/session-request-event-log.acceptance.test.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "packages/apple-runner/src/__tests__/runner-disposal.test.ts": {
+          "accepted_lines": 1
+        },
+        "packages/lumen-host/src/__tests__/platform-runtime-lumen-apply.test.ts": {
+          "accepted_lines": 146
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/session-replay-command-runtime-failure-response.test.ts": {
+          "accepted_lines": 257
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/session-replay-command-maestro-session-address.test.ts": {
+          "accepted_lines": 65
+        },
+        "test/integration/contracts/apple-os-resolution.test.ts": {
+          "accepted_lines": 48
+        },
+        "packages/rules/src/index.ts": {
+          "additions": 37,
+          "deletions": 143,
+          "accepted_lines": 34
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/rules-run.coverage.ts": {
+          "deletions": 15
+        },
+        "packages/capture-kit/src/png-diagnostic-process.ts": {
+          "additions": 14,
+          "deletions": 2,
+          "accepted_lines": 12
+        },
+        "packages/provider-webdriver/src/runtime.ts": {
+          "deletions": 4
+        },
+        "src/cli/commands/__tests__/connection-macos-app.test.ts": {
+          "accepted_lines": 279
+        },
+        "src/cli/commands/device-cleanup.ts": {
+          "additions": 14,
+          "deletions": 10,
+          "accepted_lines": 14
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/session-replay-command-divergence-capture-policy.test.ts": {
+          "accepted_lines": 214
+        },
+        "packages/daemon/src/sessions/__tests__/session-teardown-hint.test.ts": {
+          "accepted_lines": 25
+        },
+        "scripts/layering/ratchet-reference.ts": {
+          "additions": 30,
+          "deletions": 7,
+          "accepted_lines": 23
+        },
+        "packages/rules/src/rules-manifest.acceptance.test.ts": {
+          "additions": 2,
+          "deletions": 1,
+          "accepted_lines": 2
+        },
+        "packages/client/src/index.ts": {
+          "additions": 20,
+          "deletions": 19,
+          "accepted_lines": 19
+        },
+        "test/repo-guards/session-teardown-import-closure.test.ts": {
+          "accepted_lines": 63
+        },
+        "packages/platform-android/src/__tests__/ui-hierarchy-scope.test.ts": {
+          "accepted_lines": 277
+        },
+        "packages/contracts/src/lumen-app-runtime.test.ts": {
+          "additions": 51,
+          "deletions": 4,
+          "accepted_lines": 47
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/session-replay-command-runtime-plan.test.ts": {
+          "accepted_lines": 664
+        },
+        "packages/daemon/src/sessions/handlers/rules-run.ts": {
+          "additions": 17,
+          "deletions": 22,
+          "accepted_lines": 16
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/session-replay-command-maestro-failure.test.ts": {
+          "accepted_lines": 547
+        },
+        "packages/daemon/src/execution/__tests__/screenshot-runtime-overlay-desync-warning.test.ts": {
+          "accepted_lines": 78
+        },
+        "test/repo-guards/atomic-publish-ownership.test.ts": {
+          "accepted_lines": 58
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/session-replay-command-runtime-maestro-dispatch.test.ts": {
+          "accepted_lines": 434
+        },
+        "src/cli/commands/__tests__/connection-proxy-allocate-by-spec.test.ts": {
+          "accepted_lines": 475
+        },
+        "packages/selectors/src/__tests__/press-retarget-reference.test.ts": {
+          "accepted_lines": 479
+        },
+        "scripts/lib/source-baselines.ts": {
+          "additions": 35,
+          "deletions": 2,
+          "accepted_lines": 33
+        },
+        "packages/daemon/src/sessions/session-lifecycle/internal/__tests__/inventory-scoped-paths.test.ts": {
+          "accepted_lines": 167
+        },
+        "packages/test-kit/src/fixtures/android-ime-capture.raw.json": {
+          "accepted_lines": 866
+        },
+        "packages/device-selection/tsconfig.json": {
+          "accepted_lines": 1
+        },
+        "packages/replay-port/src/script-source-bundle.ts": {
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "packages/daemon/src/execution/__tests__/generic-runtime-execution-completeness.test.ts": {
+          "accepted_lines": 82
+        },
+        "vitest.config.ts": {
+          "additions": 2,
+          "accepted_lines": 2
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/rules-run-router.acceptance.test.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "packages/contracts/src/lumen-app-runtime.ts": {
+          "additions": 23,
+          "deletions": 3,
+          "accepted_lines": 21
+        },
+        "test/repo-guards/runner-read-only-registry-parity.test.ts": {
+          "accepted_lines": 124
+        },
+        "src/ai-sdk/__tests__/index-missing-peer-dependency.test.ts": {
+          "accepted_lines": 22
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/session-replay-command-suite-suite-infrastructure.test.ts": {
+          "accepted_lines": 116
+        },
+        "packages/platform-apple/package.json": {
+          "additions": 3,
+          "deletions": 3,
+          "accepted_lines": 3
+        },
+        "packages/daemon/src/execution/__tests__/android-system-dialog-provider-owner-seam.test.ts": {
+          "accepted_lines": 90
+        },
+        "packages/platform-android/src/snapshot-capture.fixtures.ts": {
+          "deletions": 5
+        },
+        "packages/rules/src/sync.ts": {
+          "additions": 2,
+          "deletions": 7,
+          "accepted_lines": 2
+        },
+        "packages/test-kit/src/boundary-fault-matrix.test.ts": {
+          "accepted_lines": 42
+        },
+        "packages/daemon/src/core/__tests__/session-store-filesystem-boundary-faults.test.ts": {
+          "accepted_lines": 198
+        },
+        "packages/daemon/src/server/http/__tests__/http-server-rpc-admission.test.ts": {
+          "accepted_lines": 111
+        },
+        "packages/daemon/src/execution/interaction/__tests__/index-find-default-action.test.ts": {
+          "accepted_lines": 1
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/session-replay-command-repair-record-exclusion.test.ts": {
+          "accepted_lines": 505
+        },
+        "packages/daemon/src/server/http/daemon-runtime.ts": {
+          "additions": 8,
+          "deletions": 2,
+          "accepted_lines": 8
+        },
+        "packages/lumen-host/src/__tests__/platform-runtime-lumen-frida-diagnosis.test.ts": {
+          "accepted_lines": 187
+        },
+        "packages/lumen-host/src/__tests__/lumen-ios-environment.test.ts": {
+          "accepted_lines": 25
+        },
+        "src/__tests__/platform-runtime-screen-recording-apple-runner-host-requests.test.ts": {
+          "accepted_lines": 72
+        },
+        "packages/rules/src/resolver.ts": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 2
+        },
+        "test/integration/contracts/command-descriptor-timeout-policy.test.ts": {
+          "accepted_lines": 414
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/session-replay-command-runtime-maestro-keyboard.test.ts": {
+          "accepted_lines": 144
+        },
+        "packages/daemon/src/sessions/session-lifecycle/internal/__tests__/inventory-harmonyos.test.ts": {
+          "accepted_lines": 152
+        },
+        "packages/test-kit/src/mp4.fixtures.ts": {
+          "accepted_lines": 39
+        },
+        "packages/capture-kit/src/snapshot/__tests__/snapshot-desktop-surface-runtime.test.ts": {
+          "accepted_lines": 160
+        },
+        "test/integration/contracts/install-source.test.ts": {
+          "accepted_lines": 762
+        },
+        "packages/daemon/src/server/http/daemon-runtime-lifecycle-shutdown.test.ts": {
+          "accepted_lines": 1
+        },
+        "packages/daemon/src/server/http/__tests__/http-server-rpc-invalid-body.test.ts": {
+          "accepted_lines": 93
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/session-replay-runtime.fixtures.ts": {
+          "accepted_lines": 57
+        },
+        "packages/command-runtime/src/commands/capture/runtime/snapshot.ts": {
+          "additions": 3,
+          "accepted_lines": 3
+        },
+        "packages/replay-port/src/__tests__/script-source-bundle.test.ts": {
+          "additions": 2,
+          "deletions": 4,
+          "accepted_lines": 2
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/session-replay-command-runtime-failure.test.ts": {
+          "accepted_lines": 637
+        },
+        "src/__tests__/platform-runtime-android-adb-host-snapshot-occlusion-context.test.ts": {
+          "accepted_lines": 90
+        },
+        "packages/lumen-host/src/__tests__/lumen-static.test.ts": {
+          "accepted_lines": 97
+        },
+        "scripts/build-entries.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "packages/daemon/src/resources/app-capability/__tests__/store.test.ts": {
+          "additions": 28,
+          "deletions": 4,
+          "accepted_lines": 24
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/session-replay-scenario.fixtures.ts": {
+          "accepted_lines": 141
+        },
+        "packages/lumen-host/src/__tests__/platform-runtime-lumen-engineering-process.test.ts": {
+          "accepted_lines": 38
+        },
+        "test/integration/contracts/screen-recording-resource-recovery.test.ts": {
+          "accepted_lines": 139
+        },
+        "src/__tests__/cli-rules-update-promote.test.ts": {
+          "accepted_lines": 491
+        },
+        "packages/lumen-host/src/__tests__/platform-runtime-lumen-process.test.ts": {
+          "accepted_lines": 164
+        },
+        "test/integration/contracts/install-source.coverage.ts": {
+          "accepted_lines": 7
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/session-replay-command-repair-transaction-force.test.ts": {
+          "accepted_lines": 479
+        },
+        "packages/rules/src/rules-state-store.acceptance.test.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "packages/lumen-host/src/__tests__/lumen-remote.test.ts": {
+          "accepted_lines": 53
+        },
+        "packages/platform-android/src/__tests__/ui-hierarchy-snapshot-chrome-statusbar.test.ts": {
+          "accepted_lines": 284
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/session-replay-repair.fixtures.ts": {
+          "accepted_lines": 99
+        },
+        "test/support/hermetic-signal-setup.ts": {
+          "accepted_lines": 170
+        },
+        "packages/test-kit/src/recording-artifact.fixtures.ts": {
+          "accepted_lines": 38
+        },
+        "packages/capture-kit/src/__tests__/react-native-bundle-failure.test.ts": {
+          "accepted_lines": 107
+        },
+        "packages/platform-harmonyos/src/hdc.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "packages/test-kit/src/ios-transitions.fixtures.ts": {
+          "accepted_lines": 237
+        },
+        "src/cli/commands/__tests__/connection-harmonyos.test.ts": {
+          "accepted_lines": 198
+        },
+        "test/integration/contracts/android-ui-hierarchy-publication.test.ts": {
+          "accepted_lines": 945
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/session-replay-command-divergence-observation.test.ts": {
+          "accepted_lines": 201
+        },
+        "packages/apple-runner/src/runner-simulator-architecture.ts": {
+          "deletions": 22
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/session-lifecycle-application.test.ts": {
+          "accepted_lines": 174
+        },
+        "src/__tests__/rules-repo-template.acceptance.test.ts": {
+          "additions": 2,
+          "deletions": 1,
+          "accepted_lines": 2
+        },
+        "packages/daemon/package.json": {
+          "deletions": 1
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/session-replay-command-suite-command-trust.test.ts": {
+          "accepted_lines": 75
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/session-replay-command-repair-loop.test.ts": {
+          "accepted_lines": 676
+        },
+        "packages/command-surface/src/schema/__tests__/cli-config-flag-declaration-admission.test.ts": {
+          "accepted_lines": 106
+        },
+        "packages/rules/src/verify.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/rules-run-fallback.acceptance.test.ts": {
+          "accepted_lines": 1
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/session-replay-command-runtime-maestro-swipe.test.ts": {
+          "accepted_lines": 278
+        },
+        "packages/daemon-contracts/src/__tests__/device-claims-resource.test.ts": {
+          "accepted_lines": 836
+        },
+        "packages/client/src/__tests__/index-auth.test.ts": {
+          "additions": 21,
+          "deletions": 2,
+          "accepted_lines": 19
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/session-replay-command-repair-fixture.test.ts": {
+          "accepted_lines": 33
+        },
+        "packages/command-runtime/src/commands/capture/runtime/snapshot.test.ts": {
+          "additions": 17,
+          "deletions": 1,
+          "accepted_lines": 16
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/session-replay-command-repair-empty-tail.test.ts": {
+          "accepted_lines": 757
+        },
+        "packages/rules/src/layout.ts": {
+          "deletions": 9
+        },
+        "packages/daemon/src/core/__tests__/request-runtime-binding-conformance-completeness.test.ts": {
+          "accepted_lines": 74
+        },
+        ".fallowrc.json": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "src/commands/schema/__tests__/cli-help-workflows.test.ts": {
+          "accepted_lines": 62
+        },
+        "packages/command-surface/src/runtime/index.ts": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 2
+        },
+        "packages/capture-kit/src/lumen-app-session-resource.ts": {
+          "accepted_lines": 3
+        },
+        "packages/command-registry/src/flag-definitions-workflow.ts": {
+          "additions": 160,
+          "accepted_lines": 160
+        },
+        "packages/lumen-host/src/__tests__/platform-runtime-lumen-app-context-network-wait.test.ts": {
+          "accepted_lines": 173
+        },
+        "scripts/__tests__/fallow-source-audit.test.ts": {
+          "additions": 99,
+          "deletions": 11,
+          "accepted_lines": 88
+        },
+        "src/__tests__/rules-repo-template.test.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/session-test-suite.fixtures.ts": {
+          "accepted_lines": 16
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/session-replay-command-runtime-maestro-run-script.test.ts": {
+          "accepted_lines": 198
+        },
+        "packages/session-journal/src/__tests__/session-event-request-input.test.ts": {
+          "accepted_lines": 150
+        },
+        "packages/daemon-contracts/src/device-claim-cleanup.test.ts": {
+          "accepted_lines": 1
+        },
+        "packages/apple-runner/src/__tests__/index-command-retry.test.ts": {
+          "accepted_lines": 1
+        },
+        "src/__tests__/rules-cli.fixtures.ts": {
+          "accepted_lines": 226
+        },
+        "packages/lumen-host/src/__tests__/platform-runtime-lumen-ios-restart.test.ts": {
+          "accepted_lines": 148
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/rules-run.fixtures.ts": {
+          "accepted_lines": 1
+        },
+        "packages/rules/src/git.ts": {
+          "additions": 11,
+          "accepted_lines": 11
+        },
+        "packages/apple-runner/src/runner-tap-journal.ts": {
+          "additions": 23,
+          "deletions": 11,
+          "accepted_lines": 12
+        },
+        "packages/test-kit/src/snapshot-state.fixtures.ts": {
+          "accepted_lines": 19
+        },
+        "packages/daemon/src/server/__tests__/request-execution-scope-session-event-log-request-events.test.ts": {
+          "accepted_lines": 108
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/session-replay-command-action-runtime.test.ts": {
+          "accepted_lines": 210
+        },
+        "packages/apple-runner/src/runner-disposal.ts": {
+          "accepted_lines": 2
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/session-replay-command-selector-routes.test.ts": {
+          "accepted_lines": 83
+        },
+        "src/__tests__/platform-runtime-private-facts.test.ts": {
+          "accepted_lines": 100
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/session-replay-command-script-source.test.ts": {
+          "accepted_lines": 216
+        },
+        "packages/capture-kit/src/snapshot/__tests__/scroll-edge-state-acceptance.test.ts": {
+          "accepted_lines": 49
+        },
+        "packages/test-kit/src/git-fixture.test.ts": {
+          "accepted_lines": 1
+        },
+        "packages/rules/src/promote.ts": {
+          "additions": 2,
+          "deletions": 7,
+          "accepted_lines": 2
+        },
+        "packages/lumen-host/src/__tests__/platform-runtime-lumen-app-cleanup.test.ts": {
+          "accepted_lines": 248
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/session-observability-application.test.ts": {
+          "accepted_lines": 83
+        },
+        "packages/kernel/src/redaction-private.test.ts": {
+          "accepted_lines": 37
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/session-replay-command-target-verification-runtime.test.ts": {
+          "accepted_lines": 809
+        },
+        "packages/capture-kit/src/__tests__/snapshot-state-publication-membership.test.ts": {
+          "accepted_lines": 97
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/rules-verify.fixtures.ts": {
+          "accepted_lines": 1
+        },
+        "src/cli/commands/__tests__/connection-proxy-lease-id.test.ts": {
+          "accepted_lines": 151
+        },
+        "packages/daemon/src/server/__tests__/request-lock-policy-identity.test.ts": {
+          "accepted_lines": 241
+        },
+        "src/__tests__/platform-runtime-resource-cleanup-snapshot-helper.test.ts": {
+          "accepted_lines": 40
+        },
+        "src/cli/connection/__tests__/connect-provider-adapters-testmu.test.ts": {
+          "accepted_lines": 378
+        },
+        "src/cli/commands/__tests__/connection-proxy-device.test.ts": {
+          "accepted_lines": 91
+        },
+        "packages/rules/src/layout.test.ts": {
+          "deletions": 5
+        },
+        "scripts/__tests__/source-baselines.test.ts": {
+          "additions": 198,
+          "deletions": 29,
+          "accepted_lines": 169
+        },
+        "src/mcp/__tests__/command-tools-runtime-surface.test.ts": {
+          "accepted_lines": 325
+        },
+        "packages/daemon/src/sessions/session-lifecycle/internal/__tests__/inventory-appleos.test.ts": {
+          "accepted_lines": 142
+        },
+        "packages/daemon/tsconfig.json": {
+          "additions": 4,
+          "deletions": 7,
+          "accepted_lines": 1
+        },
+        "packages/lumen-host/src/__tests__/platform-runtime-lumen-app-host.test.ts": {
+          "accepted_lines": 109
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/session-replay-command-maestro-remote-evalscript.test.ts": {
+          "accepted_lines": 187
+        },
+        "packages/daemon/src/server/http/__tests__/http-server-rpc-unowned-failure.test.ts": {
+          "accepted_lines": 85
+        },
+        "scripts/lib/fallow-source-findings.ts": {
+          "additions": 99,
+          "deletions": 15,
+          "accepted_lines": 84
+        },
+        "src/__tests__/cli-rules-surfaces.test.ts": {
+          "accepted_lines": 509
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/session-replay-command-divergence-publication.test.ts": {
+          "accepted_lines": 348
+        },
+        "packages/platform-apple/src/core/__tests__/ios-app-health.test.ts": {
+          "additions": 3,
+          "deletions": 42,
+          "accepted_lines": 3
+        },
+        "packages/daemon-contracts/src/device-claim-cleanup.ts": {
+          "additions": 2,
+          "deletions": 4,
+          "accepted_lines": 2
+        },
+        "packages/capture-kit/src/__tests__/harmony-snapshot-freshness.test.ts": {
+          "accepted_lines": 41
+        },
+        "src/cli/commands/__tests__/connection-platform-axis.test.ts": {
+          "accepted_lines": 809
+        },
+        "packages/device-selection/src/__tests__/composed-inventory-gateways-fixture-contract.test.ts": {
+          "accepted_lines": 35
+        },
+        "packages/test-kit/src/audio-probe.fixtures.ts": {
+          "accepted_lines": 26
+        },
+        "packages/daemon/test/support/command-surface-fake.test.ts": {
+          "accepted_lines": 65
+        },
+        "packages/daemon/src/__tests__/support/android-ime-host.fixtures.ts": {
+          "accepted_lines": 80
+        },
+        "packages/daemon/src/server/http/__tests__/http-server-rpc-handler-failure.test.ts": {
+          "accepted_lines": 50
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/rules-run-errors.acceptance.test.ts": {
+          "accepted_lines": 1
+        },
+        "packages/daemon/src/server/__tests__/request-router-rules-run.test.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "packages/daemon/src/sessions/lumen-task-routing.ts": {
+          "additions": 12,
+          "deletions": 9,
+          "accepted_lines": 12
+        },
+        "packages/daemon/src/server/http/__tests__/http-server-rpc-lifetime.test.ts": {
+          "accepted_lines": 68
+        },
+        "packages/apple-runner/src/apple-runner-platform.ts": {
+          "additions": 3,
+          "deletions": 10,
+          "accepted_lines": 3
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/session-replay-command-divergence-suggestions.test.ts": {
+          "accepted_lines": 156
+        },
+        "packages/lumen-host/src/__tests__/platform-runtime-lumen-app-host-errors.test.ts": {
+          "accepted_lines": 129
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/session-replay-command-suite-suite-command-video.test.ts": {
+          "accepted_lines": 337
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/session-replay-command-runtime-binding.test.ts": {
+          "accepted_lines": 127
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/session-replay-command-runtime.test.ts": {
+          "accepted_lines": 710
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/session-replay-command-repair-transaction-close-ordering.test.ts": {
+          "accepted_lines": 383
+        },
+        "upstream-source.json": {
+          "additions": 5,
+          "accepted_lines": 5
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/session-replay-command-suite-fail-fast.test.ts": {
+          "accepted_lines": 46
+        },
+        "packages/lumen-host/src/__tests__/lumen-plan.test.ts": {
+          "accepted_lines": 33
+        },
+        "packages/command-surface/src/client-port.ts": {
+          "deletions": 1
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/session-replay-command-repair-transaction.test.ts": {
+          "accepted_lines": 491
+        },
+        "test/integration/contracts/snapshot-presentation-transitions.test.ts": {
+          "accepted_lines": 95
+        },
+        "packages/host-kit/src/command-stream-capture.test.ts": {
+          "accepted_lines": 24
+        },
+        "packages/capture-kit/src/lumen-app-resource-recovery.ts": {
+          "accepted_lines": 1
+        },
+        "packages/capture-kit/src/png-diagnostic.ts": {
+          "additions": 38,
+          "deletions": 5,
+          "accepted_lines": 33
+        },
+        "packages/daemon/src/sessions/session-lifecycle/internal/__tests__/inventory-apps-runtime.test.ts": {
+          "accepted_lines": 307
+        },
+        "test/integration/contracts/snapshot-state.test.ts": {
+          "accepted_lines": 763
+        },
+        "packages/daemon/src/sessions/handlers/rules-verify.ts": {
+          "additions": 84,
+          "deletions": 74,
+          "accepted_lines": 83
+        },
+        "test/repo-guards/command-descriptor-shutdown-runtime-execution.test.ts": {
+          "accepted_lines": 71
+        },
+        "packages/replay-port/src/daemon-port/native-pipeline.ts": {
+          "additions": 6,
+          "deletions": 7,
+          "accepted_lines": 6
+        },
+        "packages/daemon/src/server/__tests__/session-idle-expiry-activity.test.ts": {
+          "accepted_lines": 250
+        },
+        "packages/daemon-client/src/__tests__/daemon-client-transport-boundary-fault-acceptance.test.ts": {
+          "accepted_lines": 142
+        },
+        "packages/platform-apple/src/core/ios-app-health.ts": {
+          "additions": 3,
+          "deletions": 43,
+          "accepted_lines": 3
+        },
+        "packages/command-registry/src/flag-registry.ts": {
+          "additions": 3,
+          "deletions": 4,
+          "accepted_lines": 2
+        },
+        "package.json": {
+          "additions": 4,
+          "deletions": 4,
+          "accepted_lines": 4
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/session-replay-command-runtime-maestro-shell-artifacts.test.ts": {
+          "accepted_lines": 112
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/session-replay-command-application.test.ts": {
+          "accepted_lines": 311
+        },
+        "packages/test-kit/src/snapshot-geometry.fixtures.ts": {
+          "accepted_lines": 129
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/replay-session-fixture.ts": {
+          "accepted_lines": 21
+        },
+        "src/__tests__/cli-runtime-output.test.ts": {
+          "accepted_lines": 27
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/session-replay-command-runtime-artifact-ledger.test.ts": {
+          "accepted_lines": 127
+        },
+        "packages/lumen-host/src/__tests__/platform-runtime-lumen-state.test.ts": {
+          "accepted_lines": 74
+        },
+        "src/cli/commands/__tests__/takeover-command.test.ts": {
+          "accepted_lines": 140
+        },
+        "packages/lumen-host/src/__tests__/platform-runtime-lumen-app-context-lifecycle.test.ts": {
+          "accepted_lines": 102
+        }
+      }
+    }
+  }
+}
