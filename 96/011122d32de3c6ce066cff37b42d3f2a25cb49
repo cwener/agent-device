@@ -1,0 +1,53 @@
+package.json
+  773f2f6c98443c74 3
+src/platforms/apple/core/runner/runner-tap-journal.ts
+  2b3d4aff45474204 71-110,175
+server.json
+  773f2f6c98443c74 10,15
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "96011122d32de3c6ce066cff37b42d3f2a25cb49",
+  "prompts": {
+    "2b3d4aff45474204": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a17c5a-4b90-7fe0-abd9-ac91fb224b67",
+        "model": "gpt-6.1-terra"
+      },
+      "human_author": "hzmajianming",
+      "messages": [],
+      "total_additions": 0,
+      "total_deletions": 0,
+      "accepted_lines": 41,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "src/platforms/apple/core/runner/runner-tap-journal.ts": {
+          "accepted_lines": 41
+        }
+      }
+    },
+    "773f2f6c98443c74": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a19a49-1dff-7732-a55e-561a8bb2cb11",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 0,
+      "total_deletions": 0,
+      "accepted_lines": 4,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "package.json": {
+          "accepted_lines": 2
+        },
+        "server.json": {
+          "accepted_lines": 2
+        }
+      }
+    }
+  }
+}
