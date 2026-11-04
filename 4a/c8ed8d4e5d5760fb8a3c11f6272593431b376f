@@ -1,0 +1,48 @@
+docs/adr/0005-ios-runner-interaction-lifecycle.md
+  69e736e5fc23d0df 54-58
+src/platforms/apple/core/ios-app-health.ts
+  69e736e5fc23d0df 1-229
+src/platforms/apple/core/__tests__/ios-app-health.test.ts
+  69e736e5fc23d0df 1-13,15-88,90-247
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "4ac8ed8d4e5d5760fb8a3c11f6272593431b376f",
+  "prompts": {
+    "69e736e5fc23d0df": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1783a-5e4a-7420-9b2c-4be626516789",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "hzmajianming",
+      "messages": [],
+      "total_additions": 481,
+      "total_deletions": 3,
+      "accepted_lines": 479,
+      "overriden_lines": 2,
+      "per_file_stats": {
+        "src/platforms/apple/core/__tests__/ios-app-health.test.ts": {
+          "additions": 242,
+          "deletions": 1,
+          "accepted_lines": 245,
+          "overriden_lines": 2
+        },
+        "src/platforms/apple/core/ios-app-health.ts": {
+          "additions": 230,
+          "deletions": 1,
+          "accepted_lines": 229
+        },
+        "docs/adr/0005-ios-runner-interaction-lifecycle.md": {
+          "additions": 5,
+          "deletions": 1,
+          "accepted_lines": 5
+        },
+        "scripts/__tests__/package-closure-audit.test.ts": {
+          "additions": 4
+        }
+      }
+    }
+  }
+}

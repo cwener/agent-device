@@ -1,0 +1,116 @@
+skills/raven-device-insight/SKILL.md
+  e119aaa570513328 1-22
+skills/raven-device-debug/references/change-validation.md
+  e119aaa570513328 1-31
+skills/raven-device-insight/references/android.md
+  e119aaa570513328 1-19
+skills/raven-device-insight/references/publishing.md
+  e119aaa570513328 1-33
+docs/superpowers/specs/2026-10-19-single-entry-workflows-design.md
+  e119aaa570513328 3-4
+skills/raven-device-insight/references/report.md
+  e119aaa570513328 1-78
+docs/device-workflow-skills.md
+  e119aaa570513328 1-55
+skills/raven-device-debug/SKILL.md
+  e119aaa570513328 1-26
+README.md
+  e119aaa570513328 28-44
+skills/raven-device-insight/references/analysis.md
+  e119aaa570513328 1-67
+skills/raven-device-insight/references/ios.md
+  e119aaa570513328 1-22
+docs/lumen-android-integration.md
+  e119aaa570513328 221,227,229,232,235
+skills/raven-device-insight/references/sprint-operational-events.md
+  e119aaa570513328 1-270
+skills/raven-device/SKILL.md
+  e119aaa570513328 3,7,13-17,19,21
+docs/superpowers/plans/2026-10-19-device-workflows.md
+  e119aaa570513328 3-4
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "cae509ba83eef8b5b73f89150daa3b78ba612b6b",
+  "prompts": {
+    "e119aaa570513328": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a16882-0e66-7050-b958-56add0fcf4c4",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 659,
+      "total_deletions": 24,
+      "accepted_lines": 659,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "skills/raven-device-insight/references/ios.md": {
+          "additions": 22,
+          "accepted_lines": 22
+        },
+        "docs/superpowers/specs/2026-10-19-single-entry-workflows-design.md": {
+          "additions": 2,
+          "accepted_lines": 2
+        },
+        "docs/superpowers/plans/2026-10-19-device-workflows.md": {
+          "additions": 2,
+          "accepted_lines": 2
+        },
+        "README.md": {
+          "additions": 17,
+          "deletions": 1,
+          "accepted_lines": 17
+        },
+        "skills/raven-device-insight/references/publishing.md": {
+          "additions": 33,
+          "accepted_lines": 33
+        },
+        "docs/lumen-android-integration.md": {
+          "additions": 5,
+          "deletions": 5,
+          "accepted_lines": 5
+        },
+        "skills/raven-device-insight/SKILL.md": {
+          "additions": 22,
+          "accepted_lines": 22
+        },
+        "skills/raven-device-insight/references/report.md": {
+          "additions": 78,
+          "accepted_lines": 78
+        },
+        "docs/device-workflow-skills.md": {
+          "additions": 55,
+          "accepted_lines": 55
+        },
+        "skills/raven-device-insight/references/android.md": {
+          "additions": 19,
+          "accepted_lines": 19
+        },
+        "skills/raven-device-debug/SKILL.md": {
+          "additions": 26,
+          "accepted_lines": 26
+        },
+        "skills/raven-device/SKILL.md": {
+          "additions": 10,
+          "deletions": 18,
+          "accepted_lines": 10
+        },
+        "skills/raven-device-debug/references/change-validation.md": {
+          "additions": 31,
+          "accepted_lines": 31
+        },
+        "skills/raven-device-insight/references/analysis.md": {
+          "additions": 67,
+          "accepted_lines": 67
+        },
+        "skills/raven-device-insight/references/sprint-operational-events.md": {
+          "additions": 270,
+          "accepted_lines": 270
+        }
+      }
+    }
+  }
+}

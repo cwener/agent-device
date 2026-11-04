@@ -1,0 +1,132 @@
+src/core/dispatch.ts
+  58abf83591923bde 22-23,62-66,84
+src/daemon/lease-lifecycle-dispatch-state.test.ts
+  58abf83591923bde 1-42
+website/docs/docs/quick-start.md
+  58abf83591923bde 169-179
+src/daemon/handlers/interaction-runtime.ts
+  58abf83591923bde 7,126,148
+src/request/dispatch-state.test.ts
+  58abf83591923bde 1-62
+src/daemon/request-dispatch-state.test.ts
+  58abf83591923bde 1-294
+src/platforms/apple/core/runner/runner-client-dispatch-state.test.ts
+  58abf83591923bde 1-40
+test/integration/interaction-contract/interaction-response-shape.contract.test.ts
+  58abf83591923bde 45,70,88-90,113-115,132-134,153-155,176-178
+src/daemon/request-dispatch-state.ts
+  58abf83591923bde 1-54
+src/daemon/lease-lifecycle.ts
+  58abf83591923bde 2,76-78
+src/daemon/request-router.ts
+  58abf83591923bde 2,144-147
+src/platforms/apple/core/runner/runner-client.ts
+  58abf83591923bde 2,70-72,77,87
+src/daemon/request-dispatch-state-fixtures.ts
+  58abf83591923bde 1-62
+src/daemon/request-execution-scope.ts
+  58abf83591923bde 2,211-212
+src/daemon/android-system-dialog.ts
+  58abf83591923bde 9,103,223,285-292
+src/request/dispatch-state.ts
+  58abf83591923bde 1-47
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "20682bfd58d2932d62b78471678dc05af2805c2e",
+  "prompts": {
+    "58abf83591923bde": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a079-71ca-7661-b7bc-822fbb78f28d",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "hzmajianming",
+      "messages": [],
+      "total_additions": 989,
+      "total_deletions": 346,
+      "accepted_lines": 715,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "src/daemon/lease-lifecycle.ts": {
+          "additions": 4,
+          "accepted_lines": 4
+        },
+        "website/docs/docs/quick-start.md": {
+          "additions": 11,
+          "accepted_lines": 11
+        },
+        "src/daemon/request-dispatch-state.test.ts": {
+          "additions": 380,
+          "deletions": 86,
+          "accepted_lines": 294
+        },
+        "src/daemon/handlers/interaction-runtime.ts": {
+          "additions": 4,
+          "deletions": 3,
+          "accepted_lines": 3
+        },
+        "src/daemon/lease-lifecycle-dispatch-state.test.ts": {
+          "additions": 64,
+          "deletions": 22,
+          "accepted_lines": 42
+        },
+        "src/daemon/request-execution-scope.ts": {
+          "additions": 3,
+          "accepted_lines": 3
+        },
+        "src/daemon/request-dispatch-state.ts": {
+          "additions": 110,
+          "deletions": 56,
+          "accepted_lines": 54
+        },
+        "src/request/dispatch-state.test.ts": {
+          "additions": 74,
+          "deletions": 12,
+          "accepted_lines": 62
+        },
+        "src/platforms/apple/core/runner/runner-client-dispatch-state.test.ts": {
+          "additions": 45,
+          "deletions": 5,
+          "accepted_lines": 40
+        },
+        "src/platforms/apple/core/runner/runner-client.ts": {
+          "additions": 6,
+          "deletions": 2,
+          "accepted_lines": 6
+        },
+        "src/daemon/request-router.ts": {
+          "additions": 96,
+          "deletions": 91,
+          "accepted_lines": 43
+        },
+        "src/daemon/android-system-dialog.ts": {
+          "additions": 15,
+          "deletions": 10,
+          "accepted_lines": 12
+        },
+        "src/core/dispatch.ts": {
+          "additions": 9,
+          "deletions": 11,
+          "accepted_lines": 8
+        },
+        "src/daemon/request-dispatch-state-fixtures.ts": {
+          "additions": 72,
+          "deletions": 10,
+          "accepted_lines": 62
+        },
+        "src/request/dispatch-state.ts": {
+          "additions": 65,
+          "deletions": 18,
+          "accepted_lines": 47
+        },
+        "test/integration/interaction-contract/interaction-response-shape.contract.test.ts": {
+          "additions": 31,
+          "deletions": 20,
+          "accepted_lines": 24
+        }
+      }
+    }
+  }
+}

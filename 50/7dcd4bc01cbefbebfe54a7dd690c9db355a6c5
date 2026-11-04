@@ -1,0 +1,29 @@
+docs/runtime-task-lifecycle-release.md
+  db11fbefd1ea26d9 1-56
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "507dcd4bc01cbefbebfe54a7dd690c9db355a6c5",
+  "prompts": {
+    "db11fbefd1ea26d9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a19754-a43e-7003-b72b-7a897cf057d0",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 56,
+      "total_deletions": 0,
+      "accepted_lines": 56,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "docs/runtime-task-lifecycle-release.md": {
+          "additions": 56,
+          "accepted_lines": 56
+        }
+      }
+    }
+  }
+}

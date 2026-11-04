@@ -1,0 +1,57 @@
+pnpm-workspace.yaml
+  773f2f6c98443c74 15
+CHANGELOG.md
+  773f2f6c98443c74 3-9
+server.json
+  773f2f6c98443c74 10,15
+README.md
+  773f2f6c98443c74 99,153
+package.json
+  773f2f6c98443c74 3,264
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "47bf291f90dfb33db61a88de5bd2c345c7898222",
+  "prompts": {
+    "773f2f6c98443c74": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a19a49-1dff-7732-a55e-561a8bb2cb11",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 14,
+      "total_deletions": 7,
+      "accepted_lines": 14,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "pnpm-workspace.yaml": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "package.json": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 2
+        },
+        "server.json": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 2
+        },
+        "README.md": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 2
+        },
+        "CHANGELOG.md": {
+          "additions": 7,
+          "accepted_lines": 7
+        }
+      }
+    }
+  }
+}
