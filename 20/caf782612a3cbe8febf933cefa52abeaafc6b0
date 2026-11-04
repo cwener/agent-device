@@ -1,0 +1,37 @@
+src/platforms/android/snapshot-helper-capture.ts
+  aed224f4ab1c873e 186-189
+src/platforms/android/__tests__/snapshot-helper-capture.test.ts
+  aed224f4ab1c873e 2,12-49
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "20caf782612a3cbe8febf933cefa52abeaafc6b0",
+  "prompts": {
+    "aed224f4ab1c873e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a1e2-e1c1-7c52-9859-f1d1bd67b6df",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "hzmajianming",
+      "messages": [],
+      "total_additions": 47,
+      "total_deletions": 3,
+      "accepted_lines": 45,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "src/platforms/android/__tests__/snapshot-helper-capture.test.ts": {
+          "additions": 43,
+          "deletions": 2,
+          "accepted_lines": 41
+        },
+        "src/platforms/android/snapshot-helper-capture.ts": {
+          "additions": 4,
+          "deletions": 1,
+          "accepted_lines": 4
+        }
+      }
+    }
+  }
+}
