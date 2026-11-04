@@ -1,0 +1,238 @@
+patches/expand-template@2.0.3.patch
+  878c4693f517a142 1-17
+patches/json-schema-traverse@1.0.0.patch
+  878c4693f517a142 1-20
+patches/fast-uri@3.1.9.patch
+  878c4693f517a142 1-18
+pnpm-workspace.yaml
+  878c4693f517a142 34-46
+patches/zod@3.24.2.patch
+  878c4693f517a142 1-14
+patches/bl@4.0.3.patch
+  878c4693f517a142 1-15
+patches/frida@17.9.11.patch
+  878c4693f517a142 1-13
+patches/ini@1.3.0.patch
+  878c4693f517a142 1-13
+scripts/__tests__/prepare-bundled-files.test.ts
+  a16aaa98be6b9bf4 1-65,67-88
+  a91815acf57c3f1a 66
+scripts/__tests__/shipped-test-code.test.ts
+  878c4693f517a142 36-37,42,60
+scripts/lib/prepare-bundled-files.mjs
+  a16aaa98be6b9bf4 1-19,25-120
+  a91815acf57c3f1a 20-24
+scripts/prepare-publish-assets.mjs
+  a16aaa98be6b9bf4 6,40
+vitest.config.ts
+  a91815acf57c3f1a 195
+patches/rc@1.2.8.patch
+  878c4693f517a142 1-16
+patches/tar-fs@2.1.5.patch
+  878c4693f517a142 1-14
+scripts/lib/shipped-test-code.ts
+  878c4693f517a142 22-25,27
+patches/file-uri-to-path@1.0.0.patch
+  878c4693f517a142 1-13
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "8feb71ad9a8e55eae5ff7bd474f85ed8f6851421",
+  "prompts": {
+    "395fe71458f59f96": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "69e83652-21ba-4609-8f60-a4b31739b984",
+        "model": "unknown"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 1,
+      "total_deletions": 1,
+      "accepted_lines": 1,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "test/integration/provider-scenarios/android-world.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        }
+      }
+    },
+    "878c4693f517a142": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "9582b205-8209-4678-8fc9-21178c74d817",
+        "model": "unknown"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 175,
+      "total_deletions": 4,
+      "accepted_lines": 175,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "patches/rc@1.2.8.patch": {
+          "additions": 16,
+          "accepted_lines": 16
+        },
+        "patches/zod@3.24.2.patch": {
+          "additions": 14,
+          "accepted_lines": 14
+        },
+        "pnpm-workspace.yaml": {
+          "additions": 13,
+          "accepted_lines": 13
+        },
+        "patches/tar-fs@2.1.5.patch": {
+          "additions": 14,
+          "accepted_lines": 14
+        },
+        "patches/expand-template@2.0.3.patch": {
+          "additions": 17,
+          "accepted_lines": 17
+        },
+        "patches/file-uri-to-path@1.0.0.patch": {
+          "additions": 13,
+          "accepted_lines": 13
+        },
+        "patches/frida@17.9.11.patch": {
+          "additions": 13,
+          "accepted_lines": 13
+        },
+        "scripts/lib/shipped-test-code.ts": {
+          "additions": 5,
+          "deletions": 3,
+          "accepted_lines": 5
+        },
+        "patches/bl@4.0.3.patch": {
+          "additions": 15,
+          "accepted_lines": 15
+        },
+        "patches/ini@1.3.0.patch": {
+          "additions": 13,
+          "accepted_lines": 13
+        },
+        "patches/fast-uri@3.1.9.patch": {
+          "additions": 18,
+          "accepted_lines": 18
+        },
+        "scripts/__tests__/shipped-test-code.test.ts": {
+          "additions": 4,
+          "deletions": 1,
+          "accepted_lines": 4
+        },
+        "patches/json-schema-traverse@1.0.0.patch": {
+          "additions": 20,
+          "accepted_lines": 20
+        }
+      }
+    },
+    "a16aaa98be6b9bf4": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "924d6de7-20c9-42ee-ba43-b749d93488b0",
+        "model": "unknown"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 212,
+      "total_deletions": 3,
+      "accepted_lines": 204,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "scripts/__tests__/prepare-bundled-files.test.ts": {
+          "additions": 92,
+          "accepted_lines": 87
+        },
+        "scripts/lib/prepare-bundled-files.mjs": {
+          "additions": 118,
+          "deletions": 3,
+          "accepted_lines": 115
+        },
+        "scripts/prepare-publish-assets.mjs": {
+          "additions": 2,
+          "accepted_lines": 2
+        }
+      }
+    },
+    "a91815acf57c3f1a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a19b0c-cd22-7dc2-8035-1f375bc96301",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 10,
+      "total_deletions": 8,
+      "accepted_lines": 7,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "scripts/__tests__/prepare-bundled-files.test.ts": {
+          "additions": 2,
+          "deletions": 6,
+          "accepted_lines": 1
+        },
+        "vitest.config.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "pnpm-workspace.yaml": {
+          "additions": 2,
+          "deletions": 2
+        },
+        "scripts/lib/prepare-bundled-files.mjs": {
+          "additions": 5,
+          "accepted_lines": 5
+        }
+      }
+    },
+    "f92bbc378e889771": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "412ac1ac-7085-49b0-837b-3b57f35f3598",
+        "model": "unknown"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 123,
+      "total_deletions": 105,
+      "accepted_lines": 114,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "packages/provider-webdriver/src/capabilities.ts": {
+          "additions": 2,
+          "deletions": 1,
+          "accepted_lines": 2
+        },
+        "packages/provider-webdriver/src/runtime-helpers.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "packages/provider-webdriver/src/runtime-session.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "packages/provider-webdriver/src/runtime-deployment.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "packages/provider-webdriver/src/runtime.ts": {
+          "additions": 18,
+          "deletions": 96,
+          "accepted_lines": 14
+        },
+        "packages/provider-webdriver/src/runtime-types.ts": {
+          "additions": 100,
+          "deletions": 5,
+          "accepted_lines": 95
+        }
+      }
+    }
+  }
+}
