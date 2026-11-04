@@ -1,0 +1,40 @@
+packages/provider-revyl/package.json
+  a91815acf57c3f1a 68
+packages/provider-testmu/package.json
+  a91815acf57c3f1a 69
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "c366faffe4748d5782041d13188eab1b3460ac95",
+  "prompts": {
+    "a91815acf57c3f1a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a19b0c-cd22-7dc2-8035-1f375bc96301",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 2,
+      "total_deletions": 18,
+      "accepted_lines": 2,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "packages/proxy/package.json": {
+          "deletions": 5
+        },
+        "packages/provider-testmu/package.json": {
+          "additions": 1,
+          "deletions": 6,
+          "accepted_lines": 1
+        },
+        "packages/provider-revyl/package.json": {
+          "additions": 1,
+          "deletions": 7,
+          "accepted_lines": 1
+        }
+      }
+    }
+  }
+}
