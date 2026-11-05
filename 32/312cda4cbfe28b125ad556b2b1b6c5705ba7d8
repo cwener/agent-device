@@ -1,0 +1,675 @@
+packages/replay-test/src/internal/session-test.ts
+  ec6739489a547c12 8,129
+src/lumen-roadmap.test.ts
+  ec6739489a547c12 10,77
+  a3b398daf2904d01 1-9,11-12,31-76,78-143
+src/lumen-team-learning.test.ts
+  a3b398daf2904d01 13-14
+  ec6739489a547c12 54,84-102
+src/daemon/code-signature.ts
+  a3b398daf2904d01 6,8
+src/lumen-team-connection.test.ts
+  ec6739489a547c12 16,110-113,115-117,123-126,128-131
+  a3b398daf2904d01 114,119-122,127,132-134
+packages/replay-test/src/internal/__tests__/session-test-evidence.test.ts
+  ec6739489a547c12 1-218
+src/daemon/handlers/__tests__/session-test-cleanup-response.test.ts
+  ec6739489a547c12 1-67
+src/commands/replay/index.ts
+  ec6739489a547c12 85-87,128-129,223-225
+src/replay/test/__tests__/saved-run-files.test.ts
+  ec6739489a547c12 1-75
+src/contracts/runtime-assets.ts
+  a3b398daf2904d01 11
+packages/replay-test/src/internal/__tests__/session-test-report.test.ts
+  ec6739489a547c12 1-34
+src/commands/runtime/help-assets.ts
+  2f4df44ccb40f7aa 15
+  ec6739489a547c12 3-4,23,30
+  a3b398daf2904d01 1-2,5-9,17-19
+website/docs/docs/replay-e2e.md
+  ec6739489a547c12 21-24,36,46,55-56,67-68,95,105-109,128,227-228,270-271,277,353,356,380-472
+src/daemon/handlers/session-replay.ts
+  ec6739489a547c12 10,282,296
+src/replay/test/saved-run-files.ts
+  ec6739489a547c12 1-118
+packages/replay-test/src/internal/session-test-report.ts
+  ec6739489a547c12 1-46
+src/cli/commands/test-reports.ts
+  ec6739489a547c12 1-57,59-73
+src/daemon/client/daemon-client-lifecycle.ts
+  a3b398daf2904d01 214
+src/cli/workflows/debug.ts
+  a3b398daf2904d01 8
+packages/replay-test/src/internal/session-test-artifacts.ts
+  ec6739489a547c12 3-5,52,55,62,96-104
+scripts/__tests__/help-conformance-capability-cases.test.ts
+  a3b398daf2904d01 42-61
+packages/replay-test/src/internal/__tests__/evidence-async.test.ts
+  ec6739489a547c12 1-17
+scripts/help-conformance-capability-cases.mjs
+  ec6739489a547c12 81
+  a3b398daf2904d01 51-66,68-77
+src/commands/runtime/help.ts
+  a3b398daf2904d01 1-7,28,34
+src/replay/test/__tests__/saved-run-fixtures.ts
+  ec6739489a547c12 1-86
+src/__tests__/hermetic-env-setup.ts
+  a3b398daf2904d01 42-44
+src/replay/test/__tests__/saved-run.test.ts
+  ec6739489a547c12 1-125
+packages/replay-test/src/internal/session-test-evidence.ts
+  ec6739489a547c12 1-176
+scripts/help-conformance-cases.mjs
+  ec6739489a547c12 546-579
+src/replay/test/saved-run-compare.ts
+  ec6739489a547c12 1-128
+packages/replay-test/src/internal/session-test-summary.ts
+  ec6739489a547c12 1-106
+website/docs/lumen-team-capabilities.md
+  ec6739489a547c12 69,90-101
+  a3b398daf2904d01 3-13,18,43,68,70-72,79-89
+scripts/__tests__/help-conformance-evidence.test.ts
+  ec6739489a547c12 1-39
+packages/replay-test/src/internal/__tests__/session-test-artifacts.test.ts
+  ec6739489a547c12 4,107,109-120,122-143,145-150,152-167,169-175,177-192,194-199,201-212
+src/cli.ts
+  ec6739489a547c12 23,116-124
+packages/replay-test/src/internal/session-test-runtime.ts
+  ec6739489a547c12 9,71,73-88,108,131,171,173-177,186,192-196,204,207-209,227-246,293,295-303,306,317,319,330
+src/lumen-team-discovery.test.ts
+  ec6739489a547c12 1-115
+src/replay/test/__tests__/saved-run-compare.test.ts
+  ec6739489a547c12 1-109
+src/lumen-team-learning.ts
+  ec6739489a547c12 19,57-59
+src/daemon/code-signature.test.ts
+  a3b398daf2904d01 2-3,80-104
+src/cli/parser/cli-help-overview.ts
+  a3b398daf2904d01 22-23
+src/cli/commands/__tests__/test-reports.test.ts
+  ec6739489a547c12 1-51
+src/lumen-team-connection.ts
+  a3b398daf2904d01 1-4,14-19,41-42,54-56,62,90-155,157-163
+  ec6739489a547c12 23,50,52,63-67,156
+src/cli/parser/cli-help.ts
+  ec6739489a547c12 258-270
+packages/replay-test/src/internal/session-test-attempt.ts
+  ec6739489a547c12 2,44-46,169,202,204-232,295
+packages/replay-test/src/internal/__tests__/session-test-runtime.test.ts
+  ec6739489a547c12 266-286
+src/lumen-team-discovery.ts
+  ec6739489a547c12 29-33,46-61,64,66-68,104-107,111,116-132
+  a3b398daf2904d01 14-20,23-28,44-45,63,65,69,74-103,108-110,112-115,133-174
+src/replay/test/saved-run.ts
+  ec6739489a547c12 1-281
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "32312cda4cbfe28b125ad556b2b1b6c5705ba7d8",
+  "prompts": {
+    "2f4df44ccb40f7aa": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "7c39d74e-7e29-449f-9d14-2b2e5f13b385",
+        "model": "deepseek-flash"
+      },
+      "human_author": "chenbowen",
+      "messages": [],
+      "total_additions": 2,
+      "total_deletions": 3,
+      "accepted_lines": 1,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "src/commands/runtime/help-assets.ts": {
+          "additions": 2,
+          "deletions": 3,
+          "accepted_lines": 1
+        }
+      }
+    },
+    "a3b398daf2904d01": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "rollout-2026-11-02T16-09-08-01a19b4e-14d0-7ff3-b4aa-167b36d08d59",
+        "model": "unknown"
+      },
+      "human_author": "chenbowen",
+      "messages": [],
+      "total_additions": 569,
+      "total_deletions": 125,
+      "accepted_lines": 455,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "src/contracts/runtime-assets.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "src/daemon/client/daemon-client-lifecycle.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "src/daemon/code-signature.ts": {
+          "additions": 2,
+          "deletions": 1,
+          "accepted_lines": 2
+        },
+        "src/lumen-team-connection.ts": {
+          "additions": 120,
+          "deletions": 39,
+          "accepted_lines": 90
+        },
+        "scripts/help-conformance-capability-cases.mjs": {
+          "additions": 29,
+          "deletions": 2,
+          "accepted_lines": 27
+        },
+        "src/commands/runtime/help-assets.ts": {
+          "additions": 13,
+          "deletions": 2,
+          "accepted_lines": 10
+        },
+        "src/cli/workflows/debug.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "src/daemon/code-signature.test.ts": {
+          "additions": 28,
+          "accepted_lines": 28
+        },
+        "website/docs/lumen-team-capabilities.md": {
+          "additions": 28,
+          "deletions": 4,
+          "accepted_lines": 28
+        },
+        "src/lumen-team-connection.test.ts": {
+          "additions": 13,
+          "deletions": 1,
+          "accepted_lines": 9
+        },
+        "src/__tests__/hermetic-env-setup.ts": {
+          "additions": 3,
+          "accepted_lines": 3
+        },
+        "src/cli/parser/cli-help-overview.ts": {
+          "additions": 2,
+          "deletions": 1,
+          "accepted_lines": 2
+        },
+        "scripts/__tests__/help-conformance-capability-cases.test.ts": {
+          "additions": 33,
+          "deletions": 13,
+          "accepted_lines": 20
+        },
+        "src/lumen-team-learning.test.ts": {
+          "additions": 2,
+          "deletions": 1,
+          "accepted_lines": 2
+        },
+        "src/lumen-team-discovery.ts": {
+          "additions": 132,
+          "deletions": 28,
+          "accepted_lines": 99
+        },
+        "src/lumen-roadmap.test.ts": {
+          "additions": 152,
+          "deletions": 29,
+          "accepted_lines": 123
+        },
+        "src/commands/runtime/help.ts": {
+          "additions": 9,
+          "deletions": 3,
+          "accepted_lines": 9
+        }
+      }
+    },
+    "ec6739489a547c12": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "rollout-2026-11-03T16-48-35-01a19b4e-14d0-7ff3-b4aa-167b36d08d59_01a1a098-924e-7be3-8142-8a4125c4b34a",
+        "model": "unknown"
+      },
+      "human_author": "chenbowen",
+      "messages": [],
+      "total_additions": 10245,
+      "total_deletions": 459,
+      "accepted_lines": 2408,
+      "overriden_lines": 12,
+      "per_file_stats": {
+        ".artifacts/lumen-dependency-before-discovery-20261103-1823/assets/android/capabilities/domain/abtest.checkExperiment/capability.json": {
+          "additions": 15
+        },
+        "src/daemon/handlers/__tests__/session-test-cleanup-response.test.ts": {
+          "additions": 70,
+          "deletions": 3,
+          "accepted_lines": 67
+        },
+        ".artifacts/lumen-dependency-before-discovery-20261103-1823/assets/ios/reference/ios.fixture.probe-observer.v1/observers/observe.js": {
+          "additions": 24
+        },
+        ".artifacts/lumen-dependency-before-discovery-20261103-1823/assets/ios/builtin/ios.launch.ui-dataflow.trace.v1/manifest.json": {
+          "additions": 128
+        },
+        "src/lumen-team-connection.test.ts": {
+          "additions": 16,
+          "deletions": 5,
+          "accepted_lines": 16
+        },
+        ".artifacts/lumen-dependency-before-discovery-20261103-1823/assets/ios/builtin/ios.network.rpc.trace.v1/observers/observe.js": {
+          "additions": 103
+        },
+        "packages/replay-test/src/internal/__tests__/session-test-evidence.test.ts": {
+          "additions": 246,
+          "deletions": 28,
+          "accepted_lines": 218
+        },
+        ".artifacts/lumen-dependency-before-discovery-20261103-1823/assets/android/capabilities/domain/route.exec/capability.json": {
+          "additions": 15
+        },
+        "src/replay/test/__tests__/saved-run.test.ts": {
+          "additions": 128,
+          "deletions": 3,
+          "accepted_lines": 125
+        },
+        ".artifacts/lumen-dependency-before-discovery-20261103-1823/assets/ios/reference/ios.fastplay.gating-trace.v1/probes/probe.js": {
+          "additions": 12
+        },
+        ".artifacts/lumen-dependency-before-discovery-20261103-1823/assets/ios/reference/ios.hint.layout.trace.v1/probes/probe.js": {
+          "additions": 12
+        },
+        "src/commands/replay/index.ts": {
+          "additions": 9,
+          "deletions": 4,
+          "accepted_lines": 8
+        },
+        ".artifacts/lumen-dependency-before-discovery-20261103-1823/assets/ios/reference/ios.ui.overlay.trace.v1/observers/observe.js": {
+          "additions": 17
+        },
+        "packages/replay-test/src/internal/session-test-summary.ts": {
+          "additions": 132,
+          "deletions": 26,
+          "accepted_lines": 106
+        },
+        ".artifacts/lumen-dependency-before-discovery-20261103-1823/assets/ios/builtin/ios.playback.state.inspect.v1/manifest.json": {
+          "additions": 121
+        },
+        ".artifacts/lumen-dependency-before-discovery-20261103-1823/assets/ios/reference/ios.fixture.probe-observer.v1/manifest.json": {
+          "additions": 76
+        },
+        "src/replay/test/__tests__/saved-run-fixtures.ts": {
+          "additions": 89,
+          "deletions": 3,
+          "accepted_lines": 86
+        },
+        "src/lumen-team-connection.ts": {
+          "additions": 10,
+          "deletions": 6,
+          "accepted_lines": 9
+        },
+        ".artifacts/lumen-dependency-before-discovery-20261103-1823/assets/ios/builtin/ios.playback.privilege.inspect.v1/manifest.json": {
+          "additions": 117
+        },
+        ".artifacts/lumen-dependency-before-discovery-20261103-1823/assets/android/capabilities/core/net.capture/capability.json": {
+          "additions": 42
+        },
+        ".artifacts/lumen-dependency-before-discovery-20261103-1823/assets/ios/builtin/ios.network.rpc.trace.v1/manifest.json": {
+          "additions": 127
+        },
+        ".artifacts/lumen-dependency-before-discovery-20261103-1823/assets/ios/reference/ios.network.rpc.trace.v1/probes/probe.js": {
+          "additions": 12
+        },
+        ".artifacts/lumen-dependency-before-discovery-20261103-1823/assets/ios/builtin/ios.ui.overlay.trace.v1/observers/observe.js": {
+          "additions": 99
+        },
+        ".artifacts/lumen-dependency-before-discovery-20261103-1823/assets/ios/builtin/ios.ui.render.inspect.v1/probes/probe.js": {
+          "additions": 31
+        },
+        ".artifacts/lumen-dependency-before-discovery-20261103-1823/assets/ios/reference/ios.launch.lifecycle.trace.v1/observers/observe.js": {
+          "additions": 17
+        },
+        "src/commands/runtime/help-assets.ts": {
+          "additions": 4,
+          "deletions": 4,
+          "accepted_lines": 4
+        },
+        ".artifacts/lumen-dependency-before-discovery-20261103-1823/assets/ios/builtin/ios.fastplay.preload-source.trace.v1/manifest.json": {
+          "additions": 142
+        },
+        ".artifacts/lumen-dependency-before-discovery-20261103-1823/assets/ios/builtin/ios.rn.screen.inspect.v1/probes/probe.js": {
+          "additions": 38
+        },
+        ".artifacts/lumen-dependency-before-discovery-20261103-1823/assets/ios/reference/ios.chat.timeline.trace.v1/observers/observe.js": {
+          "additions": 17
+        },
+        ".artifacts/lumen-dependency-before-discovery-20261103-1823/assets/ios/builtin/ios.chat.timeline.trace.v1/observers/observe.js": {
+          "additions": 99
+        },
+        ".artifacts/lumen-dependency-before-discovery-20261103-1823/assets/ios/builtin/ios.launch.ui-dataflow.trace.v1/observers/observe.js": {
+          "additions": 134
+        },
+        ".artifacts/lumen-dependency-before-discovery-20261103-1823/assets/ios/builtin/ios.ui.overlay.trace.v1/probes/probe.js": {
+          "additions": 73
+        },
+        ".artifacts/lumen-dependency-before-discovery-20261103-1823/assets/ios/builtin/ios.fastplay.preload-source.trace.v1/probes/cold-start-probe.js": {
+          "additions": 172
+        },
+        "packages/replay-test/src/internal/session-test.ts": {
+          "additions": 2,
+          "accepted_lines": 2
+        },
+        "packages/replay-test/src/internal/session-test-evidence.ts": {
+          "additions": 268,
+          "deletions": 92,
+          "accepted_lines": 176
+        },
+        ".artifacts/lumen-dependency-before-discovery-20261103-1823/assets/ios/reference/ios.ui.render-state.inspect.v1/observers/observe.js": {
+          "additions": 17
+        },
+        ".artifacts/lumen-dependency-before-discovery-20261103-1823/assets/ios/builtin/ios.playback.privilege.inspect.v1/probes/probe.js": {
+          "additions": 153
+        },
+        "src/replay/test/saved-run.ts": {
+          "additions": 333,
+          "deletions": 52,
+          "accepted_lines": 281
+        },
+        ".artifacts/lumen-dependency-before-discovery-20261103-1823/assets/ios/reference/ios.launch.ui-dataflow.trace.v1/manifest.json": {
+          "additions": 94
+        },
+        ".artifacts/lumen-dependency-before-discovery-20261103-1823/assets/ios/reference/ios.fixture.probe-observer.v1/probes/probe.js": {
+          "additions": 9
+        },
+        "src/replay/test/__tests__/saved-run-files.test.ts": {
+          "additions": 102,
+          "deletions": 27,
+          "accepted_lines": 75
+        },
+        ".artifacts/lumen-dependency-before-discovery-20261103-1823/assets/ios/reference/ios.rn.screen.inspect.v1/observers/observe.js": {
+          "additions": 17
+        },
+        ".artifacts/lumen-dependency-before-discovery-20261103-1823/assets/ios/builtin/ios.fastplay.preload-source.trace.v1/observers/observe.js": {
+          "additions": 281
+        },
+        ".artifacts/lumen-dependency-before-discovery-20261103-1823/assets/ios/builtin/ios.ui.render.inspect.v1/observers/observe.js": {
+          "additions": 417
+        },
+        "src/replay/test/saved-run-compare.ts": {
+          "additions": 132,
+          "deletions": 4,
+          "accepted_lines": 128
+        },
+        "src/cli/commands/__tests__/test-reports.test.ts": {
+          "additions": 51,
+          "accepted_lines": 51
+        },
+        "packages/replay-test/src/internal/session-test-runtime.ts": {
+          "additions": 76,
+          "deletions": 23,
+          "accepted_lines": 70
+        },
+        ".artifacts/lumen-dependency-before-discovery-20261103-1823/assets/ios/builtin/ios.ioc.getter.read.v1/probes/probe.js": {
+          "additions": 72
+        },
+        ".artifacts/lumen-dependency-before-discovery-20261103-1823/assets/ios/builtin/ios.abtest.group.inspect.v1/manifest.json": {
+          "additions": 112
+        },
+        "src/cli/commands/test-reports.ts": {
+          "additions": 81,
+          "deletions": 8,
+          "accepted_lines": 72,
+          "overriden_lines": 1
+        },
+        ".artifacts/lumen-dependency-before-discovery-20261103-1823/assets/ios/builtin/ios.ui.render.decision-snapshot.v1/probes/probe.js": {
+          "additions": 13
+        },
+        "scripts/__tests__/help-conformance-evidence.test.ts": {
+          "additions": 42,
+          "deletions": 3,
+          "accepted_lines": 39
+        },
+        ".artifacts/lumen-dependency-before-discovery-20261103-1823/assets/ios/builtin/ios.chat.timeline.trace.v1/probes/probe.js": {
+          "additions": 39
+        },
+        "packages/replay-test/src/internal/session-test-artifacts.ts": {
+          "additions": 27,
+          "deletions": 44,
+          "accepted_lines": 15,
+          "overriden_lines": 2
+        },
+        "packages/replay-test/src/internal/session-test-attempt.ts": {
+          "additions": 41,
+          "deletions": 14,
+          "accepted_lines": 36,
+          "overriden_lines": 1
+        },
+        ".artifacts/lumen-dependency-before-discovery-20261103-1823/assets/ios/scene-atoms.json": {
+          "additions": 1670
+        },
+        ".artifacts/lumen-dependency-before-discovery-20261103-1823/assets/ios/builtin/ios.playback.privilege.inspect.v1/observers/observe.js": {
+          "additions": 79
+        },
+        ".artifacts/lumen-dependency-before-discovery-20261103-1823/assets/ios/reference/ios.hint.layout.trace.v1/observers/observe.js": {
+          "additions": 17
+        },
+        "src/cli.ts": {
+          "additions": 10,
+          "accepted_lines": 10
+        },
+        "scripts/help-conformance-capability-cases.mjs": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        ".artifacts/lumen-dependency-before-discovery-20261103-1823/assets/ios/builtin/ios.abtest.group.inspect.v1/probes/probe.js": {
+          "additions": 91
+        },
+        ".artifacts/lumen-dependency-before-discovery-20261103-1823/assets/ios/reference/ios.launch.ui-dataflow.trace.v1/probes/probe.js": {
+          "additions": 12
+        },
+        ".artifacts/lumen-dependency-before-discovery-20261103-1823/assets/ios/reference/ios.launch.lifecycle.trace.v1/probes/probe.js": {
+          "additions": 12
+        },
+        ".artifacts/lumen-dependency-before-discovery-20261103-1823/assets/android/capabilities/domain/config.flag/capability.json": {
+          "additions": 16
+        },
+        "src/replay/test/__tests__/saved-run-compare.test.ts": {
+          "additions": 128,
+          "deletions": 19,
+          "accepted_lines": 109
+        },
+        ".artifacts/lumen-dependency-before-discovery-20261103-1823/assets/ios/builtin/ios.launch.ui-dataflow.trace.v1/probes/probe.js": {
+          "additions": 40
+        },
+        "scripts/help-conformance-cases.mjs": {
+          "additions": 39,
+          "deletions": 4,
+          "accepted_lines": 35
+        },
+        "src/lumen-team-discovery.test.ts": {
+          "additions": 128,
+          "deletions": 13,
+          "accepted_lines": 115
+        },
+        ".artifacts/lumen-dependency-before-discovery-20261103-1823/assets/ios/reference/ios.fastplay.gating-trace.v1/observers/observe.js": {
+          "additions": 17
+        },
+        ".artifacts/lumen-dependency-before-discovery-20261103-1823/assets/ios/builtin/ios.ui.render.decision-snapshot.v1/manifest.json": {
+          "additions": 88
+        },
+        ".artifacts/lumen-dependency-before-discovery-20261103-1823/assets/ios/reference/ios.ui.overlay.trace.v1/manifest.json": {
+          "additions": 94
+        },
+        ".artifacts/lumen-dependency-before-discovery-20261103-1823/assets/ios/reference/ios.launch.ui-dataflow.trace.v1/observers/observe.js": {
+          "additions": 17
+        },
+        "src/lumen-team-learning.ts": {
+          "additions": 4,
+          "deletions": 1,
+          "accepted_lines": 4
+        },
+        "packages/replay-test/src/internal/__tests__/session-test-report.test.ts": {
+          "additions": 34,
+          "accepted_lines": 34
+        },
+        ".artifacts/lumen-dependency-before-discovery-20261103-1823/assets/ios/builtin/ios.network.rpc.trace.v1/probes/probe.js": {
+          "additions": 38
+        },
+        "packages/replay-test/src/internal/__tests__/evidence-async.test.ts": {
+          "additions": 17,
+          "accepted_lines": 17
+        },
+        ".artifacts/lumen-dependency-before-discovery-20261103-1823/assets/android/capabilities/domain/storage.pref/capability.json": {
+          "additions": 16
+        },
+        ".artifacts/lumen-dependency-before-discovery-20261103-1823/assets/ios/reference/ios.playback.state-machine.trace.v1/manifest.json": {
+          "additions": 92
+        },
+        ".artifacts/lumen-dependency-before-discovery-20261103-1823/assets/ios/builtin/ios.ioc.getter.read.v1/observers/observe.js": {
+          "additions": 63
+        },
+        ".artifacts/lumen-dependency-before-discovery-20261103-1823/assets/ios/builtin/ios.ui.render.inspect.v1/manifest.json": {
+          "additions": 112
+        },
+        ".artifacts/lumen-dependency-before-discovery-20261103-1823/assets/android/capabilities/domain/user.current/capability.json": {
+          "additions": 13
+        },
+        ".artifacts/lumen-dependency-before-discovery-20261103-1823/assets/ios/builtin/ios.ui.overlay.trace.v1/manifest.json": {
+          "additions": 130
+        },
+        ".artifacts/lumen-dependency-before-discovery-20261103-1823/assets/ios/builtin/ios.playback.state-machine.trace.v1/probes/probe.js": {
+          "additions": 77
+        },
+        ".artifacts/lumen-dependency-before-discovery-20261103-1823/assets/ios/reference/ios.network.rpc.trace.v1/observers/observe.js": {
+          "additions": 17
+        },
+        ".artifacts/lumen-dependency-before-discovery-20261103-1823/assets/ios/builtin/ios.fastplay.preload-source.trace.v1/probes/probe.js": {
+          "additions": 245
+        },
+        ".artifacts/lumen-dependency-before-discovery-20261103-1823/assets/ios/reference/ios.network.rpc.trace.v1/manifest.json": {
+          "additions": 91
+        },
+        ".artifacts/lumen-dependency-before-discovery-20261103-1823/assets/ios/builtin/ios.rn.screen.inspect.v1/observers/observe.js": {
+          "additions": 67
+        },
+        ".artifacts/lumen-dependency-before-discovery-20261103-1823/assets/ios/builtin/ios.chat.timeline.trace.v1/manifest.json": {
+          "additions": 96
+        },
+        ".artifacts/lumen-dependency-before-discovery-20261103-1823/assets/ios/reference/ios.playback.state-machine.trace.v1/probes/probe.js": {
+          "additions": 12
+        },
+        ".artifacts/lumen-dependency-before-discovery-20261103-1823/assets/ios/builtin/ios.ui.render.decision-snapshot.v1/observers/observe.js": {
+          "additions": 143
+        },
+        "src/lumen-roadmap.test.ts": {
+          "additions": 2,
+          "deletions": 1,
+          "accepted_lines": 2
+        },
+        "src/cli/parser/cli-help.ts": {
+          "additions": 14,
+          "deletions": 1,
+          "accepted_lines": 13
+        },
+        ".artifacts/lumen-dependency-before-discovery-20261103-1823/assets/ios/reference/ios.ui.overlay.trace.v1/probes/probe.js": {
+          "additions": 12
+        },
+        ".artifacts/lumen-dependency-before-discovery-20261103-1823/assets/ios/builtin/ios.playback.state.inspect.v1/observers/observe.js": {
+          "additions": 87
+        },
+        "website/docs/lumen-team-capabilities.md": {
+          "additions": 13,
+          "deletions": 1,
+          "accepted_lines": 13
+        },
+        "packages/replay-test/src/internal/session-test-report.ts": {
+          "additions": 46,
+          "accepted_lines": 46
+        },
+        ".artifacts/lumen-dependency-before-discovery-20261103-1823/assets/ios/reference/ios.rn.screen.inspect.v1/manifest.json": {
+          "additions": 94
+        },
+        ".artifacts/lumen-dependency-before-discovery-20261103-1823/assets/ios/builtin/ios.abtest.group.inspect.v1/observers/observe.js": {
+          "additions": 116
+        },
+        ".artifacts/lumen-dependency-before-discovery-20261103-1823/assets/android/capabilities/domain/abtest.setLocalMockExp/capability.json": {
+          "additions": 17
+        },
+        "src/lumen-team-learning.test.ts": {
+          "additions": 20,
+          "deletions": 1,
+          "accepted_lines": 20
+        },
+        ".artifacts/lumen-dependency-before-discovery-20261103-1823/assets/ios/reference/ios.ui.render-state.inspect.v1/probes/probe.js": {
+          "additions": 12
+        },
+        ".artifacts/lumen-dependency-before-discovery-20261103-1823/assets/ios/builtin/ios.playback.state.inspect.v1/probes/probe.js": {
+          "additions": 174
+        },
+        "src/lumen-team-discovery.ts": {
+          "additions": 54,
+          "deletions": 30,
+          "accepted_lines": 47
+        },
+        ".artifacts/lumen-dependency-before-discovery-20261103-1823/assets/ios/builtin/ios.rn.screen.inspect.v1/manifest.json": {
+          "additions": 92
+        },
+        ".artifacts/lumen-dependency-before-discovery-20261103-1823/assets/ios/builtin/ios.playback.state-machine.trace.v1/observers/observe.js": {
+          "additions": 68
+        },
+        "website/docs/docs/replay-e2e.md": {
+          "additions": 117,
+          "deletions": 24,
+          "accepted_lines": 117
+        },
+        ".artifacts/lumen-dependency-before-discovery-20261103-1823/assets/ios/reference/ios.launch.lifecycle.trace.v1/manifest.json": {
+          "additions": 93
+        },
+        ".artifacts/lumen-dependency-before-discovery-20261103-1823/assets/ios/reference/ios.hint.layout.trace.v1/manifest.json": {
+          "additions": 93
+        },
+        ".artifacts/lumen-dependency-before-discovery-20261103-1823/assets/ios/reference/ios.chat.timeline.trace.v1/manifest.json": {
+          "additions": 94
+        },
+        ".artifacts/lumen-dependency-before-discovery-20261103-1823/assets/ios/reference/ios.playback.state-machine.trace.v1/observers/observe.js": {
+          "additions": 17
+        },
+        "src/replay/test/saved-run-files.ts": {
+          "additions": 123,
+          "deletions": 5,
+          "accepted_lines": 118
+        },
+        "src/daemon/handlers/session-replay.ts": {
+          "additions": 10,
+          "deletions": 9,
+          "accepted_lines": 3
+        },
+        ".artifacts/lumen-dependency-before-discovery-20261103-1823/assets/ios/builtin/ios.playback.state-machine.trace.v1/manifest.json": {
+          "additions": 86
+        },
+        ".artifacts/lumen-dependency-before-discovery-20261103-1823/assets/ios/reference/ios.fastplay.gating-trace.v1/manifest.json": {
+          "additions": 93
+        },
+        ".artifacts/lumen-dependency-before-discovery-20261103-1823/assets/ios/reference/ios.ui.render-state.inspect.v1/manifest.json": {
+          "additions": 94
+        },
+        "packages/replay-test/src/internal/__tests__/session-test-artifacts.test.ts": {
+          "additions": 107,
+          "accepted_lines": 99,
+          "overriden_lines": 8
+        },
+        ".artifacts/lumen-dependency-before-discovery-20261103-1823/assets/ios/reference/ios.rn.screen.inspect.v1/probes/probe.js": {
+          "additions": 12
+        },
+        ".artifacts/lumen-dependency-before-discovery-20261103-1823/assets/ios/reference/ios.chat.timeline.trace.v1/probes/probe.js": {
+          "additions": 12
+        },
+        "packages/replay-test/src/internal/__tests__/session-test-runtime.test.ts": {
+          "additions": 21,
+          "accepted_lines": 21
+        }
+      }
+    }
+  }
+}

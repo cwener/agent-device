@@ -1,0 +1,76 @@
+src/lumen-team-learning.ts
+  a3b398daf2904d01 1-75,78-106
+src/lumen-team.ts
+  a3b398daf2904d01 1-2,6,15-16,52,54-101,163-164
+src/daemon/handlers/session-lumen-app.ts
+  a3b398daf2904d01 2-3,184,195-203,205-212,256-258,260-262
+src/platform-runtime-lumen-app-descriptor.ts
+  a3b398daf2904d01 85,152-153,155-159
+src/lumen-team-learning.test.ts
+  a3b398daf2904d01 1-5,8-31,33-36,38,40-43,45-52,54-58,60-61,63,65-77,79-82
+src/lumen-team-connection.ts
+  a3b398daf2904d01 1-31,33-79
+src/lumen-team-discovery.ts
+  a3b398daf2904d01 1-11,13-48
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "2433502436d17d6324c16aadce1e61dfe54d2d30",
+  "prompts": {
+    "a3b398daf2904d01": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "rollout-2026-11-02T16-09-08-01a19b4e-14d0-7ff3-b4aa-167b36d08d59",
+        "model": "unknown"
+      },
+      "human_author": "chenbowen",
+      "messages": [],
+      "total_additions": 428,
+      "total_deletions": 361,
+      "accepted_lines": 399,
+      "overriden_lines": 18,
+      "per_file_stats": {
+        "src/lumen-team-discovery.ts": {
+          "additions": 81,
+          "deletions": 36,
+          "accepted_lines": 47,
+          "overriden_lines": 1
+        },
+        "src/daemon/handlers/session-lumen-app.ts": {
+          "additions": 15,
+          "deletions": 3,
+          "accepted_lines": 27,
+          "overriden_lines": 2
+        },
+        "src/lumen-team-learning.ts": {
+          "additions": 129,
+          "deletions": 27,
+          "accepted_lines": 104,
+          "overriden_lines": 2
+        },
+        "src/lumen-team-connection.ts": {
+          "additions": 74,
+          "accepted_lines": 78,
+          "overriden_lines": 1
+        },
+        "src/platform-runtime-lumen-app-descriptor.ts": {
+          "additions": 7,
+          "deletions": 2,
+          "accepted_lines": 9,
+          "overriden_lines": 1
+        },
+        "src/lumen-team.ts": {
+          "additions": 78,
+          "deletions": 293,
+          "accepted_lines": 63
+        },
+        "src/lumen-team-learning.test.ts": {
+          "additions": 44,
+          "accepted_lines": 71,
+          "overriden_lines": 11
+        }
+      }
+    }
+  }
+}
