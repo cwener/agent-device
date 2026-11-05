@@ -1,0 +1,45 @@
+package.json
+  e27dd55d99578f02 256-260
+skills/cloudmusic-ab-check/scripts/abcheck.py
+  e27dd55d99578f02 1-141
+docs/device-workflow-skills.md
+  e27dd55d99578f02 16-19
+skills/cloudmusic-ab-check/references/contract.md
+  e27dd55d99578f02 1-63
+skills/cloudmusic-ab-check/scripts/common.py
+  e27dd55d99578f02 1-442
+skills/cloudmusic-ab-check/scripts/android.py
+  e27dd55d99578f02 1-138
+skills/cloudmusic-ab-check/assets/android/control.js
+  e27dd55d99578f02 1-8
+.fallowrc.json
+  e27dd55d99578f02 8-10,59-76
+skills/cloudmusic-ab-check/tests/test_evaluator.py
+  e27dd55d99578f02 1-573
+skills/cloudmusic-ab-check/tests/test_diagnostics.py
+  e27dd55d99578f02 1-102
+skills/cloudmusic-ab-check/references/delivery.md
+  e27dd55d99578f02 1-105
+skills/cloudmusic-ab-check/SKILL.md
+  e27dd55d99578f02 1-76
+skills/cloudmusic-ab-check/agents/openai.yaml
+  e27dd55d99578f02 1-2
+skills/cloudmusic-ab-check/references/ios.md
+  e27dd55d99578f02 1-15
+skills/cloudmusic-ab-check/references/preflight.md
+  e27dd55d99578f02 1-120
+skills/cloudmusic-ab-check/tests/validate-runtime.mjs
+  e27dd55d99578f02 1-55
+skills/cloudmusic-ab-check/assets/android/capture.js
+  e27dd55d99578f02 1-645
+skills/cloudmusic-ab-check/assets/contracts/android-example.json
+  e27dd55d99578f02 1-50
+skills/cloudmusic-ab-check/references/android.md
+  e27dd55d99578f02 1-59
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "e47d09b5cc17fb9211f4a0e9a01f76d27a93e40d",
+  "prompts": {}
+}
