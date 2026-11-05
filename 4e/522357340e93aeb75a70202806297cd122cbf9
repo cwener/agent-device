@@ -1,26 +1,28 @@
-skills/android-small-screen/references/workflow.md
-  1f2e20799cef57b3 1-188
-test/skills/android-small-screen/test_prepare_emulator.py
-  1f2e20799cef57b3 1-503
-test/repo-guards/android-small-screen-helper.test.ts
-  1f2e20799cef57b3 1-16
-skills/android-small-screen/scripts/prepare_emulator.py
-  1f2e20799cef57b3 1-539
-package.json
-  1f2e20799cef57b3 255
 scripts/__tests__/npm-workflow-resources.test.ts
   1f2e20799cef57b3 18
-skills/android-small-screen/SKILL.md
-  1f2e20799cef57b3 1-36
+test/repo-guards/android-small-screen-helper.test.ts
+  1f2e20799cef57b3 1-16
 skills/android-small-screen/agents/openai.yaml
   1f2e20799cef57b3 1-6
+src/commands/schema/__tests__/cli-help-workflows.test.ts
+  1f2e20799cef57b3 13
+skills/android-small-screen/scripts/prepare_emulator.py
+  1f2e20799cef57b3 1-539
+skills/android-small-screen/SKILL.md
+  1f2e20799cef57b3 1-36
+test/skills/android-small-screen/test_prepare_emulator.py
+  1f2e20799cef57b3 1-503
+package.json
+  1f2e20799cef57b3 255
 skills/android-small-screen/references/visual-checks.md
   1f2e20799cef57b3 1-135
+skills/android-small-screen/references/workflow.md
+  1f2e20799cef57b3 1-188
 ---
 {
   "schema_version": "authorship/3.0.0",
   "git_ai_version": "1.2.8-ntes.10",
-  "base_commit_sha": "8aaa4f6fdffedd494e764f20c061bbde2a704e4d",
+  "base_commit_sha": "4e522357340e93aeb75a70202806297cd122cbf9",
   "prompts": {
     "1f2e20799cef57b3": {
       "agent_id": {
@@ -30,46 +32,139 @@ skills/android-small-screen/references/visual-checks.md
       },
       "human_author": "chengwen",
       "messages": [],
-      "total_additions": 1425,
+      "total_additions": 1426,
       "total_deletions": 0,
-      "accepted_lines": 1425,
+      "accepted_lines": 1426,
       "overriden_lines": 0,
       "per_file_stats": {
+        "src/commands/schema/__tests__/cli-help-workflows.test.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
         "skills/android-small-screen/SKILL.md": {
           "additions": 36,
           "accepted_lines": 36
         },
-        "test/skills/android-small-screen/test_prepare_emulator.py": {
-          "additions": 503,
-          "accepted_lines": 503
-        },
-        "package.json": {
-          "additions": 1,
-          "accepted_lines": 1
+        "skills/android-small-screen/scripts/prepare_emulator.py": {
+          "additions": 539,
+          "accepted_lines": 539
         },
         "skills/android-small-screen/references/workflow.md": {
           "additions": 188,
           "accepted_lines": 188
         },
-        "test/repo-guards/android-small-screen-helper.test.ts": {
-          "additions": 16,
-          "accepted_lines": 16
-        },
-        "scripts/__tests__/npm-workflow-resources.test.ts": {
-          "additions": 1,
-          "accepted_lines": 1
+        "test/skills/android-small-screen/test_prepare_emulator.py": {
+          "additions": 503,
+          "accepted_lines": 503
         },
         "skills/android-small-screen/references/visual-checks.md": {
           "additions": 135,
           "accepted_lines": 135
         },
+        "test/repo-guards/android-small-screen-helper.test.ts": {
+          "additions": 16,
+          "accepted_lines": 16
+        },
         "skills/android-small-screen/agents/openai.yaml": {
           "additions": 6,
           "accepted_lines": 6
         },
-        "skills/android-small-screen/scripts/prepare_emulator.py": {
-          "additions": 539,
-          "accepted_lines": 539
+        "package.json": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "scripts/__tests__/npm-workflow-resources.test.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        }
+      }
+    },
+    "21f1d02a88223bd1": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "4209bf29-de83-4634-889f-f8df63bdfac4",
+        "model": "unknown"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 3,
+      "total_deletions": 4,
+      "accepted_lines": 1,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "package.json": {
+          "additions": 2,
+          "deletions": 3,
+          "accepted_lines": 1
+        },
+        "website/docs/docs/commands.md": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        }
+      }
+    },
+    "257c03318e74134a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "5635b61f-3fe2-4935-85b6-27994c86caf5",
+        "model": "deepseek-flash"
+      },
+      "human_author": "chenbowen",
+      "messages": [],
+      "total_additions": 0,
+      "total_deletions": 0,
+      "accepted_lines": 3,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "skills/raven-device/SKILL.md": {
+          "accepted_lines": 3
+        }
+      }
+    },
+    "5c26bcb22c80674b": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "7ae34bf9-aebf-4252-9cc7-9e2e7f3eda6e",
+        "model": "unknown"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 0,
+      "total_deletions": 0,
+      "accepted_lines": 1,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        ".github/workflows/ci.yml": {
+          "accepted_lines": 4
+        },
+        "package.json": {
+          "accepted_lines": 2
+        },
+        "scripts/check-affected/checks.ts": {
+          "accepted_lines": 1
+        },
+        "scripts/check-affected/model.ts": {
+          "accepted_lines": 1
+        }
+      }
+    },
+    "a91815acf57c3f1a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a19b0c-cd22-7dc2-8035-1f375bc96301",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 85,
+      "total_deletions": 0,
+      "accepted_lines": 10,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "docs/lumen-019-safepoint-release.md": {
+          "additions": 85,
+          "accepted_lines": 85
         }
       }
     }
