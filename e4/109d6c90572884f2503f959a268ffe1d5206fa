@@ -1,0 +1,268 @@
+packages/lumen-host/src/__tests__/platform-runtime-lumen-apply.test.ts
+  a91815acf57c3f1a 1-146
+packages/lumen-host/src/__tests__/lumen-libra-mws.test.ts
+  a91815acf57c3f1a 1-63
+packages/lumen-host/src/__tests__/platform-runtime-lumen-app-host-errors.test.ts
+  a91815acf57c3f1a 1-129
+packages/lumen-host/src/__tests__/platform-runtime-lumen-app-host.test.ts
+  a91815acf57c3f1a 1-109
+packages/lumen-host/src/__tests__/platform-runtime-lumen-ios-restart.test.ts
+  a91815acf57c3f1a 1-148
+packages/lumen-host/src/__tests__/lumen-static.test.ts
+  a91815acf57c3f1a 1-97
+packages/lumen-host/src/__tests__/platform-runtime-lumen-process.test.ts
+  a91815acf57c3f1a 1-164
+packages/lumen-host/src/__tests__/lumen-catalog.test.ts
+  a91815acf57c3f1a 1-87
+src/mcp/__tests__/command-tools-runtime-remote-assets.test.ts
+  a91815acf57c3f1a 1-25
+packages/lumen-host/package.json
+  a91815acf57c3f1a 15-16
+packages/lumen-host/src/__tests__/platform-runtime-lumen-engineering-process.test.ts
+  a91815acf57c3f1a 1-38
+packages/lumen-host/tsconfig.json
+  a91815acf57c3f1a 25-27
+packages/lumen-host/src/__tests__/platform-runtime-lumen-app.fixtures.ts
+  a91815acf57c3f1a 1-52
+packages/capture-kit/src/__tests__/react-native-bundle-failure.test.ts
+  a91815acf57c3f1a 1-107
+packages/lumen-host/src/__tests__/platform-runtime-lumen-app-process.test.ts
+  a91815acf57c3f1a 1-157
+packages/lumen-host/src/__tests__/lumen-remote.test.ts
+  a91815acf57c3f1a 1-53
+packages/lumen-host/src/__tests__/platform-runtime-lumen-state.test.ts
+  a91815acf57c3f1a 1-74
+packages/lumen-host/src/__tests__/platform-runtime-lumen-frida-diagnosis.test.ts
+  a91815acf57c3f1a 1-187
+packages/lumen-host/src/__tests__/platform-runtime-lumen-app-context-network-wait.test.ts
+  a91815acf57c3f1a 1-173
+packages/lumen-host/src/__tests__/lumen-ios-environment.test.ts
+  a91815acf57c3f1a 1-25
+packages/lumen-host/src/__tests__/lumen-plan.test.ts
+  a91815acf57c3f1a 1-33
+packages/lumen-host/src/__tests__/platform-runtime-lumen-app-cleanup.test.ts
+  a91815acf57c3f1a 1-248
+packages/lumen-host/src/__tests__/platform-runtime-lumen-app-context-lifecycle.test.ts
+  a91815acf57c3f1a 1-102
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "e4109d6c90572884f2503f959a268ffe1d5206fa",
+  "prompts": {
+    "a91815acf57c3f1a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a19b0c-cd22-7dc2-8035-1f375bc96301",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 3008,
+      "total_deletions": 787,
+      "accepted_lines": 2243,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "packages/daemon/src/sessions/handlers/__tests__/rules-verify.fixtures.ts": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 1
+        },
+        "packages/lumen-host/src/__tests__/lumen-plan.test.ts": {
+          "additions": 34,
+          "deletions": 1,
+          "accepted_lines": 33
+        },
+        "packages/lumen-host/src/__tests__/lumen-libra-mws.test.ts": {
+          "additions": 64,
+          "deletions": 1,
+          "accepted_lines": 63
+        },
+        "packages/lumen-host/src/__tests__/lumen-static.test.ts": {
+          "additions": 811,
+          "deletions": 714,
+          "accepted_lines": 97
+        },
+        "packages/lumen-host/src/__tests__/lumen-catalog.test.ts": {
+          "additions": 88,
+          "deletions": 1,
+          "accepted_lines": 87
+        },
+        "packages/capture-kit/src/lumen-app-session-resource.ts": {
+          "additions": 6,
+          "deletions": 6,
+          "accepted_lines": 3
+        },
+        "packages/lumen-host/src/__tests__/platform-runtime-lumen-app-cleanup.test.ts": {
+          "additions": 248,
+          "accepted_lines": 248
+        },
+        "src/mcp/__tests__/command-tools-runtime-remote-assets.test.ts": {
+          "additions": 26,
+          "deletions": 1,
+          "accepted_lines": 25
+        },
+        "packages/capture-kit/src/lumen-app-resource-recovery.ts": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 1
+        },
+        "packages/test-kit/src/git-fixture.test.ts": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 1
+        },
+        "packages/capture-kit/src/__tests__/react-native-bundle-failure.test.ts": {
+          "additions": 108,
+          "deletions": 1,
+          "accepted_lines": 107
+        },
+        "packages/lumen-host/src/__tests__/platform-runtime-lumen-engineering-process.test.ts": {
+          "additions": 39,
+          "deletions": 1,
+          "accepted_lines": 38
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/rules-run-draft.acceptance.test.ts": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 1
+        },
+        "packages/host-kit/src/exec-stream-capture.test.ts": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 1
+        },
+        "packages/replay-port/src/script-source-bundle.ts": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 1
+        },
+        "packages/lumen-host/tsconfig.json": {
+          "additions": 7,
+          "deletions": 4,
+          "accepted_lines": 4
+        },
+        "packages/lumen-host/src/__tests__/platform-runtime-lumen-app-context-network-wait.test.ts": {
+          "additions": 175,
+          "deletions": 2,
+          "accepted_lines": 173
+        },
+        "packages/lumen-host/src/__tests__/platform-runtime-lumen-ios-restart.test.ts": {
+          "additions": 150,
+          "deletions": 2,
+          "accepted_lines": 148
+        },
+        "packages/lumen-host/src/__tests__/platform-runtime-lumen-state.test.ts": {
+          "additions": 75,
+          "deletions": 1,
+          "accepted_lines": 74
+        },
+        "packages/platform-apple/src/foldable/runner-panel.test.ts": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 1
+        },
+        "packages/lumen-host/src/__tests__/platform-runtime-lumen-app.fixtures.ts": {
+          "additions": 54,
+          "deletions": 2,
+          "accepted_lines": 52
+        },
+        "packages/lumen-host/src/__tests__/platform-runtime-lumen-app-host.test.ts": {
+          "additions": 112,
+          "deletions": 3,
+          "accepted_lines": 109
+        },
+        "packages/lumen-host/src/__tests__/platform-runtime-lumen-frida-diagnosis.test.ts": {
+          "additions": 189,
+          "deletions": 2,
+          "accepted_lines": 187
+        },
+        "packages/daemon-contracts/src/device-claim-cleanup.test.ts": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 1
+        },
+        "packages/lumen-host/src/__tests__/lumen-remote.test.ts": {
+          "additions": 55,
+          "deletions": 2,
+          "accepted_lines": 53
+        },
+        "packages/lumen-host/src/__tests__/lumen-ios-environment.test.ts": {
+          "additions": 26,
+          "deletions": 1,
+          "accepted_lines": 25
+        },
+        "packages/daemon/src/execution/interaction/__tests__/index-find-default-action.test.ts": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 1
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/rules-run-fallback.acceptance.test.ts": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 1
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/session-runtime-command-ios.fixtures.ts": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 1
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/rules-run.fixtures.ts": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 1
+        },
+        "packages/lumen-host/src/__tests__/platform-runtime-lumen-process.test.ts": {
+          "additions": 165,
+          "deletions": 1,
+          "accepted_lines": 164
+        },
+        "packages/lumen-host/src/__tests__/platform-runtime-lumen-app-context-lifecycle.test.ts": {
+          "additions": 103,
+          "deletions": 1,
+          "accepted_lines": 102
+        },
+        "packages/lumen-host/src/__tests__/platform-runtime-lumen-apply.test.ts": {
+          "additions": 148,
+          "deletions": 2,
+          "accepted_lines": 146
+        },
+        "packages/lumen-host/src/__tests__/platform-runtime-lumen-app-process.test.ts": {
+          "additions": 158,
+          "deletions": 1,
+          "accepted_lines": 157
+        },
+        "packages/daemon/src/execution/interaction/__tests__/index-readonly-ref-fallback-wait.test.ts": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 1
+        },
+        "packages/daemon/src/server/http/daemon-runtime-lifecycle-shutdown.test.ts": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 1
+        },
+        "packages/lumen-host/src/__tests__/platform-runtime-lumen-app-host-errors.test.ts": {
+          "additions": 131,
+          "deletions": 2,
+          "accepted_lines": 129
+        },
+        "packages/daemon/src/core/__tests__/session-owner-recycle.acceptance.test.ts": {
+          "additions": 4,
+          "deletions": 4,
+          "accepted_lines": 2
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/rules-run-errors.acceptance.test.ts": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 1
+        },
+        "packages/lumen-host/package.json": {
+          "additions": 2,
+          "deletions": 1,
+          "accepted_lines": 2
+        }
+      }
+    }
+  }
+}
