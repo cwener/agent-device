@@ -1,0 +1,77 @@
+skills/android-small-screen/references/workflow.md
+  1f2e20799cef57b3 1-188
+test/skills/android-small-screen/test_prepare_emulator.py
+  1f2e20799cef57b3 1-503
+test/repo-guards/android-small-screen-helper.test.ts
+  1f2e20799cef57b3 1-16
+skills/android-small-screen/scripts/prepare_emulator.py
+  1f2e20799cef57b3 1-539
+package.json
+  1f2e20799cef57b3 255
+scripts/__tests__/npm-workflow-resources.test.ts
+  1f2e20799cef57b3 18
+skills/android-small-screen/SKILL.md
+  1f2e20799cef57b3 1-36
+skills/android-small-screen/agents/openai.yaml
+  1f2e20799cef57b3 1-6
+skills/android-small-screen/references/visual-checks.md
+  1f2e20799cef57b3 1-135
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.10",
+  "base_commit_sha": "8aaa4f6fdffedd494e764f20c061bbde2a704e4d",
+  "prompts": {
+    "1f2e20799cef57b3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a6af-78a0-7491-9c6e-6fcf7da9a3ac",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 1425,
+      "total_deletions": 0,
+      "accepted_lines": 1425,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "skills/android-small-screen/SKILL.md": {
+          "additions": 36,
+          "accepted_lines": 36
+        },
+        "test/skills/android-small-screen/test_prepare_emulator.py": {
+          "additions": 503,
+          "accepted_lines": 503
+        },
+        "package.json": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "skills/android-small-screen/references/workflow.md": {
+          "additions": 188,
+          "accepted_lines": 188
+        },
+        "test/repo-guards/android-small-screen-helper.test.ts": {
+          "additions": 16,
+          "accepted_lines": 16
+        },
+        "scripts/__tests__/npm-workflow-resources.test.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "skills/android-small-screen/references/visual-checks.md": {
+          "additions": 135,
+          "accepted_lines": 135
+        },
+        "skills/android-small-screen/agents/openai.yaml": {
+          "additions": 6,
+          "accepted_lines": 6
+        },
+        "skills/android-small-screen/scripts/prepare_emulator.py": {
+          "additions": 539,
+          "accepted_lines": 539
+        }
+      }
+    }
+  }
+}
