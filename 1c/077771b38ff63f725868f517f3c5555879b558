@@ -1,0 +1,57 @@
+skills/cloudmusic-ab-check/assets/android/control.js
+  e27dd55d99578f02 1-2
+skills/cloudmusic-ab-check/scripts/android.py
+  e27dd55d99578f02 49
+skills/cloudmusic-ab-check/assets/android/capture.js
+  e27dd55d99578f02 6-10,15,44,49,55,59,69,73,80,82,100,103,106-107,121-124,134,156,160-161,167,187,191,194-195,209,212,215,219,221,223-224,226,235,240-241,257-258,275-276,293-294,313,328,341,351,353,363,366,375,379-380,383-385,389,438,450,455,460-464,471,523,543,556,566,608
+skills/cloudmusic-ab-check/SKILL.md
+  e27dd55d99578f02 72
+skills/cloudmusic-ab-check/tests/android-probe.test.mjs
+  e27dd55d99578f02 1-559
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.10",
+  "base_commit_sha": "0f171f5d62006d0ae1e9d0ef193ae57c72cd678a",
+  "prompts": {
+    "e27dd55d99578f02": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18bbb-39cb-72a0-8ba4-a585abfe8e5c",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 647,
+      "total_deletions": 83,
+      "accepted_lines": 640,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "skills/cloudmusic-ab-check/scripts/android.py": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 1
+        },
+        "skills/cloudmusic-ab-check/assets/android/control.js": {
+          "additions": 5,
+          "deletions": 5,
+          "accepted_lines": 3
+        },
+        "skills/cloudmusic-ab-check/assets/android/capture.js": {
+          "additions": 80,
+          "deletions": 75,
+          "accepted_lines": 76
+        },
+        "skills/cloudmusic-ab-check/tests/android-probe.test.mjs": {
+          "additions": 559,
+          "accepted_lines": 559
+        },
+        "skills/cloudmusic-ab-check/SKILL.md": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        }
+      }
+    }
+  }
+}
