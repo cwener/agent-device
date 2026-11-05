@@ -1,0 +1,208 @@
+src/commands/schema/cli-help.ts
+  a6c60a8d010fd8a7 485
+packages/apple-runner/src/__tests__/runner-lifecycle-prepare-artifact.test.ts
+  1a5d420d86030517 224-225
+  c9ebfdfbe0901d49 162,168,175-182,201-223,226-250
+packages/apple-runner/src/runner-error-classification.ts
+  3c3707d65753407b 300
+  a6c60a8d010fd8a7 27-31,33-40,295-299,301-313,453-467
+packages/apple-runner/src/__tests__/runner-xctestrun-startup-failure-reasons.test.ts
+  1a5d420d86030517 71
+test/repo-guards/runner-startup-reason-docs.test.ts
+  1a5d420d86030517 17,19,25,35,75
+packages/apple-runner/src/__tests__/runner-startup-transport-automation-mode.test.ts
+  1a5d420d86030517 26,51,222-237
+  c9ebfdfbe0901d49 1-25,27-50,52-101,103-166,168-221,238-259
+  3c3707d65753407b 102,167
+packages/apple-runner/src/__tests__/runner-startup-failure-fixtures.ts
+  1a5d420d86030517 106-113,433-440
+website/docs/docs/installation.md
+  a6c60a8d010fd8a7 125,128
+packages/apple-runner/src/runner-startup-failure-reasons.ts
+  a6c60a8d010fd8a7 1-64
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.10",
+  "base_commit_sha": "9f591c71f49ea6141994a671231ea28e0e7080cc",
+  "prompts": {
+    "1a5d420d86030517": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "0e4fa5f2-6b3a-402a-ab60-7ee1a9d1a8f6",
+        "model": "unknown"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 44,
+      "total_deletions": 9,
+      "accepted_lines": 42,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "test/repo-guards/runner-startup-reason-docs.test.ts": {
+          "additions": 5,
+          "deletions": 5,
+          "accepted_lines": 5
+        },
+        "packages/apple-runner/src/__tests__/runner-lifecycle-prepare-artifact.test.ts": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 2
+        },
+        "packages/apple-runner/src/__tests__/runner-startup-failure-fixtures.ts": {
+          "additions": 18,
+          "accepted_lines": 18
+        },
+        "packages/apple-runner/src/__tests__/runner-xctestrun-startup-failure-reasons.test.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "packages/apple-runner/src/__tests__/runner-startup-transport-automation-mode.test.ts": {
+          "additions": 18,
+          "deletions": 2,
+          "accepted_lines": 18
+        }
+      }
+    },
+    "1f2e20799cef57b3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a6af-78a0-7491-9c6e-6fcf7da9a3ac",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 0,
+      "total_deletions": 0,
+      "accepted_lines": 1420,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "test/skills/android-screen-compat/test_prepare_emulator.py": {
+          "accepted_lines": 503
+        },
+        "test/repo-guards/android-screen-compat-helper.test.ts": {
+          "accepted_lines": 16
+        },
+        "skills/android-screen-compat/scripts/prepare_emulator.py": {
+          "accepted_lines": 539
+        },
+        "skills/android-screen-compat/SKILL.md": {
+          "accepted_lines": 39
+        },
+        "skills/android-screen-compat/references/workflow.md": {
+          "accepted_lines": 188
+        },
+        "skills/android-screen-compat/references/visual-checks.md": {
+          "accepted_lines": 135
+        }
+      }
+    },
+    "3c3707d65753407b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a56c-1ff6-7c62-8164-b7cf44a2e011",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 3,
+      "total_deletions": 3,
+      "accepted_lines": 3,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "packages/apple-runner/src/runner-error-classification.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "packages/apple-runner/src/__tests__/runner-startup-transport-automation-mode.test.ts": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 2
+        }
+      }
+    },
+    "a6c60a8d010fd8a7": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "767c9dab-3d17-4c7a-a4a1-3ff749f5ad77",
+        "model": "unknown"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 124,
+      "total_deletions": 74,
+      "accepted_lines": 113,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "packages/apple-runner/src/runner-error-classification.ts": {
+          "additions": 55,
+          "deletions": 69,
+          "accepted_lines": 55
+        },
+        "packages/apple-runner/src/runner-lifecycle.ts": {
+          "deletions": 1
+        },
+        "src/commands/schema/cli-help.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "website/docs/docs/installation.md": {
+          "additions": 2,
+          "deletions": 1,
+          "accepted_lines": 2
+        },
+        "packages/apple-runner/src/runner-startup-failure-reasons.ts": {
+          "additions": 66,
+          "deletions": 2,
+          "accepted_lines": 64
+        }
+      }
+    },
+    "a91815acf57c3f1a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a19b0c-cd22-7dc2-8035-1f375bc96301",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 85,
+      "total_deletions": 0,
+      "accepted_lines": 26,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "docs/lumen-019-safepoint-release.md": {
+          "additions": 85,
+          "accepted_lines": 85
+        }
+      }
+    },
+    "c9ebfdfbe0901d49": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "24196399-130a-44b7-aea5-a966e43a9f9a",
+        "model": "unknown"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 316,
+      "total_deletions": 14,
+      "accepted_lines": 297,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "packages/apple-runner/src/__tests__/runner-startup-transport-automation-mode.test.ts": {
+          "additions": 256,
+          "deletions": 13,
+          "accepted_lines": 239
+        },
+        "packages/apple-runner/src/__tests__/runner-lifecycle-prepare-artifact.test.ts": {
+          "additions": 60,
+          "deletions": 1,
+          "accepted_lines": 58
+        }
+      }
+    }
+  }
+}
