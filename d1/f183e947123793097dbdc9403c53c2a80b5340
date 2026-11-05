@@ -1,0 +1,57 @@
+packages/replay-test/src/internal/session-test-discovery.ts
+  ec6739489a547c12 2
+packages/replay-test/src/internal/session-test-summary.ts
+  ec6739489a547c12 34-41,91-128
+packages/replay-test/src/internal/session-test-cleanup.ts
+  ec6739489a547c12 1-67
+packages/replay-test/src/internal/session-test-runtime.ts
+  ec6739489a547c12 1,185-193,195-203
+src/replay/test/saved-run.ts
+  ec6739489a547c12 5-11,178,186,196,209-255,276-310
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "d1f183e947123793097dbdc9403c53c2a80b5340",
+  "prompts": {
+    "ec6739489a547c12": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "rollout-2026-11-03T16-48-35-01a19b4e-14d0-7ff3-b4aa-167b36d08d59_01a1a098-924e-7be3-8142-8a4125c4b34a",
+        "model": "unknown"
+      },
+      "human_author": "chenbowen",
+      "messages": [],
+      "total_additions": 229,
+      "total_deletions": 132,
+      "accepted_lines": 229,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "src/replay/test/saved-run.ts": {
+          "additions": 95,
+          "deletions": 65,
+          "accepted_lines": 95
+        },
+        "packages/replay-test/src/internal/session-test-runtime.ts": {
+          "additions": 19,
+          "deletions": 42,
+          "accepted_lines": 19
+        },
+        "packages/replay-test/src/internal/session-test-summary.ts": {
+          "additions": 47,
+          "deletions": 24,
+          "accepted_lines": 47
+        },
+        "packages/replay-test/src/internal/session-test-discovery.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "packages/replay-test/src/internal/session-test-cleanup.ts": {
+          "additions": 67,
+          "accepted_lines": 67
+        }
+      }
+    }
+  }
+}
