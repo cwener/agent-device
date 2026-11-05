@@ -1,0 +1,120 @@
+src/platforms/android/__tests__/snapshot-helper-orchestration.test.ts
+  2cd29967c2ef28b5 1-197
+src/platforms/android/snapshot.ts
+  2cd29967c2ef28b5 3,30
+src/platforms/android/__tests__/snapshot-helper-session-protocol.test.ts
+  2cd29967c2ef28b5 2-9,12-13,100-176
+src/platforms/android/snapshot-helper-session-protocol.ts
+  2cd29967c2ef28b5 2-3,89-99,117,166,301-309
+android/snapshot-helper/src/main/java/com/callstack/agentdevice/snapshothelper/AccessibilityCaptureStabilizer.java
+  2cd29967c2ef28b5 31-32
+src/platforms/android/__tests__/snapshot-content-recovery-diagnostics.test.ts
+  2cd29967c2ef28b5 1-56
+android/snapshot-helper/src/test/java/com/callstack/agentdevice/snapshothelper/AccessibilityCaptureStabilizerTest.java
+  2cd29967c2ef28b5 12,107,110,121-127
+src/platforms/android/snapshot-helper-session.ts
+  2cd29967c2ef28b5 131-133,295,297
+android/snapshot-helper/src/main/java/com/callstack/agentdevice/snapshothelper/AccessibilityTreeXml.java
+  2cd29967c2ef28b5 202,211,221
+src/platforms/android/snapshot-content-recovery.ts
+  2cd29967c2ef28b5 11,19-27,45,214,255,289-298,385-386,428
+android/snapshot-helper/src/main/java/com/callstack/agentdevice/snapshothelper/AccessibilityTreeCapture.java
+  2cd29967c2ef28b5 28,32,36-44,144
+src/platforms/android/snapshot-helper-orchestration.ts
+  2cd29967c2ef28b5 1-480
+src/platforms/android/__tests__/snapshot-helper-session-deadline.test.ts
+  2cd29967c2ef28b5 1-76
+src/platforms/android/__tests__/snapshot-helper-session-cancellation.test.ts
+  2cd29967c2ef28b5 1-56
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "fdcd895d6c68efedd2ec52fd1f86ef3e975e04c6",
+  "prompts": {
+    "2cd29967c2ef28b5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a68b-d9ca-7ef1-9443-c4307a2178f4",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "hzmajianming",
+      "messages": [],
+      "total_additions": 1140,
+      "total_deletions": 549,
+      "accepted_lines": 1041,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "android/snapshot-helper/src/main/java/com/callstack/agentdevice/snapshothelper/AccessibilityTreeCapture.java": {
+          "additions": 13,
+          "deletions": 2,
+          "accepted_lines": 12
+        },
+        "src/platforms/android/snapshot-content-recovery.ts": {
+          "additions": 26,
+          "deletions": 2,
+          "accepted_lines": 26
+        },
+        "android/snapshot-helper/src/main/java/com/callstack/agentdevice/snapshothelper/AccessibilityTreeXml.java": {
+          "additions": 3,
+          "accepted_lines": 3
+        },
+        "src/platforms/android/__tests__/snapshot-content-recovery-diagnostics.test.ts": {
+          "additions": 70,
+          "deletions": 14,
+          "accepted_lines": 56
+        },
+        "src/platforms/android/snapshot-helper-orchestration.ts": {
+          "additions": 506,
+          "deletions": 26,
+          "accepted_lines": 480
+        },
+        "src/platforms/android/__tests__/snapshot-helper-orchestration.test.ts": {
+          "additions": 217,
+          "deletions": 20,
+          "accepted_lines": 197
+        },
+        "android/snapshot-helper/src/main/java/com/callstack/agentdevice/snapshothelper/AccessibilityCaptureStabilizer.java": {
+          "additions": 3,
+          "deletions": 3,
+          "accepted_lines": 2
+        },
+        "src/platforms/android/snapshot.ts": {
+          "additions": 2,
+          "deletions": 427,
+          "accepted_lines": 2
+        },
+        "src/platforms/android/__tests__/snapshot-helper-session-cancellation.test.ts": {
+          "additions": 67,
+          "deletions": 11,
+          "accepted_lines": 56
+        },
+        "android/snapshot-helper/src/test/java/com/callstack/agentdevice/snapshothelper/AccessibilityCaptureStabilizerTest.java": {
+          "additions": 13,
+          "deletions": 2,
+          "accepted_lines": 13
+        },
+        "src/platforms/android/snapshot-helper-session-protocol.ts": {
+          "additions": 26,
+          "deletions": 11,
+          "accepted_lines": 25
+        },
+        "src/platforms/android/__tests__/snapshot-helper-session-protocol.test.ts": {
+          "additions": 99,
+          "deletions": 13,
+          "accepted_lines": 87
+        },
+        "src/platforms/android/__tests__/snapshot-helper-session-deadline.test.ts": {
+          "additions": 88,
+          "deletions": 12,
+          "accepted_lines": 76
+        },
+        "src/platforms/android/snapshot-helper-session.ts": {
+          "additions": 7,
+          "deletions": 6,
+          "accepted_lines": 6
+        }
+      }
+    }
+  }
+}
