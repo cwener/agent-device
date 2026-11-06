@@ -1,0 +1,49 @@
+skills/cloudmusic-ab-check/references/contract.md
+  e27dd55d99578f02 7-8
+skills/cloudmusic-ab-check/SKILL.md
+  e27dd55d99578f02 3,26
+docs/device-workflow-skills.md
+  e27dd55d99578f02 18
+skills/cloudmusic-ab-check/references/preflight.md
+  e27dd55d99578f02 5-6
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.10",
+  "base_commit_sha": "a62b432b909c01ff2fbe7bc513ed60945ed83292",
+  "prompts": {
+    "e27dd55d99578f02": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18bbb-39cb-72a0-8ba4-a585abfe8e5c",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 8,
+      "total_deletions": 2,
+      "accepted_lines": 8,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "docs/device-workflow-skills.md": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "skills/cloudmusic-ab-check/references/preflight.md": {
+          "additions": 2,
+          "accepted_lines": 2
+        },
+        "skills/cloudmusic-ab-check/references/contract.md": {
+          "additions": 2,
+          "accepted_lines": 2
+        },
+        "skills/cloudmusic-ab-check/SKILL.md": {
+          "additions": 3,
+          "deletions": 1,
+          "accepted_lines": 3
+        }
+      }
+    }
+  }
+}
