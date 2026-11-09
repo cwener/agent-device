@@ -1,0 +1,254 @@
+packages/lumen-host/src/rn-debug-android.ts
+  54b1871e320ff552 1-27
+packages/lumen-host/package.json
+  54b1871e320ff552 19-22
+packages/lumen-host/src/__tests__/platform-runtime-lumen-frida-diagnosis-recovery.test.ts
+  54b1871e320ff552 1-231
+packages/command-registry/src/descriptors/private-extensions.ts
+  54b1871e320ff552 2,117
+packages/daemon/src/sessions/handlers/__tests__/rn-debug-mobile.test.ts
+  54b1871e320ff552 1-379
+packages/daemon/src/sessions/handlers/session-lumen-app-admission.ts
+  54b1871e320ff552 100
+packages/command-surface/src/rn-debug/index.ts
+  54b1871e320ff552 4-10,13-19,29,39-42,49,51,56-60,68-72,83-92
+packages/daemon/src/sessions/handlers/session-lumen-app.ts
+  54b1871e320ff552 15,43-46,71-73,89-92
+packages/lumen-host/src/platform-runtime-lumen-app-context.ts
+  54b1871e320ff552 9-12,113,119,143
+website/docs/docs/capabilities.md
+  54b1871e320ff552 204,217,254
+packages/lumen-host/src/platform-runtime-lumen-app-cleanup.ts
+  54b1871e320ff552 135-141
+packages/command-output/src/rn-debug/output.ts
+  54b1871e320ff552 10,41
+packages/daemon/src/sessions/handlers/rn-debug.ts
+  54b1871e320ff552 1,3,14-29,32,46-47,84,92-109,115-116,148-306
+packages/lumen-host/src/platform-runtime-lumen-app-host.ts
+  54b1871e320ff552 40
+packages/daemon/src/sessions/handlers/__tests__/rn-debug.test.ts
+  54b1871e320ff552 196,208-209,355,367,374,410
+packages/lumen-host/src/platform-runtime-lumen-frida-diagnosis.ts
+  54b1871e320ff552 3-5,10-172,178,244-246
+scripts/capability-matrix/annotations.ts
+  54b1871e320ff552 305-347
+packages/lumen-host/src/rn-debug-ios.ts
+  54b1871e320ff552 1-33
+packages/lumen-host/src/platform-runtime-lumen-ios-host.ts
+  54b1871e320ff552 48
+packages/lumen-host/src/__tests__/platform-runtime-lumen-app-host-errors.test.ts
+  54b1871e320ff552 130-166
+src/__tests__/private-integration/command-surface/rn-debug/rn-debug-facet.acceptance.test.ts
+  54b1871e320ff552 402-430
+packages/lumen-host/src/__tests__/platform-runtime-lumen-app-cleanup.test.ts
+  54b1871e320ff552 207
+packages/lumen-host/src/__tests__/rn-debug.test.ts
+  54b1871e320ff552 1-156
+skills/raven-device-debug/references/rn-debug.md
+  54b1871e320ff552 1-88
+packages/contracts/src/runtime-transport.ts
+  54b1871e320ff552 4-27
+packages/contracts/src/durable-resource.ts
+  54b1871e320ff552 8
+packages/contracts/src/client-system.ts
+  54b1871e320ff552 14,134-140
+skills/raven-device-debug/SKILL.md
+  54b1871e320ff552 19
+packages/contracts/src/lumen-app-runtime.ts
+  54b1871e320ff552 84-85
+packages/daemon/src/core/__tests__/daemon-command-registry.test.ts
+  54b1871e320ff552 85
+packages/lumen-host/src/rn-debug.ts
+  54b1871e320ff552 1-119
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "bdfa9de0be79fabe5365f12c3ebc51bf144464d6",
+  "prompts": {
+    "54b1871e320ff552": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1b0dc-d8fd-7fb3-ad81-9cbd24534c0f",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "jiangbinyao",
+      "messages": [],
+      "total_additions": 5902,
+      "total_deletions": 2570,
+      "accepted_lines": 1642,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "src/__tests__/private-integration/command-surface/rn-debug/rn-debug-facet.acceptance.test.ts": {
+          "additions": 32,
+          "deletions": 3,
+          "accepted_lines": 29
+        },
+        "packages/lumen-host/package.json": {
+          "additions": 4,
+          "accepted_lines": 4
+        },
+        "packages/contracts/src/rn-debug-protocol.ts": {
+          "additions": 33,
+          "deletions": 33
+        },
+        "packages/lumen-host/src/__tests__/platform-runtime-lumen-frida-diagnosis-recovery.test.ts": {
+          "additions": 239,
+          "deletions": 8,
+          "accepted_lines": 231
+        },
+        "packages/contracts/src/durable-resource.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "packages/command-surface/src/rn-debug/index.ts": {
+          "additions": 56,
+          "deletions": 23,
+          "accepted_lines": 41
+        },
+        "packages/command-registry/src/descriptors/private-extensions.ts": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 2
+        },
+        "packages/daemon/src/sessions/handlers/session-lumen-app-admission.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "packages/daemon/src/sessions/handlers/rn-debug-mobile.ts": {
+          "additions": 65,
+          "deletions": 5
+        },
+        "scripts/layering/contracts-exports.snapshot.json": {
+          "additions": 1
+        },
+        "packages/daemon/src/core/__tests__/daemon-command-registry.test.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "packages/lumen-host/src/platform-runtime-lumen-ios-host.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "packages/lumen-host/src/platform-runtime-lumen-frida-diagnosis.ts": {
+          "additions": 208,
+          "deletions": 48,
+          "accepted_lines": 170
+        },
+        "packages/lumen-host/src/rn-debug.ts": {
+          "additions": 174,
+          "deletions": 55,
+          "accepted_lines": 119
+        },
+        "packages/lumen-host/src/rn-debug-ios.ts": {
+          "additions": 33,
+          "accepted_lines": 33
+        },
+        "packages/lumen-host/src/rn-debug-android.ts": {
+          "additions": 27,
+          "accepted_lines": 27
+        },
+        "website/docs/docs/capabilities.md": {
+          "additions": 3,
+          "deletions": 3,
+          "accepted_lines": 3
+        },
+        "packages/lumen-host/src/platform-runtime-lumen-app-cleanup.ts": {
+          "additions": 7,
+          "deletions": 1,
+          "accepted_lines": 7
+        },
+        "packages/contracts/package.json": {
+          "additions": 4
+        },
+        "packages/contracts/src/lumen-app-runtime.ts": {
+          "additions": 2,
+          "accepted_lines": 2
+        },
+        "packages/contracts/src/runtime-transport.ts": {
+          "additions": 26,
+          "deletions": 2,
+          "accepted_lines": 24
+        },
+        "packages/contracts/src/client-system.ts": {
+          "additions": 12,
+          "deletions": 10,
+          "accepted_lines": 8
+        },
+        "packages/command-output/src/rn-debug/output.ts": {
+          "additions": 2,
+          "accepted_lines": 2
+        },
+        "scripts/capability-matrix/annotations.ts": {
+          "additions": 51,
+          "deletions": 9,
+          "accepted_lines": 43
+        },
+        "skills/raven-device-debug/references/rn-debug.md": {
+          "additions": 91,
+          "deletions": 3,
+          "accepted_lines": 88
+        },
+        ".vitest/json/output.json": {
+          "additions": 3487,
+          "deletions": 2048
+        },
+        "packages/lumen-host/src/__tests__/rn-debug.test.ts": {
+          "additions": 215,
+          "deletions": 59,
+          "accepted_lines": 156
+        },
+        "packages/lumen-host/src/__tests__/platform-runtime-lumen-app-cleanup.test.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "packages/lumen-host/src/__tests__/platform-runtime-lumen-frida-recovery.test.ts": {
+          "additions": 258,
+          "deletions": 52
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/rn-debug-mobile.test.ts": {
+          "additions": 486,
+          "deletions": 107,
+          "accepted_lines": 379
+        },
+        "packages/lumen-host/src/platform-runtime-lumen-app-context.ts": {
+          "additions": 7,
+          "deletions": 3,
+          "accepted_lines": 7
+        },
+        "packages/lumen-host/src/__tests__/platform-runtime-lumen-app-host-errors.test.ts": {
+          "additions": 39,
+          "deletions": 2,
+          "accepted_lines": 37
+        },
+        "skills/raven-device-debug/SKILL.md": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "packages/contracts/src/rn-debug-options.ts": {
+          "additions": 30
+        },
+        "packages/daemon/src/sessions/handlers/session-lumen-app.ts": {
+          "additions": 13,
+          "deletions": 2,
+          "accepted_lines": 13
+        },
+        "packages/lumen-host/src/platform-runtime-lumen-app-host.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/rn-debug.test.ts": {
+          "additions": 7,
+          "deletions": 7,
+          "accepted_lines": 7
+        },
+        "packages/daemon/src/sessions/handlers/rn-debug.ts": {
+          "additions": 281,
+          "deletions": 84,
+          "accepted_lines": 203
+        }
+      }
+    }
+  }
+}
