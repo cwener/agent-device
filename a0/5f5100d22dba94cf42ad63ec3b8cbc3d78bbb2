@@ -1,14 +1,14 @@
-packages/daemon/src/sessions/handlers/session-lumen-app.ts
-  54b1871e320ff552 34-37,39-43,48,79,96
 packages/lumen-host/src/platform-runtime-lumen-frida-diagnosis.ts
   54b1871e320ff552 43-46,110-113,115-162,164,166-169
+packages/daemon/src/sessions/handlers/session-lumen-app.ts
+  54b1871e320ff552 34-37,39-43,48,79,96
 packages/daemon/src/sessions/handlers/rn-debug.ts
-  54b1871e320ff552 37,149,157-242,264-268,293-298,301,316-327
+  54b1871e320ff552 148,156-241,263-267,292-297,300,315-326
 ---
 {
   "schema_version": "authorship/3.0.0",
   "git_ai_version": "1.2.8-ntes.9",
-  "base_commit_sha": "65310ff675ca74db7bfb6c7130bc9cf65133411a",
+  "base_commit_sha": "a05f5100d22dba94cf42ad63ec3b8cbc3d78bbb2",
   "prompts": {
     "54b1871e320ff552": {
       "agent_id": {
@@ -18,29 +18,29 @@ packages/daemon/src/sessions/handlers/rn-debug.ts
       },
       "human_author": "jiangbinyao",
       "messages": [],
-      "total_additions": 1040,
-      "total_deletions": 160,
-      "accepted_lines": 188,
+      "total_additions": 1041,
+      "total_deletions": 162,
+      "accepted_lines": 429,
       "overriden_lines": 0,
       "per_file_stats": {
-        "packages/daemon/src/sessions/handlers/session-lumen-app.ts": {
-          "additions": 13,
-          "deletions": 8,
-          "accepted_lines": 13
-        },
         "packages/lumen-host/src/platform-runtime-lumen-frida-diagnosis.ts": {
           "additions": 77,
           "deletions": 60,
           "accepted_lines": 63
         },
         "packages/daemon/src/sessions/handlers/rn-debug.ts": {
-          "additions": 114,
-          "deletions": 91,
-          "accepted_lines": 112
+          "additions": 115,
+          "deletions": 93,
+          "accepted_lines": 113
         },
         ".vitest/json/output.json": {
           "additions": 836,
           "deletions": 1
+        },
+        "packages/daemon/src/sessions/handlers/session-lumen-app.ts": {
+          "additions": 13,
+          "deletions": 8,
+          "accepted_lines": 13
         }
       }
     }
