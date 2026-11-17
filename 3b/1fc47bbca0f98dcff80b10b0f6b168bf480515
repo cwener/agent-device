@@ -1,0 +1,71 @@
+packages/provider-webos/package.json
+  54b1871e320ff552 3
+packages/proxy/package.json
+  54b1871e320ff552 3
+server.json
+  54b1871e320ff552 10,15
+CHANGELOG.md
+  54b1871e320ff552 3-8
+package.json
+  54b1871e320ff552 3
+packages/provider-revyl/package.json
+  54b1871e320ff552 3
+packages/provider-testmu/package.json
+  54b1871e320ff552 3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "3b1fc47bbca0f98dcff80b10b0f6b168bf480515",
+  "prompts": {
+    "54b1871e320ff552": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1b0dc-d8fd-7fb3-ad81-9cbd24534c0f",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "jiangbinyao",
+      "messages": [],
+      "total_additions": 13,
+      "total_deletions": 7,
+      "accepted_lines": 13,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "CHANGELOG.md": {
+          "additions": 6,
+          "accepted_lines": 6
+        },
+        "package.json": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "packages/provider-testmu/package.json": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "server.json": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 2
+        },
+        "packages/provider-webos/package.json": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "packages/proxy/package.json": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "packages/provider-revyl/package.json": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        }
+      }
+    }
+  }
+}

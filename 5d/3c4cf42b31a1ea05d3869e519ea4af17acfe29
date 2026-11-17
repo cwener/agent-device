@@ -1,0 +1,67 @@
+packages/command-surface/src/rn-debug/index.ts
+  54b1871e320ff552 4,18,23,61,78
+packages/daemon/src/sessions/handlers/rn-debug.ts
+  54b1871e320ff552 14-15,18,85,156,174,232,262
+packages/daemon/src/sessions/handlers/__tests__/rn-debug-mobile.test.ts
+  54b1871e320ff552 71-116
+packages/command-surface/src/rn-debug/index.test.ts
+  54b1871e320ff552 56-71
+src/__tests__/private-integration/command-surface/rn-debug/rn-debug-facet.acceptance.test.ts
+  54b1871e320ff552 410,423-442
+packages/contracts/src/client-system.ts
+  54b1871e320ff552 14,135
+packages/contracts/src/runtime-transport.ts
+  54b1871e320ff552 6-17
+skills/raven-device-debug/references/rn-debug.md
+  54b1871e320ff552 49-52,56-57,72
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "5d3c4cf42b31a1ea05d3869e519ea4af17acfe29",
+  "prompts": {
+    "54b1871e320ff552": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1b0dc-d8fd-7fb3-ad81-9cbd24534c0f",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "jiangbinyao",
+      "messages": [],
+      "total_additions": 69,
+      "total_deletions": 4,
+      "accepted_lines": 150,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "src/__tests__/private-integration/command-surface/rn-debug/rn-debug-facet.acceptance.test.ts": {
+          "accepted_lines": 40
+        },
+        "packages/daemon/src/sessions/handlers/rn-debug.ts": {
+          "accepted_lines": 10
+        },
+        "packages/contracts/src/runtime-transport.ts": {
+          "accepted_lines": 24
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/rn-debug-mobile.test.ts": {
+          "additions": 46,
+          "accepted_lines": 46
+        },
+        "packages/command-surface/src/rn-debug/index.ts": {
+          "accepted_lines": 5
+        },
+        "packages/contracts/src/client-system.ts": {
+          "accepted_lines": 2
+        },
+        "skills/raven-device-debug/references/rn-debug.md": {
+          "additions": 7,
+          "deletions": 4,
+          "accepted_lines": 7
+        },
+        "packages/command-surface/src/rn-debug/index.test.ts": {
+          "additions": 16,
+          "accepted_lines": 16
+        }
+      }
+    }
+  }
+}

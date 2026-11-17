@@ -1,0 +1,95 @@
+packages/lumen-host/src/platform-runtime-lumen-app-host.ts
+  54b1871e320ff552 40
+packages/provider-revyl/package.json
+  54b1871e320ff552 3
+packages/provider-webos/package.json
+  54b1871e320ff552 3
+packages/command-surface/src/rn-debug/index.ts
+  54b1871e320ff552 4,7-12,18,23,33-35,42,44,49-53,61-65,76-85
+packages/provider-testmu/package.json
+  54b1871e320ff552 3
+website/docs/docs/capabilities.md
+  54b1871e320ff552 204,217,254
+server.json
+  54b1871e320ff552 10,15
+src/__tests__/private-integration/command-surface/rn-debug/rn-debug-facet.acceptance.test.ts
+  54b1871e320ff552 402-449
+packages/daemon/src/sessions/handlers/session-lumen-app-admission.ts
+  54b1871e320ff552 100
+packages/lumen-host/src/platform-runtime-lumen-ios-host.ts
+  54b1871e320ff552 48
+skills/raven-device-debug/references/rn-debug.md
+  54b1871e320ff552 1-91
+packages/lumen-host/src/platform-runtime-lumen-app-cleanup.ts
+  54b1871e320ff552 135-141
+packages/lumen-host/package.json
+  54b1871e320ff552 19-22
+skills/raven-device-debug/SKILL.md
+  54b1871e320ff552 19
+packages/contracts/src/client-system.ts
+  54b1871e320ff552 14,134-140
+scripts/capability-matrix/annotations.ts
+  54b1871e320ff552 305-347
+docs/device-workflow-skills.md
+  e27dd55d99578f02 18
+test/integration/provider-scenarios/command-admission-denials.test.ts
+  54b1871e320ff552 29,44
+packages/lumen-host/src/platform-runtime-lumen-frida-diagnosis.ts
+  54b1871e320ff552 3-5,10-113,115-189,195,261-263
+packages/command-output/src/rn-debug/output.ts
+  54b1871e320ff552 10,41
+packages/daemon/src/core/__tests__/daemon-command-registry.test.ts
+  54b1871e320ff552 85
+package.json
+  54b1871e320ff552 3
+skills/cloudmusic-ab-check/SKILL.md
+  e27dd55d99578f02 3,26
+packages/proxy/package.json
+  54b1871e320ff552 3
+packages/daemon/src/sessions/handlers/__tests__/rn-debug.test.ts
+  54b1871e320ff552 196,208-209,355,367,374,410
+packages/contracts/src/durable-resource.ts
+  54b1871e320ff552 8
+packages/daemon/src/sessions/handlers/__tests__/rn-debug-mobile.test.ts
+  54b1871e320ff552 1-425
+packages/lumen-host/src/__tests__/platform-runtime-lumen-frida-diagnosis-recovery.test.ts
+  54b1871e320ff552 1-231
+packages/lumen-host/src/rn-debug-android.ts
+  54b1871e320ff552 1-27
+packages/daemon/src/sessions/handlers/rn-debug.ts
+  54b1871e320ff552 1,3,13-16,18-30,33,47-48,85,93-110,116-117,149-330
+packages/lumen-host/src/rn-debug-ios.ts
+  54b1871e320ff552 1-33
+packages/lumen-host/src/platform-runtime-lumen-app-context.ts
+  54b1871e320ff552 9-12,113,119,143
+skills/cloudmusic-ab-check/references/contract.md
+  e27dd55d99578f02 7-8
+packages/command-surface/src/rn-debug/index.test.ts
+  54b1871e320ff552 56-71
+packages/daemon/src/sessions/handlers/session-lumen-app.ts
+  54b1871e320ff552 15,34-37,39-43,48,50-53,78-79,95-97
+packages/lumen-host/src/__tests__/platform-runtime-lumen-app-host-errors.test.ts
+  54b1871e320ff552 130-166
+packages/contracts/src/lumen-app-runtime.ts
+  54b1871e320ff552 84-85
+skills/cloudmusic-ab-check/references/preflight.md
+  e27dd55d99578f02 5-6
+packages/lumen-host/src/rn-debug.ts
+  54b1871e320ff552 1-119
+packages/contracts/src/runtime-transport.ts
+  54b1871e320ff552 4-39
+packages/lumen-host/src/__tests__/rn-debug.test.ts
+  54b1871e320ff552 1-156
+packages/command-registry/src/descriptors/private-extensions.ts
+  54b1871e320ff552 2,117
+CHANGELOG.md
+  54b1871e320ff552 3-8
+packages/lumen-host/src/__tests__/platform-runtime-lumen-app-cleanup.test.ts
+  54b1871e320ff552 207
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.10",
+  "base_commit_sha": "13839513db9b6fb258ef68eeb824a67bf2348bbc",
+  "prompts": {}
+}
