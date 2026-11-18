@@ -1,0 +1,299 @@
+resources/workflows/e2e/configure.mjs
+  f45f23faabfcd68b 300-311,329-331,359-366
+  23d759fa5f12e169 355
+resources/workflows/e2e/runtime-tools.d.mts.template
+  23d759fa5f12e169 1-13,20-34,37-40
+  f45f23faabfcd68b 14-19
+resources/workflows/e2e/runtime-tools.mjs.template
+  f45f23faabfcd68b 98-100,348-355
+  23d759fa5f12e169 1-52,54-90,92-94,96-97,101-109,111-118,120-122,125-127,130-139,141-150,153-166,168-172,174,177,179,181-190,192-201,212,214,216-235,237-240,242-254,256-257,259-271,313-322,326-329,331-343,345-347,356-372,374-375
+resources/workflows/e2e/workspace.config.ts.template
+  f45f23faabfcd68b 3,7-10,19-20
+  e93910251c97f89e 1-2,4-6,11-18,21-42
+src/cli/e2e-workspace-entry.ts
+  e93910251c97f89e 13-16
+  f45f23faabfcd68b 7-10,19-20
+resources/workflows/e2e/README.md
+  f45f23faabfcd68b 25-54,95
+scripts/__tests__/official-mobile-rd.test.ts
+  23d759fa5f12e169 276-277
+src/commands/workflows/e2e.ts
+  f45f23faabfcd68b 8
+resources/workflows/e2e/workspace.mjs
+  e93910251c97f89e 1-2,4-5,8-49,51-147,155-168,170-171,178-179,181-195,197-211,221-245,247-252,254-260,269,274-277,282,285,287-288,290,293-295,297,304,314-320,322-340,344-354,357-368,374,378-396,400,407-408,413-415,418-469,473-475,477-503,505,507-533,535-537,540-543,601-610,735-744,749-754,760-769,772-799
+  f45f23faabfcd68b 3,6-7,50,148-154,169,172-177,180,196,212-220,246,253,261-268,270-273,278-281,283-284,286,289,291-292,296,298-303,305-313,321,341-343,355-356,369-373,375-377,397-399,401-406,409-412,416-417,470-472,476,504,506,534,538-539,544-600,611-734,745-748,755-759,770-771
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.10",
+  "base_commit_sha": "2a3c745436a9cfc8be7fb8e6f172c8b4ce40936e",
+  "prompts": {
+    "23d759fa5f12e169": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ba76-da80-7a00-b8b3-a2d316eca08d",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 1440,
+      "total_deletions": 104,
+      "accepted_lines": 321,
+      "overriden_lines": 34,
+      "per_file_stats": {
+        "src/commands/workflows/e2e.ts": {
+          "additions": 14,
+          "deletions": 2,
+          "overriden_lines": 2
+        },
+        "vitest.config.ts": {
+          "additions": 1
+        },
+        "resources/workflows/e2e/runtime-tools.mjs.template": {
+          "additions": 240,
+          "deletions": 11,
+          "accepted_lines": 282,
+          "overriden_lines": 30
+        },
+        "docs/superpowers/specs/2026-11-12-e2e-fresh-round-plan.md": {
+          "additions": 168
+        },
+        "resources/workflows/e2e/team-assets.md": {
+          "additions": 5
+        },
+        "resources/workflows/e2e/official-example/rd-runtime.ts.template": {
+          "additions": 19
+        },
+        "resources/workflows/e2e/runtime-tools.d.mts.template": {
+          "additions": 37,
+          "deletions": 5,
+          "accepted_lines": 32,
+          "overriden_lines": 2
+        },
+        "resources/workflows/e2e/official-example/e2e.config.ts.template": {
+          "additions": 6,
+          "deletions": 1
+        },
+        "scripts/__tests__/official-mobile-rd.test.ts": {
+          "additions": 2,
+          "accepted_lines": 2
+        },
+        "scripts/sync-e2e-skill.mjs": {
+          "additions": 92
+        },
+        "resources/workflows/e2e/official-example/smoke.e2e.ts.template": {
+          "additions": 4,
+          "deletions": 1
+        },
+        "skills/agent-device/SKILL.md": {
+          "additions": 3,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "scripts/__tests__/official-mobile-runtime.test.ts": {
+          "additions": 465,
+          "deletions": 43
+        },
+        "resources/workflows/e2e/official-example/README.md": {
+          "additions": 10,
+          "deletions": 2,
+          "accepted_lines": 1
+        },
+        "scripts/lib/official-mobile-consumer.ts": {
+          "additions": 115,
+          "deletions": 19,
+          "accepted_lines": 1
+        },
+        "resources/workflows/e2e/README.md": {
+          "additions": 90,
+          "accepted_lines": 1
+        },
+        "resources/workflows/e2e/configure.mjs": {
+          "additions": 37,
+          "deletions": 15,
+          "accepted_lines": 1
+        },
+        "resources/workflows/e2e/runtime-capabilities.md": {
+          "additions": 132,
+          "deletions": 4
+        }
+      }
+    },
+    "261f75da75ac59e2": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ff8884d3-37f5-4245-b374-a4d537cb6233",
+        "model": "unknown"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 172,
+      "total_deletions": 11,
+      "accepted_lines": 0,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "resources/workflows/e2e/runtime-capabilities.md": {
+          "additions": 103,
+          "deletions": 2
+        },
+        "resources/workflows/e2e/README.md": {
+          "additions": 12,
+          "deletions": 7
+        },
+        "resources/workflows/e2e/official-example/README.md": {
+          "additions": 57,
+          "deletions": 2
+        }
+      }
+    },
+    "5992fab56dc75aeb": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "083dd0ab-760c-476d-a1cd-afbdf426cb73",
+        "model": "unknown"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 17,
+      "total_deletions": 0,
+      "accepted_lines": 0,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "scripts/__tests__/official-mobile-runtime.test.ts": {
+          "additions": 17
+        }
+      }
+    },
+    "e93910251c97f89e": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "bc5fda73-b5f3-4b70-b47a-9f1b79a52a16",
+        "model": "unknown"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 738,
+      "total_deletions": 5,
+      "accepted_lines": 539,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "src/cli/e2e-workspace-entry.ts": {
+          "additions": 4,
+          "deletions": 1,
+          "accepted_lines": 4
+        },
+        "resources/workflows/e2e/workspace.config.ts.template": {
+          "additions": 47,
+          "accepted_lines": 35
+        },
+        "resources/workflows/e2e/workspace.mjs": {
+          "additions": 687,
+          "deletions": 4,
+          "accepted_lines": 500
+        }
+      }
+    },
+    "f45f23faabfcd68b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ed68-097b-71e1-afb0-b137ae55a375",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 452,
+      "total_deletions": 1539,
+      "accepted_lines": 414,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "resources/workflows/e2e/runtime-capabilities.md": {
+          "deletions": 229
+        },
+        "resources/workflows/e2e/workspace.mjs": {
+          "additions": 337,
+          "deletions": 221,
+          "accepted_lines": 299
+        },
+        "resources/workflows/e2e/runtime-tools.d.mts.template": {
+          "additions": 6,
+          "accepted_lines": 6
+        },
+        "src/commands/workflows/e2e.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "resources/workflows/e2e/team-assets.md": {
+          "deletions": 5
+        },
+        "resources/workflows/e2e/official-example/e2e.config.ts.template": {
+          "additions": 1,
+          "deletions": 7,
+          "accepted_lines": 1
+        },
+        "resources/workflows/e2e/official-example/rd-runtime.ts.template": {
+          "deletions": 22
+        },
+        "vitest.config.ts": {
+          "deletions": 1
+        },
+        "src/cli/e2e-workspace-entry.ts": {
+          "additions": 6,
+          "deletions": 2,
+          "accepted_lines": 6
+        },
+        "resources/workflows/e2e/official-example/README.md": {
+          "additions": 1,
+          "deletions": 64,
+          "accepted_lines": 1
+        },
+        "resources/workflows/e2e/official-example/smoke.e2e.ts.template": {
+          "additions": 1,
+          "deletions": 4,
+          "accepted_lines": 1
+        },
+        "resources/workflows/e2e/workspace.config.ts.template": {
+          "additions": 7,
+          "deletions": 12,
+          "accepted_lines": 7
+        },
+        "resources/workflows/e2e/configure.mjs": {
+          "additions": 24,
+          "deletions": 22,
+          "accepted_lines": 24
+        },
+        "scripts/sync-e2e-skill.mjs": {
+          "deletions": 92
+        },
+        "scripts/__tests__/official-mobile-runtime.test.ts": {
+          "deletions": 464
+        },
+        "resources/workflows/e2e/runtime-tools.mjs.template": {
+          "additions": 11,
+          "deletions": 2,
+          "accepted_lines": 11
+        },
+        "resources/workflows/e2e/README.md": {
+          "additions": 37,
+          "deletions": 102,
+          "accepted_lines": 37
+        },
+        "skills/agent-device/SKILL.md": {
+          "additions": 1,
+          "deletions": 3,
+          "accepted_lines": 1
+        },
+        "scripts/lib/official-mobile-consumer.ts": {
+          "additions": 19,
+          "deletions": 116,
+          "accepted_lines": 19
+        },
+        "docs/superpowers/specs/2026-11-12-e2e-fresh-round-plan.md": {
+          "deletions": 168
+        },
+        "package.json": {
+          "deletions": 3
+        }
+      }
+    }
+  }
+}
