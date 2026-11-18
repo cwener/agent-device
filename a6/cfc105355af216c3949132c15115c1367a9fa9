@@ -2,7 +2,7 @@
 {
   "schema_version": "authorship/3.0.0",
   "git_ai_version": "1.2.8-ntes.10",
-  "base_commit_sha": "802207227aa7af5c6941933bd32589df83d4cc71",
+  "base_commit_sha": "a6cfc105355af216c3949132c15115c1367a9fa9",
   "prompts": {
     "c477dd65038cedfa": {
       "agent_id": {
@@ -17,15 +17,15 @@
       "accepted_lines": 6,
       "overriden_lines": 0,
       "per_file_stats": {
-        "src/commands/workflows/debug.ts": {
-          "additions": 4,
-          "deletions": 3,
-          "accepted_lines": 4
-        },
         "src/commands/workflows/ios-debug.ts": {
           "additions": 1,
           "deletions": 1,
           "accepted_lines": 1
+        },
+        "src/commands/workflows/debug.ts": {
+          "additions": 4,
+          "deletions": 3,
+          "accepted_lines": 4
         },
         "src/commands/workflows/android-debug.ts": {
           "additions": 1,
