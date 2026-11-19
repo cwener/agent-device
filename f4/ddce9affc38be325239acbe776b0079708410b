@@ -1,0 +1,84 @@
+resources/workflows/e2e/workspace.mjs
+  f45f23faabfcd68b 434-450,462-464,467,633-638,809
+resources/workflows/e2e/README.md
+  f45f23faabfcd68b 35-39
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.10",
+  "base_commit_sha": "f4ddce9affc38be325239acbe776b0079708410b",
+  "prompts": {
+    "23d759fa5f12e169": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ba76-da80-7a00-b8b3-a2d316eca08d",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 0,
+      "total_deletions": 0,
+      "accepted_lines": 22,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "skills/agent-device/SKILL.md": {
+          "accepted_lines": 2
+        },
+        "resources/workflows/e2e/official-example/e2e.config.ts.template": {
+          "accepted_lines": 1
+        },
+        "resources/workflows/e2e/official-example/README.md": {
+          "accepted_lines": 1
+        },
+        "resources/workflows/e2e/official-example/smoke.e2e.ts.template": {
+          "accepted_lines": 1
+        },
+        "scripts/lib/official-mobile-consumer.ts": {
+          "accepted_lines": 17
+        }
+      }
+    },
+    "261f75da75ac59e2": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ff8884d3-37f5-4245-b374-a4d537cb6233",
+        "model": "unknown"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 0,
+      "total_deletions": 0,
+      "accepted_lines": 1,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "resources/workflows/e2e/official-example/README.md": {
+          "accepted_lines": 1
+        }
+      }
+    },
+    "f45f23faabfcd68b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ed68-097b-71e1-afb0-b137ae55a375",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 33,
+      "total_deletions": 5,
+      "accepted_lines": 33,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "resources/workflows/e2e/workspace.mjs": {
+          "additions": 28,
+          "deletions": 5,
+          "accepted_lines": 28
+        },
+        "resources/workflows/e2e/README.md": {
+          "additions": 5,
+          "accepted_lines": 5
+        }
+      }
+    }
+  }
+}
