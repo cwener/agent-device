@@ -1,0 +1,39 @@
+upstream-source.json
+  cf79813cd21d99e4 3-4
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.10",
+  "base_commit_sha": "7cfb8654c022120cc83f2e4b6c4589de56921cb1",
+  "prompts": {
+    "cf79813cd21d99e4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f2bc-03d3-7e81-8ea4-f0d11e84032c",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 2,
+      "total_deletions": 2,
+      "accepted_lines": 276,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "upstream-source.json": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 2
+        },
+        "packages/capture-kit/src/snapshot/snapshot-tree.ts": {
+          "accepted_lines": 61
+        },
+        "packages/daemon/src/core/__tests__/observation-capture.test.ts": {
+          "accepted_lines": 179
+        },
+        "packages/daemon/src/core/platform-request-scope.ts": {
+          "accepted_lines": 34
+        }
+      }
+    }
+  }
+}
