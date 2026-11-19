@@ -1,0 +1,58 @@
+test/integration/provider-scenarios/remote-proxy-artifact-tenant.test.ts
+  10398283b683c423 406-408
+test/integration/provider-scenarios/ios-audit.test.ts
+  10398283b683c423 75-78,83-84,135-137,178
+  cf79813cd21d99e4 179-181,183-185,187-189,191-193
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.10",
+  "base_commit_sha": "f51e9c9a89584a524182fb099a82d3da7318a999",
+  "prompts": {
+    "10398283b683c423": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "fa979fc3-8cff-4e4e-a9f9-35bbbb8e6583",
+        "model": "unknown"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 19,
+      "total_deletions": 14,
+      "accepted_lines": 14,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "test/integration/provider-scenarios/ios-audit.test.ts": {
+          "additions": 16,
+          "deletions": 13,
+          "accepted_lines": 11
+        },
+        "test/integration/provider-scenarios/remote-proxy-artifact-tenant.test.ts": {
+          "additions": 3,
+          "deletions": 1,
+          "accepted_lines": 3
+        }
+      }
+    },
+    "cf79813cd21d99e4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f2bc-03d3-7e81-8ea4-f0d11e84032c",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 12,
+      "total_deletions": 15,
+      "accepted_lines": 12,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "test/integration/provider-scenarios/ios-audit.test.ts": {
+          "additions": 12,
+          "deletions": 15,
+          "accepted_lines": 12
+        }
+      }
+    }
+  }
+}
