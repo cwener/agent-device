@@ -1,12 +1,12 @@
 resources/workflows/e2e/README.md
   f45f23faabfcd68b 35-41
 resources/workflows/e2e/workspace.mjs
-  f45f23faabfcd68b 434-441,444-481,628-631,648-655,675-679,845-846
+  f45f23faabfcd68b 434-441,444-475,622-625,642-649,669-673,839-840
 ---
 {
   "schema_version": "authorship/3.0.0",
   "git_ai_version": "1.2.8-ntes.10",
-  "base_commit_sha": "6c1d3b2f08df6c9f2848596ad25f7e4a0227bc51",
+  "base_commit_sha": "2a2f52ccae6151ac8496dbbb844cc2191dc74279",
   "prompts": {
     "23d759fa5f12e169": {
       "agent_id": {
@@ -24,8 +24,8 @@ resources/workflows/e2e/workspace.mjs
         "skills/agent-device/SKILL.md": {
           "accepted_lines": 2
         },
-        "resources/workflows/e2e/official-example/e2e.config.ts.template": {
-          "accepted_lines": 1
+        "scripts/lib/official-mobile-consumer.ts": {
+          "accepted_lines": 17
         },
         "resources/workflows/e2e/official-example/smoke.e2e.ts.template": {
           "accepted_lines": 1
@@ -33,8 +33,8 @@ resources/workflows/e2e/workspace.mjs
         "resources/workflows/e2e/official-example/README.md": {
           "accepted_lines": 1
         },
-        "scripts/lib/official-mobile-consumer.ts": {
-          "accepted_lines": 17
+        "resources/workflows/e2e/official-example/e2e.config.ts.template": {
+          "accepted_lines": 1
         }
       }
     },
@@ -56,6 +56,35 @@ resources/workflows/e2e/workspace.mjs
         }
       }
     },
+    "e93910251c97f89e": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "bc5fda73-b5f3-4b70-b47a-9f1b79a52a16",
+        "model": "unknown"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 738,
+      "total_deletions": 5,
+      "accepted_lines": 495,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "resources/workflows/e2e/workspace.config.ts.template": {
+          "additions": 47,
+          "accepted_lines": 35
+        },
+        "resources/workflows/e2e/workspace.mjs": {
+          "additions": 687,
+          "deletions": 4,
+          "accepted_lines": 500
+        },
+        "src/cli/e2e-workspace-entry.ts": {
+          "additions": 4,
+          "deletions": 1,
+          "accepted_lines": 4
+        }
+      }
+    },
     "f45f23faabfcd68b": {
       "agent_id": {
         "tool": "codex",
@@ -64,15 +93,15 @@ resources/workflows/e2e/workspace.mjs
       },
       "human_author": "chengwen",
       "messages": [],
-      "total_additions": 79,
-      "total_deletions": 39,
-      "accepted_lines": 72,
+      "total_additions": 95,
+      "total_deletions": 61,
+      "accepted_lines": 428,
       "overriden_lines": 0,
       "per_file_stats": {
         "resources/workflows/e2e/workspace.mjs": {
-          "additions": 72,
-          "deletions": 35,
-          "accepted_lines": 65
+          "additions": 88,
+          "deletions": 57,
+          "accepted_lines": 81
         },
         "resources/workflows/e2e/README.md": {
           "additions": 7,
