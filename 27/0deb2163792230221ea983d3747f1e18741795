@@ -1,0 +1,71 @@
+packages/lumen-host/src/lumen-plan.ts
+  f45f23faabfcd68b 7,17-18
+src/commands/schema/cli-help-first-screen.test.ts
+  f45f23faabfcd68b 17
+src/commands/workflows/help-assets.ts
+  f45f23faabfcd68b 6
+packages/lumen-host/src/lumen-catalog.ts
+  f45f23faabfcd68b 7,67-68
+packages/lumen-host/src/lumen-remote.ts
+  f45f23faabfcd68b 4,44-67
+packages/daemon/src/sessions/handlers/__tests__/session-runtime-command-remote.test.ts
+  f45f23faabfcd68b 49-70
+docs/lumen-android-integration.md
+  f45f23faabfcd68b 259
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.10",
+  "base_commit_sha": "270deb2163792230221ea983d3747f1e18741795",
+  "prompts": {
+    "f45f23faabfcd68b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ed68-097b-71e1-afb0-b137ae55a375",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 58,
+      "total_deletions": 8,
+      "accepted_lines": 58,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "packages/daemon/src/sessions/handlers/__tests__/session-runtime-command-remote.test.ts": {
+          "additions": 22,
+          "accepted_lines": 22
+        },
+        "packages/lumen-host/src/lumen-plan.ts": {
+          "additions": 3,
+          "deletions": 2,
+          "accepted_lines": 3
+        },
+        "src/commands/schema/cli-help-first-screen.test.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "packages/lumen-host/src/lumen-remote.ts": {
+          "additions": 27,
+          "deletions": 1,
+          "accepted_lines": 27
+        },
+        "packages/lumen-host/src/lumen-catalog.ts": {
+          "additions": 3,
+          "deletions": 2,
+          "accepted_lines": 3
+        },
+        "src/commands/workflows/help-assets.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "docs/lumen-android-integration.md": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        }
+      }
+    }
+  }
+}
