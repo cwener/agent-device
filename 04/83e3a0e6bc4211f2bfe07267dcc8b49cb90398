@@ -1,0 +1,37 @@
+resources/workflows/e2e/workspace.config.ts.template
+  c9755d33d3b636bc 8,14-17,25
+resources/workflows/e2e/workspace.mjs
+  c9755d33d3b636bc 781-782,784-790,797,871
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.10",
+  "base_commit_sha": "d1a3e0ba146b16c5cbcdb006ffeab9a324d0e142",
+  "prompts": {
+    "c9755d33d3b636bc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f6a5-3278-7e10-be41-f5e3e8e4285b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 17,
+      "total_deletions": 6,
+      "accepted_lines": 17,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "resources/workflows/e2e/workspace.mjs": {
+          "additions": 11,
+          "deletions": 5,
+          "accepted_lines": 11
+        },
+        "resources/workflows/e2e/workspace.config.ts.template": {
+          "additions": 6,
+          "deletions": 1,
+          "accepted_lines": 6
+        }
+      }
+    }
+  }
+}
