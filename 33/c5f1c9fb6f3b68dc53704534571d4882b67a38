@@ -1,0 +1,28 @@
+scripts/lib/official-mobile-consumer.ts
+  c9755d33d3b636bc 44-47
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.10",
+  "base_commit_sha": "33c5f1c9fb6f3b68dc53704534571d4882b67a38",
+  "prompts": {
+    "c9755d33d3b636bc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f6a5-3278-7e10-be41-f5e3e8e4285b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 0,
+      "total_deletions": 0,
+      "accepted_lines": 4,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "scripts/lib/official-mobile-consumer.ts": {
+          "accepted_lines": 4
+        }
+      }
+    }
+  }
+}
