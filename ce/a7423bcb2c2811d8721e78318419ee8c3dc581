@@ -1,0 +1,51 @@
+src/commands/schema/cli-help.ts
+  c9755d33d3b636bc 77-78,81
+resources/workflows/e2e/workspace.mjs
+  c9755d33d3b636bc 7,13,38-39,83-97,99-100,103-104,106,176-177,182-184,189,196-197,232,240-241,244-252,314,338,510,566,574,586-591,601-606,650,656-672,674-675,680-682,686-694,704-705,724-731,764-765,767-777,817-818,847
+src/commands/workflows/e2e.ts
+  c9755d33d3b636bc 9
+resources/workflows/e2e/README.md
+  c9755d33d3b636bc 27-28,51-56,66,72
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.10",
+  "base_commit_sha": "cea7423bcb2c2811d8721e78318419ee8c3dc581",
+  "prompts": {
+    "c9755d33d3b636bc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f6a5-3278-7e10-be41-f5e3e8e4285b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 443,
+      "total_deletions": 517,
+      "accepted_lines": 138,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "resources/workflows/e2e/workspace.mjs": {
+          "additions": 429,
+          "deletions": 508,
+          "accepted_lines": 124
+        },
+        "src/commands/workflows/e2e.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "src/commands/schema/cli-help.ts": {
+          "additions": 3,
+          "deletions": 2,
+          "accepted_lines": 3
+        },
+        "resources/workflows/e2e/README.md": {
+          "additions": 10,
+          "deletions": 6,
+          "accepted_lines": 10
+        }
+      }
+    }
+  }
+}
