@@ -1,9 +1,7 @@
 packages/kernel/src/keyed-lock.test.ts
   0bc6f6803acb76d5 419-430,435-436,438,440,447,452-453
 packages/daemon/src/server/request-router.ts
-  0bc6f6803acb76d5 77-79,212,214,249
-packages/daemon/src/server/request-execution-deadline.ts
-  0bc6f6803acb76d5 1-41
+  0bc6f6803acb76d5 220,222,257,1003-1034
 packages/host-kit/src/internal/request-cancel.test.ts
   0bc6f6803acb76d5 811-814,818,838
 packages/daemon/src/server/__tests__/request-router-lock-policy.test.ts
@@ -12,7 +10,7 @@ packages/daemon/src/server/__tests__/request-router-lock-policy.test.ts
 {
   "schema_version": "authorship/3.0.0",
   "git_ai_version": "1.2.8-ntes.10",
-  "base_commit_sha": "e2e29ae0bb1cb12ddd46f903b1798796ec67b940",
+  "base_commit_sha": "3958b9fb2c06d5ed1b91d10390c0396de7adb687",
   "prompts": {
     "0bc6f6803acb76d5": {
       "agent_id": {
@@ -22,19 +20,15 @@ packages/daemon/src/server/__tests__/request-router-lock-policy.test.ts
       },
       "human_author": "chengwen",
       "messages": [],
-      "total_additions": 79,
-      "total_deletions": 57,
+      "total_additions": 123,
+      "total_deletions": 101,
       "accepted_lines": 250,
       "overriden_lines": 0,
       "per_file_stats": {
-        "packages/daemon/src/server/request-execution-deadline.ts": {
-          "additions": 41,
-          "accepted_lines": 41
-        },
-        "packages/host-kit/src/internal/request-cancel.test.ts": {
-          "additions": 6,
-          "deletions": 3,
-          "accepted_lines": 6
+        "packages/daemon/src/server/__tests__/request-router-lock-policy.test.ts": {
+          "additions": 7,
+          "deletions": 4,
+          "accepted_lines": 7
         },
         "packages/kernel/src/keyed-lock.test.ts": {
           "additions": 19,
@@ -42,14 +36,19 @@ packages/daemon/src/server/__tests__/request-router-lock-policy.test.ts
           "accepted_lines": 19
         },
         "packages/daemon/src/server/request-router.ts": {
-          "additions": 6,
-          "deletions": 40,
-          "accepted_lines": 6
+          "additions": 50,
+          "deletions": 43,
+          "accepted_lines": 50
         },
-        "packages/daemon/src/server/__tests__/request-router-lock-policy.test.ts": {
-          "additions": 7,
-          "deletions": 4,
-          "accepted_lines": 7
+        "packages/daemon/src/server/request-execution-deadline.ts": {
+          "additions": 41,
+          "deletions": 41,
+          "accepted_lines": 41
+        },
+        "packages/host-kit/src/internal/request-cancel.test.ts": {
+          "additions": 6,
+          "deletions": 3,
+          "accepted_lines": 6
         }
       }
     },
@@ -84,12 +83,22 @@ packages/daemon/src/server/__tests__/request-router-lock-policy.test.ts
       "accepted_lines": 7,
       "overriden_lines": 0,
       "per_file_stats": {
-        "packages/provider-tizen/package.json": {
+        "server.json": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 2
+        },
+        "packages/provider-webos/package.json": {
           "additions": 1,
           "deletions": 1,
           "accepted_lines": 1
         },
-        "package.json": {
+        "packages/proxy/package.json": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "packages/provider-revyl/package.json": {
           "additions": 1,
           "deletions": 1,
           "accepted_lines": 1
@@ -99,22 +108,12 @@ packages/daemon/src/server/__tests__/request-router-lock-policy.test.ts
           "deletions": 1,
           "accepted_lines": 1
         },
-        "packages/provider-webos/package.json": {
+        "package.json": {
           "additions": 1,
           "deletions": 1,
           "accepted_lines": 1
         },
-        "server.json": {
-          "additions": 2,
-          "deletions": 2,
-          "accepted_lines": 2
-        },
-        "packages/proxy/package.json": {
-          "additions": 1,
-          "deletions": 1,
-          "accepted_lines": 1
-        },
-        "packages/provider-revyl/package.json": {
+        "packages/provider-tizen/package.json": {
           "additions": 1,
           "deletions": 1,
           "accepted_lines": 1
