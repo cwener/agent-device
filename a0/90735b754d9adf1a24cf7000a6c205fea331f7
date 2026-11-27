@@ -1,0 +1,44 @@
+pnpm-workspace.yaml
+  0bc6f6803acb76d5 15
+package.json
+  0bc6f6803acb76d5 420
+packages/lumen-host/package.json
+  0bc6f6803acb76d5 11
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.10",
+  "base_commit_sha": "a090735b754d9adf1a24cf7000a6c205fea331f7",
+  "prompts": {
+    "0bc6f6803acb76d5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2173f-6f10-78d0-9425-1f47cfa36b6b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 3,
+      "total_deletions": 3,
+      "accepted_lines": 3,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "pnpm-workspace.yaml": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "packages/lumen-host/package.json": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "package.json": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        }
+      }
+    }
+  }
+}
