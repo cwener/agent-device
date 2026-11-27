@@ -1,0 +1,56 @@
+website/docs/docs/error-reasons.md
+  3563a6dce4c09099 985,1023-1027
+packages/host-kit/src/internal/verified-file.ts
+  3563a6dce4c09099 2,4-7,162
+packages/host-kit/src/internal/transport.ts
+  3563a6dce4c09099 5,168-171,228,235-237
+packages/daemon/src/server/upload-ingress.ts
+  3563a6dce4c09099 4-7,208
+packages/host-kit/src/transport.ts
+  3563a6dce4c09099 13
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.10",
+  "base_commit_sha": "b28b88df5aca44bea9a6605fa1c0965b94050f0a",
+  "prompts": {
+    "3563a6dce4c09099": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21be3-f0a6-75d3-aab9-6ee50b2a385a",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 29,
+      "total_deletions": 10,
+      "accepted_lines": 29,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "packages/host-kit/src/internal/verified-file.ts": {
+          "additions": 7,
+          "deletions": 2,
+          "accepted_lines": 7
+        },
+        "packages/daemon/src/server/upload-ingress.ts": {
+          "additions": 5,
+          "deletions": 4,
+          "accepted_lines": 5
+        },
+        "packages/host-kit/src/transport.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "packages/host-kit/src/internal/transport.ts": {
+          "additions": 9,
+          "deletions": 4,
+          "accepted_lines": 9
+        },
+        "website/docs/docs/error-reasons.md": {
+          "additions": 7,
+          "accepted_lines": 7
+        }
+      }
+    }
+  }
+}
