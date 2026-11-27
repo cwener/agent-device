@@ -1,0 +1,69 @@
+apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/RunnerTests+CommandJournal.swift
+  3563a6dce4c09099 73,79
+scripts/help-conformance-cases.mjs
+  3563a6dce4c09099 484,489-490
+apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/RunnerErrorCodes.swift
+  3563a6dce4c09099 44-45
+packages/daemon/src/execution/__tests__/android-system-dialog-dispatch-state.test.ts
+  3563a6dce4c09099 39
+src/__tests__/cli-help.test.ts
+  3563a6dce4c09099 262,275
+packages/apple-runner/src/runner-contract.ts
+  3563a6dce4c09099 384-385
+website/docs/docs/commands.md
+  3563a6dce4c09099 21,25,206,227-228,1471,2667,2907-3201
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.10",
+  "base_commit_sha": "b2eb1f0c7e5ecc68ac74bd0794771d4241168bf3",
+  "prompts": {
+    "3563a6dce4c09099": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21be3-f0a6-75d3-aab9-6ee50b2a385a",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 315,
+      "total_deletions": 14,
+      "accepted_lines": 315,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/RunnerErrorCodes.swift": {
+          "additions": 2,
+          "accepted_lines": 2
+        },
+        "scripts/help-conformance-cases.mjs": {
+          "additions": 3,
+          "deletions": 3,
+          "accepted_lines": 3
+        },
+        "website/docs/docs/commands.md": {
+          "additions": 303,
+          "deletions": 7,
+          "accepted_lines": 303
+        },
+        "packages/apple-runner/src/runner-contract.ts": {
+          "additions": 2,
+          "accepted_lines": 2
+        },
+        "apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/RunnerTests+CommandJournal.swift": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 2
+        },
+        "src/__tests__/cli-help.test.ts": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 2
+        },
+        "packages/daemon/src/execution/__tests__/android-system-dialog-dispatch-state.test.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        }
+      }
+    }
+  }
+}
