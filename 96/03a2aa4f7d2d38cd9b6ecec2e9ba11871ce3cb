@@ -1,0 +1,37 @@
+test/integration/provider-scenarios/settle-observation.test.ts
+  3563a6dce4c09099 457,802,805,811,817
+packages/daemon/src/execution/interaction/internal/__tests__/interaction-touch-targets.test.ts
+  3563a6dce4c09099 345-346,351,356,359,363,366
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.10",
+  "base_commit_sha": "9603a2aa4f7d2d38cd9b6ecec2e9ba11871ce3cb",
+  "prompts": {
+    "3563a6dce4c09099": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21be3-f0a6-75d3-aab9-6ee50b2a385a",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 12,
+      "total_deletions": 12,
+      "accepted_lines": 12,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "packages/daemon/src/execution/interaction/internal/__tests__/interaction-touch-targets.test.ts": {
+          "additions": 7,
+          "deletions": 7,
+          "accepted_lines": 7
+        },
+        "test/integration/provider-scenarios/settle-observation.test.ts": {
+          "additions": 5,
+          "deletions": 5,
+          "accepted_lines": 5
+        }
+      }
+    }
+  }
+}
