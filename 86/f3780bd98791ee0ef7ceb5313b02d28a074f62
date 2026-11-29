@@ -1,0 +1,31 @@
+resources/workflows/e2e/workspace.mjs
+  724bd015825baec5 46-47,91,93-113,115,118-136,140-141,148-156,166,688,760,855-856,863-864
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.10",
+  "base_commit_sha": "86f3780bd98791ee0ef7ceb5313b02d28a074f62",
+  "prompts": {
+    "724bd015825baec5": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "b933548c-1f5f-4af5-9a99-99e34c3ddee3",
+        "model": "unknown"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 71,
+      "total_deletions": 15,
+      "accepted_lines": 63,
+      "overriden_lines": 4,
+      "per_file_stats": {
+        "resources/workflows/e2e/workspace.mjs": {
+          "additions": 71,
+          "deletions": 15,
+          "accepted_lines": 63,
+          "overriden_lines": 4
+        }
+      }
+    }
+  }
+}
