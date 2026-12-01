@@ -1,0 +1,52 @@
+resources/workflows/e2e/workspace.config.ts.template
+  805bb0e5c1f63d40 11-12,18,27,32,35-37,43,48,72-76,82,87-88
+resources/workflows/e2e/README.md
+  805bb0e5c1f63d40 84-98
+test/fixtures/e2e/workspace.config-0.32.20.ts.template
+  805bb0e5c1f63d40 1-69
+resources/workflows/e2e/workspace.mjs
+  805bb0e5c1f63d40 33
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.10",
+  "base_commit_sha": "ad25e56308968b2ffbe09e46f6aa304706838382",
+  "prompts": {
+    "805bb0e5c1f63d40": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_dd065c078ffe27l0YIiEEu1Iz2",
+        "model": "unknown"
+      },
+      "human_author": "chenbangqing",
+      "messages": [],
+      "total_additions": 92,
+      "total_deletions": 30,
+      "accepted_lines": 233,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "resources/workflows/e2e/workspace.mjs": {
+          "additions": 51,
+          "deletions": 26,
+          "accepted_lines": 56
+        },
+        "resources/workflows/e2e/README.md": {
+          "additions": 16,
+          "deletions": 1,
+          "accepted_lines": 15
+        },
+        "test/fixtures/e2e/workspace.config-0.32.20.ts.template": {
+          "accepted_lines": 69
+        },
+        "resources/workflows/e2e/workspace.config.ts.template": {
+          "accepted_lines": 52
+        },
+        "test/integration/contracts/cloudmusic-atlas-install.test.ts": {
+          "additions": 25,
+          "deletions": 3,
+          "accepted_lines": 41
+        }
+      }
+    }
+  }
+}
