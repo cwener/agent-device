@@ -1,0 +1,92 @@
+resources/workflows/e2e/contract.json
+  084ee573464f4ce3 12-15
+resources/workflows/e2e/configure.mjs
+  084ee573464f4ce3 17,103,107-112,168,171,202,253-254,332,335
+resources/workflows/e2e/README.md
+  084ee573464f4ce3 16,163-165
+src/commands/workflows/e2e.ts
+  084ee573464f4ce3 19-20
+scripts/__tests__/official-mobile-rd.test.ts
+  084ee573464f4ce3 181-185,315-332
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.10",
+  "base_commit_sha": "5b0bec03c42141de493abd1bd7b9af8a398370df",
+  "prompts": {
+    "084ee573464f4ce3": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "175f1411-8b60-4755-864d-44116f30e94a",
+        "model": "deepseek-flash"
+      },
+      "human_author": "xinshen",
+      "messages": [],
+      "total_additions": 58,
+      "total_deletions": 17,
+      "accepted_lines": 48,
+      "overriden_lines": 8,
+      "per_file_stats": {
+        "packages/provider-tizen/package.json": {
+          "additions": 1,
+          "deletions": 1,
+          "overriden_lines": 1
+        },
+        "packages/provider-revyl/package.json": {
+          "additions": 1,
+          "deletions": 1,
+          "overriden_lines": 1
+        },
+        "packages/proxy/package.json": {
+          "additions": 1,
+          "deletions": 1,
+          "overriden_lines": 1
+        },
+        "src/commands/workflows/e2e.ts": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 2
+        },
+        "resources/workflows/e2e/README.md": {
+          "additions": 4,
+          "deletions": 2,
+          "accepted_lines": 4
+        },
+        "scripts/__tests__/official-mobile-rd.test.ts": {
+          "additions": 23,
+          "deletions": 1,
+          "accepted_lines": 23
+        },
+        "resources/workflows/e2e/contract.json": {
+          "additions": 4,
+          "accepted_lines": 4
+        },
+        "packages/provider-webos/package.json": {
+          "additions": 1,
+          "deletions": 1,
+          "overriden_lines": 1
+        },
+        "packages/provider-testmu/package.json": {
+          "additions": 1,
+          "deletions": 1,
+          "overriden_lines": 1
+        },
+        "package.json": {
+          "additions": 1,
+          "deletions": 1,
+          "overriden_lines": 1
+        },
+        "server.json": {
+          "additions": 2,
+          "deletions": 2,
+          "overriden_lines": 2
+        },
+        "resources/workflows/e2e/configure.mjs": {
+          "additions": 17,
+          "deletions": 4,
+          "accepted_lines": 15
+        }
+      }
+    }
+  }
+}
