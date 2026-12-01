@@ -1,0 +1,72 @@
+packages/provider-revyl/package.json
+  805bb0e5c1f63d40 3
+packages/provider-testmu/package.json
+  805bb0e5c1f63d40 3
+packages/provider-webos/package.json
+  805bb0e5c1f63d40 3
+packages/provider-tizen/package.json
+  805bb0e5c1f63d40 3
+packages/proxy/package.json
+  805bb0e5c1f63d40 3
+server.json
+  805bb0e5c1f63d40 10,15
+package.json
+  805bb0e5c1f63d40 3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.10",
+  "base_commit_sha": "94e0f6c10f42c0a35d31d00a27c2f760dec664e5",
+  "prompts": {
+    "805bb0e5c1f63d40": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_dd065c078ffe27l0YIiEEu1Iz2",
+        "model": "unknown"
+      },
+      "human_author": "chenbangqing",
+      "messages": [],
+      "total_additions": 8,
+      "total_deletions": 8,
+      "accepted_lines": 8,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "packages/provider-tizen/package.json": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "server.json": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 2
+        },
+        "packages/provider-webos/package.json": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "packages/provider-testmu/package.json": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "packages/provider-revyl/package.json": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "package.json": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "packages/proxy/package.json": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        }
+      }
+    }
+  }
+}
