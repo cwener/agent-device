@@ -1,0 +1,86 @@
+scripts/lib/official-mobile-consumer.ts
+  bb5c7f0940a1c8c3 193-197,371-373,379-382,387-388,437
+resources/workflows/e2e/README.md
+  bb5c7f0940a1c8c3 14-16,182,188-189,193-195,306-309,320-321,326-327,336-339
+resources/workflows/e2e/contract.json
+  bb5c7f0940a1c8c3 6,10,14,25
+resources/workflows/e2e/patcher.mjs
+  bb5c7f0940a1c8c3 2-10,14,88-94,100,108-112,119-120,124
+src/commands/workflows/e2e.ts
+  bb5c7f0940a1c8c3 20,33-35
+resources/workflows/e2e/workspace.mjs
+  bb5c7f0940a1c8c3 53-54,1006
+scripts/__tests__/official-mobile-rd.test.ts
+  bb5c7f0940a1c8c3 8,18,21,33,36-42,59-61,67,70-71,73-77,81,85,93,105,109,111-118,120-122,145-147,156,291-292,321,412,421
+package.json
+  bb5c7f0940a1c8c3 331,420
+resources/workflows/e2e/official-example/README.md
+  bb5c7f0940a1c8c3 5,46-48,68-69
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.10",
+  "base_commit_sha": "8294826536757cc395c8aab20a400a92b4b8a9c6",
+  "prompts": {
+    "bb5c7f0940a1c8c3": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "2e36c6fd-83a0-48a5-b724-fe7b28c1dad9",
+        "model": "deepseek-flash"
+      },
+      "human_author": "xinshen",
+      "messages": [],
+      "total_additions": 129,
+      "total_deletions": 319,
+      "accepted_lines": 128,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "scripts/lib/official-mobile-consumer.ts": {
+          "additions": 15,
+          "deletions": 16,
+          "accepted_lines": 15
+        },
+        "package.json": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 2
+        },
+        "resources/workflows/e2e/patcher.mjs": {
+          "additions": 26,
+          "deletions": 169,
+          "accepted_lines": 26
+        },
+        "scripts/__tests__/official-mobile-rd.test.ts": {
+          "additions": 48,
+          "deletions": 85,
+          "accepted_lines": 47
+        },
+        "resources/workflows/e2e/README.md": {
+          "additions": 21,
+          "deletions": 17,
+          "accepted_lines": 21
+        },
+        "resources/workflows/e2e/workspace.mjs": {
+          "additions": 3,
+          "deletions": 1,
+          "accepted_lines": 3
+        },
+        "resources/workflows/e2e/official-example/README.md": {
+          "additions": 6,
+          "deletions": 7,
+          "accepted_lines": 6
+        },
+        "src/commands/workflows/e2e.ts": {
+          "additions": 4,
+          "deletions": 4,
+          "accepted_lines": 4
+        },
+        "resources/workflows/e2e/contract.json": {
+          "additions": 4,
+          "deletions": 18,
+          "accepted_lines": 4
+        }
+      }
+    }
+  }
+}
