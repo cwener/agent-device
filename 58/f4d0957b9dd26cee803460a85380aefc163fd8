@@ -1,0 +1,30 @@
+scripts/write-xcuitest-cache-metadata.mjs
+  7e29fe9573cfaae2 230
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "58f4d0957b9dd26cee803460a85380aefc163fd8",
+  "prompts": {
+    "7e29fe9573cfaae2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fec4c-aa82-79f0-acd9-c05f428726f9",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "XieHaojie",
+      "messages": [],
+      "total_additions": 1,
+      "total_deletions": 1,
+      "accepted_lines": 1,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "scripts/write-xcuitest-cache-metadata.mjs": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        }
+      }
+    }
+  }
+}

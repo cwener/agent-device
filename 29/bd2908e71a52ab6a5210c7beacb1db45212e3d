@@ -1,0 +1,171 @@
+packages/contracts/src/logs.ts
+  3626e93621de2a55 1
+packages/contracts/src/platform-runtime-operations.ts
+  3626e93621de2a55 18
+packages/platform-android/src/logs/runtime.ts
+  3626e93621de2a55 1
+src/commands/observability/index.ts
+  3626e93621de2a55 56-61
+packages/platform-harmonyos/src/logs/runtime.ts
+  3626e93621de2a55 2
+packages/contracts/src/logs-runtime-cutover.test.ts
+  3626e93621de2a55 10,38
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "29bd2908e71a52ab6a5210c7beacb1db45212e3d",
+  "prompts": {
+    "208d2eca10ce435f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "e6b238b1-2e55-4309-a388-027e53ae7deb",
+        "model": "glm-5.3-flash"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 0,
+      "total_deletions": 2,
+      "accepted_lines": 0,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "src/daemon/handlers/__tests__/session-probe.test.ts": {
+          "deletions": 2
+        }
+      }
+    },
+    "3626e93621de2a55": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "4fd3adc4-5028-4dd7-a11c-6e8fb6dc58bf",
+        "model": "deepseek-v4-pro"
+      },
+      "human_author": null,
+      "messages": [],
+      "total_additions": 0,
+      "total_deletions": 0,
+      "accepted_lines": 95,
+      "overriden_lines": 3,
+      "per_file_stats": {
+        "packages/contracts/src/logs-runtime-plan.test.ts": {
+          "accepted_lines": 2
+        },
+        "packages/platform-apple/src/logs/runtime.ts": {
+          "accepted_lines": 2
+        },
+        "src/daemon/__tests__/request-runtime-binding-router.test.ts": {
+          "accepted_lines": 1
+        },
+        "src/daemon/__tests__/request-runtime-binding.test.ts": {
+          "accepted_lines": 3
+        },
+        "src/platform-runtime-gateway.test.ts": {
+          "accepted_lines": 1
+        },
+        "packages/platform-web/src/runtime.ts": {
+          "accepted_lines": 1
+        },
+        "test/integration/provider-scenarios/android-device-files.test.ts": {
+          "accepted_lines": 1
+        },
+        "src/daemon/handlers/session.ts": {
+          "accepted_lines": 2
+        },
+        "packages/platform-android/src/logs/runtime.ts": {
+          "accepted_lines": 7
+        },
+        "packages/contracts/src/facades/platform.ts": {
+          "accepted_lines": 1
+        },
+        "src/daemon/__tests__/app-log-resource-recovery.test.ts": {
+          "accepted_lines": 1
+        },
+        "test/integration/provider-scenarios/ios-alert-settings.test.ts": {
+          "accepted_lines": 1
+        },
+        "src/client/client-types.ts": {
+          "accepted_lines": 1
+        },
+        "src/daemon/handlers/__tests__/session-capabilities.test.ts": {
+          "accepted_lines": 1
+        },
+        "packages/contracts/src/cli-flags.ts": {
+          "accepted_lines": 1
+        },
+        "src/daemon/handlers/__tests__/record-runtime.fixtures.ts": {
+          "accepted_lines": 1
+        },
+        "src/daemon/__tests__/screen-recording-resource-recovery.test.ts": {
+          "accepted_lines": 1
+        },
+        "packages/provider-webdriver/src/platform-runtime.ts": {
+          "accepted_lines": 1
+        },
+        "packages/contracts/src/logs-runtime-cutover.test.ts": {
+          "accepted_lines": 2
+        },
+        "src/daemon/__tests__/test-device-runtime-gateway.ts": {
+          "accepted_lines": 1
+        },
+        "packages/platform-android/src/runtime.ts": {
+          "accepted_lines": 1
+        },
+        "src/daemon/handlers/__tests__/session-logs.test.ts": {
+          "accepted_lines": 1
+        },
+        "src/daemon/__tests__/device-claim-reconciliation.test.ts": {
+          "accepted_lines": 1
+        },
+        "src/core/command-descriptor/registry.ts": {
+          "accepted_lines": 1
+        },
+        "src/commands/observability/index.ts": {
+          "accepted_lines": 16
+        },
+        "src/commands/observability/output.ts": {
+          "accepted_lines": 2
+        },
+        "packages/capture-kit/src/platform-runtime-unavailable.ts": {
+          "accepted_lines": 2
+        },
+        "packages/platform-harmonyos/src/logs/runtime.ts": {
+          "accepted_lines": 12
+        },
+        "src/daemon/handlers/session-observability.ts": {
+          "accepted_lines": 4
+        },
+        "packages/capture-kit/src/platform-runtime-unavailable.test.ts": {
+          "accepted_lines": 1
+        },
+        "packages/contracts/src/logs.ts": {
+          "accepted_lines": 9
+        },
+        "src/daemon/__tests__/request-router-record-runtime-lock.test.ts": {
+          "accepted_lines": 1
+        },
+        "packages/provider-limrun/src/app-log-runtime.ts": {
+          "accepted_lines": 2
+        },
+        "packages/contracts/src/platform-runtime-operations.ts": {
+          "accepted_lines": 1
+        },
+        "packages/platform-harmonyos/src/runtime.ts": {
+          "accepted_lines": 1,
+          "overriden_lines": 3
+        },
+        "packages/capture-kit/src/app-log-pid-runtime.ts": {
+          "accepted_lines": 5
+        },
+        "packages/contracts/src/app-log-runtime.ts": {
+          "accepted_lines": 1
+        },
+        "packages/contracts/src/client-observability.ts": {
+          "accepted_lines": 1
+        },
+        "src/daemon/handlers/__tests__/network-runtime-harness.ts": {
+          "accepted_lines": 1
+        }
+      }
+    }
+  }
+}

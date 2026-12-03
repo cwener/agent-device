@@ -1,0 +1,147 @@
+src/lumen-team.ts
+  a3b398daf2904d01 1-144,146-380
+src/daemon/handlers/__tests__/session-lumen-team.test.ts
+  a3b398daf2904d01 1-31
+src/lumen-team.test.ts
+  a3b398daf2904d01 1-125
+website/docs/lumen-team-capabilities.md
+  a3b398daf2904d01 1-65
+src/platform-runtime-lumen-app-descriptor.ts
+  a3b398daf2904d01 85-86
+src/contracts/runtime-assets.ts
+  a3b398daf2904d01 5-36
+src/platform-runtime-lumen-ios-handle.ts
+  a3b398daf2904d01 1,57-68
+scripts/stamp-lumen-build.cjs
+  a3b398daf2904d01 1-36
+src/commands/runtime/contracts.ts
+  a3b398daf2904d01 45
+src/platform-runtime-lumen-app-handle.ts
+  a3b398daf2904d01 1,166-173
+src/commands/runtime/help-assets.ts
+  a3b398daf2904d01 1-28
+src/daemon/handlers/session-lumen-app.ts
+  a3b398daf2904d01 1-2,181-194,197-206
+src/lumen-roadmap.test.ts
+  a3b398daf2904d01 1-19
+packages/contracts/src/lumen-app-runtime.ts
+  a3b398daf2904d01 62-70
+package.json
+  a3b398daf2904d01 82
+scripts/help-conformance-capability-cases.mjs
+  a3b398daf2904d01 52-86
+src/lumen-static.ts
+  a3b398daf2904d01 49-63,82-99
+src/lumen-team-connection.test.ts
+  a3b398daf2904d01 1-55
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "204b7213eb43e986fa3148576e4c6cdaf2ddcd03",
+  "prompts": {
+    "a3b398daf2904d01": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "rollout-2026-11-02T16-09-08-01a19b4e-14d0-7ff3-b4aa-167b36d08d59",
+        "model": "unknown"
+      },
+      "human_author": "chenbowen",
+      "messages": [],
+      "total_additions": 1023,
+      "total_deletions": 127,
+      "accepted_lines": 900,
+      "overriden_lines": 1,
+      "per_file_stats": {
+        "src/platform-runtime-lumen-app-handle.ts": {
+          "additions": 11,
+          "deletions": 2,
+          "accepted_lines": 9
+        },
+        "src/lumen-team.ts": {
+          "additions": 449,
+          "deletions": 70,
+          "accepted_lines": 379,
+          "overriden_lines": 1
+        },
+        "src/commands/runtime/help-assets.ts": {
+          "additions": 32,
+          "deletions": 5,
+          "accepted_lines": 28
+        },
+        "scripts/stamp-lumen-build.cjs": {
+          "additions": 41,
+          "deletions": 5,
+          "accepted_lines": 36
+        },
+        "src/commands/runtime/contracts.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "src/lumen-team.test.ts": {
+          "additions": 125,
+          "accepted_lines": 125
+        },
+        "src/daemon/handlers/__tests__/session-lumen-team.test.ts": {
+          "additions": 31,
+          "accepted_lines": 31
+        },
+        "src/lumen-static.ts": {
+          "additions": 33,
+          "deletions": 1,
+          "accepted_lines": 33
+        },
+        "scripts/help-conformance-capability-cases.mjs": {
+          "additions": 40,
+          "deletions": 4,
+          "accepted_lines": 36
+        },
+        "website/docs/lumen-team-capabilities.md": {
+          "additions": 72,
+          "deletions": 7,
+          "accepted_lines": 65
+        },
+        "src/contracts/runtime-assets.ts": {
+          "additions": 38,
+          "deletions": 6,
+          "accepted_lines": 32
+        },
+        "src/platform-runtime-lumen-ios-handle.ts": {
+          "additions": 17,
+          "deletions": 4,
+          "accepted_lines": 13
+        },
+        "src/daemon/handlers/session-lumen-app.ts": {
+          "additions": 28,
+          "deletions": 2,
+          "accepted_lines": 26
+        },
+        "src/lumen-roadmap.test.ts": {
+          "additions": 23,
+          "deletions": 4,
+          "accepted_lines": 19
+        },
+        "src/lumen-team-connection.test.ts": {
+          "additions": 69,
+          "deletions": 14,
+          "accepted_lines": 55
+        },
+        "src/platform-runtime-lumen-app-descriptor.ts": {
+          "additions": 2,
+          "accepted_lines": 2
+        },
+        "package.json": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "packages/contracts/src/lumen-app-runtime.ts": {
+          "additions": 10,
+          "deletions": 1,
+          "accepted_lines": 9
+        }
+      }
+    }
+  }
+}

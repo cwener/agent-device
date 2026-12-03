@@ -1,0 +1,26 @@
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.10",
+  "base_commit_sha": "2d550154aa480f9632ea7ca51763def4fe851e06",
+  "prompts": {
+    "a91815acf57c3f1a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a19b0c-cd22-7dc2-8035-1f375bc96301",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": null,
+      "messages": [],
+      "total_additions": 0,
+      "total_deletions": 0,
+      "accepted_lines": 29,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "src/daemon/handlers/__tests__/review-scoped-lumen-evidence.test.ts": {
+          "accepted_lines": 29
+        }
+      }
+    }
+  }
+}

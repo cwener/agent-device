@@ -1,0 +1,30 @@
+upstream-source.json
+  a91815acf57c3f1a 3-4
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "ede3bee474e8cc3aa6fa841101df178c9e255555",
+  "prompts": {
+    "a91815acf57c3f1a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a19b0c-cd22-7dc2-8035-1f375bc96301",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 2,
+      "total_deletions": 2,
+      "accepted_lines": 2,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "upstream-source.json": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 2
+        }
+      }
+    }
+  }
+}

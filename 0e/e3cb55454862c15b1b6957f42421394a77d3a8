@@ -1,0 +1,91 @@
+src/daemon/__tests__/app-capability-store.test.ts
+  1bc2f85a1e0b5ca9 6
+src/commands/app-capability/index.ts
+  1bc2f85a1e0b5ca9 31-35,41-42,45-51
+src/daemon/handlers/app-capability.ts
+  1bc2f85a1e0b5ca9 1
+src/daemon/__tests__/app-capability-loopback-provider.test.ts
+  7e29fe9573cfaae2 1-52
+packages/contracts/package.json
+  1bc2f85a1e0b5ca9 1-11,14-76
+docs/app-capability-control-plane.md
+  7e29fe9573cfaae2 70-97
+test/integration/provider-scenarios/app-capability.test.ts
+  1bc2f85a1e0b5ca9 1-39,48-198,47
+  7e29fe9573cfaae2 40-46
+packages/contracts/src/app-capability.ts
+  7e29fe9573cfaae2 8-33
+src/daemon/app-capability-store.ts
+  1bc2f85a1e0b5ca9 11
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "0ee3cb55454862c15b1b6957f42421394a77d3a8",
+  "prompts": {
+    "1bc2f85a1e0b5ca9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fdb19-4211-7c00-bbfc-ef4333894260",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "XieHaojie",
+      "messages": [],
+      "total_additions": 0,
+      "total_deletions": 0,
+      "accepted_lines": 7,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "src/daemon/app-capability-loopback-provider.ts": {
+          "accepted_lines": 178
+        },
+        "packages/contracts/src/app-capability.ts": {
+          "accepted_lines": 129
+        }
+      }
+    },
+    "7e29fe9573cfaae2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fec4c-aa82-79f0-acd9-c05f428726f9",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "XieHaojie",
+      "messages": [],
+      "total_additions": 143,
+      "total_deletions": 26,
+      "accepted_lines": 97,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "packages/contracts/src/facades/app-capability.ts": {
+          "additions": 2,
+          "accepted_lines": 2
+        },
+        "packages/contracts/src/app-capability.ts": {
+          "additions": 26,
+          "accepted_lines": 26
+        },
+        "docs/app-capability-control-plane.md": {
+          "additions": 12,
+          "deletions": 3,
+          "accepted_lines": 12
+        },
+        "src/daemon/app-capability-loopback-provider.ts": {
+          "additions": 43,
+          "deletions": 22,
+          "accepted_lines": 39,
+          "overriden_lines": 1
+        },
+        "src/daemon/__tests__/app-capability-loopback-provider.test.ts": {
+          "additions": 52,
+          "accepted_lines": 52
+        },
+        "test/integration/provider-scenarios/app-capability.test.ts": {
+          "additions": 8,
+          "deletions": 1,
+          "accepted_lines": 8
+        }
+      }
+    }
+  }
+}

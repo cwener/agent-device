@@ -1,0 +1,72 @@
+skills/raven-device-debug-insight/references/android.md
+  e119aaa570513328 19-23
+docs/device-workflow-skills.md
+  e119aaa570513328 62,64-70
+skills/raven-device-debug-insight/references/publishing.md
+  e119aaa570513328 25-26,31,35,37
+docs/superpowers/specs/2026-10-25-lumen-cross-platform-insight-design.md
+  e119aaa570513328 1-166
+skills/raven-device-debug-insight/SKILL.md
+  e119aaa570513328 22
+skills/raven-device-debug-insight/references/sprint-operational-events.md
+  e119aaa570513328 69,127-134,265-266,270
+skills/raven-device-debug-insight/references/sprint-event-payloads.md
+  e119aaa570513328 53,161,163-172,189-193,276-285
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "fcbb12d0575d6a9002adf83539600c69997c6332",
+  "prompts": {
+    "e119aaa570513328": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a16882-0e66-7050-b958-56add0fcf4c4",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 239,
+      "total_deletions": 21,
+      "accepted_lines": 227,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "skills/raven-device-debug-insight/references/android.md": {
+          "additions": 5,
+          "deletions": 1,
+          "accepted_lines": 5
+        },
+        "skills/raven-device-debug-insight/references/sprint-operational-events.md": {
+          "additions": 12,
+          "deletions": 2,
+          "accepted_lines": 12
+        },
+        "docs/superpowers/specs/2026-10-25-lumen-cross-platform-insight-design.md": {
+          "additions": 173,
+          "deletions": 7,
+          "accepted_lines": 166
+        },
+        "docs/device-workflow-skills.md": {
+          "additions": 9,
+          "deletions": 1,
+          "accepted_lines": 9
+        },
+        "skills/raven-device-debug-insight/references/sprint-event-payloads.md": {
+          "additions": 33,
+          "deletions": 7,
+          "accepted_lines": 28
+        },
+        "skills/raven-device-debug-insight/references/publishing.md": {
+          "additions": 6,
+          "deletions": 2,
+          "accepted_lines": 6
+        },
+        "skills/raven-device-debug-insight/SKILL.md": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        }
+      }
+    }
+  }
+}

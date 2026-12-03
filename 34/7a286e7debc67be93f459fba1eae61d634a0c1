@@ -1,0 +1,37 @@
+scripts/__tests__/committed-source-tree.test.ts
+  a91815acf57c3f1a 9,63-69,108-225
+scripts/__tests__/committed-source-tree.ts
+  a91815acf57c3f1a 46,58,70,76,79,85-95,97-99,108-183,185-188,195-199,202,210,215,241-242
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "347a286e7debc67be93f459fba1eae61d634a0c1",
+  "prompts": {
+    "a91815acf57c3f1a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a19b0c-cd22-7dc2-8035-1f375bc96301",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 280,
+      "total_deletions": 103,
+      "accepted_lines": 242,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "scripts/__tests__/committed-source-tree.test.ts": {
+          "additions": 128,
+          "deletions": 2,
+          "accepted_lines": 126
+        },
+        "scripts/__tests__/committed-source-tree.ts": {
+          "additions": 152,
+          "deletions": 101,
+          "accepted_lines": 116
+        }
+      }
+    }
+  }
+}

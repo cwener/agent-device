@@ -1,0 +1,126 @@
+src/cli/parser/__tests__/cli-help-workflows.test.ts
+  413196369904dcef 1-55
+src/cli/workflows/debug.ts
+  413196369904dcef 1-9
+src/cli/parser/cli-help-overview.ts
+  413196369904dcef 15,21,55
+src/cli/parser/cli-help.ts
+  413196369904dcef 20,1188-1191,1195-1197,1214-1216
+src/cli/workflows/registry.ts
+  413196369904dcef 1-163
+scripts/help-conformance-workflow-cases.mjs
+  413196369904dcef 1-66
+skills/agent-device/SKILL.md
+  413196369904dcef 3,8,10,13,16,18,20-22,24,26
+scripts/check-package.ts
+  413196369904dcef 165,179-204
+src/cli/workflows/android-debug.ts
+  413196369904dcef 1-37
+src/cli/workflows/registry.test.ts
+  413196369904dcef 1-44,46-83
+src/cli/workflows/android-probes.ts
+  413196369904dcef 1-40
+src/cli/workflows/simulators.ts
+  413196369904dcef 1-18
+src/cli/workflows/android-source-switch.ts
+  413196369904dcef 1-30
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "4d2432da3b937839488f11818d07f9b130558d6d",
+  "prompts": {
+    "413196369904dcef": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a15318-bc0e-7ac1-a3ee-b1931349cd55",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 62,
+      "total_deletions": 5,
+      "accepted_lines": 555,
+      "overriden_lines": 1,
+      "per_file_stats": {
+        "src/cli/workflows/android-debug.ts": {
+          "accepted_lines": 37
+        },
+        "src/cli/workflows/android-source-switch.ts": {
+          "accepted_lines": 30
+        },
+        "skills/agent-device/SKILL.md": {
+          "accepted_lines": 12
+        },
+        "src/cli/workflows/registry.test.ts": {
+          "additions": 2,
+          "deletions": 1,
+          "accepted_lines": 82,
+          "overriden_lines": 1
+        },
+        "scripts/help-conformance-workflow-cases.mjs": {
+          "accepted_lines": 66
+        },
+        "src/cli/parser/cli-help.ts": {
+          "accepted_lines": 11
+        },
+        "src/cli/workflows/simulators.ts": {
+          "accepted_lines": 18
+        },
+        "src/cli/workflows/registry.ts": {
+          "additions": 4,
+          "deletions": 3,
+          "accepted_lines": 163
+        },
+        "scripts/check-package.ts": {
+          "accepted_lines": 29
+        },
+        "src/cli/workflows/debug.ts": {
+          "accepted_lines": 9
+        },
+        "src/cli/parser/__tests__/cli-help-workflows.test.ts": {
+          "additions": 55,
+          "accepted_lines": 55
+        },
+        "src/cli/workflows/android-probes.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 40
+        },
+        "src/cli/parser/cli-help-overview.ts": {
+          "accepted_lines": 3
+        }
+      }
+    },
+    "75fe95d1c46f586b": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "612ba583-789d-4e73-afd6-285b28bd625d",
+        "model": "deepseek-flash"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 0,
+      "total_deletions": 0,
+      "accepted_lines": 173,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "work/sol-raven/20261016-160220-81012302/stdout.json": {
+          "accepted_lines": 60
+        },
+        "work/sol-raven/20261016-160220-81012302/result.json": {
+          "accepted_lines": 22
+        },
+        "work/sol-raven/libra-raven-docs-review.json": {
+          "accepted_lines": 26
+        },
+        "work/sol-raven/20261016-160220-81012302/prompt.txt": {
+          "accepted_lines": 39
+        },
+        "work/sol-raven/20261016-160220-81012302/task.json": {
+          "accepted_lines": 26
+        }
+      }
+    }
+  }
+}

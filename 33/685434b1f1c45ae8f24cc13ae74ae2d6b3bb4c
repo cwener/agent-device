@@ -1,0 +1,30 @@
+test/integration/interaction-contract/interaction-response-shape.test.ts
+  cf79813cd21d99e4 382-386
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.10",
+  "base_commit_sha": "33685434b1f1c45ae8f24cc13ae74ae2d6b3bb4c",
+  "prompts": {
+    "cf79813cd21d99e4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f2bc-03d3-7e81-8ea4-f0d11e84032c",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 5,
+      "total_deletions": 1,
+      "accepted_lines": 5,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "test/integration/interaction-contract/interaction-response-shape.test.ts": {
+          "additions": 5,
+          "deletions": 1,
+          "accepted_lines": 5
+        }
+      }
+    }
+  }
+}

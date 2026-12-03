@@ -1,0 +1,59 @@
+docs/superpowers/specs/2026-10-19-single-entry-workflows-design.md
+  413196369904dcef 1-157
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "be751ffa96f304eb1841bab00fbca7a9b9290a2c",
+  "prompts": {
+    "413196369904dcef": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a15318-bc0e-7ac1-a3ee-b1931349cd55",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 157,
+      "total_deletions": 0,
+      "accepted_lines": 157,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "docs/superpowers/specs/2026-10-19-single-entry-workflows-design.md": {
+          "additions": 157,
+          "accepted_lines": 157
+        }
+      }
+    },
+    "75fe95d1c46f586b": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "612ba583-789d-4e73-afd6-285b28bd625d",
+        "model": "deepseek-flash"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 0,
+      "total_deletions": 0,
+      "accepted_lines": 173,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "work/sol-raven/20261016-160220-81012302/prompt.txt": {
+          "accepted_lines": 39
+        },
+        "work/sol-raven/20261016-160220-81012302/result.json": {
+          "accepted_lines": 22
+        },
+        "work/sol-raven/20261016-160220-81012302/stdout.json": {
+          "accepted_lines": 60
+        },
+        "work/sol-raven/libra-raven-docs-review.json": {
+          "accepted_lines": 26
+        },
+        "work/sol-raven/20261016-160220-81012302/task.json": {
+          "accepted_lines": 26
+        }
+      }
+    }
+  }
+}

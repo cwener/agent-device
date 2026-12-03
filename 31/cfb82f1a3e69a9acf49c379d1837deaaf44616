@@ -1,0 +1,269 @@
+src/commands/family/registry.ts
+  25fd7b549e924c90 5,39
+package.json
+  25fd7b549e924c90 3
+src/core/interactors/android.ts
+  25fd7b549e924c90 34-39,105-108
+src/core/__tests__/dispatch-file.test.ts
+  25fd7b549e924c90 1-278
+src/commands/file/file-stat.ts
+  25fd7b549e924c90 1-45
+src/client/client-types.ts
+  25fd7b549e924c90 693-712,1203-1208
+src/platforms/android/__tests__/adb-file-transfer.test.ts
+  25fd7b549e924c90 1-113
+src/platforms/android/file-transfer.ts
+  25fd7b549e924c90 1-91
+src/platforms/android/__tests__/adb-file-transfer.acceptance.test.ts
+  25fd7b549e924c90 215,244
+src/commands/file/index.ts
+  25fd7b549e924c90 1-17
+src/commands/file/__tests__/file-dispatch.acceptance.test.ts
+  25fd7b549e924c90 27,53,89,108,136,189,219,245,277,306,365-366
+src/commands/file/file-push.ts
+  25fd7b549e924c90 1-51
+src/commands/file/file-pull.ts
+  25fd7b549e924c90 1-51
+test/integration/provider-scenarios/apple-platform-output-guard.test.ts
+  25fd7b549e924c90 71-74
+src/commands/file/ls-stat-parser.ts
+  25fd7b549e924c90 1-125
+src/core/dispatch.ts
+  25fd7b549e924c90 1,20,190-195,695-825
+src/commands/file/file-list.ts
+  25fd7b549e924c90 1-45
+src/core/command-descriptor/registry.ts
+  25fd7b549e924c90 1137-1180
+.autopilot/knowledge/domains/harmony.md
+  25fd7b549e924c90 65-76
+CHANGELOG.md
+  25fd7b549e924c90 5-10
+src/__tests__/remote-connection.test.ts
+  25fd7b549e924c90 153
+src/platforms/harmony/__tests__/harmony-file-transfer.acceptance.test.ts
+  25fd7b549e924c90 27,289
+src/agent-device-client.ts
+  25fd7b549e924c90 51-54,398-407
+src/core/dispatch-context.ts
+  25fd7b549e924c90 80
+src/core/interactor-types.ts
+  25fd7b549e924c90 10,138-141
+src/platforms/harmony/__tests__/file-transfer.acceptance.test.ts
+  25fd7b549e924c90 1-191
+src/__tests__/cli-client-commands.test.ts
+  25fd7b549e924c90 1248
+src/platforms/harmony/file-transfer.ts
+  25fd7b549e924c90 1-134
+src/daemon/context.ts
+  25fd7b549e924c90 58
+src/daemon/request-router.ts
+  25fd7b549e924c90 3,11,47,312-316,318-334
+src/platforms/harmony/__tests__/app-lifecycle.acceptance.test.ts
+  25fd7b549e924c90 8
+src/commands/file/file-types.ts
+  25fd7b549e924c90 1-20
+src/daemon/__tests__/request-handler-catalog.test.ts
+  25fd7b549e924c90 44-47
+src/platforms/android/adb-executor.ts
+  25fd7b549e924c90 97-102,150,403,467-468,594-615
+src/core/interactors/harmony.ts
+  25fd7b549e924c90 33-38,183-190
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "31cfb82f1a3e69a9acf49c379d1837deaaf44616",
+  "prompts": {
+    "25fd7b549e924c90": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "d1aeb5df-d943-42cc-9a36-cf7aa4212224",
+        "model": "glm-5.2"
+      },
+      "human_author": "赵桂雄",
+      "messages": [],
+      "total_additions": 1738,
+      "total_deletions": 160,
+      "accepted_lines": 1521,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        ".autopilot/knowledge/domains/harmony.md": {
+          "additions": 12,
+          "accepted_lines": 12
+        },
+        "src/agent-device-client.ts": {
+          "additions": 14,
+          "accepted_lines": 14
+        },
+        "src/platforms/android/__tests__/adb-file-transfer.acceptance.test.ts": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 2
+        },
+        "package.json": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "src/core/dispatch.ts": {
+          "additions": 145,
+          "deletions": 7,
+          "accepted_lines": 139
+        },
+        "src/platforms/harmony/__tests__/file-transfer.acceptance.test.ts": {
+          "additions": 191,
+          "accepted_lines": 191
+        },
+        "src/core/dispatch-context.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "src/platforms/harmony/__tests__/app-lifecycle.acceptance.test.ts": {
+          "additions": 1,
+          "deletions": 2,
+          "accepted_lines": 1
+        },
+        "src/daemon/__tests__/request-handler-catalog.test.ts": {
+          "additions": 4,
+          "accepted_lines": 4
+        },
+        "src/__tests__/remote-connection.test.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "src/__tests__/tmp-s14-artifact.test.ts": {
+          "additions": 58
+        },
+        "src/commands/file/index.ts": {
+          "additions": 17,
+          "accepted_lines": 17
+        },
+        "src/platforms/harmony/file-transfer.ts": {
+          "additions": 232,
+          "deletions": 98,
+          "accepted_lines": 134
+        },
+        "src/daemon/context.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "src/commands/file/file-pull.ts": {
+          "additions": 54,
+          "deletions": 3,
+          "accepted_lines": 51
+        },
+        "src/commands/family/registry.ts": {
+          "additions": 2,
+          "accepted_lines": 2
+        },
+        "src/commands/file/__tests__/file-dispatch.acceptance.test.ts": {
+          "additions": 12,
+          "deletions": 11,
+          "accepted_lines": 12
+        },
+        "src/core/interactor-types.ts": {
+          "additions": 5,
+          "accepted_lines": 5
+        },
+        "src/commands/file/file-stat.ts": {
+          "additions": 47,
+          "deletions": 2,
+          "accepted_lines": 45
+        },
+        "test/integration/provider-scenarios/apple-platform-output-guard.test.ts": {
+          "additions": 4,
+          "accepted_lines": 4
+        },
+        "src/platforms/android/__tests__/adb-file-transfer.test.ts": {
+          "additions": 115,
+          "deletions": 2,
+          "accepted_lines": 113
+        },
+        "src/core/interactors/android.ts": {
+          "additions": 10,
+          "accepted_lines": 10
+        },
+        "src/commands/file/ls-stat-parser.ts": {
+          "additions": 133,
+          "deletions": 8,
+          "accepted_lines": 125
+        },
+        "src/daemon/request-router.ts": {
+          "additions": 30,
+          "deletions": 8,
+          "accepted_lines": 26
+        },
+        "src/commands/file/file-push.ts": {
+          "additions": 54,
+          "deletions": 3,
+          "accepted_lines": 51
+        },
+        "src/platforms/harmony/__tests__/harmony-file-transfer.acceptance.test.ts": {
+          "additions": 2,
+          "deletions": 1,
+          "accepted_lines": 2
+        },
+        "src/platforms/android/adb-executor.ts": {
+          "additions": 32,
+          "accepted_lines": 32
+        },
+        "src/commands/file/file-list.ts": {
+          "additions": 47,
+          "deletions": 2,
+          "accepted_lines": 45
+        },
+        "src/__tests__/cli-client-commands.test.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "CHANGELOG.md": {
+          "additions": 6,
+          "accepted_lines": 6
+        },
+        "src/client/client-types.ts": {
+          "additions": 26,
+          "accepted_lines": 26
+        },
+        "src/platforms/android/file-transfer.ts": {
+          "additions": 97,
+          "deletions": 6,
+          "accepted_lines": 91
+        },
+        "src/core/__tests__/dispatch-file.test.ts": {
+          "additions": 280,
+          "deletions": 2,
+          "accepted_lines": 278
+        },
+        "src/commands/file/file-types.ts": {
+          "additions": 20,
+          "accepted_lines": 20
+        },
+        "src/core/interactors/harmony.ts": {
+          "additions": 14,
+          "accepted_lines": 14
+        },
+        "src/commands/file/__tests__/verify-file-mcp.test.ts": {
+          "additions": 23,
+          "deletions": 2
+        },
+        "src/core/command-descriptor/registry.ts": {
+          "additions": 44,
+          "accepted_lines": 44
+        }
+      }
+    },
+    "f036a9ce13df6224": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "da9ac19c-fb15-45ac-b1a3-9a52712d6084",
+        "model": "glm-5.2"
+      },
+      "human_author": "赵桂雄",
+      "messages": [],
+      "total_additions": 0,
+      "total_deletions": 0,
+      "accepted_lines": 0,
+      "overriden_lines": 0
+    }
+  }
+}

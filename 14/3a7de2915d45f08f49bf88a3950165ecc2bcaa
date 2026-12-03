@@ -1,0 +1,182 @@
+src/core/rules/distill.ts
+  69e1e2cff9d11443 1-363
+.autopilot/project/dag.yaml
+  69e1e2cff9d11443 22-23
+src/commands/rules/output.ts
+  69e1e2cff9d11443 117-148,156
+src/client/client-types.ts
+  69e1e2cff9d11443 161-162,354-356
+.autopilot/knowledge/patterns.md
+  69e1e2cff9d11443 35-36
+src/commands/rules/rules-distill-fixture.ts
+  69e1e2cff9d11443 1-196
+src/core/command-descriptor/registry.ts
+  69e1e2cff9d11443 1503-1506
+src/commands/rules/rules-distill-three-surface.acceptance.test.ts
+  69e1e2cff9d11443 1-107
+src/core/rules/distill-rewrite.ts
+  69e1e2cff9d11443 1-257
+.autopilot/project/tasks/005-rules-distill.handoff.md
+  69e1e2cff9d11443 1-19
+src/commands/rules/rules-distill.acceptance.test.ts
+  69e1e2cff9d11443 1-256
+.autopilot/project/tasks/005-rules-distill.md
+  69e1e2cff9d11443 3
+src/commands/rules/distill.ts
+  69e1e2cff9d11443 1-71
+src/core/rules/distill.test.ts
+  69e1e2cff9d11443 1-494
+src/core/rules/index.ts
+  69e1e2cff9d11443 92-104
+website/docs/docs/commands.md
+  69e1e2cff9d11443 1172-1173,1181
+src/agent-device-client.ts
+  69e1e2cff9d11443 81,439-449
+src/commands/rules/index.ts
+  69e1e2cff9d11443 2,15-16,22
+src/commands/cli-grammar/flag-definitions-rules.ts
+  69e1e2cff9d11443 97-111
+src/commands/rules/rules-distill-guardrails.acceptance.test.ts
+  69e1e2cff9d11443 1-271
+packages/contracts/src/cli-flags.ts
+  69e1e2cff9d11443 205-209
+src/commands/rules/cli.test.ts
+  69e1e2cff9d11443 27,804-1091
+src/__tests__/cli-client-commands.test.ts
+  69e1e2cff9d11443 1208
+src/mcp/__tests__/rules-three-surface-parity.test.ts
+  69e1e2cff9d11443 255-297
+scripts/integration-progress-model.ts
+  69e1e2cff9d11443 232-235
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "143a7de2915d45f08f49bf88a3950165ecc2bcaa",
+  "prompts": {
+    "69e1e2cff9d11443": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "965d4882-8a01-4cf1-980b-b1c74667ba3f",
+        "model": "glm-5.3"
+      },
+      "human_author": "赵桂雄",
+      "messages": [],
+      "total_additions": 2741,
+      "total_deletions": 271,
+      "accepted_lines": 2475,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "src/core/rules/distill.test.ts": {
+          "additions": 507,
+          "deletions": 13,
+          "accepted_lines": 494
+        },
+        "src/core/rules/distill-rewrite.ts": {
+          "additions": 258,
+          "deletions": 1,
+          "accepted_lines": 257
+        },
+        "scripts/integration-progress-model.ts": {
+          "additions": 5,
+          "accepted_lines": 5
+        },
+        "website/docs/docs/commands.md": {
+          "additions": 3,
+          "accepted_lines": 3
+        },
+        "src/commands/rules/rules-distill.acceptance.test.ts": {
+          "additions": 256,
+          "accepted_lines": 256
+        },
+        "src/commands/rules/rules-distill-fixture.ts": {
+          "additions": 199,
+          "deletions": 3,
+          "accepted_lines": 196
+        },
+        ".autopilot/project/tasks/005-rules-distill.handoff.md": {
+          "additions": 19,
+          "accepted_lines": 19
+        },
+        "src/__tests__/cli-client-commands.test.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        ".autopilot/project/tasks/005-rules-distill.md": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "src/core/rules/distill.ts": {
+          "additions": 605,
+          "deletions": 242,
+          "accepted_lines": 363
+        },
+        "src/commands/rules/index.ts": {
+          "additions": 4,
+          "deletions": 2,
+          "accepted_lines": 4
+        },
+        "src/commands/rules/distill.ts": {
+          "additions": 71,
+          "accepted_lines": 71
+        },
+        "src/client/client-types.ts": {
+          "additions": 5,
+          "accepted_lines": 5
+        },
+        "packages/contracts/src/cli-flags.ts": {
+          "additions": 5,
+          "accepted_lines": 5
+        },
+        "src/commands/cli-grammar/flag-definitions-rules.ts": {
+          "additions": 15,
+          "accepted_lines": 15
+        },
+        "src/core/rules/index.ts": {
+          "additions": 13,
+          "accepted_lines": 13
+        },
+        ".autopilot/knowledge/patterns.md": {
+          "additions": 2,
+          "accepted_lines": 2
+        },
+        "src/commands/rules/rules-distill-three-surface.acceptance.test.ts": {
+          "additions": 107,
+          "accepted_lines": 107
+        },
+        "src/core/command-descriptor/registry.ts": {
+          "additions": 8,
+          "accepted_lines": 8
+        },
+        "src/agent-device-client.ts": {
+          "additions": 12,
+          "accepted_lines": 12
+        },
+        "src/mcp/__tests__/rules-three-surface-parity.test.ts": {
+          "additions": 43,
+          "accepted_lines": 43
+        },
+        ".autopilot/project/dag.yaml": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 2
+        },
+        "src/commands/rules/rules-distill-guardrails.acceptance.test.ts": {
+          "additions": 272,
+          "deletions": 1,
+          "accepted_lines": 271
+        },
+        "src/commands/rules/output.ts": {
+          "additions": 33,
+          "accepted_lines": 33
+        },
+        "src/commands/rules/cli.test.ts": {
+          "additions": 295,
+          "deletions": 6,
+          "accepted_lines": 289
+        }
+      }
+    }
+  }
+}

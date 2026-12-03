@@ -1,0 +1,29 @@
+skills/cloudmusic-ab-check/SKILL.md
+  e27dd55d99578f02 10-19
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.10",
+  "base_commit_sha": "2b5f42c80cd94666bfca6bbc1bc901a49a7b800d",
+  "prompts": {
+    "e27dd55d99578f02": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18bbb-39cb-72a0-8ba4-a585abfe8e5c",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 10,
+      "total_deletions": 0,
+      "accepted_lines": 10,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "skills/cloudmusic-ab-check/SKILL.md": {
+          "additions": 10,
+          "accepted_lines": 10
+        }
+      }
+    }
+  }
+}

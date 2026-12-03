@@ -1,0 +1,231 @@
+website/docs/docs/commands.md
+  a91815acf57c3f1a 84
+  21f1d02a88223bd1 1227
+packages/command-surface/src/common-input-fields.test.ts
+  6b879ba0f96aa5ce 1-24
+packages/daemon/src/server/request-lock-policy.ts
+  5c26bcb22c80674b 13,26,209,299
+packages/command-registry/src/__tests__/flag-registry.test.ts
+  6b879ba0f96aa5ce 20
+packages/command-surface/src/common-input-fields.ts
+  6b879ba0f96aa5ce 8,109-110,112-113
+test/wire-compat/ledger.json
+  a91815acf57c3f1a 43,502-506
+packages/device-selection/src/__tests__/composed-inventory-gateways.test.ts
+  a91815acf57c3f1a 209-220
+packages/device-selection/src/composed-inventory-gateways.ts
+  5c26bcb22c80674b 24,246-247
+packages/kernel/src/device.ts
+  6b879ba0f96aa5ce 42-44,404-409,414-416,419-421,442-447,565,824-825,828,831
+  5c26bcb22c80674b 403
+packages/kernel/src/device.test.ts
+  6b879ba0f96aa5ce 8,78-100
+packages/daemon/src/server/__tests__/request-lock-policy.test.ts
+  a91815acf57c3f1a 303,318
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "765cecde2ea2180bd30237a1696bc27c47354bfb",
+  "prompts": {
+    "1f3bccf80a109944": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "59b11de4-b1b3-4c96-8489-73d551782778",
+        "model": "unknown"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 257,
+      "total_deletions": 5,
+      "accepted_lines": 244,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "test/integration/provider-scenarios/rules-run.test.ts": {
+          "additions": 211,
+          "deletions": 5,
+          "accepted_lines": 198
+        },
+        "scripts/integration-progress-model.ts": {
+          "additions": 46,
+          "accepted_lines": 46
+        }
+      }
+    },
+    "21f1d02a88223bd1": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "4209bf29-de83-4634-889f-f8df63bdfac4",
+        "model": "unknown"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 3,
+      "total_deletions": 4,
+      "accepted_lines": 2,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "package.json": {
+          "additions": 2,
+          "deletions": 3,
+          "accepted_lines": 1
+        },
+        "website/docs/docs/commands.md": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        }
+      }
+    },
+    "5c26bcb22c80674b": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "7ae34bf9-aebf-4252-9cc7-9e2e7f3eda6e",
+        "model": "unknown"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 21,
+      "total_deletions": 17,
+      "accepted_lines": 16,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        ".github/workflows/ci.yml": {
+          "additions": 4,
+          "accepted_lines": 4
+        },
+        "scripts/check-affected/model.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "packages/device-selection/src/composed-inventory-gateways.ts": {
+          "additions": 3,
+          "deletions": 1,
+          "accepted_lines": 3
+        },
+        "packages/daemon/src/server/request-lock-policy.ts": {
+          "additions": 4,
+          "deletions": 4,
+          "accepted_lines": 4
+        },
+        "scripts/check-affected/checks.ts": {
+          "additions": 6,
+          "deletions": 5,
+          "accepted_lines": 1
+        },
+        "packages/kernel/src/device.ts": {
+          "additions": 1,
+          "deletions": 6,
+          "accepted_lines": 1
+        },
+        "package.json": {
+          "additions": 2,
+          "deletions": 1,
+          "accepted_lines": 2
+        }
+      }
+    },
+    "6b879ba0f96aa5ce": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "1efd9de4-fa20-435e-94fb-40b067e84f3d",
+        "model": "unknown"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 88,
+      "total_deletions": 18,
+      "accepted_lines": 80,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "packages/kernel/src/device.test.ts": {
+          "additions": 24,
+          "accepted_lines": 24
+        },
+        "packages/kernel/src/device.ts": {
+          "additions": 34,
+          "deletions": 16,
+          "accepted_lines": 26
+        },
+        "packages/command-surface/src/common-input-fields.ts": {
+          "additions": 5,
+          "deletions": 2,
+          "accepted_lines": 5
+        },
+        "packages/command-registry/src/__tests__/flag-registry.test.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "packages/command-surface/src/common-input-fields.test.ts": {
+          "additions": 24,
+          "accepted_lines": 24
+        }
+      }
+    },
+    "a91815acf57c3f1a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a19b0c-cd22-7dc2-8035-1f375bc96301",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 42,
+      "total_deletions": 13,
+      "accepted_lines": 26,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "scripts/node-test-tmpdir-probe-orphan-64656-5e3fc671-e43d-49bc-821d-18ba951fbdf8.test.ts": {
+          "additions": 14
+        },
+        "packages/device-selection/src/__tests__/composed-inventory-gateways.test.ts": {
+          "additions": 12,
+          "accepted_lines": 12
+        },
+        "website/docs/docs/commands.md": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "test/wire-compat/ledger.json": {
+          "additions": 8,
+          "deletions": 3,
+          "accepted_lines": 6
+        },
+        "packages/daemon/src/server/__tests__/request-lock-policy.test.ts": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 2
+        },
+        "test/integration/provider-scenarios/rules-run.test.ts": {
+          "additions": 5,
+          "deletions": 8,
+          "accepted_lines": 5
+        }
+      }
+    },
+    "b8e4a48c359d4ff9": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "bb1fbd98-a718-45c8-b665-e02a09d695af",
+        "model": "unknown"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 83,
+      "total_deletions": 2,
+      "accepted_lines": 83,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "test/wire-compat/ledger.json": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 2
+        },
+        "test/integration/provider-scenarios/rules-run.test.ts": {
+          "additions": 81,
+          "accepted_lines": 81
+        }
+      }
+    }
+  }
+}

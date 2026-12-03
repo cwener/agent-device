@@ -1,0 +1,91 @@
+src/commands/schema/cli-help.ts
+  f45f23faabfcd68b 78
+resources/workflows/e2e/README.md
+  f45f23faabfcd68b 27-37
+resources/workflows/e2e/workspace.mjs
+  f45f23faabfcd68b 226,354-366,434,445-452,455,567,587-590,593,596,600-601,617-624,785-786
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.10",
+  "base_commit_sha": "96ffc8a05f0d3670ca968a793939bbb0d84b62d3",
+  "prompts": {
+    "23d759fa5f12e169": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ba76-da80-7a00-b8b3-a2d316eca08d",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 0,
+      "total_deletions": 0,
+      "accepted_lines": 22,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "resources/workflows/e2e/official-example/README.md": {
+          "accepted_lines": 1
+        },
+        "resources/workflows/e2e/official-example/smoke.e2e.ts.template": {
+          "accepted_lines": 1
+        },
+        "scripts/lib/official-mobile-consumer.ts": {
+          "accepted_lines": 17
+        },
+        "resources/workflows/e2e/official-example/e2e.config.ts.template": {
+          "accepted_lines": 1
+        },
+        "skills/agent-device/SKILL.md": {
+          "accepted_lines": 2
+        }
+      }
+    },
+    "261f75da75ac59e2": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ff8884d3-37f5-4245-b374-a4d537cb6233",
+        "model": "unknown"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 0,
+      "total_deletions": 0,
+      "accepted_lines": 1,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "resources/workflows/e2e/official-example/README.md": {
+          "accepted_lines": 1
+        }
+      }
+    },
+    "f45f23faabfcd68b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ed68-097b-71e1-afb0-b137ae55a375",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 63,
+      "total_deletions": 29,
+      "accepted_lines": 55,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "resources/workflows/e2e/README.md": {
+          "additions": 11,
+          "deletions": 7,
+          "accepted_lines": 11
+        },
+        "src/commands/schema/cli-help.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "resources/workflows/e2e/workspace.mjs": {
+          "additions": 51,
+          "deletions": 22,
+          "accepted_lines": 43
+        }
+      }
+    }
+  }
+}

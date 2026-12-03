@@ -1,0 +1,37 @@
+skills/agent-device/SKILL.md
+  e119aaa570513328 18
+docs/device-workflow-skills.md
+  e119aaa570513328 22,35,37-44,80
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "8f0eb307dd7dd74e985a48c677264b3842650e64",
+  "prompts": {
+    "e119aaa570513328": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a16882-0e66-7050-b958-56add0fcf4c4",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 13,
+      "total_deletions": 4,
+      "accepted_lines": 13,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "docs/device-workflow-skills.md": {
+          "additions": 12,
+          "deletions": 3,
+          "accepted_lines": 12
+        },
+        "skills/agent-device/SKILL.md": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        }
+      }
+    }
+  }
+}

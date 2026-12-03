@@ -1,0 +1,87 @@
+packages/host-kit/src/internal/request-cancel.ts
+  d1fc87a2e16eebe2 267-277
+packages/daemon/src/server/__tests__/request-dispatch-state-fixtures.ts
+  d1fc87a2e16eebe2 13,19
+packages/daemon/src/server/__tests__/request-dispatch-state.test.ts
+  d1fc87a2e16eebe2 7,69-100
+packages/daemon/src/server/request-execution-scope.ts
+  d1fc87a2e16eebe2 66,80,179-185
+packages/daemon/src/server/request-dispatch-state.ts
+  d1fc87a2e16eebe2 4,39,42-71
+packages/host-kit/src/request.ts
+  d1fc87a2e16eebe2 14
+packages/session-journal/src/session-event-log.ts
+  d1fc87a2e16eebe2 8,167,169-170,173-178,185,198
+packages/session-journal/src/__tests__/session-event-request.test.ts
+  d1fc87a2e16eebe2 24-31
+packages/daemon/src/server/request-router.ts
+  d1fc87a2e16eebe2 813-816
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "220664e89358532d3b4603b8d281b6ea14a74217",
+  "prompts": {
+    "d1fc87a2e16eebe2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1aa6d-f670-7b12-b7e5-202be559cb57",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "hzmajianming",
+      "messages": [],
+      "total_additions": 138,
+      "total_deletions": 53,
+      "accepted_lines": 113,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "packages/session-journal/src/__tests__/session-event-request.test.ts": {
+          "additions": 8,
+          "accepted_lines": 8
+        },
+        "packages/daemon/src/server/__tests__/request-dispatch-state.test.ts": {
+          "additions": 44,
+          "deletions": 11,
+          "accepted_lines": 33
+        },
+        "packages/daemon/src/server/request-dispatch-state.ts": {
+          "additions": 39,
+          "deletions": 22,
+          "accepted_lines": 34
+        },
+        "packages/daemon/src/server/request-execution-scope.ts": {
+          "additions": 10,
+          "deletions": 1,
+          "accepted_lines": 10
+        },
+        "src/__tests__/vitest-tmpdir-prune-probe-23989-ce0dbf9f-4282-4a2b-ad92-7b115b02b638.test.ts": {
+          "additions": 3,
+          "deletions": 3
+        },
+        "packages/host-kit/src/internal/request-cancel.ts": {
+          "additions": 11,
+          "deletions": 8,
+          "accepted_lines": 11
+        },
+        "packages/daemon/src/server/__tests__/request-dispatch-state-fixtures.ts": {
+          "additions": 3,
+          "deletions": 3,
+          "accepted_lines": 2
+        },
+        "packages/daemon/src/server/request-router.ts": {
+          "additions": 4,
+          "accepted_lines": 4
+        },
+        "packages/session-journal/src/session-event-log.ts": {
+          "additions": 15,
+          "deletions": 5,
+          "accepted_lines": 14
+        },
+        "packages/host-kit/src/request.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        }
+      }
+    }
+  }
+}

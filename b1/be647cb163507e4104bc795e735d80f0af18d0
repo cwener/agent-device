@@ -1,0 +1,71 @@
+packages/provider-webdriver/src/runtime-session.ts
+  f92bbc378e889771 23
+packages/provider-webdriver/src/runtime-deployment.ts
+  f92bbc378e889771 24
+packages/provider-webdriver/src/runtime.ts
+  f92bbc378e889771 1,22-34
+packages/provider-webdriver/src/runtime-types.ts
+  f92bbc378e889771 1-95
+packages/provider-webdriver/src/runtime-helpers.ts
+  f92bbc378e889771 6
+packages/provider-webdriver/src/capabilities.ts
+  f92bbc378e889771 2-3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "b1be647cb163507e4104bc795e735d80f0af18d0",
+  "prompts": {
+    "a91815acf57c3f1a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a19b0c-cd22-7dc2-8035-1f375bc96301",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 0,
+      "total_deletions": 0,
+      "accepted_lines": 1,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "packages/provider-webdriver/src/capabilities.ts": {
+          "accepted_lines": 1
+        }
+      }
+    },
+    "f92bbc378e889771": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "412ac1ac-7085-49b0-837b-3b57f35f3598",
+        "model": "unknown"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 0,
+      "total_deletions": 0,
+      "accepted_lines": 114,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "packages/provider-webdriver/src/runtime.ts": {
+          "accepted_lines": 14
+        },
+        "packages/provider-webdriver/src/runtime-helpers.ts": {
+          "accepted_lines": 1
+        },
+        "packages/provider-webdriver/src/runtime-types.ts": {
+          "accepted_lines": 95
+        },
+        "packages/provider-webdriver/src/runtime-session.ts": {
+          "accepted_lines": 1
+        },
+        "packages/provider-webdriver/src/runtime-deployment.ts": {
+          "accepted_lines": 1
+        },
+        "packages/provider-webdriver/src/capabilities.ts": {
+          "accepted_lines": 2
+        }
+      }
+    }
+  }
+}

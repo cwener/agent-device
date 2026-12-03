@@ -1,0 +1,55 @@
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "ad9d10f15eaec60ca51d94c424bd898e499d8579",
+  "prompts": {
+    "72a86198c25cedd6": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a15e95-26e0-7cd0-9b0c-76820df909c0",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "hzmajianming",
+      "messages": [],
+      "total_additions": 398,
+      "total_deletions": 16,
+      "accepted_lines": 0,
+      "overriden_lines": 1,
+      "per_file_stats": {
+        "src/daemon/server/daemon-runtime-local-session-reload.test.ts": {
+          "additions": 64
+        },
+        "src/daemon/session-store.ts": {
+          "additions": 4
+        },
+        "scripts/layering/session-state.ts": {
+          "additions": 1
+        },
+        "src/daemon/handlers/session-open-surface.ts": {
+          "additions": 4,
+          "deletions": 1,
+          "overriden_lines": 1
+        },
+        "src/daemon/local-session-reload.ts": {
+          "additions": 155,
+          "deletions": 4
+        },
+        "src/daemon/server/daemon-runtime.ts": {
+          "additions": 23,
+          "deletions": 1
+        },
+        "src/daemon/local-session-reload.test.ts": {
+          "additions": 143,
+          "deletions": 10
+        },
+        "src/daemon/types.ts": {
+          "additions": 2
+        },
+        "src/daemon/handlers/session-open.ts": {
+          "additions": 2
+        }
+      }
+    }
+  }
+}

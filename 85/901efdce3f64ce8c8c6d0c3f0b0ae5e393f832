@@ -1,0 +1,1040 @@
+apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/RunnerTests+Models.swift
+  6a813c2bfb98e4c4 233-239,279
+packages/contracts/src/app-deployment-runtime.ts
+  6a813c2bfb98e4c4 118-123
+packages/daemon/src/sessions/session-lifecycle/internal/session-close-lifecycle-teardown.test.ts
+  6a813c2bfb98e4c4 14-15,22-24,150,212-286,288-318,321,323,331,334,341,345,351,355-367,369,372-390
+apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/RunnerTests+Snapshot.swift
+  6a813c2bfb98e4c4 34-35,196,200,209-214,216-218,220,232,277,299-325,328-336,452-453,472,484-485,487-489,504,521
+apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/RunnerAppScreenCapture.swift
+  6a813c2bfb98e4c4 24,30-31,37-41,50-51,63-64,97-98,100-101,107,127,131-132,137-138,143-153
+apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/RunnerXCTestEventBridge.m
+  6a813c2bfb98e4c4 112-113,119-120,128,134,137,143-145,190-337
+apple/snapshot-presentation/Tests/AgentDeviceSnapshotPresentationTests/CoordinateSpaceTests.swift
+  6a813c2bfb98e4c4 1
+apple/snapshot-presentation/Sources/RecordingSupport/FixtureRect.swift
+  6a813c2bfb98e4c4 1-30
+packages/platform-apple/src/core/display-inventory.ts
+  6a813c2bfb98e4c4 2,413-427
+packages/daemon/src/sessions/session-lifecycle/internal/session-close-lifecycle-teardown.ts
+  6a813c2bfb98e4c4 1-2,31,42,85-89,132-137
+packages/apple-runner/src/__tests__/runner-session.test.ts
+  6a813c2bfb98e4c4 279,825
+apple/snapshot-presentation/Tests/AgentDeviceSnapshotPresentationTests/ActionabilityPolicyTests.swift
+  6a813c2bfb98e4c4 1
+apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/RunnerTests+TextInputProbe.swift
+  6a813c2bfb98e4c4 23-26,30-31,58-59,84-87,89-94,96,101-102,109,180-185,187,193
+apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/RunnerTests+TvRemote.swift
+  6a813c2bfb98e4c4 63,75
+apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/UnitTests/RunnerTests+TextEntryConfirmationTests.swift
+  6a813c2bfb98e4c4 301,341,438
+packages/apple-runner/src/__tests__/runner-startup-transport-early-exit.test.ts
+  6a813c2bfb98e4c4 1,42,57,183-186,205
+apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/UnitTests/RunnerTests+InteractionTests.swift
+  6a813c2bfb98e4c4 112
+packages/platform-android/src/deployment/runtime.ts
+  6a813c2bfb98e4c4 3,49,52,57,61,102,120-122,142-143,154,156-157,163-185,187,189-190
+packages/apple-runner/src/__tests__/index-dispatch-disclosure.test.ts
+  6a813c2bfb98e4c4 1,44,55,182
+packages/apple-runner/src/runner-disposal.ts
+  6a813c2bfb98e4c4 12-13,24,34-38,59,69,72-84,91-92,95-97,107-121,162-166,176-177,179,181,185-196,203,206-208,232,234,236,241-242,261,291,293,333,396-461
+apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/RunnerTests+Alert.swift
+  6a813c2bfb98e4c4 98,144,193,195,227-240,258-262,266
+packages/apple-runner/src/__tests__/runner-startup-transport-service-hub.test.ts
+  6a813c2bfb98e4c4 1,48,65
+packages/daemon/src/sessions/session-lifecycle/internal/session-close.ts
+  6a813c2bfb98e4c4 370-384,410
+apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/RunnerTests+Navigation.swift
+  6a813c2bfb98e4c4 37,40,49-50,61-62,64,71,74,83,85-86,99-101,108-109,116,118-121,225,227,237,261-262,264
+packages/apple-runner/src/__tests__/runner-session-fixtures.ts
+  6a813c2bfb98e4c4 1,63-78,80-82,87-100
+packages/apple-runner/src/runner-retention.ts
+  6a813c2bfb98e4c4 14-25,79,81,108,129
+apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/UnitTests/RunnerTests+AlertButtonChoiceTests.swift
+  6a813c2bfb98e4c4 173,197
+packages/apple-runner/src/__tests__/runner-exchange.test.ts
+  6a813c2bfb98e4c4 20-22,38,49
+package.json
+  a91815acf57c3f1a 228
+apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/RunnerTests+SynthesizedInteraction.swift
+  6a813c2bfb98e4c4 15,24,102,116,177,230,248,285,287,319-321,332-333,347,349,357,392,394,401,452,457-463,522-523,530-535,673,675
+packages/daemon/src/server/request-execution-scope.ts
+  6a813c2bfb98e4c4 821-822,825-826,837-838,844,849-850,852,876-901,903-904,916-925,929-942,947-953,959
+apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/UnitTests/RunnerTests+SynthesizedInteractionTests.swift
+  6a813c2bfb98e4c4 410,433,448,474,502
+apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/RunnerTests+TextTyping.swift
+  6a813c2bfb98e4c4 16,18,26,39,42,61,87,128,137,173,176,194,246,261,276,281,289,347,349,396,399,401-402,426-428,442,453,457,465,472,481,483,493,507-508,536,597,603
+apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/UnitTests/RunnerTests+EnvironmentTests.swift
+  6a813c2bfb98e4c4 34-43
+apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/RunnerTests+CommandExecution.swift
+  6a813c2bfb98e4c4 5-10,18-35,42-44,67,89,101,108,111,126,128,131,137,139,146,175,188,193,195,198-199,218,245-247,260-262,278,296,302,333,353,382,423,425,427,434,437,440,448,454,459,504-507,541,555,565,640,677,689,695,701
+apple/snapshot-presentation/Sources/SnapshotPresentationConformance/PrintAlertSurface.swift
+  6a813c2bfb98e4c4 1-50
+packages/apple-runner/src/__tests__/runner-exchange-deadline-journal.test.ts
+  6a813c2bfb98e4c4 1,35,46
+packages/apple-runner/src/runner-adoption.ts
+  6a813c2bfb98e4c4 30,118,148,152,165,250,399,411,414,419,432-441
+packages/apple-runner/src/runner-artifact-env.ts
+  6a813c2bfb98e4c4 213-218
+apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/RunnerScrollViewportPolicy.swift
+  6a813c2bfb98e4c4 193,226
+packages/apple-runner/src/__tests__/runner-disposal.test.ts
+  6a813c2bfb98e4c4 6-9,81-82,174,262,264,276,281
+apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/RunnerXCTestEventBridge.h
+  6a813c2bfb98e4c4 32-33,36-59,81-84
+apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/RunnerTests+AXSnapshotFallback.swift
+  6a813c2bfb98e4c4 293
+packages/daemon/src/core/platform-resource-cleanup.ts
+  6a813c2bfb98e4c4 19-20
+apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/UnitTests/RunnerTests+AlertObservationTests.swift
+  6a813c2bfb98e4c4 48-50,74,83-84,88,91,97-98,112-113,124-125,128-129,131-133,135-138,141,159,182,195-220,224,230,261,310
+packages/apple-runner/src/runner-command-recovery.ts
+  6a813c2bfb98e4c4 15-18,217-221,223
+packages/daemon/src/server/__tests__/request-execution-scope-lease-session-end.test.ts
+  6a813c2bfb98e4c4 19,71-77,86,93-337
+scripts/package-apple-runner-source.mjs
+  6a813c2bfb98e4c4 21
+packages/platform-apple/src/__tests__/display-fixtures.ts
+  6a813c2bfb98e4c4 44-90
+apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/RunnerTests+ScrollDragExecution.swift
+  6a813c2bfb98e4c4 41,43,55,80,89,103,127-129,136-137,164,166-167,194-195,209
+packages/apple-runner/src/runner-launcher.ts
+  6a813c2bfb98e4c4 1-35
+apple/snapshot-presentation/Sources/SnapshotPresentationConformance/main.swift
+  6a813c2bfb98e4c4 147-164
+packages/apple-runner/src/__tests__/runner-error-classification.test.ts
+  6a813c2bfb98e4c4 429,544-563
+apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/RunnerTests+CommandDispatch.swift
+  6a813c2bfb98e4c4 10-11,437-438,441
+src/platform-runtime-resource-cleanup.ts
+  6a813c2bfb98e4c4 111
+packages/apple-runner/src/runner-startup-transport.ts
+  6a813c2bfb98e4c4 20,33,35,37,39-44,72-76,150,239,256,476,479-480,507,511-526,549
+packages/apple-runner/src/runner-process-launch.ts
+  6a813c2bfb98e4c4 1-2,35,118,121,140-175
+packages/apple-runner/src/runner-command-traits.ts
+  6a813c2bfb98e4c4 95-144
+packages/platform-android/src/deployment/runtime.test.ts
+  6a813c2bfb98e4c4 263-403
+apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/RunnerRequestPanel.swift
+  6a813c2bfb98e4c4 1,3-7,10-14,17-21,24-38,40-45,48-59,63-83,86-92,94-103,105,107-115,117,120-122,124-130
+apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/UnitTests/RunnerTests+TransportTests.swift
+  6a813c2bfb98e4c4 154-163
+apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/RunnerTests+TextEntryReadiness.swift
+  6a813c2bfb98e4c4 33,35,70,88,98,103,109
+apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/UnitTests/RunnerTests+NavigationTests.swift
+  6a813c2bfb98e4c4 14-29,41,62,80,113,175,207,236
+packages/daemon/src/core/__tests__/session-store-lifetime.test.ts
+  6a813c2bfb98e4c4 81-99
+apple/snapshot-presentation/Tests/AgentDeviceSnapshotPresentationTests/FixtureRect.swift
+  6a813c2bfb98e4c4 2
+scripts/package-ios-simulator-runner.sh
+  6a813c2bfb98e4c4 95-105
+packages/apple-runner/src/__tests__/runner-startup-transport.test.ts
+  6a813c2bfb98e4c4 42-43,65-98,311,316,459,473,475,511,527,621,632
+apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/UnitTests/RunnerTests+SnapshotAcquisitionTests.swift
+  6a813c2bfb98e4c4 13,15,21
+apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/RunnerTests+Lifecycle.swift
+  6a813c2bfb98e4c4 55,68-69,72,128-136,138
+README.md
+  6a813c2bfb98e4c4 224-229
+apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/RunnerTests+Transport.swift
+  6a813c2bfb98e4c4 39,44
+apple/snapshot-presentation/Tests/AgentDeviceSnapshotPresentationTests/RecordedAlertSurface.swift
+  6a813c2bfb98e4c4 4,10-11,34-36,39-50,54,56
+apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/RunnerTests+TypeExecution.swift
+  6a813c2bfb98e4c4 6,36,44-45,68,95
+apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/RunnerTests+SnapshotAcquisition.swift
+  6a813c2bfb98e4c4 39-40,58,68-69,141-150,152,265,267,302,305-306,339-341,346,354-372,443,447,454
+apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/UnitTests/RunnerTests+AlertTests.swift
+  6a813c2bfb98e4c4 96
+apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/UnitTests/RunnerTests+TextEntryPolicyTests.swift
+  6a813c2bfb98e4c4 736,781,784,812-813,833
+apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/RunnerTests+SynthesizedTextEntry.swift
+  6a813c2bfb98e4c4 264-266,268-269,303-304,306,311,318,329,358,362,382,385,387,393,421,429,526,528,548
+packages/platform-apple/src/__tests__/interactor-foldable-runner-requests.test.ts
+  6a813c2bfb98e4c4 1-91
+apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/UnitTests/RunnerTests+TextInputProbeTests.swift
+  6a813c2bfb98e4c4 18,177-178,195
+apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/RunnerTests+SnapshotExecution.swift
+  6a813c2bfb98e4c4 21-34,36,139-140,172-178,180-188
+apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/UnitTests/RunnerRequestPanelTests.swift
+  6a813c2bfb98e4c4 1-649
+apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/UnitTests/RunnerTests+SequenceExecutionTests.swift
+  6a813c2bfb98e4c4 24,27,38,49-50,56,58,159,161
+packages/apple-runner/src/__tests__/runner-session-lifecycle.test.ts
+  6a813c2bfb98e4c4 248,279-280,284,341,595,608,623,652,668-676,679,743-782
+packages/apple-runner/src/runner-launched-session.ts
+  6a813c2bfb98e4c4 1-149
+website/docs/docs/client-api.md
+  6a813c2bfb98e4c4 347
+apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/RunnerTests+SequenceExecution.swift
+  6a813c2bfb98e4c4 23,38,43,48-49,61-62,70,147,152-153,174,178,180,182,196,200,209
+apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/UnitTests/RunnerTests+TextTypingTests.swift
+  6a813c2bfb98e4c4 13,34,49,66,86,105,149,166,186,200,219,237,256,275,297,317,352,378,401,428,454,513,567
+apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/RunnerTests+SnapshotCapturePlan.swift
+  6a813c2bfb98e4c4 165-167,169,350-351,380
+apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/RunnerTests+Interaction.swift
+  6a813c2bfb98e4c4 69,73,76,78,85,92,97,103,106,108,169,171-174,184,203-204,206-213,239-243,248,270-273,275,283-286,296-297,300,306,368,370,378-379,424,428,433,466,540,547,550,554,564,574,577,584,589,596,601,608,620,627-628,635,643-651,653
+apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/RunnerListenerPeer.swift
+  6a813c2bfb98e4c4 6,14-16
+apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/UnitTests/RunnerTests+SynthesizedTextEntryTests.swift
+  6a813c2bfb98e4c4 80,229,256-276,348,367-372,391-396,441
+packages/apple-runner/src/runner-contract.ts
+  6a813c2bfb98e4c4 166-170,278,280-283,288,501-506,513-516,520
+packages/platform-apple/src/foldable/orientation.ts
+  6a813c2bfb98e4c4 5,8,13-16,33-49,63,66,70-101
+apple/snapshot-presentation/Sources/RecordingSupport/RawAlertRecording.swift
+  6a813c2bfb98e4c4 1-75
+src/commands/schema/cli-help.ts
+  6a813c2bfb98e4c4 495
+packages/apple-runner/src/runner-session.ts
+  6a813c2bfb98e4c4 74,106,139-163,236-239,282,295-298,337-341,355,363,367-369,422,425,447-450,497,505,603,639-640,668-671,697,703-705,708-716,718-719,723-728,730-731,734,741,743-753,765-768,792,807-819,823,847-850,852,854,857-858,860-863,870,882,885,888
+packages/apple-runner/src/__tests__/index-recovery-wiring.test.ts
+  6a813c2bfb98e4c4 15-17,110,121
+packages/apple-runner/src/__tests__/runner-launcher-provider.test.ts
+  6a813c2bfb98e4c4 1-449
+packages/platform-apple/src/foldable/orientation.test.ts
+  6a813c2bfb98e4c4 18,204-225
+packages/apple-runner/src/__tests__/fake-runner-server.ts
+  6a813c2bfb98e4c4 19,108-110,123-126
+contracts/fixtures/runner-requests.json
+  6a813c2bfb98e4c4 10-15
+packages/apple-runner/src/runner-provider.ts
+  6a813c2bfb98e4c4 1,10
+packages/apple-runner/src/runner-command-route.ts
+  6a813c2bfb98e4c4 1,42-46,61
+apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/UnitTests/RunnerTests+SynthesizedGesturePolicyTests.swift
+  6a813c2bfb98e4c4 92,96,103,108,120,133,142
+test/repo-guards/apple-runner-package-source.test.ts
+  6a813c2bfb98e4c4 80-83,455-458
+packages/platform-apple/src/foldable/runner-panel.ts
+  6a813c2bfb98e4c4 1-79
+docs/adr/0025-foldable-apple-panels.md
+  6a813c2bfb98e4c4 11,152,157-163,718-742
+packages/apple-runner/src/runner-error-classification.ts
+  6a813c2bfb98e4c4 131,145-148,361-375,676-681
+apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/UnitTests/RunnerTests+LifecycleTests.swift
+  6a813c2bfb98e4c4 104,112-114,116
+apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/UnitTests/RunnerTests+AppScreenCaptureTests.swift
+  6a813c2bfb98e4c4 45,140-155
+apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/UnitTests/RunnerTests+CoordinateTextEntryTests.swift
+  6a813c2bfb98e4c4 9,68,102
+apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/RunnerTests+TextEntry.swift
+  6a813c2bfb98e4c4 289,291,297,301,308,310,398-399,418,421,433,435,446,452,460,467,519-521,523,542,549,558-565,579,589-590,594-595,597,615,626,632,651
+packages/apple-runner/src/runner-launcher-provider.ts
+  6a813c2bfb98e4c4 1-37
+packages/platform-android/src/mechanics.ts
+  6a813c2bfb98e4c4 375-383
+apple/snapshot-presentation/Tests/AgentDeviceSnapshotPresentationTests/PrintAlertSurfaceTests.swift
+  6a813c2bfb98e4c4 1-24
+src/__tests__/cli-help.test.ts
+  6a813c2bfb98e4c4 168
+packages/daemon/src/server/http/daemon-runtime.ts
+  6a813c2bfb98e4c4 309-312,435
+apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/RunnerTests+SynthesizedCommitDeadline.swift
+  6a813c2bfb98e4c4 76,82-83,135,138,141,149
+apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/RunnerTests+SynthesizedGesturePolicy.swift
+  6a813c2bfb98e4c4 118,122,125-135,145-146,148
+contracts/fixtures/dispatch-disclosure.json
+  6a813c2bfb98e4c4 251-255
+packages/apple-runner/src/runner-lifecycle.ts
+  6a813c2bfb98e4c4 33,119,125,164,170,372-373,477-479,709-712
+apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/UnitTests/RunnerTests+XCTestEventBridgeTests.swift
+  6a813c2bfb98e4c4 38-42,210,256-339,341-413
+packages/apple-runner/src/runner-start-budget.ts
+  6a813c2bfb98e4c4 1,13,197-223
+packages/platform-apple/src/core/runner-client.ts
+  6a813c2bfb98e4c4 1-9,17-18,22-42
+packages/apple-runner/src/__tests__/runner-lifecycle-readiness-preflight.test.ts
+  6a813c2bfb98e4c4 56-59,230-364
+packages/apple-runner/src/__tests__/runner-session-close-finalization.test.ts
+  6a813c2bfb98e4c4 435-439,453,582-618
+apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/UnitTests/RunnerTests+ModelsTests.swift
+  6a813c2bfb98e4c4 79,86-89,94
+packages/apple-runner/src/index.ts
+  6a813c2bfb98e4c4 29,32
+apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/RunnerTests+Environment.swift
+  6a813c2bfb98e4c4 12,24-29
+packages/apple-runner/src/__tests__/runner-adoption.test.ts
+  6a813c2bfb98e4c4 194,198,216,368,495
+apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/RunnerTests+SnapshotCaptureTarget.swift
+  6a813c2bfb98e4c4 15-16
+apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/UnitTests/RunnerTests+TextEntryReadinessTests.swift
+  6a813c2bfb98e4c4 26,29,33
+apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/RunnerTests+TextEntryFocus.swift
+  6a813c2bfb98e4c4 107,126,139,144,174
+packages/apple-runner/src/runner-artifact.ts
+  6a813c2bfb98e4c4 101,332,339-341,351,361
+src/platform-runtime-resource-cleanup-retention.test.ts
+  6a813c2bfb98e4c4 13,31
+packages/apple-runner/src/__tests__/runner-command-recovery.test.ts
+  6a813c2bfb98e4c4 1,31,42,294-319
+packages/apple-runner/src/runner-transport.ts
+  6a813c2bfb98e4c4 45,105,109,115-122,166-172
+packages/platform-apple/src/foldable/runner-panel.test.ts
+  6a813c2bfb98e4c4 1-321
+apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/UnitTests/RunnerTests+ListenerPeerTests.swift
+  6a813c2bfb98e4c4 25-33
+apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/RunnerTests+GestureExecution.swift
+  6a813c2bfb98e4c4 9,11,50-53,68-70,74,77,80
+apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/RunnerTests.swift
+  6a813c2bfb98e4c4 84,93,207-209,350,354,357,406-413
+packages/apple-runner/src/__tests__/index-runner-requests.test.ts
+  6a813c2bfb98e4c4 76,95
+apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/UnitTests/RunnerTests+TextEntryLatencyTests.swift
+  6a813c2bfb98e4c4 18,57,79,81,86-87,149
+packages/daemon/src/server/http/daemon-runtime-lease-expiry.test.ts
+  6a813c2bfb98e4c4 9,30-32,53,84
+packages/daemon/src/sessions/lease-lifecycle.ts
+  6a813c2bfb98e4c4 193-205
+packages/daemon/src/core/session-store.ts
+  6a813c2bfb98e4c4 52-56,60,114-118,155-164,169-181
+packages/apple-runner/src/runner-session-types.ts
+  6a813c2bfb98e4c4 1,73-74
+apple/snapshot-presentation/Tests/AlertSurfaceCorpus/README.md
+  6a813c2bfb98e4c4 44-47,66,89-91
+apple/snapshot-presentation/Package.swift
+  6a813c2bfb98e4c4 24,27,31
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "85901efdce3f64ce8c8c6d0c3f0b0ae5e393f832",
+  "prompts": {
+    "6a813c2bfb98e4c4": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "0207ea05-cc90-4a94-86e0-8d6add8c8881",
+        "model": "unknown"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 5592,
+      "total_deletions": 1404,
+      "accepted_lines": 5592,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "packages/apple-runner/src/__tests__/runner-session.test.ts": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 2
+        },
+        "packages/platform-apple/src/__tests__/display-fixtures.ts": {
+          "additions": 47,
+          "accepted_lines": 47
+        },
+        "apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/UnitTests/RunnerTests+EnvironmentTests.swift": {
+          "additions": 10,
+          "accepted_lines": 10
+        },
+        "apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/UnitTests/RunnerTests+ModelsTests.swift": {
+          "additions": 6,
+          "accepted_lines": 6
+        },
+        "apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/UnitTests/RunnerTests+SnapshotAcquisitionTests.swift": {
+          "additions": 3,
+          "deletions": 1,
+          "accepted_lines": 3
+        },
+        "packages/apple-runner/src/__tests__/index-runner-requests.test.ts": {
+          "additions": 2,
+          "accepted_lines": 2
+        },
+        "apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/RunnerTests+TextEntryFocus.swift": {
+          "additions": 5,
+          "deletions": 5,
+          "accepted_lines": 5
+        },
+        "docs/adr/0025-foldable-apple-panels.md": {
+          "additions": 34,
+          "deletions": 2,
+          "accepted_lines": 34
+        },
+        "packages/apple-runner/src/runner-error-classification.ts": {
+          "additions": 29,
+          "deletions": 5,
+          "accepted_lines": 29
+        },
+        "packages/apple-runner/src/__tests__/runner-session-fixtures.ts": {
+          "additions": 34,
+          "deletions": 11,
+          "accepted_lines": 34
+        },
+        "packages/apple-runner/src/runner-session-types.ts": {
+          "additions": 3,
+          "deletions": 18,
+          "accepted_lines": 3
+        },
+        "contracts/fixtures/runner-requests.json": {
+          "additions": 6,
+          "accepted_lines": 6
+        },
+        "scripts/print-alert-surface-tree.ts": {
+          "deletions": 203
+        },
+        "apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/RunnerTests+SynthesizedGesturePolicy.swift": {
+          "additions": 18,
+          "deletions": 5,
+          "accepted_lines": 18
+        },
+        "packages/apple-runner/src/__tests__/runner-error-classification.test.ts": {
+          "additions": 22,
+          "accepted_lines": 22
+        },
+        "apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/RunnerTests+Snapshot.swift": {
+          "additions": 64,
+          "deletions": 20,
+          "accepted_lines": 64
+        },
+        "apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/UnitTests/RunnerTests+CoordinateTextEntryTests.swift": {
+          "additions": 3,
+          "deletions": 3,
+          "accepted_lines": 3
+        },
+        "packages/apple-runner/src/runner-start-budget.ts": {
+          "additions": 30,
+          "accepted_lines": 30
+        },
+        "apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/RunnerTests+SnapshotExecution.swift": {
+          "additions": 36,
+          "deletions": 7,
+          "accepted_lines": 36
+        },
+        "packages/apple-runner/src/index.ts": {
+          "additions": 2,
+          "accepted_lines": 2
+        },
+        "packages/apple-runner/src/__tests__/index-recovery-wiring.test.ts": {
+          "additions": 6,
+          "deletions": 3,
+          "accepted_lines": 6
+        },
+        "apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/RunnerTests+TypeExecution.swift": {
+          "additions": 6,
+          "deletions": 9,
+          "accepted_lines": 6
+        },
+        "apple/snapshot-presentation/Tests/AlertSurfaceCorpus/README.md": {
+          "additions": 8,
+          "deletions": 10,
+          "accepted_lines": 8
+        },
+        "apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/RunnerTests+TextTyping.swift": {
+          "additions": 39,
+          "deletions": 38,
+          "accepted_lines": 39
+        },
+        "apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/RunnerTests+SynthesizedTextEntry.swift": {
+          "additions": 22,
+          "deletions": 22,
+          "accepted_lines": 22
+        },
+        "apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/UnitTests/RunnerTests+SynthesizedTextEntryTests.swift": {
+          "additions": 37,
+          "deletions": 52,
+          "accepted_lines": 37
+        },
+        "packages/apple-runner/src/runner-lifecycle.ts": {
+          "additions": 15,
+          "accepted_lines": 15
+        },
+        "apple/snapshot-presentation/Tests/AgentDeviceSnapshotPresentationTests/RecordedAlertSurface.swift": {
+          "additions": 20,
+          "deletions": 57,
+          "accepted_lines": 20
+        },
+        "apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/RunnerXCTestEventBridge.m": {
+          "additions": 160,
+          "deletions": 9,
+          "accepted_lines": 160
+        },
+        "apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/RunnerXCTestEventBridge.h": {
+          "additions": 31,
+          "accepted_lines": 31
+        },
+        "apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/RunnerTests+ScrollDragExecution.swift": {
+          "additions": 17,
+          "deletions": 17,
+          "accepted_lines": 17
+        },
+        "packages/platform-apple/src/foldable/runner-panel.ts": {
+          "additions": 79,
+          "accepted_lines": 79
+        },
+        "packages/daemon/src/server/http/daemon-runtime.ts": {
+          "additions": 5,
+          "deletions": 4,
+          "accepted_lines": 5
+        },
+        "apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/UnitTests/RunnerTests+SynthesizedGesturePolicyTests.swift": {
+          "additions": 7,
+          "deletions": 7,
+          "accepted_lines": 7
+        },
+        "apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/RunnerRequestPanel.swift": {
+          "additions": 131,
+          "accepted_lines": 131
+        },
+        "packages/apple-runner/src/runner-command-traits.ts": {
+          "additions": 50,
+          "accepted_lines": 50
+        },
+        "apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/RunnerTests+AXSnapshotFallback.swift": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "scripts/package-apple-runner-source.mjs": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "packages/apple-runner/src/runner-disposal.ts": {
+          "additions": 146,
+          "deletions": 74,
+          "accepted_lines": 146
+        },
+        "apple/snapshot-presentation/Sources/SnapshotPresentationConformance/PrintAlertSurface.swift": {
+          "additions": 50,
+          "accepted_lines": 50
+        },
+        "apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/UnitTests/RunnerTests+SynthesizedInteractionTests.swift": {
+          "additions": 5,
+          "deletions": 5,
+          "accepted_lines": 5
+        },
+        "apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/UnitTests/RunnerTests+AlertObservationTests.swift": {
+          "additions": 56,
+          "deletions": 71,
+          "accepted_lines": 56
+        },
+        "src/commands/schema/cli-help.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "packages/apple-runner/src/__tests__/runner-startup-transport.test.ts": {
+          "additions": 45,
+          "deletions": 9,
+          "accepted_lines": 45
+        },
+        "packages/daemon/src/server/__tests__/request-execution-scope-lease-session-end.test.ts": {
+          "additions": 255,
+          "deletions": 1,
+          "accepted_lines": 255
+        },
+        "contracts/fixtures/dispatch-disclosure.json": {
+          "additions": 6,
+          "accepted_lines": 6
+        },
+        "apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/RunnerTests+Alert.swift": {
+          "additions": 24,
+          "deletions": 16,
+          "accepted_lines": 24
+        },
+        "packages/apple-runner/src/__tests__/runner-disposal.test.ts": {
+          "additions": 11,
+          "deletions": 8,
+          "accepted_lines": 11
+        },
+        "apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/UnitTests/RunnerTests+NavigationTests.swift": {
+          "additions": 23,
+          "deletions": 7,
+          "accepted_lines": 23
+        },
+        "src/platform-runtime-resource-cleanup.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "packages/platform-apple/src/core/runner-client.ts": {
+          "additions": 32,
+          "deletions": 4,
+          "accepted_lines": 32
+        },
+        "apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/UnitTests/RunnerTests+TextInputProbeTests.swift": {
+          "additions": 4,
+          "deletions": 4,
+          "accepted_lines": 4
+        },
+        "packages/daemon/src/sessions/session-lifecycle/internal/session-close.ts": {
+          "additions": 16,
+          "deletions": 14,
+          "accepted_lines": 16
+        },
+        "apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/RunnerTests+SequenceExecution.swift": {
+          "additions": 18,
+          "deletions": 18,
+          "accepted_lines": 18
+        },
+        "packages/daemon/src/sessions/lease-lifecycle.ts": {
+          "additions": 13,
+          "accepted_lines": 13
+        },
+        "apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/RunnerTests+Navigation.swift": {
+          "additions": 28,
+          "deletions": 24,
+          "accepted_lines": 28
+        },
+        "apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/UnitTests/RunnerTests+TextTypingTests.swift": {
+          "additions": 23,
+          "deletions": 23,
+          "accepted_lines": 23
+        },
+        "packages/apple-runner/src/__tests__/runner-exchange-deadline-journal.test.ts": {
+          "additions": 3,
+          "deletions": 2,
+          "accepted_lines": 3
+        },
+        "packages/apple-runner/src/__tests__/index-dispatch-disclosure.test.ts": {
+          "additions": 4,
+          "deletions": 2,
+          "accepted_lines": 4
+        },
+        "packages/contracts/src/app-deployment-runtime.ts": {
+          "additions": 6,
+          "accepted_lines": 6
+        },
+        "apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/RunnerTests+SnapshotCaptureTarget.swift": {
+          "additions": 2,
+          "accepted_lines": 2
+        },
+        "apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/RunnerTests+CommandExecution.swift": {
+          "additions": 80,
+          "deletions": 63,
+          "accepted_lines": 80
+        },
+        "apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/RunnerTests+TextInputProbe.swift": {
+          "additions": 30,
+          "deletions": 18,
+          "accepted_lines": 30
+        },
+        "packages/platform-apple/src/foldable/orientation.ts": {
+          "additions": 60,
+          "deletions": 2,
+          "accepted_lines": 60
+        },
+        "packages/apple-runner/src/runner-provider.ts": {
+          "additions": 2,
+          "accepted_lines": 2
+        },
+        "packages/apple-runner/src/runner-process-launch.ts": {
+          "additions": 43,
+          "deletions": 1,
+          "accepted_lines": 43
+        },
+        "packages/apple-runner/src/runner-launcher-provider.ts": {
+          "additions": 37,
+          "accepted_lines": 37
+        },
+        "packages/apple-runner/src/__tests__/runner-session-lifecycle.test.ts": {
+          "additions": 60,
+          "deletions": 13,
+          "accepted_lines": 60
+        },
+        "packages/apple-runner/src/__tests__/runner-exchange.test.ts": {
+          "additions": 6,
+          "deletions": 3,
+          "accepted_lines": 6
+        },
+        "packages/platform-apple/src/__tests__/interactor-foldable-runner-requests.test.ts": {
+          "additions": 91,
+          "accepted_lines": 91
+        },
+        "packages/apple-runner/src/runner-session.ts": {
+          "additions": 134,
+          "deletions": 101,
+          "accepted_lines": 134
+        },
+        "apple/snapshot-presentation/Tests/AgentDeviceSnapshotPresentationTests/ActionabilityPolicyTests.swift": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "packages/daemon/src/core/session-store.ts": {
+          "additions": 36,
+          "deletions": 2,
+          "accepted_lines": 36
+        },
+        "apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/RunnerAppScreenCapture.swift": {
+          "additions": 33,
+          "deletions": 7,
+          "accepted_lines": 33
+        },
+        "packages/platform-android/src/mechanics.ts": {
+          "additions": 9,
+          "accepted_lines": 9
+        },
+        "apple/snapshot-presentation/Sources/RecordingSupport/RawAlertRecording.swift": {
+          "additions": 75,
+          "accepted_lines": 75
+        },
+        "packages/apple-runner/src/runner-adoption.ts": {
+          "additions": 21,
+          "deletions": 16,
+          "accepted_lines": 21
+        },
+        "packages/daemon/src/sessions/session-lifecycle/internal/session-close-lifecycle-teardown.ts": {
+          "additions": 15,
+          "deletions": 2,
+          "accepted_lines": 15
+        },
+        "packages/apple-runner/src/runner-command-recovery.ts": {
+          "additions": 11,
+          "deletions": 3,
+          "accepted_lines": 11
+        },
+        "apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/UnitTests/RunnerTests+TextEntryLatencyTests.swift": {
+          "additions": 7,
+          "deletions": 7,
+          "accepted_lines": 7
+        },
+        "apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/RunnerTests+Environment.swift": {
+          "additions": 7,
+          "deletions": 1,
+          "accepted_lines": 7
+        },
+        "apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/UnitTests/RunnerTests+AlertTests.swift": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "apple/snapshot-presentation/Package.swift": {
+          "additions": 3,
+          "deletions": 2,
+          "accepted_lines": 3
+        },
+        "apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/UnitTests/RunnerTests+SequenceExecutionTests.swift": {
+          "additions": 9,
+          "deletions": 9,
+          "accepted_lines": 9
+        },
+        "apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/RunnerTests+Models.swift": {
+          "additions": 8,
+          "accepted_lines": 8
+        },
+        "packages/platform-android/src/deployment/runtime.test.ts": {
+          "additions": 141,
+          "accepted_lines": 141
+        },
+        "src/platform-runtime-resource-cleanup-retention.test.ts": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 2
+        },
+        "apple/snapshot-presentation/Sources/SnapshotPresentationConformance/main.swift": {
+          "additions": 18,
+          "deletions": 9,
+          "accepted_lines": 18
+        },
+        "apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/UnitTests/RunnerTests+AlertButtonChoiceTests.swift": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 2
+        },
+        "packages/apple-runner/src/__tests__/runner-startup-transport-service-hub.test.ts": {
+          "additions": 3,
+          "deletions": 2,
+          "accepted_lines": 3
+        },
+        "apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/RunnerTests+TextEntryReadiness.swift": {
+          "additions": 7,
+          "deletions": 7,
+          "accepted_lines": 7
+        },
+        "packages/apple-runner/src/runner-contract.ts": {
+          "additions": 22,
+          "deletions": 3,
+          "accepted_lines": 22
+        },
+        "packages/apple-runner/src/runner-launcher.ts": {
+          "additions": 35,
+          "accepted_lines": 35
+        },
+        "apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/UnitTests/RunnerTests+TextEntryPolicyTests.swift": {
+          "additions": 6,
+          "deletions": 6,
+          "accepted_lines": 6
+        },
+        "apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/RunnerTests+SynthesizedCommitDeadline.swift": {
+          "additions": 7,
+          "deletions": 7,
+          "accepted_lines": 7
+        },
+        "apple/snapshot-presentation/Tests/AgentDeviceSnapshotPresentationTests/FixtureRect.swift": {
+          "additions": 1,
+          "deletions": 28,
+          "accepted_lines": 1
+        },
+        "apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/UnitTests/RunnerTests+TransportTests.swift": {
+          "additions": 10,
+          "accepted_lines": 10
+        },
+        "apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/UnitTests/RunnerTests+AppScreenCaptureTests.swift": {
+          "additions": 19,
+          "accepted_lines": 19
+        },
+        "README.md": {
+          "additions": 6,
+          "accepted_lines": 6
+        },
+        "packages/apple-runner/src/__tests__/runner-command-recovery.test.ts": {
+          "additions": 29,
+          "deletions": 2,
+          "accepted_lines": 29
+        },
+        "packages/apple-runner/src/__tests__/runner-startup-transport-early-exit.test.ts": {
+          "additions": 8,
+          "deletions": 5,
+          "accepted_lines": 8
+        },
+        "apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/RunnerTests+SynthesizedInteraction.swift": {
+          "additions": 38,
+          "deletions": 25,
+          "accepted_lines": 38
+        },
+        "apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/UnitTests/RunnerTests+ListenerPeerTests.swift": {
+          "additions": 9,
+          "accepted_lines": 9
+        },
+        "apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/UnitTests/RunnerTests+TextEntryReadinessTests.swift": {
+          "additions": 3,
+          "deletions": 3,
+          "accepted_lines": 3
+        },
+        "packages/apple-runner/src/runner-command-route.ts": {
+          "additions": 7,
+          "deletions": 1,
+          "accepted_lines": 7
+        },
+        "packages/apple-runner/src/__tests__/runner-lifecycle-readiness-preflight.test.ts": {
+          "additions": 139,
+          "accepted_lines": 139
+        },
+        "apple/snapshot-presentation/Tests/AgentDeviceSnapshotPresentationTests/CoordinateSpaceTests.swift": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "packages/apple-runner/src/runner-startup-transport.ts": {
+          "additions": 39,
+          "deletions": 17,
+          "accepted_lines": 39
+        },
+        "packages/platform-apple/src/foldable/runner-panel.test.ts": {
+          "additions": 321,
+          "accepted_lines": 321
+        },
+        "packages/platform-apple/src/core/display-inventory.ts": {
+          "additions": 18,
+          "accepted_lines": 18
+        },
+        "packages/apple-runner/src/runner-retention.ts": {
+          "additions": 16,
+          "deletions": 3,
+          "accepted_lines": 16
+        },
+        "apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/UnitTests/RunnerTests+LifecycleTests.swift": {
+          "additions": 5,
+          "deletions": 1,
+          "accepted_lines": 5
+        },
+        "packages/daemon/src/server/request-execution-scope.ts": {
+          "additions": 76,
+          "deletions": 16,
+          "accepted_lines": 76
+        },
+        "packages/apple-runner/src/runner-transport.ts": {
+          "additions": 19,
+          "deletions": 3,
+          "accepted_lines": 19
+        },
+        "apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/RunnerListenerPeer.swift": {
+          "additions": 5,
+          "deletions": 2,
+          "accepted_lines": 5
+        },
+        "apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/UnitTests/RunnerTests+TextEntryConfirmationTests.swift": {
+          "additions": 3,
+          "deletions": 3,
+          "accepted_lines": 3
+        },
+        "src/__tests__/cli-help.test.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/RunnerTests+SnapshotCapturePlan.swift": {
+          "additions": 7,
+          "deletions": 3,
+          "accepted_lines": 7
+        },
+        "packages/apple-runner/src/__tests__/runner-adoption.test.ts": {
+          "additions": 5,
+          "deletions": 5,
+          "accepted_lines": 5
+        },
+        "packages/apple-runner/src/runner-artifact.ts": {
+          "additions": 7,
+          "accepted_lines": 7
+        },
+        "apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/RunnerTests+Interaction.swift": {
+          "additions": 80,
+          "deletions": 58,
+          "accepted_lines": 80
+        },
+        "apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/RunnerTests+TvRemote.swift": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 2
+        },
+        "website/docs/docs/client-api.md": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/UnitTests/RunnerTests+XCTestEventBridgeTests.swift": {
+          "additions": 165,
+          "accepted_lines": 165
+        },
+        "packages/daemon/src/sessions/session-lifecycle/internal/session-close-lifecycle-teardown.test.ts": {
+          "additions": 156,
+          "deletions": 8,
+          "accepted_lines": 156
+        },
+        "apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/RunnerTests+GestureExecution.swift": {
+          "additions": 12,
+          "deletions": 8,
+          "accepted_lines": 12
+        },
+        "packages/apple-runner/src/runner-artifact-env.ts": {
+          "additions": 6,
+          "deletions": 6,
+          "accepted_lines": 6
+        },
+        "apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/RunnerTests+CommandDispatch.swift": {
+          "additions": 5,
+          "deletions": 1,
+          "accepted_lines": 5
+        },
+        "packages/daemon/src/core/__tests__/session-store-lifetime.test.ts": {
+          "additions": 19,
+          "accepted_lines": 19
+        },
+        "apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/RunnerTests+TextEntry.swift": {
+          "additions": 41,
+          "deletions": 35,
+          "accepted_lines": 41
+        },
+        "apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/RunnerTests+Lifecycle.swift": {
+          "additions": 14,
+          "deletions": 4,
+          "accepted_lines": 14
+        },
+        "apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/RunnerTests+SnapshotAcquisition.swift": {
+          "additions": 47,
+          "deletions": 36,
+          "accepted_lines": 47
+        },
+        "packages/platform-apple/src/foldable/orientation.test.ts": {
+          "additions": 25,
+          "accepted_lines": 25
+        },
+        "apple/snapshot-presentation/Sources/RecordingSupport/FixtureRect.swift": {
+          "additions": 30,
+          "accepted_lines": 30
+        },
+        "apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/UnitTests/RunnerRequestPanelTests.swift": {
+          "additions": 649,
+          "accepted_lines": 649
+        },
+        "packages/daemon/src/server/http/daemon-runtime-lease-expiry.test.ts": {
+          "additions": 6,
+          "accepted_lines": 6
+        },
+        "apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/RunnerScrollViewportPolicy.swift": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 2
+        },
+        "packages/daemon/src/core/platform-resource-cleanup.ts": {
+          "additions": 2,
+          "deletions": 1,
+          "accepted_lines": 2
+        },
+        "packages/apple-runner/src/runner-launched-session.ts": {
+          "additions": 149,
+          "accepted_lines": 149
+        },
+        "apple/snapshot-presentation/Tests/AgentDeviceSnapshotPresentationTests/PrintAlertSurfaceTests.swift": {
+          "additions": 24,
+          "accepted_lines": 24
+        },
+        "apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/UnitTests/RunnerTests+InteractionTests.swift": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "packages/apple-runner/src/__tests__/runner-session-close-finalization.test.ts": {
+          "additions": 44,
+          "deletions": 2,
+          "accepted_lines": 44
+        },
+        "packages/apple-runner/src/__tests__/fake-runner-server.ts": {
+          "additions": 8,
+          "deletions": 1,
+          "accepted_lines": 8
+        },
+        "packages/platform-android/src/deployment/runtime.ts": {
+          "additions": 40,
+          "deletions": 29,
+          "accepted_lines": 40
+        },
+        "scripts/package-ios-simulator-runner.sh": {
+          "additions": 11,
+          "accepted_lines": 11
+        },
+        "packages/apple-runner/src/__tests__/runner-launcher-provider.test.ts": {
+          "additions": 449,
+          "accepted_lines": 449
+        },
+        "apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/RunnerTests+Transport.swift": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 2
+        },
+        "test/repo-guards/apple-runner-package-source.test.ts": {
+          "additions": 9,
+          "accepted_lines": 9
+        },
+        "apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/RunnerTests.swift": {
+          "additions": 16,
+          "deletions": 5,
+          "accepted_lines": 16
+        }
+      }
+    },
+    "a91815acf57c3f1a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a19b0c-cd22-7dc2-8035-1f375bc96301",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 28,
+      "total_deletions": 1,
+      "accepted_lines": 28,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "docs/assets/blacksmith-ci.png": {
+          "additions": 27,
+          "accepted_lines": 27
+        },
+        "package.json": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        }
+      }
+    }
+  }
+}

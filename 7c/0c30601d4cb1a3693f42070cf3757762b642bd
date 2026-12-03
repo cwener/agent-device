@@ -1,0 +1,112 @@
+packages/apple-runner/src/host.ts
+  a91815acf57c3f1a 97,191
+packages/apple-runner/src/__tests__/runner-tap-journal.test.ts
+  a91815acf57c3f1a 6-10,12,14,264,272-273,565,573-574
+packages/daemon/src/core/composite-resource-admission-ime.test.ts
+  a91815acf57c3f1a 3,7,234,238,241-246,248-252,258-260
+packages/daemon/src/sessions/handlers/rules-run.ts
+  a91815acf57c3f1a 22
+packages/test-kit/src/host-kit-capabilities.ts
+  a91815acf57c3f1a 29-30
+packages/apple-runner/src/runner-tap-journal.ts
+  a91815acf57c3f1a 6
+packages/capture-kit/src/png-diagnostic.ts
+  a91815acf57c3f1a 1-5,38-60
+packages/platform-apple/src/core/ios-app-health.ts
+  a91815acf57c3f1a 119-122,124-130,132-149,151-160
+docs/private-upstream-synchronization.md
+  a91815acf57c3f1a 16-17,64-66
+packages/daemon/src/sessions/handlers/rules-verify.ts
+  a91815acf57c3f1a 32
+packages/daemon/src/sessions/handlers/session-replay-command.ts
+  a91815acf57c3f1a 5-9,247-281
+packages/platform-apple/src/core/runner-host.ts
+  a91815acf57c3f1a 13-17,89
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "7c0c30601d4cb1a3693f42070cf3757762b642bd",
+  "prompts": {
+    "a91815acf57c3f1a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a19b0c-cd22-7dc2-8035-1f375bc96301",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 160,
+      "total_deletions": 288,
+      "accepted_lines": 158,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "packages/daemon/src/sessions/handlers/session-rules-replay.ts": {
+          "deletions": 47
+        },
+        "packages/daemon/src/sessions/handlers/session-replay-command.ts": {
+          "additions": 41,
+          "deletions": 1,
+          "accepted_lines": 41
+        },
+        "packages/apple-runner/src/__tests__/runner-tap-journal.test.ts": {
+          "additions": 14,
+          "deletions": 9,
+          "accepted_lines": 13
+        },
+        "docs/private-upstream-synchronization.md": {
+          "additions": 5,
+          "deletions": 8,
+          "accepted_lines": 5
+        },
+        "packages/platform-apple/src/core/runner-host.ts": {
+          "additions": 7,
+          "deletions": 2,
+          "accepted_lines": 6
+        },
+        "packages/apple-runner/src/host.ts": {
+          "additions": 2,
+          "deletions": 1,
+          "accepted_lines": 2
+        },
+        "packages/apple-runner/src/runner-tap-journal.ts": {
+          "additions": 1,
+          "deletions": 2,
+          "accepted_lines": 1
+        },
+        "packages/capture-kit/src/png-diagnostic.ts": {
+          "additions": 29,
+          "deletions": 1,
+          "accepted_lines": 29
+        },
+        "packages/platform-apple/src/core/ios-app-health.ts": {
+          "additions": 39,
+          "deletions": 53,
+          "accepted_lines": 39
+        },
+        "packages/test-kit/src/host-kit-capabilities.ts": {
+          "additions": 2,
+          "accepted_lines": 2
+        },
+        "packages/daemon/src/sessions/handlers/rules-verify.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "packages/daemon/src/sessions/handlers/rules-run.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "packages/daemon/src/__tests__/support/android-ime-host.fixtures.ts": {
+          "deletions": 80
+        },
+        "packages/daemon/src/core/composite-resource-admission-ime.test.ts": {
+          "additions": 18,
+          "deletions": 82,
+          "accepted_lines": 18
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,163 @@
+test/integration/provider-scenarios/android-device-files.test.ts
+  6092245f714d2570 141-144
+src/daemon/__tests__/device-claim-reconciliation.test.ts
+  6092245f714d2570 66-69
+test/integration/provider-scenarios/ios-alert-settings.test.ts
+  6092245f714d2570 231-234
+src/daemon/__tests__/test-device-runtime-gateway.ts
+  6092245f714d2570 39-42
+src/daemon/handlers/__tests__/network-runtime-harness.ts
+  6092245f714d2570 53-56
+packages/provider-limrun/src/app-log-runtime.ts
+  6092245f714d2570 227-230
+src/platform-runtime-gateway.test.ts
+  6092245f714d2570 272-275
+src/daemon/__tests__/screen-recording-resource-recovery.test.ts
+  6092245f714d2570 52-55
+packages/platform-web/src/runtime.ts
+  6092245f714d2570 96-99
+src/daemon/__tests__/request-runtime-binding-router.test.ts
+  6092245f714d2570 149-152
+src/daemon/__tests__/request-router-record-runtime-lock.test.ts
+  6092245f714d2570 165-168
+src/daemon/__tests__/app-log-resource-recovery.test.ts
+  6092245f714d2570 356-359
+src/daemon/handlers/__tests__/session-capabilities.test.ts
+  6092245f714d2570 252-255
+src/daemon/__tests__/request-runtime-binding.test.ts
+  6092245f714d2570 283-284,317-328,349-352
+src/daemon/handlers/__tests__/session-logs.test.ts
+  6092245f714d2570 416-419
+src/daemon/handlers/__tests__/record-runtime.fixtures.ts
+  6092245f714d2570 196-199
+packages/platform-android/src/runtime.ts
+  6092245f714d2570 16-19,46-49
+packages/platform-apple/src/runtime.ts
+  6092245f714d2570 54-57
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "3962c8a05bca085d3ef08b941c94423b4286f564",
+  "prompts": {
+    "6092245f714d2570": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "240f076e-1229-4a8c-a448-0d1d467471e9",
+        "model": "deepseek-v4-pro"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 152,
+      "total_deletions": 0,
+      "accepted_lines": 1736,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "src/daemon/__tests__/request-router-record-runtime-lock.test.ts": {
+          "additions": 4,
+          "accepted_lines": 4
+        },
+        ".superpowers/sdd/2026-08-19-runtime-probe-backend/review-package-task2.txt": {
+          "accepted_lines": 144
+        },
+        "src/daemon/__tests__/device-claim-reconciliation.test.ts": {
+          "additions": 4,
+          "accepted_lines": 4
+        },
+        ".superpowers/sdd/2026-08-19-runtime-probe-backend/review-package-task1.txt": {
+          "accepted_lines": 383
+        },
+        "packages/platform-apple/src/runtime.ts": {
+          "additions": 4,
+          "accepted_lines": 4
+        },
+        ".superpowers/sdd/2026-08-19-runtime-probe-backend/task-2-report.md": {
+          "accepted_lines": 54
+        },
+        ".superpowers/sdd/2026-08-19-runtime-probe-backend/task-5-report.md": {
+          "additions": 59,
+          "accepted_lines": 59
+        },
+        "src/daemon/handlers/__tests__/session-capabilities.test.ts": {
+          "additions": 4,
+          "accepted_lines": 4
+        },
+        "packages/platform-web/src/runtime.ts": {
+          "additions": 4,
+          "accepted_lines": 4
+        },
+        "src/daemon/handlers/__tests__/record-runtime.fixtures.ts": {
+          "additions": 4,
+          "accepted_lines": 4
+        },
+        ".superpowers/sdd/2026-08-19-runtime-probe-backend/progress.md": {
+          "additions": 3,
+          "accepted_lines": 36
+        },
+        "src/daemon/__tests__/screen-recording-resource-recovery.test.ts": {
+          "additions": 4,
+          "accepted_lines": 4
+        },
+        ".superpowers/sdd/2026-08-19-runtime-probe-backend/task-4-report.md": {
+          "accepted_lines": 33
+        },
+        ".superpowers/sdd/2026-08-19-runtime-probe-backend/review-package-task3.txt": {
+          "accepted_lines": 663
+        },
+        ".superpowers/sdd/2026-08-19-runtime-probe-backend/task-3-report.md": {
+          "accepted_lines": 94
+        },
+        "src/daemon/handlers/__tests__/network-runtime-harness.ts": {
+          "additions": 4,
+          "accepted_lines": 4
+        },
+        "packages/platform-android/src/runtime.ts": {
+          "additions": 8,
+          "accepted_lines": 8
+        },
+        "test/integration/provider-scenarios/android-device-files.test.ts": {
+          "additions": 4,
+          "accepted_lines": 4
+        },
+        "src/platform-runtime-gateway.test.ts": {
+          "additions": 4,
+          "accepted_lines": 4
+        },
+        "test/integration/provider-scenarios/ios-alert-settings.test.ts": {
+          "additions": 4,
+          "accepted_lines": 4
+        },
+        "src/daemon/__tests__/test-device-runtime-gateway.ts": {
+          "additions": 4,
+          "accepted_lines": 4
+        },
+        "src/daemon/handlers/__tests__/session-logs.test.ts": {
+          "additions": 4,
+          "accepted_lines": 4
+        },
+        "src/daemon/__tests__/request-runtime-binding.test.ts": {
+          "additions": 18,
+          "accepted_lines": 18
+        },
+        "src/daemon/__tests__/app-log-resource-recovery.test.ts": {
+          "additions": 4,
+          "accepted_lines": 4
+        },
+        ".superpowers/sdd/2026-08-19-runtime-probe-backend/review-package-task4.txt": {
+          "accepted_lines": 128
+        },
+        "packages/provider-limrun/src/app-log-runtime.ts": {
+          "additions": 4,
+          "accepted_lines": 4
+        },
+        ".superpowers/sdd/2026-08-19-runtime-probe-backend/task-1-report.md": {
+          "accepted_lines": 52
+        },
+        "src/daemon/__tests__/request-runtime-binding-router.test.ts": {
+          "additions": 4,
+          "accepted_lines": 4
+        }
+      }
+    }
+  }
+}

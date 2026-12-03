@@ -1,0 +1,30 @@
+test/integration/command-coverage/private-declarations.ts
+  16eaf8a9c19e6df1 149,184,219,254,289
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "bd5e8089d6d2eb8dd8d4c3560fbfe35d732df3c2",
+  "prompts": {
+    "16eaf8a9c19e6df1": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "b705f6f1-cdbf-4477-9c71-99cab3ccdfec",
+        "model": "unknown"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 5,
+      "total_deletions": 5,
+      "accepted_lines": 5,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "test/integration/command-coverage/private-declarations.ts": {
+          "additions": 5,
+          "deletions": 5,
+          "accepted_lines": 5
+        }
+      }
+    }
+  }
+}

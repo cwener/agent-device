@@ -1,0 +1,43 @@
+test/integration/smoke-android-emulator-coverage.test.ts
+  1bc2f85a1e0b5ca9 51,54
+src/commands/app-capability/index.ts
+  1bc2f85a1e0b5ca9 31-35,41-42,45-51
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "89fb0cac2bc341a08c6280afdec45cc0cd2ed058",
+  "prompts": {
+    "1bc2f85a1e0b5ca9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fdb19-4211-7c00-bbfc-ef4333894260",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "XieHaojie",
+      "messages": [],
+      "total_additions": 16,
+      "total_deletions": 14,
+      "accepted_lines": 345,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "src/daemon/app-capability-loopback-provider.ts": {
+          "accepted_lines": 200
+        },
+        "packages/contracts/src/app-capability.ts": {
+          "accepted_lines": 129
+        },
+        "test/integration/smoke-android-emulator-coverage.test.ts": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 2
+        },
+        "src/commands/app-capability/index.ts": {
+          "additions": 14,
+          "deletions": 12,
+          "accepted_lines": 14
+        }
+      }
+    }
+  }
+}

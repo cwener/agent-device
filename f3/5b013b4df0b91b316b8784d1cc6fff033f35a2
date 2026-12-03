@@ -1,0 +1,45 @@
+src/platforms/android/__tests__/ui-hierarchy-windows.test.ts
+  58abf83591923bde 1-98
+src/platforms/android/ui-hierarchy.ts
+  58abf83591923bde 6
+src/platforms/android/ui-hierarchy-windows.ts
+  58abf83591923bde 1-52
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "f35b013b4df0b91b316b8784d1cc6fff033f35a2",
+  "prompts": {
+    "58abf83591923bde": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a079-71ca-7661-b7bc-822fbb78f28d",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "hzmajianming",
+      "messages": [],
+      "total_additions": 151,
+      "total_deletions": 104,
+      "accepted_lines": 151,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "src/platforms/android/ui-hierarchy.ts": {
+          "additions": 1,
+          "deletions": 41,
+          "accepted_lines": 1
+        },
+        "src/platforms/android/__tests__/ui-hierarchy-windows.test.ts": {
+          "additions": 98,
+          "accepted_lines": 98
+        },
+        "src/platforms/android/ui-hierarchy-windows.ts": {
+          "additions": 52,
+          "accepted_lines": 52
+        },
+        "src/platforms/android/__tests__/ui-hierarchy.test.ts": {
+          "deletions": 63
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,1188 @@
+packages/tv-cdp/src/page-interactor.ts
+  a91815acf57c3f1a 1-291
+apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/RunnerTests+Models.swift
+  a91815acf57c3f1a 459-461
+skills/agent-device/SKILL.md
+  a91815acf57c3f1a 16
+src/commands/schema/cli-help-workflows.ts
+  a91815acf57c3f1a 32,128,130-131,282
+tsconfig.typecheck.json
+  a91815acf57c3f1a 37,48
+scripts/__tests__/simulator-skills-contract.test.ts
+  a91815acf57c3f1a 4,9-119
+docs/adr/0019-request-bound-platform-runtime.md
+  a91815acf57c3f1a 215
+src/cli/commands/connection-plugin-guidance.test.ts
+  a91815acf57c3f1a 31,44,65,83,96
+packages/provider-webos/README.md
+  a91815acf57c3f1a 1-118
+packages/capture-kit/src/recording/__tests__/overlay.test.ts
+  a91815acf57c3f1a 28,325-345,355
+docs/agents/device-verification.md
+  a91815acf57c3f1a 34
+packages/tv-cdp/src/page-log.test.ts
+  a91815acf57c3f1a 1-80
+packages/daemon/src/server/http/response-disconnect-signal.ts
+  a91815acf57c3f1a 1-20
+packages/provider-webos/src/runtime.ts
+  a91815acf57c3f1a 1-45
+packages/tv-cdp/src/tv.ts
+  a91815acf57c3f1a 1-40
+skills/android-emulator/SKILL.md
+  a91815acf57c3f1a 24-25
+sentinel.config.yaml
+  a91815acf57c3f1a 5-7
+apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/UnitTests/RunnerTests+AlertButtonChoiceTests.swift
+  a91815acf57c3f1a 170,195
+examples/sdk/tsconfig.json
+  a91815acf57c3f1a 65,77
+packages/capture-kit/src/snapshot-occlusion.test.ts
+  a91815acf57c3f1a 240-275
+packages/capture-kit/src/recording/overlay.ts
+  a91815acf57c3f1a 120-122
+packages/daemon/src/resources/artifact-tracking.test.ts
+  a91815acf57c3f1a 2,4-6,8,10-18,20-541,587-659
+packages/capture-kit/src/alert-tree-driver.ts
+  a91815acf57c3f1a 117
+apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/UnitTests/RunnerTests+TransportTests.swift
+  a91815acf57c3f1a 859
+docs/adr/0007-remote-device-leases.md
+  a91815acf57c3f1a 7,16,165-178
+packages/command-runtime/src/commands/interaction/runtime/stable-capture.ts
+  a91815acf57c3f1a 70
+packages/daemon/src/resources/artifact-tracking.ts
+  a91815acf57c3f1a 6-7,21,37-53,61,64-66,81-83,108,115-119,136-141,149-151,163-168,173-175,180,184-187,189-214,216-228,230-243,261,301-303,319,331,344,346,350-359,361-369,371,373-381,390,392,394-404,416-417,424,434-445,456,475-476,478-486,488-495,497-500
+packages/capture-kit/src/snapshot-desktop-projection.ts
+  a91815acf57c3f1a 19,23,28,31,49-52,57
+packages/daemon/src/server/http/response-disconnect-signal.test.ts
+  a91815acf57c3f1a 1-59
+packages/provider-webos/src/index.ts
+  a91815acf57c3f1a 1-21
+packages/provision-kit/src/provider-lease-table.test.ts
+  a91815acf57c3f1a 1-658
+packages/proxy/README.md
+  a91815acf57c3f1a 40-41
+scripts/layering/package-boundaries.test.ts
+  a91815acf57c3f1a 586
+src/__tests__/cloud-connect-profile-fields.test.ts
+  a91815acf57c3f1a 16-17
+packages/contracts/src/platform-runtime.test.ts
+  a91815acf57c3f1a 7-8,218-285
+packages/platform-apple/src/__tests__/alert.test.ts
+  a91815acf57c3f1a 10,16,32-40,294-374
+packages/contracts/src/alert-contract.ts
+  a91815acf57c3f1a 35-40
+packages/daemon/src/server/human-control-http.ts
+  a91815acf57c3f1a 2,5,79-82
+packages/remote/src/remote-connection-state.ts
+  a91815acf57c3f1a 287-294,297,304,341-397,399-430
+website/docs/docs/aws-device-farm.md
+  a91815acf57c3f1a 34,56,63
+packages/tv-cdp/src/replies.ts
+  a91815acf57c3f1a 1-56
+packages/daemon/src/execution/handlers/__tests__/snapshot-alert.test.ts
+  a91815acf57c3f1a 105-123
+packages/provider-webos/src/index.test.ts
+  a91815acf57c3f1a 1-28
+packages/provider-webos/src/runtime.test.ts
+  a91815acf57c3f1a 1-129
+src/commands/schema/cli-help.ts
+  a91815acf57c3f1a 28,435,573,582-583,598,606,615,618,620,629,639,654
+website/docs/docs/browserstack.md
+  a91815acf57c3f1a 20,68
+packages/provider-revyl/src/revyl-client.ts
+  a91815acf57c3f1a 24
+src/__tests__/remote-connection.test.ts
+  a91815acf57c3f1a 1985,2149,2151-2152
+packages/provider-revyl/tsconfig.json
+  a91815acf57c3f1a 31-32
+packages/provider-testmu/package.json
+  a91815acf57c3f1a 3
+apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/RunnerTests.swift
+  a91815acf57c3f1a 41-42,49,243,354
+packages/capture-kit/src/recording/swift-cache.ts
+  a91815acf57c3f1a 19-21,136-137,151,171,181,203-204,218,230
+apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/UnitTests/RunnerTests+LaunchConfirmationPromptTests.swift
+  a91815acf57c3f1a 1-192
+packages/provider-revyl/package.json
+  a91815acf57c3f1a 3,28
+packages/command-surface/src/management/app.ts
+  a91815acf57c3f1a 96,212
+packages/provider-revyl/src/revyl-session.ts
+  a91815acf57c3f1a 6-10,20-27,66-67,72,163
+packages/provider-revyl/src/index.test.ts
+  a91815acf57c3f1a 141-143
+packages/provision-kit/src/provider-lease-table.ts
+  a91815acf57c3f1a 1-775
+packages/tv-cdp/src/runtime.ts
+  a91815acf57c3f1a 1-387
+packages/daemon/src/server/http/http-server-remote-output.test.ts
+  a91815acf57c3f1a 691,840,933,950-953
+apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/RunnerSystemPromptStrings.swift
+  a91815acf57c3f1a 1-85
+packages/provider-webos/tsconfig.json
+  a91815acf57c3f1a 1-30
+packages/provision-kit/src/provider-lease-table-interleaving.test.ts
+  a91815acf57c3f1a 1-194
+src/__tests__/cli-leased-session.test.ts
+  a91815acf57c3f1a 1-446
+packages/provider-revyl/src/runtime-instance.ts
+  a91815acf57c3f1a 1,6-7,15,18-20
+src/commands/schema/cli-help-tv.ts
+  a91815acf57c3f1a 1-6
+website/docs/docs/revyl.md
+  a91815acf57c3f1a 28,50,97,100-102,181-183
+src/platform-runtime-screen-recording-finalizer-host.test.ts
+  a91815acf57c3f1a 7-8,13-14,42,58,64,84-101,143-161,164-172
+packages/provider-limrun/src/runtime-instance.test.ts
+  a91815acf57c3f1a 32-48
+packages/capture-kit/src/snapshot/snapshot-presentation/android/settings-home.fixture.json
+  a91815acf57c3f1a 1-754
+packages/platform-apple/src/launch-confirmation.ts
+  a91815acf57c3f1a 185-190,192
+apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/RunnerTests+CommandExecution.swift
+  a91815acf57c3f1a 620-623,630-638
+packages/provider-webos/test/package-smoke.mjs
+  a91815acf57c3f1a 1-2
+packages/tv-cdp/src/bundle.ts
+  a91815acf57c3f1a 1-20
+packages/daemon/src/server/request-diagnostics-http.ts
+  a91815acf57c3f1a 164
+packages/provider-limrun/src/runtime-instance.ts
+  a91815acf57c3f1a 1,4-7,19-24
+packages/provider-webos/src/keys.ts
+  a91815acf57c3f1a 1-6
+packages/provider-webos/package.json
+  a91815acf57c3f1a 1-49
+packages/provider-revyl/README.md
+  a91815acf57c3f1a 11
+packages/provider-revyl/src/revyl-backend.fixtures.ts
+  a91815acf57c3f1a 124-131
+packages/capture-kit/src/recording/video.ts
+  a91815acf57c3f1a 3,38-49,51-55,88-99,106-116,119,121-123,125,138-143,147-192,194-202,219-222,226,230-232,234-235
+packages/proxy/package.json
+  a91815acf57c3f1a 3
+src/cli/commands/connection-runtime.ts
+  a91815acf57c3f1a 9,195-197,199-206,213,231,236,240
+packages/capture-kit/src/recording/swift-cache.test.ts
+  a91815acf57c3f1a 6,174-227
+src/__tests__/cloud-connect-profile.test.ts
+  a91815acf57c3f1a 149,155,323,618,648,681,734-738,753-754
+website/docs/docs/limrun.md
+  a91815acf57c3f1a 14,36,62,99
+examples/test-app/pnpm-workspace.yaml
+  a91815acf57c3f1a 15,26-36
+apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/UnitTests/RunnerTests+AlertTests.swift
+  a91815acf57c3f1a 10-12,14-26,38-43,54,65,79,95
+packages/apple-runner/src/runner-contract.ts
+  a91815acf57c3f1a 12,345
+packages/daemon/src/server/http/http-server.ts
+  a91815acf57c3f1a 8,457-458,461,485-488,496
+packages/tv-cdp/src/replies.test.ts
+  a91815acf57c3f1a 1-41
+src/cli/remote-config-flags.ts
+  a91815acf57c3f1a 29,31,40-41
+src/cli.ts
+  a91815acf57c3f1a 52,377-382,392,772
+test/integration/smoke-provider-cli-disconnect.test.ts
+  a91815acf57c3f1a 10,13,15-16,76-91,110,112-122,124-126,133,135-143,154-161
+packages/capture-kit/src/snapshot-occlusion.ts
+  a91815acf57c3f1a 155,167-173,176,178,180-184
+packages/tv-cdp/package.json
+  a91815acf57c3f1a 1-30
+test/wire-compat/ledger.json
+  a91815acf57c3f1a 74,80,87,260-261,300-301,500-501
+packages/tv-cdp/src/keys.ts
+  a91815acf57c3f1a 1-38
+website/astro.config.mjs
+  a91815acf57c3f1a 117
+website/docs/docs/testmu.md
+  a91815acf57c3f1a 34,95,128
+website/docs/docs/webos.md
+  a91815acf57c3f1a 1-108
+skills/dogfood/SKILL.md
+  a91815acf57c3f1a 16-17
+packages/tv-cdp/src/cdp.ts
+  a91815acf57c3f1a 1-122
+packages/provision-kit/package.json
+  a91815acf57c3f1a 41-44
+src/cli/commands/connection.ts
+  a91815acf57c3f1a 7-8,77-81,305-312,314,316,320-333,468-472
+packages/capture-kit/src/recording/__tests__/overlay-script-paths.test.ts
+  a91815acf57c3f1a 15
+src/cli/resolve-cli-options.ts
+  a91815acf57c3f1a 17,23,31,37-42
+packages/capture-kit/src/recording/video.test.ts
+  a91815acf57c3f1a 6,12,14-15,74-218
+packages/apple-runner/src/__tests__/index-busy-resend.test.ts
+  a91815acf57c3f1a 244-266
+packages/capture-kit/src/snapshot/snapshot-presentation/android/predicates.ts
+  a91815acf57c3f1a 10-15
+src/commands/provider-plugin-catalog.ts
+  a91815acf57c3f1a 10,19,21-24
+apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/UnitTests/RunnerTests+BlockingSystemModalResolutionTests.swift
+  a91815acf57c3f1a 18-37
+packages/provider-testmu/README.md
+  a91815acf57c3f1a 11
+website/docs/docs/plugins.md
+  a91815acf57c3f1a 5
+website/docs/docs/device-clouds.md
+  a91815acf57c3f1a 34-39
+packages/provider-webos/src/provider.ts
+  a91815acf57c3f1a 1-8
+packages/tv-cdp/src/runtime.test.ts
+  a91815acf57c3f1a 1-518
+apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/RunnerAlertLabelVocabulary.swift
+  a91815acf57c3f1a 40,42-70,72-75
+packages/apple-runner/src/__tests__/index-dispatch-disclosure.test.ts
+  a91815acf57c3f1a 175
+packages/daemon/src/server/__tests__/request-diagnostics-http.test.ts
+  a91815acf57c3f1a 3,97-124
+src/__tests__/lease-provider-profile-fields.test.ts
+  a91815acf57c3f1a 90-99,101
+apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/RunnerTests+SnapshotAcquisition.swift
+  a91815acf57c3f1a 528-529
+contracts/fixtures/ios-focus-witness.json
+  a91815acf57c3f1a 1-27
+scripts/layering/model.ts
+  a91815acf57c3f1a 129-130
+packages/tv-cdp/src/app-log-descriptor.ts
+  a91815acf57c3f1a 1-35
+.fallowrc.json
+  a91815acf57c3f1a 14-15,103-106
+packages/tv-cdp/src/keys.test.ts
+  a91815acf57c3f1a 1-12
+packages/tv-cdp/src/connection.ts
+  a91815acf57c3f1a 1-40
+scripts/check-provider-plugin.mjs
+  a91815acf57c3f1a 3,27-29,89,119-136,138,140
+package.json
+  a91815acf57c3f1a 350,390-391
+apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/RunnerAXSnapshotBridge.m
+  a91815acf57c3f1a 363-364,757-759
+contracts/fixtures/dispatch-disclosure.json
+  a91815acf57c3f1a 227-231
+packages/provider-webos/src/ares.ts
+  a91815acf57c3f1a 1-152
+apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/UnitTests/RunnerTests+FocusWitnessConformanceTests.swift
+  a91815acf57c3f1a 1-74
+packages/capture-kit/src/snapshot/snapshot-presentation/android/helper.test.ts
+  a91815acf57c3f1a 1-99
+packages/tv-cdp/src/app-log-descriptor.test.ts
+  a91815acf57c3f1a 1-33
+apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/UnitTests/RunnerTests+AlertDispatchTests.swift
+  a91815acf57c3f1a 20,37-38,40-59,77
+packages/contracts/src/platform-runtime.ts
+  a91815acf57c3f1a 1,80-148
+packages/platform-apple/src/alert.ts
+  a91815acf57c3f1a 6,26-32,99,106-110,114-115,120-122,145,177-187
+packages/provider-revyl/src/runtime.test.ts
+  a91815acf57c3f1a 23-33,205-218,222-223,227-228,232,235-236,238,410-435,448,455-456
+packages/provider-revyl/src/runtime.ts
+  a91815acf57c3f1a 26,35-40,47-49,101-102,112,117,129,134,153,173-180,182-186,190-191,197-201,207,213-283,287-299,301-302
+packages/tv-cdp/src/snapshot.ts
+  a91815acf57c3f1a 1-131
+packages/tv-cdp/tsconfig.json
+  a91815acf57c3f1a 1-20
+src/__tests__/cli-config-limrun.test.ts
+  a91815acf57c3f1a 36-43,131
+src/__tests__/cloud-connect-testmu.test.ts
+  a91815acf57c3f1a 340-350
+pnpm-workspace.yaml
+  a91815acf57c3f1a 19-22,24
+packages/platform-apple/src/launch-confirmation.fixtures.ts
+  a91815acf57c3f1a 5-9
+website/docs/docs/remote-proxy.md
+  a91815acf57c3f1a 32,36,45-46,55,90-97
+skills/ios-simulator/SKILL.md
+  a91815acf57c3f1a 24-25
+apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/RunnerTests+Alert.swift
+  a91815acf57c3f1a 14-20,28-30,36-49,53,60-72,77,94,166-167,171-173,178-185,284,287,289
+packages/daemon/src/server/downloadable-artifact-http.ts
+  a91815acf57c3f1a 2-5,10,14,87,99-118,120-149,151
+packages/daemon/src/server/downloadable-artifact-http.test.ts
+  a91815acf57c3f1a 1-581
+packages/tv-cdp/src/page-log.ts
+  a91815acf57c3f1a 1-76
+website/docs/docs/commands.md
+  a91815acf57c3f1a 112-113,327,446,450-451,1124,1127,1170
+packages/platform-apple/src/launch-confirmation-runner.test.ts
+  a91815acf57c3f1a 14
+packages/provider-webos/tsdown.config.ts
+  a91815acf57c3f1a 1-4
+apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/UnitTests/RunnerTests+AlertObservationTests.swift
+  a91815acf57c3f1a 275,299,313
+packages/provider-webos/src/ares.test.ts
+  a91815acf57c3f1a 1-222
+src/__tests__/cli-run-transport.test.ts
+  a91815acf57c3f1a 72
+packages/provider-testmu/test/package-smoke.mjs
+  a91815acf57c3f1a 1
+src/platform-runtime-screen-recording-finalizer-host.ts
+  a91815acf57c3f1a 36,38-40,45
+packages/kernel/src/snapshot.ts
+  a91815acf57c3f1a 590
+apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/RunnerLaunchConfirmationPrompt.swift
+  a91815acf57c3f1a 1-86
+packages/tv-cdp/src/index.ts
+  a91815acf57c3f1a 1-12
+packages/daemon/src/server/http-errors.ts
+  a91815acf57c3f1a 53-54,56,59-61
+packages/capture-kit/src/snapshot/snapshot-presentation/android/structural-noise.ts
+  a91815acf57c3f1a 116,118-126
+packages/platform-apple/src/launch-confirmation.test.ts
+  a91815acf57c3f1a 76-78,80-81,84-85,147,584,586
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "06c4075471d4c8ff336368feca96e455f15c8a65",
+  "prompts": {
+    "a91815acf57c3f1a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a19b0c-cd22-7dc2-8035-1f375bc96301",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 9791,
+      "total_deletions": 961,
+      "accepted_lines": 13581,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "packages/proxy/package.json": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "packages/provider-revyl/src/runtime.ts": {
+          "additions": 128,
+          "deletions": 322,
+          "accepted_lines": 128
+        },
+        "packages/contracts/src/platform-runtime.ts": {
+          "additions": 72,
+          "accepted_lines": 72
+        },
+        "packages/daemon/src/resources/artifact-tracking.test.ts": {
+          "additions": 610,
+          "deletions": 2,
+          "accepted_lines": 610
+        },
+        "packages/tv-cdp/src/app-log-descriptor.test.ts": {
+          "additions": 33,
+          "accepted_lines": 33
+        },
+        "packages/provider-webos/src/ares.test.ts": {
+          "additions": 222,
+          "accepted_lines": 222
+        },
+        "packages/provider-revyl/src/runtime.test.ts": {
+          "additions": 66,
+          "deletions": 20,
+          "accepted_lines": 66
+        },
+        "packages/capture-kit/src/recording/swift-cache.test.ts": {
+          "additions": 57,
+          "accepted_lines": 57
+        },
+        "packages/daemon/src/server/request-diagnostics-http.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "packages/capture-kit/src/recording/swift-cache.ts": {
+          "additions": 12,
+          "deletions": 1,
+          "accepted_lines": 12
+        },
+        "packages/tv-cdp/src/app-log-descriptor.ts": {
+          "additions": 35,
+          "accepted_lines": 35
+        },
+        "packages/daemon/src/server/http/http-server-remote-output.test.ts": {
+          "additions": 7,
+          "deletions": 5,
+          "accepted_lines": 7
+        },
+        "packages/apple-runner/src/runner-contract.ts": {
+          "additions": 2,
+          "accepted_lines": 2
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/rules-run-fallback.acceptance.test.ts": {
+          "accepted_lines": 208
+        },
+        "packages/capture-kit/src/snapshot/snapshot-presentation/android/predicates.ts": {
+          "additions": 6,
+          "deletions": 1,
+          "accepted_lines": 6
+        },
+        "src/cli/commands/connection-plugin-guidance.test.ts": {
+          "additions": 5,
+          "deletions": 5,
+          "accepted_lines": 5
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/session-runtime-command-ios.fixtures.ts": {
+          "accepted_lines": 228
+        },
+        "src/__tests__/platform-runtime-recording-recovery.fixtures.ts": {
+          "accepted_lines": 181
+        },
+        "packages/platform-apple/src/alert.ts": {
+          "additions": 33,
+          "deletions": 14,
+          "accepted_lines": 33
+        },
+        "src/__tests__/cloud-connect-testmu.test.ts": {
+          "additions": 11,
+          "deletions": 1,
+          "accepted_lines": 11
+        },
+        "packages/tv-cdp/src/replies.test.ts": {
+          "additions": 41,
+          "accepted_lines": 41
+        },
+        "packages/provider-limrun/src/runtime-instance.test.ts": {
+          "additions": 17,
+          "accepted_lines": 17
+        },
+        "src/__tests__/cli-leased-session.test.ts": {
+          "additions": 446,
+          "accepted_lines": 446
+        },
+        "packages/platform-apple/src/launch-confirmation.ts": {
+          "additions": 7,
+          "deletions": 18,
+          "accepted_lines": 7
+        },
+        "apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/UnitTests/RunnerTests+BlockingSystemModalResolutionTests.swift": {
+          "additions": 20,
+          "accepted_lines": 20
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/rules-verify-errors.acceptance.test.ts": {
+          "accepted_lines": 256
+        },
+        "contracts/fixtures/ios-focus-witness.json": {
+          "additions": 27,
+          "accepted_lines": 27
+        },
+        "packages/provider-revyl/src/index.test.ts": {
+          "additions": 3,
+          "deletions": 2,
+          "accepted_lines": 3
+        },
+        "src/__tests__/cli-run-transport.test.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "packages/test-kit/src/lumen-ide-fixture.ts": {
+          "accepted_lines": 151
+        },
+        "scripts/layering/model.ts": {
+          "additions": 2,
+          "accepted_lines": 2
+        },
+        "packages/provider-webos/src/index.ts": {
+          "additions": 21,
+          "accepted_lines": 21
+        },
+        "src/__tests__/cli-config-limrun.test.ts": {
+          "additions": 9,
+          "deletions": 6,
+          "accepted_lines": 9
+        },
+        "packages/provider-webos/tsdown.config.ts": {
+          "additions": 4,
+          "accepted_lines": 4
+        },
+        "apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/UnitTests/RunnerTests+AlertDispatchTests.swift": {
+          "additions": 25,
+          "deletions": 2,
+          "accepted_lines": 25
+        },
+        "website/docs/docs/remote-proxy.md": {
+          "additions": 14,
+          "deletions": 2,
+          "accepted_lines": 14
+        },
+        "website/docs/docs/testmu.md": {
+          "additions": 3,
+          "accepted_lines": 3
+        },
+        "packages/daemon/src/execution/interaction/__tests__/index-readonly-ref-fallback-wait.test.ts": {
+          "accepted_lines": 148
+        },
+        "website/docs/docs/aws-device-farm.md": {
+          "additions": 3,
+          "deletions": 1,
+          "accepted_lines": 3
+        },
+        "packages/daemon/src/server/downloadable-artifact-http.ts": {
+          "additions": 58,
+          "deletions": 40,
+          "accepted_lines": 58
+        },
+        "src/cli/commands/connection.ts": {
+          "additions": 36,
+          "deletions": 14,
+          "accepted_lines": 36
+        },
+        "src/__tests__/cloud-connect-profile.test.ts": {
+          "additions": 13,
+          "deletions": 8,
+          "accepted_lines": 13
+        },
+        "packages/capture-kit/src/snapshot/snapshot-presentation/android/helper.test.ts": {
+          "additions": 99,
+          "accepted_lines": 99
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/session-runtime-command-ios-handle.test.ts": {
+          "accepted_lines": 183
+        },
+        "packages/capture-kit/src/recording/video.ts": {
+          "additions": 117,
+          "deletions": 25,
+          "accepted_lines": 117
+        },
+        "src/commands/provider-plugin-catalog.ts": {
+          "additions": 6,
+          "deletions": 4,
+          "accepted_lines": 6
+        },
+        "packages/provision-kit/src/provider-lease-table-interleaving.test.ts": {
+          "additions": 194,
+          "accepted_lines": 194
+        },
+        "apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/RunnerLaunchConfirmationPrompt.swift": {
+          "additions": 86,
+          "accepted_lines": 86
+        },
+        "packages/daemon/src/server/http/response-disconnect-signal.test.ts": {
+          "additions": 59,
+          "accepted_lines": 59
+        },
+        "src/platform-runtime-screen-recording-finalizer-host.ts": {
+          "additions": 5,
+          "deletions": 4,
+          "accepted_lines": 5
+        },
+        "skills/agent-device/SKILL.md": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/rules-verify.fixtures.ts": {
+          "accepted_lines": 351
+        },
+        "packages/daemon/src/execution/interaction/__tests__/index-readonly-ref-fallback.test.ts": {
+          "accepted_lines": 117
+        },
+        "packages/tv-cdp/package.json": {
+          "additions": 30,
+          "accepted_lines": 30
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/rules-verify-migration.acceptance.test.ts": {
+          "accepted_lines": 164
+        },
+        "packages/capture-kit/src/recording/__tests__/overlay-script-paths.test.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "packages/capture-kit/src/snapshot-occlusion.test.ts": {
+          "additions": 36,
+          "accepted_lines": 36
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/rules-verify-draft-track.acceptance.test.ts": {
+          "accepted_lines": 109
+        },
+        "packages/provider-testmu/package.json": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "pnpm-workspace.yaml": {
+          "additions": 5,
+          "deletions": 1,
+          "accepted_lines": 5
+        },
+        "packages/provider-limrun/src/runtime-instance.ts": {
+          "additions": 11,
+          "deletions": 20,
+          "accepted_lines": 11
+        },
+        "packages/tv-cdp/src/connection.ts": {
+          "additions": 40,
+          "accepted_lines": 40
+        },
+        "packages/platform-apple/src/launch-confirmation.test.ts": {
+          "additions": 10,
+          "deletions": 9,
+          "accepted_lines": 10
+        },
+        "src/__tests__/remote-connection.test.ts": {
+          "additions": 4,
+          "deletions": 9,
+          "accepted_lines": 4
+        },
+        "src/cli/remote-config-flags.ts": {
+          "additions": 4,
+          "deletions": 4,
+          "accepted_lines": 4
+        },
+        "packages/tv-cdp/src/page-interactor.ts": {
+          "additions": 291,
+          "accepted_lines": 291
+        },
+        "apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/RunnerTests+Models.swift": {
+          "additions": 3,
+          "accepted_lines": 3
+        },
+        "packages/tv-cdp/src/page-log.ts": {
+          "additions": 76,
+          "accepted_lines": 76
+        },
+        "packages/provider-webos/README.md": {
+          "additions": 118,
+          "accepted_lines": 118
+        },
+        "src/commands/schema/cli-help.ts": {
+          "additions": 13,
+          "deletions": 7,
+          "accepted_lines": 13
+        },
+        "packages/remote/src/remote-connection-state.ts": {
+          "additions": 102,
+          "deletions": 17,
+          "accepted_lines": 102
+        },
+        "packages/tv-cdp/src/runtime.ts": {
+          "additions": 387,
+          "accepted_lines": 387
+        },
+        "packages/provider-revyl/README.md": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/UnitTests/RunnerTests+TransportTests.swift": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/session-runtime-command-ios-host.test.ts": {
+          "accepted_lines": 94
+        },
+        "website/docs/docs/webos.md": {
+          "additions": 108,
+          "accepted_lines": 108
+        },
+        ".fallowrc.json": {
+          "additions": 6,
+          "accepted_lines": 6
+        },
+        "packages/tv-cdp/src/bundle.ts": {
+          "additions": 20,
+          "accepted_lines": 20
+        },
+        "packages/daemon/src/server/human-control-http.ts": {
+          "additions": 6,
+          "deletions": 21,
+          "accepted_lines": 6
+        },
+        "packages/tv-cdp/src/page-log.test.ts": {
+          "additions": 80,
+          "accepted_lines": 80
+        },
+        "packages/platform-apple/src/launch-confirmation.fixtures.ts": {
+          "additions": 5,
+          "deletions": 1,
+          "accepted_lines": 5
+        },
+        "apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/UnitTests/RunnerTests+AlertObservationTests.swift": {
+          "additions": 3,
+          "deletions": 3,
+          "accepted_lines": 3
+        },
+        "packages/provider-revyl/src/revyl-client.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "src/__tests__/platform-runtime-recording-publication-recovery.test.ts": {
+          "accepted_lines": 52
+        },
+        "packages/apple-runner/src/__tests__/index-dispatch-disclosure.test.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "packages/tv-cdp/src/replies.ts": {
+          "additions": 56,
+          "accepted_lines": 56
+        },
+        "packages/daemon/src/execution/handlers/__tests__/snapshot-alert.test.ts": {
+          "additions": 19,
+          "accepted_lines": 19
+        },
+        "apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/RunnerAlertLabelVocabulary.swift": {
+          "additions": 34,
+          "deletions": 43,
+          "accepted_lines": 34
+        },
+        "skills/android-emulator/SKILL.md": {
+          "additions": 2,
+          "accepted_lines": 2
+        },
+        "packages/capture-kit/src/recording/video.test.ts": {
+          "additions": 151,
+          "deletions": 2,
+          "accepted_lines": 151
+        },
+        "docs/agents/device-verification.md": {
+          "additions": 1,
+          "deletions": 2,
+          "accepted_lines": 1
+        },
+        "apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/UnitTests/RunnerTests+AlertTests.swift": {
+          "additions": 27,
+          "deletions": 14,
+          "accepted_lines": 27
+        },
+        "website/docs/docs/revyl.md": {
+          "additions": 9,
+          "deletions": 1,
+          "accepted_lines": 9
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/rules-verify.acceptance.test.ts": {
+          "accepted_lines": 175
+        },
+        "packages/proxy/README.md": {
+          "additions": 2,
+          "deletions": 1,
+          "accepted_lines": 2
+        },
+        "src/platform-runtime-screen-recording-finalizer-host.test.ts": {
+          "additions": 55,
+          "deletions": 7,
+          "accepted_lines": 55
+        },
+        "packages/daemon/src/execution/interaction/__tests__/index-find-default-action.test.ts": {
+          "accepted_lines": 94
+        },
+        "packages/provider-revyl/package.json": {
+          "additions": 2,
+          "deletions": 1,
+          "accepted_lines": 2
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/session-runtime-command-ios-cleanup.test.ts": {
+          "accepted_lines": 174
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/rules-run-draft.acceptance.test.ts": {
+          "accepted_lines": 95
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/rules-run-errors.acceptance.test.ts": {
+          "accepted_lines": 126
+        },
+        "packages/daemon/src/server/http/http-server.ts": {
+          "additions": 9,
+          "deletions": 8,
+          "accepted_lines": 9
+        },
+        "packages/provider-webos/test/package-smoke.mjs": {
+          "additions": 2,
+          "accepted_lines": 2
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/rules-verify-show.acceptance.test.ts": {
+          "accepted_lines": 126
+        },
+        "packages/capture-kit/src/snapshot/snapshot-presentation/android/structural-noise.ts": {
+          "additions": 10,
+          "accepted_lines": 10
+        },
+        "packages/command-surface/src/management/app.ts": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 2
+        },
+        "packages/daemon/src/server/__tests__/request-diagnostics-http.test.ts": {
+          "additions": 32,
+          "deletions": 1,
+          "accepted_lines": 32
+        },
+        "docs/adr/0007-remote-device-leases.md": {
+          "additions": 17,
+          "deletions": 1,
+          "accepted_lines": 17
+        },
+        "apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/RunnerSystemPromptStrings.swift": {
+          "additions": 85,
+          "accepted_lines": 85
+        },
+        "src/__tests__/lease-provider-profile-fields.test.ts": {
+          "additions": 11,
+          "deletions": 8,
+          "accepted_lines": 11
+        },
+        "packages/provider-testmu/test/package-smoke.mjs": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "packages/provider-revyl/src/revyl-session.ts": {
+          "additions": 17,
+          "deletions": 52,
+          "accepted_lines": 17
+        },
+        "packages/daemon/src/server/http/response-disconnect-signal.ts": {
+          "additions": 20,
+          "accepted_lines": 20
+        },
+        "packages/capture-kit/src/recording/__tests__/overlay.test.ts": {
+          "additions": 23,
+          "deletions": 1,
+          "accepted_lines": 23
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/session-runtime-command-ios-assets.test.ts": {
+          "accepted_lines": 113
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/rules-run.fixtures.ts": {
+          "accepted_lines": 180
+        },
+        "skills/ios-simulator/SKILL.md": {
+          "additions": 2,
+          "accepted_lines": 2
+        },
+        "website/docs/docs/commands.md": {
+          "additions": 9,
+          "deletions": 5,
+          "accepted_lines": 9
+        },
+        "src/cli/commands/connection-runtime.ts": {
+          "additions": 16,
+          "deletions": 5,
+          "accepted_lines": 16
+        },
+        "packages/tv-cdp/src/index.ts": {
+          "additions": 12,
+          "accepted_lines": 12
+        },
+        "packages/daemon/src/resources/artifact-tracking.ts": {
+          "additions": 204,
+          "deletions": 57,
+          "accepted_lines": 204
+        },
+        "packages/kernel/src/snapshot.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "packages/platform-apple/src/launch-confirmation-runner.test.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "src/commands/schema/cli-help-tv.ts": {
+          "additions": 6,
+          "accepted_lines": 6
+        },
+        "packages/capture-kit/src/alert-tree-driver.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "website/astro.config.mjs": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "packages/provider-webos/src/index.test.ts": {
+          "additions": 28,
+          "accepted_lines": 28
+        },
+        "apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/UnitTests/RunnerTests+AlertButtonChoiceTests.swift": {
+          "additions": 2,
+          "deletions": 6,
+          "accepted_lines": 2
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/session-runtime-command-engineering.test.ts": {
+          "accepted_lines": 137
+        },
+        "packages/tv-cdp/src/keys.test.ts": {
+          "additions": 12,
+          "accepted_lines": 12
+        },
+        "src/cli.ts": {
+          "additions": 9,
+          "deletions": 9,
+          "accepted_lines": 9
+        },
+        "packages/provider-webos/src/runtime.ts": {
+          "additions": 45,
+          "accepted_lines": 45
+        },
+        "src/cli/resolve-cli-options.ts": {
+          "additions": 9,
+          "deletions": 4,
+          "accepted_lines": 9
+        },
+        "packages/tv-cdp/src/tv.ts": {
+          "additions": 40,
+          "accepted_lines": 40
+        },
+        "packages/provider-testmu/README.md": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "website/docs/docs/device-clouds.md": {
+          "additions": 6,
+          "deletions": 3,
+          "accepted_lines": 6
+        },
+        "packages/tv-cdp/src/cdp.ts": {
+          "additions": 122,
+          "accepted_lines": 122
+        },
+        "website/docs/docs/limrun.md": {
+          "additions": 4,
+          "accepted_lines": 4
+        },
+        "packages/capture-kit/src/snapshot-desktop-projection.ts": {
+          "additions": 9,
+          "deletions": 6,
+          "accepted_lines": 9
+        },
+        "apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/RunnerTests+SnapshotAcquisition.swift": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 2
+        },
+        "apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/RunnerTests+CommandExecution.swift": {
+          "additions": 13,
+          "deletions": 2,
+          "accepted_lines": 13
+        },
+        "packages/provider-webos/src/ares.ts": {
+          "additions": 152,
+          "accepted_lines": 152
+        },
+        "packages/daemon/src/execution/__tests__/selector-match-errors-acceptance.test.ts": {
+          "accepted_lines": 70
+        },
+        "packages/tv-cdp/src/runtime.test.ts": {
+          "additions": 518,
+          "accepted_lines": 518
+        },
+        "packages/daemon/src/server/downloadable-artifact-http.test.ts": {
+          "additions": 581,
+          "accepted_lines": 581
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/rules-run.acceptance.test.ts": {
+          "accepted_lines": 120
+        },
+        "packages/command-runtime/src/commands/interaction/runtime/stable-capture.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "packages/provider-revyl/src/runtime-instance.ts": {
+          "additions": 7,
+          "deletions": 21,
+          "accepted_lines": 7
+        },
+        "packages/provider-revyl/tsconfig.json": {
+          "additions": 3,
+          "accepted_lines": 3
+        },
+        "packages/provider-webos/package.json": {
+          "additions": 50,
+          "deletions": 1,
+          "accepted_lines": 49
+        },
+        "packages/provision-kit/src/provider-lease-table.ts": {
+          "additions": 775,
+          "accepted_lines": 775
+        },
+        "scripts/__tests__/simulator-skills-contract.test.ts": {
+          "additions": 113,
+          "deletions": 1,
+          "accepted_lines": 113
+        },
+        "docs/adr/0019-request-bound-platform-runtime.md": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "examples/sdk/tsconfig.json": {
+          "additions": 2,
+          "accepted_lines": 2
+        },
+        "packages/contracts/src/platform-runtime.test.ts": {
+          "additions": 71,
+          "accepted_lines": 71
+        },
+        "packages/provision-kit/src/provider-lease-table.test.ts": {
+          "additions": 658,
+          "accepted_lines": 658
+        },
+        "packages/capture-kit/src/snapshot/snapshot-presentation/android/settings-home.fixture.json": {
+          "additions": 754,
+          "accepted_lines": 754
+        },
+        "skills/dogfood/SKILL.md": {
+          "additions": 2,
+          "accepted_lines": 2
+        },
+        "test/integration/smoke-provider-cli-disconnect.test.ts": {
+          "additions": 53,
+          "deletions": 13,
+          "accepted_lines": 53
+        },
+        "packages/tv-cdp/src/snapshot.ts": {
+          "additions": 131,
+          "accepted_lines": 131
+        },
+        "packages/provider-webos/tsconfig.json": {
+          "additions": 30,
+          "accepted_lines": 30
+        },
+        "website/docs/docs/browserstack.md": {
+          "additions": 2,
+          "accepted_lines": 2
+        },
+        "apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/UnitTests/RunnerTests+FocusWitnessConformanceTests.swift": {
+          "additions": 74,
+          "accepted_lines": 74
+        },
+        "packages/provider-webos/src/keys.ts": {
+          "additions": 6,
+          "accepted_lines": 6
+        },
+        "apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/RunnerTests+Alert.swift": {
+          "additions": 58,
+          "deletions": 21,
+          "accepted_lines": 58
+        },
+        "tsconfig.typecheck.json": {
+          "additions": 2,
+          "accepted_lines": 2
+        },
+        "apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/UnitTests/RunnerTests+LaunchConfirmationPromptTests.swift": {
+          "additions": 192,
+          "accepted_lines": 192
+        },
+        "scripts/layering/package-boundaries.test.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "packages/provider-revyl/src/revyl-backend.fixtures.ts": {
+          "additions": 8,
+          "accepted_lines": 8
+        },
+        "src/commands/schema/cli-help-workflows.ts": {
+          "additions": 5,
+          "deletions": 4,
+          "accepted_lines": 5
+        },
+        "src/__tests__/cloud-connect-profile-fields.test.ts": {
+          "additions": 2,
+          "accepted_lines": 2
+        },
+        "examples/test-app/pnpm-workspace.yaml": {
+          "additions": 12,
+          "deletions": 1,
+          "accepted_lines": 12
+        },
+        "packages/capture-kit/src/recording/overlay.ts": {
+          "additions": 3,
+          "deletions": 7,
+          "accepted_lines": 3
+        },
+        "test/wire-compat/ledger.json": {
+          "additions": 9,
+          "deletions": 9,
+          "accepted_lines": 9
+        },
+        "packages/tv-cdp/src/keys.ts": {
+          "additions": 38,
+          "accepted_lines": 38
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/rules-run-router.acceptance.test.ts": {
+          "accepted_lines": 108
+        },
+        "packages/tv-cdp/tsconfig.json": {
+          "additions": 20,
+          "accepted_lines": 20
+        },
+        "packages/apple-runner/src/__tests__/index-busy-resend.test.ts": {
+          "additions": 23,
+          "accepted_lines": 23
+        },
+        "packages/provider-webos/src/provider.ts": {
+          "additions": 8,
+          "accepted_lines": 8
+        },
+        "scripts/check-provider-plugin.mjs": {
+          "additions": 25,
+          "deletions": 24,
+          "accepted_lines": 25
+        },
+        "packages/platform-apple/src/__tests__/alert.test.ts": {
+          "additions": 93,
+          "deletions": 1,
+          "accepted_lines": 93
+        },
+        "sentinel.config.yaml": {
+          "additions": 3,
+          "accepted_lines": 3
+        },
+        "apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/RunnerTests.swift": {
+          "additions": 5,
+          "deletions": 1,
+          "accepted_lines": 5
+        },
+        "packages/daemon/src/server/http-errors.ts": {
+          "additions": 6,
+          "deletions": 5,
+          "accepted_lines": 6
+        },
+        "package.json": {
+          "additions": 3,
+          "deletions": 1,
+          "accepted_lines": 3
+        },
+        "packages/provider-webos/src/runtime.test.ts": {
+          "additions": 129,
+          "accepted_lines": 129
+        },
+        "packages/daemon/src/execution/interaction/__tests__/readonly-ref-runtime.fixtures.ts": {
+          "accepted_lines": 31
+        },
+        "contracts/fixtures/dispatch-disclosure.json": {
+          "additions": 6,
+          "accepted_lines": 6
+        },
+        "packages/contracts/src/alert-contract.ts": {
+          "additions": 7,
+          "accepted_lines": 7
+        },
+        "website/docs/docs/plugins.md": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "packages/provision-kit/package.json": {
+          "additions": 4,
+          "accepted_lines": 4
+        },
+        "packages/capture-kit/src/snapshot-occlusion.ts": {
+          "additions": 15,
+          "deletions": 5,
+          "accepted_lines": 15
+        },
+        "apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/RunnerAXSnapshotBridge.m": {
+          "additions": 5,
+          "deletions": 1,
+          "accepted_lines": 5
+        }
+      }
+    }
+  }
+}

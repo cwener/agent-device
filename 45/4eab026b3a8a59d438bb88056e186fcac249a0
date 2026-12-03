@@ -1,0 +1,37 @@
+docs/device-workflow-skills.md
+  e119aaa570513328 22,35,43,80,83-84
+scripts/__tests__/help-conformance-bench.test.ts
+  e119aaa570513328 529,535,543
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "454eab026b3a8a59d438bb88056e186fcac249a0",
+  "prompts": {
+    "e119aaa570513328": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a16882-0e66-7050-b958-56add0fcf4c4",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 9,
+      "total_deletions": 7,
+      "accepted_lines": 9,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "docs/device-workflow-skills.md": {
+          "additions": 6,
+          "deletions": 4,
+          "accepted_lines": 6
+        },
+        "scripts/__tests__/help-conformance-bench.test.ts": {
+          "additions": 3,
+          "deletions": 3,
+          "accepted_lines": 3
+        }
+      }
+    }
+  }
+}

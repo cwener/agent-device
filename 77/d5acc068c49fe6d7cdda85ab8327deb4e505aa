@@ -1,0 +1,30 @@
+test/integration/smoke-android-emulator-coverage.test.ts
+  24fdf143cfc21c0c 50,54
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "77d5acc068c49fe6d7cdda85ab8327deb4e505aa",
+  "prompts": {
+    "24fdf143cfc21c0c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0179c-68a5-7391-befa-d8dc4bb600d8",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "XieHaojie",
+      "messages": [],
+      "total_additions": 2,
+      "total_deletions": 2,
+      "accepted_lines": 2,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "test/integration/smoke-android-emulator-coverage.test.ts": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 2
+        }
+      }
+    }
+  }
+}

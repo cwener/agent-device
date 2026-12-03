@@ -1,0 +1,56 @@
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.10",
+  "base_commit_sha": "acd197aaed8d5dea199574e113a1a3b7da8e727e",
+  "prompts": {
+    "23d759fa5f12e169": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ba76-da80-7a00-b8b3-a2d316eca08d",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 0,
+      "total_deletions": 0,
+      "accepted_lines": 22,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "resources/workflows/e2e/official-example/README.md": {
+          "accepted_lines": 1
+        },
+        "scripts/lib/official-mobile-consumer.ts": {
+          "accepted_lines": 17
+        },
+        "resources/workflows/e2e/official-example/e2e.config.ts.template": {
+          "accepted_lines": 1
+        },
+        "skills/agent-device/SKILL.md": {
+          "accepted_lines": 2
+        },
+        "resources/workflows/e2e/official-example/smoke.e2e.ts.template": {
+          "accepted_lines": 1
+        }
+      }
+    },
+    "261f75da75ac59e2": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ff8884d3-37f5-4245-b374-a4d537cb6233",
+        "model": "unknown"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 0,
+      "total_deletions": 0,
+      "accepted_lines": 1,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "resources/workflows/e2e/official-example/README.md": {
+          "accepted_lines": 1
+        }
+      }
+    }
+  }
+}

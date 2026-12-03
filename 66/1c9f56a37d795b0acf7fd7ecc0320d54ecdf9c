@@ -1,0 +1,30 @@
+src/platforms/apple/core/runner/runner-tap-journal.ts
+  2b3d4aff45474204 71-110,175
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "661c9f56a37d795b0acf7fd7ecc0320d54ecdf9c",
+  "prompts": {
+    "2b3d4aff45474204": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a17c5a-4b90-7fe0-abd9-ac91fb224b67",
+        "model": "gpt-6.1-terra"
+      },
+      "human_author": "hzmajianming",
+      "messages": [],
+      "total_additions": 41,
+      "total_deletions": 36,
+      "accepted_lines": 41,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "src/platforms/apple/core/runner/runner-tap-journal.ts": {
+          "additions": 41,
+          "deletions": 36,
+          "accepted_lines": 41
+        }
+      }
+    }
+  }
+}

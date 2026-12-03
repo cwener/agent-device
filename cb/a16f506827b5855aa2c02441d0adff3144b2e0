@@ -1,0 +1,33 @@
+.fallowrc.json
+  e27dd55d99578f02 8-10,59-76
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.10",
+  "base_commit_sha": "cba16f506827b5855aa2c02441d0adff3144b2e0",
+  "prompts": {
+    "e27dd55d99578f02": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18bbb-39cb-72a0-8ba4-a585abfe8e5c",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 26,
+      "total_deletions": 4,
+      "accepted_lines": 581,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        ".fallowrc.json": {
+          "additions": 26,
+          "deletions": 4,
+          "accepted_lines": 22
+        },
+        "skills/cloudmusic-ab-check/tests/android-probe.test.mjs": {
+          "accepted_lines": 559
+        }
+      }
+    }
+  }
+}

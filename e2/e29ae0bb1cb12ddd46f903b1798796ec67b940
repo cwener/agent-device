@@ -1,0 +1,125 @@
+packages/kernel/src/keyed-lock.test.ts
+  0bc6f6803acb76d5 419-430,435-436,438,440,447,452-453
+packages/daemon/src/server/request-router.ts
+  0bc6f6803acb76d5 77-79,212,214,249
+packages/daemon/src/server/request-execution-deadline.ts
+  0bc6f6803acb76d5 1-41
+packages/host-kit/src/internal/request-cancel.test.ts
+  0bc6f6803acb76d5 811-814,818,838
+packages/daemon/src/server/__tests__/request-router-lock-policy.test.ts
+  0bc6f6803acb76d5 654-657,659,702,706
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.10",
+  "base_commit_sha": "e2e29ae0bb1cb12ddd46f903b1798796ec67b940",
+  "prompts": {
+    "0bc6f6803acb76d5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2173f-6f10-78d0-9425-1f47cfa36b6b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 79,
+      "total_deletions": 57,
+      "accepted_lines": 250,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "packages/daemon/src/server/request-execution-deadline.ts": {
+          "additions": 41,
+          "accepted_lines": 41
+        },
+        "packages/host-kit/src/internal/request-cancel.test.ts": {
+          "additions": 6,
+          "deletions": 3,
+          "accepted_lines": 6
+        },
+        "packages/kernel/src/keyed-lock.test.ts": {
+          "additions": 19,
+          "deletions": 10,
+          "accepted_lines": 19
+        },
+        "packages/daemon/src/server/request-router.ts": {
+          "additions": 6,
+          "deletions": 40,
+          "accepted_lines": 6
+        },
+        "packages/daemon/src/server/__tests__/request-router-lock-policy.test.ts": {
+          "additions": 7,
+          "deletions": 4,
+          "accepted_lines": 7
+        }
+      }
+    },
+    "a91815acf57c3f1a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a19b0c-cd22-7dc2-8035-1f375bc96301",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": null,
+      "messages": [],
+      "total_additions": 0,
+      "total_deletions": 0,
+      "accepted_lines": 1,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "src/daemon/handlers/__tests__/review-scoped-lumen-evidence.test.ts": {
+          "accepted_lines": 29
+        }
+      }
+    },
+    "cf79813cd21d99e4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f2bc-03d3-7e81-8ea4-f0d11e84032c",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 8,
+      "total_deletions": 8,
+      "accepted_lines": 7,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "packages/provider-tizen/package.json": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "package.json": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "packages/provider-testmu/package.json": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "packages/provider-webos/package.json": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "server.json": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 2
+        },
+        "packages/proxy/package.json": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "packages/provider-revyl/package.json": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        }
+      }
+    }
+  }
+}

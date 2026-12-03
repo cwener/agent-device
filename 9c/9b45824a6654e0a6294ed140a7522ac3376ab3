@@ -1,0 +1,69 @@
+packages/capture-kit/src/probe/hermes-cdp/cdp-client.ts
+  79025d1583458dd5 33-43,72-85
+packages/capture-kit/src/probe/hermes-cdp/runtime.ts
+  79025d1583458dd5 149-158,165,167-168,171,173-176,194,202-216,224,235,254,284,334,401,408,413-421,423-426
+packages/capture-kit/src/probe/hermes-cdp/hermes-cdp-connection.ts
+  79025d1583458dd5 1,231-242,244-255,263,268-271,391-403,410,417,438,443-448,452
+packages/capture-kit/src/probe/hermes-cdp/runtime.test.ts
+  79025d1583458dd5 763-824,1063-1066,1074-1077,1088-1091,1097-1100,1106-1108
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "9c9b45824a6654e0a6294ed140a7522ac3376ab3",
+  "prompts": {
+    "6092245f714d2570": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "240f076e-1229-4a8c-a448-0d1d467471e9",
+        "model": "deepseek-v4-pro"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 0,
+      "total_deletions": 0,
+      "accepted_lines": 1,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "src/commands/probe/index.ts": {
+          "accepted_lines": 1
+        }
+      }
+    },
+    "79025d1583458dd5": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "1b00dcfc-b39f-4977-8f0c-0ecd61673cbb",
+        "model": "glm-5.3"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 213,
+      "total_deletions": 58,
+      "accepted_lines": 213,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "packages/capture-kit/src/probe/hermes-cdp/runtime.test.ts": {
+          "additions": 81,
+          "deletions": 9,
+          "accepted_lines": 81
+        },
+        "packages/capture-kit/src/probe/hermes-cdp/hermes-cdp-connection.ts": {
+          "additions": 53,
+          "deletions": 15,
+          "accepted_lines": 53
+        },
+        "packages/capture-kit/src/probe/hermes-cdp/runtime.ts": {
+          "additions": 54,
+          "deletions": 33,
+          "accepted_lines": 54
+        },
+        "packages/capture-kit/src/probe/hermes-cdp/cdp-client.ts": {
+          "additions": 25,
+          "deletions": 1,
+          "accepted_lines": 25
+        }
+      }
+    }
+  }
+}

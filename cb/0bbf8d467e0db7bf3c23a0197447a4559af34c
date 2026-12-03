@@ -1,0 +1,29 @@
+scripts/layering/contracts-exports.snapshot.json
+  54b1871e320ff552 113
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "cb0bbf8d467e0db7bf3c23a0197447a4559af34c",
+  "prompts": {
+    "54b1871e320ff552": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1b0dc-d8fd-7fb3-ad81-9cbd24534c0f",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "jiangbinyao",
+      "messages": [],
+      "total_additions": 1,
+      "total_deletions": 0,
+      "accepted_lines": 1,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "scripts/layering/contracts-exports.snapshot.json": {
+          "additions": 1,
+          "accepted_lines": 1
+        }
+      }
+    }
+  }
+}

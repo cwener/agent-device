@@ -1,0 +1,122 @@
+docs/rules-repo-template/README.md
+  69e1e2cff9d11443 1-132
+docs/rules-repo-template/scripts/check.mjs
+  69e1e2cff9d11443 1-308
+.autopilot/knowledge/patterns.md
+  69e1e2cff9d11443 57-58
+docs/rules-repo-template/rules/android.system/permission-dialog/manifest.json
+  69e1e2cff9d11443 1-31
+src/__tests__/rules-repo-template.acceptance.test.ts
+  69e1e2cff9d11443 1-272
+.autopilot/project/tasks/008-rules-repo-template.handoff.md
+  69e1e2cff9d11443 1-15
+docs/rules-repo-template/.github/workflows/ci.yml
+  69e1e2cff9d11443 1-43
+docs/rules-repo-template/CONTRIBUTING.md
+  69e1e2cff9d11443 1-120
+src/__tests__/rules-repo-template.test.ts
+  69e1e2cff9d11443 1-336
+docs/rules-repo-template/rules/android.system/permission-dialog/main.android.ad
+  69e1e2cff9d11443 1-9
+docs/rules-repo-template/rules/generic.navigation/back-to-root/main.ad
+  69e1e2cff9d11443 1-7
+docs/rules-repo-template/rules/android.settings/toggle-wifi/manifest.json
+  69e1e2cff9d11443 1-30
+docs/rules-repo-template/rules/android.settings/toggle-wifi/main.android.ad
+  69e1e2cff9d11443 1-14
+.autopilot/project/dag.yaml
+  69e1e2cff9d11443 35
+docs/rules-repo-template/rules/generic.navigation/back-to-root/manifest.json
+  69e1e2cff9d11443 1-31
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "d2e405b042a8757139ea8982d293d6596701729d",
+  "prompts": {
+    "69e1e2cff9d11443": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "965d4882-8a01-4cf1-980b-b1c74667ba3f",
+        "model": "glm-5.3"
+      },
+      "human_author": "赵桂雄",
+      "messages": [],
+      "total_additions": 1418,
+      "total_deletions": 68,
+      "accepted_lines": 1352,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        ".autopilot/project/tasks/008-rules-repo-template.handoff.md": {
+          "additions": 15,
+          "accepted_lines": 15
+        },
+        ".autopilot/project/dag.yaml": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "src/__tests__/rules-repo-template.acceptance.test.ts": {
+          "additions": 272,
+          "accepted_lines": 272
+        },
+        "docs/rules-repo-template/rules/android.settings/toggle-wifi/manifest.json": {
+          "additions": 61,
+          "deletions": 31,
+          "accepted_lines": 30
+        },
+        "docs/rules-repo-template/rules/android.settings/toggle-wifi/main.android.ad": {
+          "additions": 14,
+          "accepted_lines": 14
+        },
+        "docs/rules-repo-template/rules/generic.navigation/back-to-root/main.ad": {
+          "additions": 7,
+          "accepted_lines": 7
+        },
+        "docs/rules-repo-template/.github/workflows/ci.yml": {
+          "additions": 43,
+          "accepted_lines": 43
+        },
+        "docs/rules-repo-template/rules/android.system/permission-dialog/main.android.ad": {
+          "additions": 9,
+          "accepted_lines": 9
+        },
+        "docs/rules-repo-template/CONTRIBUTING.md": {
+          "additions": 120,
+          "accepted_lines": 120
+        },
+        "src/__tests__/rules-repo-template.test.ts": {
+          "additions": 346,
+          "deletions": 10,
+          "accepted_lines": 336
+        },
+        "docs/rules-repo-template/rules/android.system/permission-dialog/manifest.json": {
+          "additions": 43,
+          "deletions": 12,
+          "accepted_lines": 31
+        },
+        "docs/rules-repo-template/README.md": {
+          "additions": 132,
+          "accepted_lines": 132
+        },
+        "src/core/rules/resolver.ts": {
+          "accepted_lines": 1
+        },
+        ".autopilot/knowledge/patterns.md": {
+          "additions": 2,
+          "accepted_lines": 2
+        },
+        "docs/rules-repo-template/rules/generic.navigation/back-to-root/manifest.json": {
+          "additions": 43,
+          "deletions": 12,
+          "accepted_lines": 31
+        },
+        "docs/rules-repo-template/scripts/check.mjs": {
+          "additions": 310,
+          "deletions": 2,
+          "accepted_lines": 308
+        }
+      }
+    }
+  }
+}

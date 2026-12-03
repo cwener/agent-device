@@ -1,0 +1,77 @@
+packages/contracts/src/probe-runtime.ts
+  6092245f714d2570 1-22
+packages/contracts/src/probe-runtime-cutover.ts
+  6092245f714d2570 1-28
+packages/contracts/src/probe-runtime-plan.test.ts
+  6092245f714d2570 1-77
+packages/contracts/src/probe-runtime-plan.ts
+  6092245f714d2570 1-56
+packages/contracts/src/probe.ts
+  6092245f714d2570 1-25
+packages/contracts/src/facades/platform.ts
+  6092245f714d2570 197-220
+packages/contracts/src/probe-runtime-cutover.test.ts
+  6092245f714d2570 1-41
+packages/contracts/src/platform-runtime-operations.ts
+  6092245f714d2570 6,17-18
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "0c5b14c2e41e37a72e0303faa72a1e6a2b1e69d6",
+  "prompts": {
+    "6092245f714d2570": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "240f076e-1229-4a8c-a448-0d1d467471e9",
+        "model": "deepseek-v4-pro"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 281,
+      "total_deletions": 2,
+      "accepted_lines": 280,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "packages/contracts/src/probe-runtime-cutover.ts": {
+          "additions": 28,
+          "accepted_lines": 28
+        },
+        "packages/contracts/src/probe.ts": {
+          "additions": 25,
+          "accepted_lines": 25
+        },
+        "packages/contracts/src/probe-runtime-plan.ts": {
+          "additions": 56,
+          "accepted_lines": 56
+        },
+        "packages/contracts/src/facades/platform.ts": {
+          "additions": 24,
+          "accepted_lines": 24
+        },
+        "packages/contracts/src/probe-runtime-plan.test.ts": {
+          "additions": 77,
+          "accepted_lines": 77
+        },
+        "packages/contracts/src/probe-runtime-cutover.test.ts": {
+          "additions": 41,
+          "accepted_lines": 41
+        },
+        ".superpowers/sdd/2026-08-19-runtime-probe-backend/progress.md": {
+          "additions": 4,
+          "accepted_lines": 4
+        },
+        "packages/contracts/src/platform-runtime-operations.ts": {
+          "additions": 3,
+          "deletions": 1,
+          "accepted_lines": 3
+        },
+        "packages/contracts/src/probe-runtime.ts": {
+          "additions": 23,
+          "deletions": 1,
+          "accepted_lines": 22
+        }
+      }
+    }
+  }
+}

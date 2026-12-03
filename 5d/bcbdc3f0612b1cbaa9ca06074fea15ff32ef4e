@@ -1,0 +1,119 @@
+scripts/check-affected/checks.ts
+  5c26bcb22c80674b 66
+package.json
+  5c26bcb22c80674b 169
+  21f1d02a88223bd1 230
+scripts/check-affected/model.ts
+  5c26bcb22c80674b 47
+.github/workflows/ci.yml
+  5c26bcb22c80674b 221-224
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "5dbcbdc3f0612b1cbaa9ca06074fea15ff32ef4e",
+  "prompts": {
+    "1f3bccf80a109944": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "59b11de4-b1b3-4c96-8489-73d551782778",
+        "model": "unknown"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 0,
+      "total_deletions": 0,
+      "accepted_lines": 244,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "scripts/integration-progress-model.ts": {
+          "accepted_lines": 46
+        },
+        "test/integration/provider-scenarios/rules-run.test.ts": {
+          "accepted_lines": 198
+        }
+      }
+    },
+    "21f1d02a88223bd1": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "4209bf29-de83-4634-889f-f8df63bdfac4",
+        "model": "unknown"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 0,
+      "total_deletions": 0,
+      "accepted_lines": 1,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "package.json": {
+          "accepted_lines": 1
+        }
+      }
+    },
+    "5c26bcb22c80674b": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "7ae34bf9-aebf-4252-9cc7-9e2e7f3eda6e",
+        "model": "unknown"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 0,
+      "total_deletions": 0,
+      "accepted_lines": 8,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        ".github/workflows/ci.yml": {
+          "accepted_lines": 4
+        },
+        "scripts/check-affected/model.ts": {
+          "accepted_lines": 1
+        },
+        "package.json": {
+          "accepted_lines": 2
+        },
+        "scripts/check-affected/checks.ts": {
+          "accepted_lines": 1
+        }
+      }
+    },
+    "a91815acf57c3f1a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a19b0c-cd22-7dc2-8035-1f375bc96301",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 0,
+      "total_deletions": 0,
+      "accepted_lines": 5,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "test/integration/provider-scenarios/rules-run.test.ts": {
+          "accepted_lines": 5
+        }
+      }
+    },
+    "b8e4a48c359d4ff9": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "bb1fbd98-a718-45c8-b665-e02a09d695af",
+        "model": "unknown"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 0,
+      "total_deletions": 0,
+      "accepted_lines": 81,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "test/integration/provider-scenarios/rules-run.test.ts": {
+          "accepted_lines": 81
+        }
+      }
+    }
+  }
+}

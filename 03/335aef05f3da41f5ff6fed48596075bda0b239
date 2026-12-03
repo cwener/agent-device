@@ -1,0 +1,107 @@
+src/platform-runtime-lumen-app-handle.ts
+  413196369904dcef 16,64-71
+src/platform-runtime-lumen-frida-diagnosis.ts
+  413196369904dcef 1-97
+src/cli/workflows/android-probes.ts
+  413196369904dcef 4-5
+src/commands/runtime/output.ts
+  413196369904dcef 25
+src/platform-runtime-lumen-frida-diagnosis.test.ts
+  413196369904dcef 1-187
+src/lumen-catalog.ts
+  413196369904dcef 149-151
+docs/lumen-frida-reliability-review.md
+  413196369904dcef 1-43
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "03335aef05f3da41f5ff6fed48596075bda0b239",
+  "prompts": {
+    "413196369904dcef": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a15318-bc0e-7ac1-a3ee-b1931349cd55",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 424,
+      "total_deletions": 90,
+      "accepted_lines": 345,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "server.json": {
+          "accepted_lines": 2
+        },
+        "src/commands/runtime/output.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "docs/lumen-frida-reliability-review.md": {
+          "additions": 43,
+          "accepted_lines": 43
+        },
+        "src/platform-runtime-lumen-app-handle.ts": {
+          "additions": 9,
+          "deletions": 4,
+          "accepted_lines": 9
+        },
+        "src/platform-runtime-lumen-frida-diagnosis.ts": {
+          "additions": 122,
+          "deletions": 25,
+          "accepted_lines": 97
+        },
+        "package.json": {
+          "accepted_lines": 1
+        },
+        "src/lumen-catalog.ts": {
+          "additions": 3,
+          "deletions": 1,
+          "accepted_lines": 3
+        },
+        "src/platform-runtime-lumen-frida-diagnosis.test.ts": {
+          "additions": 244,
+          "deletions": 57,
+          "accepted_lines": 187
+        },
+        "src/cli/workflows/android-probes.ts": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 2
+        }
+      }
+    },
+    "75fe95d1c46f586b": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "612ba583-789d-4e73-afd6-285b28bd625d",
+        "model": "deepseek-flash"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 0,
+      "total_deletions": 0,
+      "accepted_lines": 173,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "work/sol-raven/libra-raven-docs-review.json": {
+          "accepted_lines": 26
+        },
+        "work/sol-raven/20261016-160220-81012302/prompt.txt": {
+          "accepted_lines": 39
+        },
+        "work/sol-raven/20261016-160220-81012302/stdout.json": {
+          "accepted_lines": 60
+        },
+        "work/sol-raven/20261016-160220-81012302/result.json": {
+          "accepted_lines": 22
+        },
+        "work/sol-raven/20261016-160220-81012302/task.json": {
+          "accepted_lines": 26
+        }
+      }
+    }
+  }
+}

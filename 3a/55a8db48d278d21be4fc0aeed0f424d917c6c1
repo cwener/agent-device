@@ -1,0 +1,30 @@
+server.json
+  87785d6ad5725ca6 10,15
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "3a55a8db48d278d21be4fc0aeed0f424d917c6c1",
+  "prompts": {
+    "87785d6ad5725ca6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "d21abb61-7fbf-4172-9513-f6d2da196e64",
+        "model": "glm-5.2"
+      },
+      "human_author": "赵桂雄",
+      "messages": [],
+      "total_additions": 2,
+      "total_deletions": 2,
+      "accepted_lines": 2,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "server.json": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 2
+        }
+      }
+    }
+  }
+}

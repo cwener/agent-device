@@ -1,0 +1,93 @@
+upstream-source.json
+  3563a6dce4c09099 3-4
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.10",
+  "base_commit_sha": "1947c76ec8c4277462aeb2e74c08b06023d8f99d",
+  "prompts": {
+    "3563a6dce4c09099": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21be3-f0a6-75d3-aab9-6ee50b2a385a",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 2,
+      "total_deletions": 2,
+      "accepted_lines": 6788,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "packages/host-swift/swift/recording-frames.swift": {
+          "accepted_lines": 203
+        },
+        "upstream-source.json": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 2
+        },
+        "packages/host-kit/src/internal/script-destination-ancestry.test.ts": {
+          "accepted_lines": 880
+        },
+        "packages/host-kit/src/internal/script-destination-host.fixtures.ts": {
+          "accepted_lines": 87
+        },
+        "packages/gestures/src/gesture-plan-pointers.test.ts": {
+          "accepted_lines": 377
+        },
+        "packages/gestures/src/gesture-plan.fixtures.ts": {
+          "accepted_lines": 194
+        },
+        "packages/gestures/src/gesture-normalization.test.ts": {
+          "accepted_lines": 387
+        },
+        "packages/gestures/src/gesture-payload-reader.test.ts": {
+          "accepted_lines": 284
+        },
+        "packages/host-swift/src/swift-cache.test.ts": {
+          "accepted_lines": 389
+        },
+        "packages/gestures/src/gesture-plan.ts": {
+          "accepted_lines": 800
+        },
+        "packages/host-kit/src/internal/script-destination-parent.test.ts": {
+          "accepted_lines": 314
+        },
+        "packages/gestures/src/gesture-normalization.ts": {
+          "accepted_lines": 579
+        },
+        "packages/host-kit/src/internal/atomic-publish-durable.test.ts": {
+          "accepted_lines": 123
+        },
+        "packages/host-swift/src/__tests__/swift-cache-recording-scripts.test.ts": {
+          "accepted_lines": 366
+        },
+        "packages/host-swift/swift/recording-overlay.swift": {
+          "accepted_lines": 770
+        },
+        "packages/gestures/src/gesture-plan-back-swipe.test.ts": {
+          "accepted_lines": 38
+        },
+        "packages/apple-runner/src/apple-runner-request.ts": {
+          "accepted_lines": 18
+        },
+        "packages/host-kit/src/internal/script-destination-decisions.test.ts": {
+          "accepted_lines": 173
+        },
+        "packages/gestures/src/gesture-plan.test.ts": {
+          "accepted_lines": 252
+        },
+        "packages/host-kit/src/internal/atomic-publish.test.ts": {
+          "accepted_lines": 177
+        },
+        "packages/host-swift/swift/RecordingExportSupport.swift": {
+          "accepted_lines": 115
+        },
+        "packages/gestures/src/gesture-plan-viewport.test.ts": {
+          "accepted_lines": 260
+        }
+      }
+    }
+  }
+}

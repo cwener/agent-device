@@ -1,0 +1,124 @@
+apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/RunnerTests+CommandJournal.swift
+  1fee97a270b7c6e1 22-28,78,86,92,167-191
+src/platforms/apple/core/__tests__/runner-client.test.ts
+  1fee97a270b7c6e1 804-808,810-828
+apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/RunnerTests+Transport.swift
+  1fee97a270b7c6e1 111-114
+src/platforms/apple/core/runner/runner-command-recovery.ts
+  1fee97a270b7c6e1 291,300,302-304,368
+src/platforms/apple/core/runner/runner-tap-journal.ts
+  1fee97a270b7c6e1 1-299
+src/platforms/apple/core/runner/runner-contract.ts
+  1fee97a270b7c6e1 68,148-152,185-193,263-268
+src/platforms/apple/core/__tests__/runner-tap-journal.test.ts
+  1fee97a270b7c6e1 1-228,230-236,238-240,242-595
+src/platforms/apple/core/__tests__/runner-command-retry.test.ts
+  1fee97a270b7c6e1 796-797
+apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/RunnerTests+Models.swift
+  1fee97a270b7c6e1 116,254,298,341
+src/platforms/apple/core/runner/runner-lifecycle.ts
+  1fee97a270b7c6e1 30,286-342,344-376,388
+src/platforms/apple/core/runner/runner-session.ts
+  1fee97a270b7c6e1 730-735,900-904,911,916,933-935,937,944-953
+src/platforms/apple/core/__tests__/runner-command-recovery.test.ts
+  1fee97a270b7c6e1 8-10,12,107-114,118-133
+apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/RunnerTests+CommandExecution.swift
+  1fee97a270b7c6e1 930-932,943-946
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "a76c20512e38691895e252c6011a939a38b8879f",
+  "prompts": {
+    "1fee97a270b7c6e1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1863f-b46d-74d0-9236-042d032c13c3",
+        "model": "gpt-6.1-terra"
+      },
+      "human_author": "hzmajianming",
+      "messages": [],
+      "total_additions": 1464,
+      "total_deletions": 310,
+      "accepted_lines": 1149,
+      "overriden_lines": 12,
+      "per_file_stats": {
+        "src/platforms/apple/core/__tests__/runner-client.test.ts": {
+          "additions": 22,
+          "accepted_lines": 27,
+          "overriden_lines": 1
+        },
+        "apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/RunnerTests+Models.swift": {
+          "additions": 4,
+          "accepted_lines": 4
+        },
+        "src/platforms/apple/core/__tests__/runner-command-recovery.test.ts": {
+          "additions": 20,
+          "deletions": 1,
+          "accepted_lines": 28,
+          "overriden_lines": 4
+        },
+        "src/daemon/handlers/__tests__/interaction-receipt-privacy.test.ts": {
+          "additions": 55,
+          "deletions": 6
+        },
+        "src/platforms/apple/core/runner/runner-contract.ts": {
+          "additions": 24,
+          "deletions": 3,
+          "accepted_lines": 22
+        },
+        "src/daemon/handlers/interaction-touch-response.ts": {
+          "additions": 8,
+          "deletions": 2,
+          "overriden_lines": 2
+        },
+        "src/platforms/apple/core/runner/runner-command-recovery.ts": {
+          "additions": 7,
+          "deletions": 3,
+          "accepted_lines": 6
+        },
+        "src/platforms/apple/core/runner/runner-tap-journal.ts": {
+          "additions": 413,
+          "deletions": 114,
+          "accepted_lines": 299
+        },
+        "apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/RunnerTests+CommandExecution.swift": {
+          "additions": 9,
+          "accepted_lines": 9
+        },
+        "apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/RunnerTests+Transport.swift": {
+          "additions": 4,
+          "accepted_lines": 4
+        },
+        "src/platforms/apple/core/__tests__/runner-command-retry.test.ts": {
+          "additions": 2,
+          "deletions": 1,
+          "accepted_lines": 2
+        },
+        "apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/RunnerTests+CommandJournal.swift": {
+          "additions": 44,
+          "deletions": 10,
+          "accepted_lines": 35
+        },
+        "src/platforms/apple/core/runner/runner-lifecycle.ts": {
+          "additions": 92,
+          "deletions": 9,
+          "accepted_lines": 92,
+          "overriden_lines": 1
+        },
+        "src/platforms/apple/core/__tests__/runner-tap-journal.test.ts": {
+          "additions": 736,
+          "deletions": 158,
+          "accepted_lines": 592,
+          "overriden_lines": 3
+        },
+        "src/platforms/apple/core/runner/runner-session.ts": {
+          "additions": 24,
+          "deletions": 3,
+          "accepted_lines": 29,
+          "overriden_lines": 1
+        }
+      }
+    }
+  }
+}

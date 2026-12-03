@@ -1,0 +1,81 @@
+packages/host-kit/src/internal/request-cancel.test.ts
+  0bc6f6803acb76d5 13,766-845
+docs/lumen-frida-reliability-review.md
+  0bc6f6803acb76d5 76-81
+packages/daemon/src/server/request-router.ts
+  0bc6f6803acb76d5 79,81,83-87,220-237,239,274,278-283
+packages/daemon/src/server/__tests__/request-router-lock-policy.test.ts
+  0bc6f6803acb76d5 635-701
+packages/kernel/src/keyed-lock.ts
+  0bc6f6803acb76d5 7,74-94,119,136,147,150-151,153,157-158,160,166,169,171-176,178-180,182-185,187-190,205,211-212,231-232,257-258,261-263,268-279,290-295,307-318,340-341
+packages/daemon/src/server/request-execution-locks.ts
+  0bc6f6803acb76d5 7,40,42-54,56,106-111
+packages/kernel/src/keyed-lock.test.ts
+  0bc6f6803acb76d5 415-449
+packages/host-kit/src/internal/request-cancel.ts
+  0bc6f6803acb76d5 25-26,148-152,290-301,307,333-334,338-376,383,391
+packages/host-kit/src/request.ts
+  0bc6f6803acb76d5 12
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.10",
+  "base_commit_sha": "80b46c8bdbf9d921e866dc9d3500afd73d2a03ea",
+  "prompts": {
+    "0bc6f6803acb76d5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2173f-6f10-78d0-9425-1f47cfa36b6b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 465,
+      "total_deletions": 91,
+      "accepted_lines": 411,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "packages/daemon/src/server/__tests__/request-router-lock-policy.test.ts": {
+          "additions": 67,
+          "accepted_lines": 67
+        },
+        "packages/host-kit/src/internal/request-cancel.ts": {
+          "additions": 90,
+          "deletions": 28,
+          "accepted_lines": 63
+        },
+        "packages/daemon/src/server/request-execution-locks.ts": {
+          "additions": 36,
+          "deletions": 23,
+          "accepted_lines": 24
+        },
+        "packages/kernel/src/keyed-lock.ts": {
+          "additions": 110,
+          "deletions": 30,
+          "accepted_lines": 101
+        },
+        "packages/host-kit/src/request.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "packages/host-kit/src/internal/request-cancel.test.ts": {
+          "additions": 81,
+          "accepted_lines": 81
+        },
+        "packages/daemon/src/server/request-router.ts": {
+          "additions": 39,
+          "deletions": 10,
+          "accepted_lines": 33
+        },
+        "packages/kernel/src/keyed-lock.test.ts": {
+          "additions": 35,
+          "accepted_lines": 35
+        },
+        "docs/lumen-frida-reliability-review.md": {
+          "additions": 6,
+          "accepted_lines": 6
+        }
+      }
+    }
+  }
+}

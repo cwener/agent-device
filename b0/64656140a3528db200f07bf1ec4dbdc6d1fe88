@@ -1,0 +1,52 @@
+src/platforms/apple/core/runner/runner-artifact.ts
+  9b6a412245e5c62d 43,80,83
+src/platforms/apple/core/__tests__/runner-external-artifact-fixtures.ts
+  9b6a412245e5c62d 1-19,21-36,42-50,52-60,62-68
+src/platforms/apple/core/__tests__/runner-external-artifact.test.ts
+  9b6a412245e5c62d 1-21,23-26,28,30-36,38-51,53,55-63,65-74,76,78-79
+src/platforms/apple/core/runner/runner-external-artifact.ts
+  9b6a412245e5c62d 1-76,78-96,98-107,109-119
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "b064656140a3528db200f07bf1ec4dbdc6d1fe88",
+  "prompts": {
+    "9b6a412245e5c62d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1648a-5964-7c32-b36a-2c3605ef80a2",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "XieHaojie",
+      "messages": [],
+      "total_additions": 206,
+      "total_deletions": 50,
+      "accepted_lines": 249,
+      "overriden_lines": 20,
+      "per_file_stats": {
+        "src/platforms/apple/core/runner/runner-external-artifact.ts": {
+          "additions": 100,
+          "accepted_lines": 116,
+          "overriden_lines": 3
+        },
+        "src/platforms/apple/core/runner/runner-artifact.ts": {
+          "additions": 3,
+          "deletions": 49,
+          "accepted_lines": 3
+        },
+        "src/platforms/apple/core/__tests__/runner-external-artifact.test.ts": {
+          "additions": 58,
+          "accepted_lines": 70,
+          "overriden_lines": 9
+        },
+        "src/platforms/apple/core/__tests__/runner-external-artifact-fixtures.ts": {
+          "additions": 45,
+          "deletions": 1,
+          "accepted_lines": 60,
+          "overriden_lines": 8
+        }
+      }
+    }
+  }
+}

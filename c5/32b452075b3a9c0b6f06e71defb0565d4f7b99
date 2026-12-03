@@ -1,0 +1,162 @@
+src/__tests__/private-integration/lumen-host/lumen-static.test.ts
+  a91815acf57c3f1a 3,12,36,69
+test/integration/provider-scenarios/app-capability.test.ts
+  a91815acf57c3f1a 15,66
+scripts/fuzz/validation-arbitraries-cli.test.ts
+  a91815acf57c3f1a 14,64-73,78-88
+src/__tests__/private-integration/command-surface/rules/rules-executor.acceptance.test.ts
+  a91815acf57c3f1a 19,116-117
+src/__tests__/private-integration/command-surface/rn-debug/rn-debug-parity.acceptance.test.ts
+  a91815acf57c3f1a 19,21-24,143-145,147,149-153,160-161,434
+src/__tests__/private-integration/command-surface/runtime/index.test.ts
+  a91815acf57c3f1a 8,55-57,83,95,100,104,107,112,149,164,243,258,273-274,283,308,310,320
+packages/daemon/src/sessions/handlers/__tests__/session-runtime-command-ios-assets.test.ts
+  a91815acf57c3f1a 1-113
+scripts/fuzz/targets.ts
+  a91815acf57c3f1a 13,157-160
+src/cli/parser/__tests__/args-parse-app-capability.test.ts
+  a91815acf57c3f1a 1-44
+packages/daemon/src/sessions/handlers/__tests__/session-runtime-command-ios-handle.test.ts
+  a91815acf57c3f1a 1-183
+docs/app-capability-control-plane.md
+  a91815acf57c3f1a 42-48
+packages/daemon/src/sessions/handlers/__tests__/session-runtime-command-ios-host.test.ts
+  a91815acf57c3f1a 1-94
+packages/command-surface/src/app-capability/index.test.ts
+  a91815acf57c3f1a 199-214
+scripts/fuzz/validation-arbitraries-cli.ts
+  a91815acf57c3f1a 153-158,160-166,268-271,279,292-295,303-306,317-320,349-356,390,409-445,447-451
+packages/command-surface/src/app-capability/index.ts
+  a91815acf57c3f1a 25-32,117-118,144-147,149-152,214,226,234-240
+packages/daemon/src/sessions/handlers/__tests__/session-runtime-command-ios-cleanup.test.ts
+  a91815acf57c3f1a 1-174
+packages/daemon/src/sessions/handlers/__tests__/session-runtime-command-remote.test.ts
+  a91815acf57c3f1a 1-122
+src/__tests__/private-integration/command-surface/runtime/capabilities.test.ts
+  a91815acf57c3f1a 8-9,36,126
+packages/daemon/src/sessions/handlers/__tests__/session-runtime-command-ios.fixtures.ts
+  a91815acf57c3f1a 1-228
+src/mcp/__tests__/command-tools-runtime.fixtures.ts
+  a91815acf57c3f1a 1-25
+src/__tests__/private-integration/lumen-host/lumen-remote.test.ts
+  a91815acf57c3f1a 2,4,10,23,32,42,56,59,67,74
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "c532b452075b3a9c0b6f06e71defb0565d4f7b99",
+  "prompts": {
+    "a91815acf57c3f1a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a19b0c-cd22-7dc2-8035-1f375bc96301",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 1211,
+      "total_deletions": 245,
+      "accepted_lines": 1205,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "packages/command-surface/src/app-capability/index.ts": {
+          "additions": 28,
+          "deletions": 7,
+          "accepted_lines": 28
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/session-runtime-command-ios.fixtures.ts": {
+          "additions": 228,
+          "accepted_lines": 228
+        },
+        "scripts/fuzz/validation-arbitraries-cli.test.ts": {
+          "additions": 24,
+          "deletions": 1,
+          "accepted_lines": 24
+        },
+        "scripts/fuzz/validation-arbitraries-cli.ts": {
+          "additions": 82,
+          "deletions": 13,
+          "accepted_lines": 82
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/session-runtime-command-ios-cleanup.test.ts": {
+          "additions": 174,
+          "accepted_lines": 174
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/session-runtime-command-ios-host.test.ts": {
+          "additions": 94,
+          "accepted_lines": 94
+        },
+        "src/__tests__/private-integration/command-surface/rules/rules-executor.acceptance.test.ts": {
+          "additions": 3,
+          "deletions": 12,
+          "accepted_lines": 3
+        },
+        "src/cli/parser/__tests__/args-parse-app-capability.test.ts": {
+          "additions": 44,
+          "accepted_lines": 44
+        },
+        "src/__tests__/private-integration/command-surface/runtime/capabilities.test.ts": {
+          "additions": 4,
+          "deletions": 6,
+          "accepted_lines": 4
+        },
+        "docs/app-capability-control-plane.md": {
+          "additions": 7,
+          "accepted_lines": 7
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/session-runtime-command-ios-handle.test.ts": {
+          "additions": 187,
+          "deletions": 4,
+          "accepted_lines": 183
+        },
+        "scripts/fuzz/targets.ts": {
+          "additions": 5,
+          "deletions": 2,
+          "accepted_lines": 5
+        },
+        "src/__tests__/private-integration/lumen-host/lumen-remote.test.ts": {
+          "additions": 10,
+          "deletions": 121,
+          "accepted_lines": 10
+        },
+        "packages/command-surface/src/app-capability/index.test.ts": {
+          "additions": 16,
+          "accepted_lines": 16
+        },
+        "src/__tests__/private-integration/command-surface/rn-debug/rn-debug-parity.acceptance.test.ts": {
+          "additions": 17,
+          "deletions": 45,
+          "accepted_lines": 17
+        },
+        "src/__tests__/private-integration/lumen-host/lumen-static.test.ts": {
+          "additions": 4,
+          "deletions": 4,
+          "accepted_lines": 4
+        },
+        "src/__tests__/private-integration/command-surface/runtime/index.test.ts": {
+          "additions": 20,
+          "deletions": 18,
+          "accepted_lines": 20
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/session-runtime-command-remote.test.ts": {
+          "additions": 122,
+          "accepted_lines": 122
+        },
+        "test/integration/provider-scenarios/app-capability.test.ts": {
+          "additions": 2,
+          "deletions": 10,
+          "accepted_lines": 2
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/session-runtime-command-ios-assets.test.ts": {
+          "additions": 113,
+          "accepted_lines": 113
+        },
+        "src/mcp/__tests__/command-tools-runtime.fixtures.ts": {
+          "additions": 27,
+          "deletions": 2,
+          "accepted_lines": 25
+        }
+      }
+    }
+  }
+}

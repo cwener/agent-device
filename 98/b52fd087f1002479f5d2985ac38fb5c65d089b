@@ -1,0 +1,53 @@
+skills/harmony-rn-local-debug/SKILL.md
+  9745f59f06f026e4 1-134
+skills/harmony-rn-local-debug/scripts/harmony-rn-setup.sh
+  9745f59f06f026e4 1-242
+skills/harmony-rn-local-debug/scripts/harmony-rn-start.sh
+  9745f59f06f026e4 1-219
+skills/harmony-rn-local-debug/scripts/harmony-rn-stop.sh
+  9745f59f06f026e4 1-99
+skills/harmony-rn-local-debug/scripts/harmony-rn-record.sh
+  9745f59f06f026e4 1-201
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "98b52fd087f1002479f5d2985ac38fb5c65d089b",
+  "prompts": {
+    "9745f59f06f026e4": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "587a65fa-2524-4a0c-ba51-529fa83ab9d6",
+        "model": "glm-5.3"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 895,
+      "total_deletions": 0,
+      "accepted_lines": 895,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "skills/harmony-rn-local-debug/scripts/harmony-rn-stop.sh": {
+          "additions": 99,
+          "accepted_lines": 99
+        },
+        "skills/harmony-rn-local-debug/scripts/harmony-rn-setup.sh": {
+          "additions": 242,
+          "accepted_lines": 242
+        },
+        "skills/harmony-rn-local-debug/SKILL.md": {
+          "additions": 134,
+          "accepted_lines": 134
+        },
+        "skills/harmony-rn-local-debug/scripts/harmony-rn-record.sh": {
+          "additions": 201,
+          "accepted_lines": 201
+        },
+        "skills/harmony-rn-local-debug/scripts/harmony-rn-start.sh": {
+          "additions": 219,
+          "accepted_lines": 219
+        }
+      }
+    }
+  }
+}

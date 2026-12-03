@@ -1,0 +1,29 @@
+docs/mr-dev-to-main-20260830.md
+  f2635bbc16461151 1-154
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "2df765f385a0d2eb25480a8169e793de42281145",
+  "prompts": {
+    "f2635bbc16461151": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "fa3b1001-42ce-49cf-aad9-4369253c379e",
+        "model": "glm-5.3-flash"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 154,
+      "total_deletions": 0,
+      "accepted_lines": 154,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "docs/mr-dev-to-main-20260830.md": {
+          "additions": 154,
+          "accepted_lines": 154
+        }
+      }
+    }
+  }
+}

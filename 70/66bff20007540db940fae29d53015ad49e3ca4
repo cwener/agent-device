@@ -1,0 +1,94 @@
+packages/platform-harmonyos/src/device-files.test.ts
+  7e29fe9573cfaae2 58-62
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "7066bff20007540db940fae29d53015ad49e3ca4",
+  "prompts": {
+    "7e29fe9573cfaae2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fec4c-aa82-79f0-acd9-c05f428726f9",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "XieHaojie",
+      "messages": [],
+      "total_additions": 493,
+      "total_deletions": 58,
+      "accepted_lines": 459,
+      "overriden_lines": 1,
+      "per_file_stats": {
+        "src/platforms/android/app-lifecycle.ts": {
+          "accepted_lines": 2
+        },
+        "docs/app-capability-control-plane.md": {
+          "additions": 29,
+          "accepted_lines": 29
+        },
+        "src/agent-device-client.ts": {
+          "additions": 27,
+          "deletions": 4,
+          "accepted_lines": 20
+        },
+        "src/daemon/__tests__/app-capability-store.test.ts": {
+          "additions": 110,
+          "deletions": 1,
+          "accepted_lines": 110
+        },
+        "packages/contracts/src/client-device-view.ts": {
+          "accepted_lines": 2
+        },
+        "src/daemon/types.ts": {
+          "additions": 2,
+          "accepted_lines": 2
+        },
+        "src/client/client-types.ts": {
+          "additions": 6,
+          "accepted_lines": 6
+        },
+        "packages/platform-harmonyos/src/device-files.test.ts": {
+          "additions": 5,
+          "deletions": 1,
+          "accepted_lines": 5
+        },
+        "src/daemon/handlers/app-capability.ts": {
+          "additions": 11,
+          "deletions": 3,
+          "accepted_lines": 11
+        },
+        "src/providers/app-capability/loopback-provider.ts": {
+          "additions": 48,
+          "deletions": 12,
+          "accepted_lines": 38,
+          "overriden_lines": 1
+        },
+        "packages/contracts/src/gesture-plan.ts": {
+          "accepted_lines": 1
+        },
+        "src/daemon/app-capability-store.ts": {
+          "additions": 172,
+          "deletions": 26,
+          "accepted_lines": 155
+        },
+        "src/daemon/__tests__/http-server-rpc-validation.test.ts": {
+          "additions": 33,
+          "accepted_lines": 33
+        },
+        "src/mcp/__tests__/command-tools.test.ts": {
+          "accepted_lines": 2
+        },
+        "packages/contracts/src/app-capability.ts": {
+          "additions": 46,
+          "deletions": 10,
+          "accepted_lines": 39
+        },
+        "src/daemon/server/transport.ts": {
+          "additions": 4,
+          "deletions": 1,
+          "accepted_lines": 4
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,82 @@
+src/daemon/handlers/session-lumen-app.ts
+  db11fbefd1ea26d9 53,92-94,136-143,193
+src/platform-runtime-lumen-apply.test.ts
+  db11fbefd1ea26d9 8-67,69,86,94
+src/commands/runtime/index.test.ts
+  db11fbefd1ea26d9 299-317
+CHANGELOG.md
+  db11fbefd1ea26d9 10-15
+  773f2f6c98443c74 3-9
+pnpm-workspace.yaml
+  773f2f6c98443c74 15
+src/platform-runtime-lumen-app-cleanup.ts
+  db11fbefd1ea26d9 4,14-28,32,34-41,43-52,54-57,59-62,67-85,87,92,94-123
+src/platform-runtime-lumen-app-context.ts
+  db11fbefd1ea26d9 1-2,6,34-35,45-46,59,65-79,81-100
+src/daemon/lumen-task-routing.ts
+  db11fbefd1ea26d9 17-21
+README.md
+  773f2f6c98443c74 99,153
+  db11fbefd1ea26d9 139-145
+src/commands/runtime/index.ts
+  db11fbefd1ea26d9 72-75,97-101,168,185
+src/daemon/handlers/__tests__/session-lumen-app.test.ts
+  db11fbefd1ea26d9 7,39-59,215-247
+packages/contracts/src/lumen-app-runtime.ts
+  db11fbefd1ea26d9 36,65
+server.json
+  773f2f6c98443c74 10,15
+src/contracts/runtime.ts
+  db11fbefd1ea26d9 25,37,88-109,149-154,166,202-210,212-218
+src/commands/runtime/contracts.ts
+  db11fbefd1ea26d9 112-113,117,123,127-132
+src/daemon/handlers/session-lumen-app-admission.ts
+  db11fbefd1ea26d9 73-77,90
+docs/runtime-task-lifecycle-release.md
+  db11fbefd1ea26d9 1-56
+src/platform-runtime-lumen-app-handle.ts
+  db11fbefd1ea26d9 1,74-80,87-123,131-146,148-156,168-175,178-180,183-187,196-198,202-203,209,239-250
+src/daemon/lumen-request-planning.ts
+  db11fbefd1ea26d9 71,86,92-99
+src/platform-runtime-lumen-apply.ts
+  db11fbefd1ea26d9 34-41,54,67
+package.json
+  773f2f6c98443c74 3,264
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "6157ba62976a6843719ab39ec923dda6d61c034e",
+  "prompts": {
+    "773f2f6c98443c74": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a19a49-1dff-7732-a55e-561a8bb2cb11",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 0,
+      "total_deletions": 0,
+      "accepted_lines": 14,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "server.json": {
+          "accepted_lines": 2
+        },
+        "CHANGELOG.md": {
+          "accepted_lines": 7
+        },
+        "package.json": {
+          "accepted_lines": 2
+        },
+        "README.md": {
+          "accepted_lines": 2
+        },
+        "pnpm-workspace.yaml": {
+          "accepted_lines": 1
+        }
+      }
+    }
+  }
+}

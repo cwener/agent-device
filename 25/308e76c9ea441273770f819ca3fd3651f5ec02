@@ -1,0 +1,248 @@
+src/agent-device-client.ts
+  0ebd2c2896040b54 56,663-668
+test/integration/provider-scenarios/versioned-refs.test.ts
+  0ebd2c2896040b54 74-75,121-123,131-132
+src/commands/interaction/interactions.ts
+  0ebd2c2896040b54 48,57,67,99
+src/daemon/generic-settle.ts
+  0ebd2c2896040b54 10,101-105
+test/integration/provider-scenarios/stale-ref-warning.test.ts
+  0ebd2c2896040b54 90-91,95,129-131,145,161-162
+src/daemon/handlers/interaction-ref-policy.ts
+  0ebd2c2896040b54 74
+test/integration/provider-scenarios/settle-observation.test.ts
+  0ebd2c2896040b54 183-184,186,267-269,272-274,277,371-372,374,432-434,444-445,450,708,710,770,772-775,783-784,789
+src/__tests__/client-normalizers.test.ts
+  0ebd2c2896040b54 4,155-176
+src/commands/interaction/runtime/resolution.test.ts
+  0ebd2c2896040b54 627-630
+src/commands/interaction/runtime/post-action-observation.test.ts
+  0ebd2c2896040b54 1-130
+CHANGELOG.md
+  0ebd2c2896040b54 19-24
+src/daemon/handlers/__tests__/interaction.test.ts
+  0ebd2c2896040b54 4049-4052
+test/integration/interaction-contract/direct-ios-selector.contract.test.ts
+  0ebd2c2896040b54 141,145-146,155-158
+website/docs/docs/commands.md
+  0ebd2c2896040b54 443-478
+src/daemon/__tests__/generic-settle.test.ts
+  0ebd2c2896040b54 203
+src/client/client-normalizers.ts
+  0ebd2c2896040b54 342-357
+src/commands/interaction/runtime/interactions.test.ts
+  0ebd2c2896040b54 696-699
+src/daemon/handlers/interaction-touch-response.ts
+  0ebd2c2896040b54 11,252-254
+packages/contracts/src/interaction.ts
+  0ebd2c2896040b54 186-193,202-207,272
+packages/contracts/src/cli-flags.ts
+  0ebd2c2896040b54 108-109
+src/daemon/adapters/maestro/daemon-runtime-public-operation.ts
+  0ebd2c2896040b54 138-141,158
+src/daemon/__tests__/settle-ref-pins.test.ts
+  0ebd2c2896040b54 1-55
+test/integration/provider-scenarios/ios-world.ts
+  0ebd2c2896040b54 57-60
+src/daemon/adapters/maestro/__tests__/daemon-runtime-public-operation.test.ts
+  0ebd2c2896040b54 86,96-100
+src/commands/interaction/runtime/post-action-observation.ts
+  0ebd2c2896040b54 3,29-36,39-42,51-56,60-62,67-68,71-72,77-79,90-91,120-126,128,157-185,189-198,200-201,204-217,251-264,267,271,273-276,278-280
+packages/kernel/src/snapshot.ts
+  0ebd2c2896040b54 244-259
+packages/contracts/src/client-request.ts
+  0ebd2c2896040b54 46
+src/commands/cli-grammar/flag-definitions-action.ts
+  0ebd2c2896040b54 134-140
+src/daemon/handlers/find.ts
+  0ebd2c2896040b54 311-317
+src/daemon/settle-ref-pins.ts
+  0ebd2c2896040b54 1-50
+src/commands/interaction/runtime/interactions.ts
+  0ebd2c2896040b54 103-108,198-204
+src/daemon/handlers/interaction-touch.ts
+  0ebd2c2896040b54 286,302,687
+src/utils/ax-digest.ts
+  0ebd2c2896040b54 28-29,54,61-62,103-134,141
+src/daemon/handlers/__tests__/interaction-settle.test.ts
+  0ebd2c2896040b54 219-224,294-296
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "25308e76c9ea441273770f819ca3fd3651f5ec02",
+  "prompts": {
+    "0ebd2c2896040b54": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "466cb203-7d8a-4fbc-86b1-76b3988cdb68",
+        "model": "glm-5.3"
+      },
+      "human_author": "赵桂雄",
+      "messages": [],
+      "total_additions": 798,
+      "total_deletions": 180,
+      "accepted_lines": 667,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "test/integration/provider-scenarios/stale-ref-warning.test.ts": {
+          "additions": 10,
+          "deletions": 4,
+          "accepted_lines": 9
+        },
+        "test/integration/provider-scenarios/versioned-refs.test.ts": {
+          "additions": 8,
+          "deletions": 3,
+          "accepted_lines": 7
+        },
+        "src/commands/interaction/runtime/post-action-observation.test.ts": {
+          "additions": 201,
+          "deletions": 71,
+          "accepted_lines": 130
+        },
+        "test/integration/interaction-contract/direct-ios-selector.contract.test.ts": {
+          "additions": 8,
+          "deletions": 2,
+          "accepted_lines": 8
+        },
+        "src/commands/interaction/interactions.ts": {
+          "additions": 6,
+          "deletions": 2,
+          "accepted_lines": 4
+        },
+        "packages/contracts/src/interaction.ts": {
+          "additions": 15,
+          "deletions": 1,
+          "accepted_lines": 15
+        },
+        "CHANGELOG.md": {
+          "additions": 6,
+          "accepted_lines": 6
+        },
+        "src/daemon/settle-ref-pins.ts": {
+          "additions": 55,
+          "deletions": 5,
+          "accepted_lines": 50
+        },
+        "packages/contracts/src/client-request.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "src/commands/interaction/runtime/post-action-observation.ts": {
+          "additions": 139,
+          "deletions": 14,
+          "accepted_lines": 136
+        },
+        "src/utils/ax-digest.ts": {
+          "additions": 38,
+          "deletions": 3,
+          "accepted_lines": 38
+        },
+        "src/__tests__/client-normalizers.test.ts": {
+          "additions": 23,
+          "accepted_lines": 23
+        },
+        "src/daemon/handlers/interaction-touch.ts": {
+          "additions": 3,
+          "accepted_lines": 3
+        },
+        "src/daemon/handlers/__tests__/interaction.test.ts": {
+          "additions": 5,
+          "deletions": 1,
+          "accepted_lines": 4
+        },
+        "src/daemon/handlers/interaction-touch-response.ts": {
+          "additions": 46,
+          "deletions": 43,
+          "accepted_lines": 4
+        },
+        "src/commands/interaction/runtime/interactions.test.ts": {
+          "additions": 5,
+          "deletions": 1,
+          "accepted_lines": 4
+        },
+        "src/daemon/handlers/interaction-ref-policy.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "src/client/client-normalizers.ts": {
+          "additions": 16,
+          "accepted_lines": 16
+        },
+        "test/integration/provider-scenarios/ios-world.ts": {
+          "additions": 4,
+          "accepted_lines": 4
+        },
+        "src/daemon/adapters/maestro/__tests__/daemon-runtime-public-operation.test.ts": {
+          "additions": 6,
+          "deletions": 1,
+          "accepted_lines": 6
+        },
+        "src/commands/interaction/runtime/resolution.test.ts": {
+          "additions": 5,
+          "deletions": 1,
+          "accepted_lines": 4
+        },
+        "src/daemon/adapters/maestro/daemon-runtime-public-operation.ts": {
+          "additions": 5,
+          "accepted_lines": 5
+        },
+        "src/daemon/__tests__/settle-ref-pins.test.ts": {
+          "additions": 55,
+          "accepted_lines": 55
+        },
+        "src/daemon/handlers/__tests__/interaction-settle.test.ts": {
+          "additions": 9,
+          "deletions": 2,
+          "accepted_lines": 9
+        },
+        "packages/contracts/src/cli-flags.ts": {
+          "additions": 2,
+          "accepted_lines": 2
+        },
+        "test/integration/provider-scenarios/settle-observation.test.ts": {
+          "additions": 32,
+          "deletions": 20,
+          "accepted_lines": 29
+        },
+        "src/commands/cli-grammar/flag-definitions-action.ts": {
+          "additions": 8,
+          "accepted_lines": 8
+        },
+        "website/docs/docs/commands.md": {
+          "additions": 36,
+          "accepted_lines": 36
+        },
+        "src/agent-device-client.ts": {
+          "additions": 7,
+          "deletions": 1,
+          "accepted_lines": 7
+        },
+        "src/commands/interaction/runtime/interactions.ts": {
+          "additions": 13,
+          "deletions": 2,
+          "accepted_lines": 13
+        },
+        "src/daemon/__tests__/generic-settle.test.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "src/daemon/generic-settle.ts": {
+          "additions": 6,
+          "deletions": 1,
+          "accepted_lines": 6
+        },
+        "packages/kernel/src/snapshot.ts": {
+          "additions": 16,
+          "accepted_lines": 16
+        },
+        "src/daemon/handlers/find.ts": {
+          "additions": 7,
+          "deletions": 1,
+          "accepted_lines": 7
+        }
+      }
+    }
+  }
+}

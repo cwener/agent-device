@@ -1,0 +1,79 @@
+test/integration/provider-scenarios/android-world.ts
+  395fe71458f59f96 814
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "ca5c9a83e60c7c9b7cbdbd5c5086985aa21fc3b8",
+  "prompts": {
+    "395fe71458f59f96": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "69e83652-21ba-4609-8f60-a4b31739b984",
+        "model": "unknown"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 0,
+      "total_deletions": 0,
+      "accepted_lines": 1,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "test/integration/provider-scenarios/android-world.ts": {
+          "accepted_lines": 1
+        }
+      }
+    },
+    "a91815acf57c3f1a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a19b0c-cd22-7dc2-8035-1f375bc96301",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 0,
+      "total_deletions": 0,
+      "accepted_lines": 1,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "packages/provider-webdriver/src/capabilities.ts": {
+          "accepted_lines": 1
+        }
+      }
+    },
+    "f92bbc378e889771": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "412ac1ac-7085-49b0-837b-3b57f35f3598",
+        "model": "unknown"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 0,
+      "total_deletions": 0,
+      "accepted_lines": 114,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "packages/provider-webdriver/src/runtime-types.ts": {
+          "accepted_lines": 95
+        },
+        "packages/provider-webdriver/src/runtime.ts": {
+          "accepted_lines": 14
+        },
+        "packages/provider-webdriver/src/capabilities.ts": {
+          "accepted_lines": 2
+        },
+        "packages/provider-webdriver/src/runtime-deployment.ts": {
+          "accepted_lines": 1
+        },
+        "packages/provider-webdriver/src/runtime-helpers.ts": {
+          "accepted_lines": 1
+        },
+        "packages/provider-webdriver/src/runtime-session.ts": {
+          "accepted_lines": 1
+        }
+      }
+    }
+  }
+}

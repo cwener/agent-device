@@ -1,0 +1,68 @@
+packages/capture-kit/src/probe/hermes-cdp/hermes-cdp-connection.ts
+  6092245f714d2570 1-111
+packages/capture-kit/src/probe/hermes-cdp/runtime.test.ts
+  6092245f714d2570 1-194
+packages/capture-kit/src/probe/hermes-cdp/runtime.ts
+  6092245f714d2570 1-101
+packages/capture-kit/package.json
+  6092245f714d2570 9-10,17-19
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "8ee87cb7f5bd0cc586103ca6b034e42eda869ea2",
+  "prompts": {
+    "6092245f714d2570": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "240f076e-1229-4a8c-a448-0d1d467471e9",
+        "model": "deepseek-v4-pro"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 635,
+      "total_deletions": 21,
+      "accepted_lines": 1059,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        ".superpowers/sdd/2026-08-19-runtime-probe-backend/task-2-report.md": {
+          "additions": 54,
+          "accepted_lines": 54
+        },
+        "packages/capture-kit/src/probe/hermes-cdp/hermes-cdp-connection.ts": {
+          "additions": 111,
+          "accepted_lines": 111
+        },
+        ".superpowers/sdd/2026-08-19-runtime-probe-backend/progress.md": {
+          "additions": 6,
+          "accepted_lines": 15
+        },
+        "packages/capture-kit/src/probe/hermes-cdp/runtime.ts": {
+          "additions": 102,
+          "deletions": 1,
+          "accepted_lines": 101
+        },
+        ".superpowers/sdd/2026-08-19-runtime-probe-backend/task-1-report.md": {
+          "accepted_lines": 52
+        },
+        ".superpowers/sdd/2026-08-19-runtime-probe-backend/review-package-task2.txt": {
+          "additions": 144,
+          "accepted_lines": 144
+        },
+        "packages/capture-kit/src/probe/hermes-cdp/runtime.test.ts": {
+          "additions": 213,
+          "deletions": 19,
+          "accepted_lines": 194
+        },
+        ".superpowers/sdd/2026-08-19-runtime-probe-backend/review-package-task1.txt": {
+          "accepted_lines": 383
+        },
+        "packages/capture-kit/package.json": {
+          "additions": 5,
+          "deletions": 1,
+          "accepted_lines": 5
+        }
+      }
+    }
+  }
+}

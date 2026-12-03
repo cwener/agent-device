@@ -1,0 +1,74 @@
+src/cli/parser/__tests__/cli-help-command-usage.test.ts
+  7e29fe9573cfaae2 135-150
+scripts/__tests__/help-conformance-topic-coverage.test.ts
+  7e29fe9573cfaae2 5,25,30
+website/docs/docs/commands.md
+  7e29fe9573cfaae2 789-796
+scripts/help-conformance-cases.mjs
+  7e29fe9573cfaae2 48-89
+docs/app-capability-control-plane.md
+  7e29fe9573cfaae2 54-82,127-139
+src/commands/app-capability/index.ts
+  7e29fe9573cfaae2 29,82-115
+docs/private-upstream-synchronization.md
+  7e29fe9573cfaae2 1-95
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "169ba4494ce3e6f8baf5be6be01a96e0d417d639",
+  "prompts": {
+    "7e29fe9573cfaae2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fec4c-aa82-79f0-acd9-c05f428726f9",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "XieHaojie",
+      "messages": [],
+      "total_additions": 248,
+      "total_deletions": 10,
+      "accepted_lines": 246,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "docs/app-capability-control-plane.md": {
+          "additions": 42,
+          "accepted_lines": 42
+        },
+        "scripts/__tests__/help-conformance-topic-coverage.test.ts": {
+          "additions": 3,
+          "deletions": 2,
+          "accepted_lines": 3
+        },
+        "src/platforms/android/app-lifecycle.ts": {
+          "accepted_lines": 2
+        },
+        "src/commands/app-capability/index.ts": {
+          "additions": 39,
+          "deletions": 7,
+          "accepted_lines": 35
+        },
+        "docs/private-upstream-synchronization.md": {
+          "additions": 95,
+          "accepted_lines": 95
+        },
+        "scripts/help-conformance-cases.mjs": {
+          "additions": 44,
+          "accepted_lines": 43
+        },
+        "website/docs/docs/commands.md": {
+          "additions": 8,
+          "accepted_lines": 8
+        },
+        "src/cli/parser/__tests__/cli-help-command-usage.test.ts": {
+          "additions": 17,
+          "deletions": 1,
+          "accepted_lines": 16
+        },
+        "test/integration/smoke-android-emulator-coverage.test.ts": {
+          "accepted_lines": 2
+        }
+      }
+    }
+  }
+}

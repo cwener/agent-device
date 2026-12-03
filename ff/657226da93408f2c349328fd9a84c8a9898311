@@ -1,0 +1,74 @@
+packages/contracts/src/client-system.ts
+  54b1871e320ff552 14,135
+packages/daemon/src/sessions/handlers/__tests__/rn-debug-mobile.test.ts
+  54b1871e320ff552 71-116
+skills/raven-device-debug/references/rn-debug.md
+  54b1871e320ff552 49-52,56-57,72
+packages/daemon/src/sessions/handlers/rn-debug.ts
+  54b1871e320ff552 9,13,16,83,154,172,230,260
+packages/contracts/src/rn-debug-protocol.ts
+  54b1871e320ff552 13-25
+packages/command-surface/src/rn-debug/index.ts
+  54b1871e320ff552 4,17,23,61,78
+packages/command-surface/src/rn-debug/index.test.ts
+  54b1871e320ff552 56-71
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "ff657226da93408f2c349328fd9a84c8a9898311",
+  "prompts": {
+    "54b1871e320ff552": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1b0dc-d8fd-7fb3-ad81-9cbd24534c0f",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "jiangbinyao",
+      "messages": [],
+      "total_additions": 949,
+      "total_deletions": 29,
+      "accepted_lines": 97,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "packages/command-surface/src/rn-debug/index.ts": {
+          "additions": 5,
+          "deletions": 12,
+          "accepted_lines": 5
+        },
+        "skills/raven-device-debug/references/rn-debug.md": {
+          "additions": 7,
+          "deletions": 4,
+          "accepted_lines": 7
+        },
+        ".vitest/json/output.json": {
+          "additions": 851,
+          "deletions": 1
+        },
+        "packages/command-surface/src/rn-debug/index.test.ts": {
+          "additions": 16,
+          "accepted_lines": 16
+        },
+        "packages/daemon/src/sessions/handlers/rn-debug.ts": {
+          "additions": 8,
+          "deletions": 9,
+          "accepted_lines": 8
+        },
+        "packages/contracts/src/client-system.ts": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 2
+        },
+        "packages/contracts/src/rn-debug-protocol.ts": {
+          "additions": 13,
+          "accepted_lines": 13
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/rn-debug-mobile.test.ts": {
+          "additions": 47,
+          "deletions": 1,
+          "accepted_lines": 46
+        }
+      }
+    }
+  }
+}

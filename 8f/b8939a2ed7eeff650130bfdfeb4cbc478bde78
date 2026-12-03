@@ -1,0 +1,58 @@
+packages/capture-kit/src/probe/hermes-cdp/module-locate.test.ts
+  5a51c4001d849b00 83-109,381-383,400-422
+packages/capture-kit/src/probe/hermes-cdp/module-locate.ts
+  5a51c4001d849b00 38-40,45-51,64-70,236-242,267-278,296-302
+packages/capture-kit/src/probe/hermes-cdp/observation/watch-runtime.test.ts
+  5a51c4001d849b00 96-102,1250-1284
+packages/capture-kit/src/probe/hermes-cdp/runtime.ts
+  5a51c4001d849b00 573-584,591-593
+docs/superpowers/specs/2026-09-02-probe-stable-addressing-design.md
+  5a51c4001d849b00 141,143-145
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "8fb8939a2ed7eeff650130bfdfeb4cbc478bde78",
+  "prompts": {
+    "5a51c4001d849b00": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "db845e66-4318-4555-b643-e05ac7713b8b",
+        "model": "glm-5.3-flash"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 169,
+      "total_deletions": 29,
+      "accepted_lines": 164,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "packages/capture-kit/src/probe/hermes-cdp/module-locate.test.ts": {
+          "additions": 55,
+          "deletions": 1,
+          "accepted_lines": 55
+        },
+        "packages/capture-kit/src/probe/hermes-cdp/observation/watch-runtime.test.ts": {
+          "additions": 46,
+          "deletions": 4,
+          "accepted_lines": 46
+        },
+        "docs/superpowers/specs/2026-09-02-probe-stable-addressing-design.md": {
+          "additions": 4,
+          "deletions": 2,
+          "accepted_lines": 4
+        },
+        "packages/capture-kit/src/probe/hermes-cdp/runtime.ts": {
+          "additions": 15,
+          "deletions": 2,
+          "accepted_lines": 15
+        },
+        "packages/capture-kit/src/probe/hermes-cdp/module-locate.ts": {
+          "additions": 49,
+          "deletions": 20,
+          "accepted_lines": 44
+        }
+      }
+    }
+  }
+}

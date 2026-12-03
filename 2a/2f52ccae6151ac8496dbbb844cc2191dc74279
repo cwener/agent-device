@@ -1,0 +1,114 @@
+resources/workflows/e2e/README.md
+  f45f23faabfcd68b 35-41
+resources/workflows/e2e/workspace.mjs
+  f45f23faabfcd68b 434-441,444-475,622-625,642-649,669-673,839-840
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.10",
+  "base_commit_sha": "2a2f52ccae6151ac8496dbbb844cc2191dc74279",
+  "prompts": {
+    "23d759fa5f12e169": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ba76-da80-7a00-b8b3-a2d316eca08d",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 0,
+      "total_deletions": 0,
+      "accepted_lines": 22,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "skills/agent-device/SKILL.md": {
+          "accepted_lines": 2
+        },
+        "scripts/lib/official-mobile-consumer.ts": {
+          "accepted_lines": 17
+        },
+        "resources/workflows/e2e/official-example/smoke.e2e.ts.template": {
+          "accepted_lines": 1
+        },
+        "resources/workflows/e2e/official-example/README.md": {
+          "accepted_lines": 1
+        },
+        "resources/workflows/e2e/official-example/e2e.config.ts.template": {
+          "accepted_lines": 1
+        }
+      }
+    },
+    "261f75da75ac59e2": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ff8884d3-37f5-4245-b374-a4d537cb6233",
+        "model": "unknown"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 0,
+      "total_deletions": 0,
+      "accepted_lines": 1,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "resources/workflows/e2e/official-example/README.md": {
+          "accepted_lines": 1
+        }
+      }
+    },
+    "e93910251c97f89e": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "bc5fda73-b5f3-4b70-b47a-9f1b79a52a16",
+        "model": "unknown"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 738,
+      "total_deletions": 5,
+      "accepted_lines": 495,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "resources/workflows/e2e/workspace.config.ts.template": {
+          "additions": 47,
+          "accepted_lines": 35
+        },
+        "resources/workflows/e2e/workspace.mjs": {
+          "additions": 687,
+          "deletions": 4,
+          "accepted_lines": 500
+        },
+        "src/cli/e2e-workspace-entry.ts": {
+          "additions": 4,
+          "deletions": 1,
+          "accepted_lines": 4
+        }
+      }
+    },
+    "f45f23faabfcd68b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ed68-097b-71e1-afb0-b137ae55a375",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 95,
+      "total_deletions": 61,
+      "accepted_lines": 428,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "resources/workflows/e2e/workspace.mjs": {
+          "additions": 88,
+          "deletions": 57,
+          "accepted_lines": 81
+        },
+        "resources/workflows/e2e/README.md": {
+          "additions": 7,
+          "deletions": 4,
+          "accepted_lines": 7
+        }
+      }
+    }
+  }
+}

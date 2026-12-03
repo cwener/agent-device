@@ -1,0 +1,32 @@
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.10",
+  "base_commit_sha": "66417a0c570865f9ed13d1c7778cf1a8799270c4",
+  "prompts": {
+    "c477dd65038cedfa": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e35e-b1a7-7720-863a-95c3aab73348",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 0,
+      "total_deletions": 0,
+      "accepted_lines": 35,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "src/commands/workflows/ios-debug.ts": {
+          "accepted_lines": 3
+        },
+        "src/commands/workflows/debug.ts": {
+          "accepted_lines": 26
+        },
+        "skills/raven-device-debug/SKILL.md": {
+          "accepted_lines": 6
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,247 @@
+packages/lumen-host/src/lumen-remote.ts
+  f45f23faabfcd68b 4,44-67
+packages/lumen-host/src/lumen-plan.ts
+  f45f23faabfcd68b 7,17-18
+src/commands/schema/cli-help-first-screen.test.ts
+  f45f23faabfcd68b 17
+packages/daemon/src/sessions/handlers/__tests__/session-runtime-command-remote.test.ts
+  f45f23faabfcd68b 49-70
+packages/lumen-host/src/lumen-catalog.ts
+  f45f23faabfcd68b 7,67-68
+src/commands/workflows/help-assets.ts
+  f45f23faabfcd68b 6-8
+docs/lumen-android-integration.md
+  f45f23faabfcd68b 259
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.10",
+  "base_commit_sha": "6386ae340755d0348b3d26e67a4667ddbcb9cc3e",
+  "prompts": {
+    "413196369904dcef": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a15318-bc0e-7ac1-a3ee-b1931349cd55",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 0,
+      "total_deletions": 0,
+      "accepted_lines": 13,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "package.json": {
+          "accepted_lines": 1
+        },
+        "server.json": {
+          "accepted_lines": 2
+        }
+      }
+    },
+    "a91815acf57c3f1a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a19b0c-cd22-7dc2-8035-1f375bc96301",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 85,
+      "total_deletions": 0,
+      "accepted_lines": 122,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "docs/lumen-019-safepoint-release.md": {
+          "additions": 85,
+          "accepted_lines": 85
+        }
+      }
+    },
+    "ba6c23a3242dd600": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "459db3b9-6b0f-4386-b3e8-a062223fdfcc",
+        "model": "unknown"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 128,
+      "total_deletions": 27,
+      "accepted_lines": 26,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "src/commands/runtime/index.ts": {
+          "additions": 4,
+          "deletions": 2,
+          "accepted_lines": 3,
+          "overriden_lines": 1
+        },
+        "website/docs/docs/commands.md": {
+          "additions": 28,
+          "deletions": 3,
+          "accepted_lines": 26,
+          "overriden_lines": 2
+        },
+        "docs/lumen-android-integration.md": {
+          "additions": 31,
+          "deletions": 5,
+          "accepted_lines": 27,
+          "overriden_lines": 4
+        },
+        "README.md": {
+          "additions": 10,
+          "deletions": 3,
+          "accepted_lines": 10
+        },
+        "src/daemon/__tests__/lumen-libra.test.ts": {
+          "additions": 55,
+          "deletions": 14,
+          "accepted_lines": 55
+        }
+      }
+    },
+    "c69e4e1bb58e6a62": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a12f84-1b9d-7e03-b1b7-70278a82e550",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 49,
+      "total_deletions": 0,
+      "accepted_lines": 4,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "docs/lumen-android-integration.md": {
+          "additions": 4,
+          "accepted_lines": 4
+        },
+        "docs/lumen-frida-cold-install-verification-2026-10-19.md": {
+          "additions": 45,
+          "accepted_lines": 45
+        }
+      }
+    },
+    "cf79813cd21d99e4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f2bc-03d3-7e81-8ea4-f0d11e84032c",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 8,
+      "total_deletions": 8,
+      "accepted_lines": 2,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "package.json": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "packages/proxy/package.json": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "server.json": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 2
+        },
+        "packages/provider-webos/package.json": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "packages/provider-revyl/package.json": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "packages/provider-testmu/package.json": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "packages/provider-tizen/package.json": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        }
+      }
+    },
+    "e119aaa570513328": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a16882-0e66-7050-b958-56add0fcf4c4",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 2,
+      "total_deletions": 2,
+      "accepted_lines": 4,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "docs/superpowers/specs/2026-10-25-lumen-cross-platform-insight-design.md": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 2
+        }
+      }
+    },
+    "f45f23faabfcd68b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ed68-097b-71e1-afb0-b137ae55a375",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 62,
+      "total_deletions": 10,
+      "accepted_lines": 58,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "src/commands/schema/cli-help-first-screen.test.ts": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 2
+        },
+        "docs/lumen-android-integration.md": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "packages/lumen-host/src/lumen-catalog.ts": {
+          "additions": 3,
+          "deletions": 2,
+          "accepted_lines": 3
+        },
+        "src/commands/workflows/help-assets.ts": {
+          "additions": 4,
+          "deletions": 2,
+          "accepted_lines": 4
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/session-runtime-command-remote.test.ts": {
+          "additions": 22,
+          "accepted_lines": 22
+        },
+        "packages/lumen-host/src/lumen-plan.ts": {
+          "additions": 3,
+          "deletions": 2,
+          "accepted_lines": 3
+        },
+        "packages/lumen-host/src/lumen-remote.ts": {
+          "additions": 27,
+          "deletions": 1,
+          "accepted_lines": 27
+        }
+      }
+    }
+  }
+}

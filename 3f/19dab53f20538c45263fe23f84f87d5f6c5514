@@ -1,0 +1,75 @@
+src/daemon/app-log-android.ts
+  7e29fe9573cfaae2 14,73,75-82,84
+src/daemon/app-log-stream.ts
+  7e29fe9573cfaae2 3,5-11,67,76-137
+src/daemon/app-log-harmony.ts
+  7e29fe9573cfaae2 5-6,10,16,34,36-48,50
+src/platforms/harmony/hdc.ts
+  7e29fe9573cfaae2 1,52
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "3f19dab53f20538c45263fe23f84f87d5f6c5514",
+  "prompts": {
+    "7e29fe9573cfaae2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fec4c-aa82-79f0-acd9-c05f428726f9",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "XieHaojie",
+      "messages": [],
+      "total_additions": 277,
+      "total_deletions": 280,
+      "accepted_lines": 277,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "src/platforms/apple/core/apple-runner-platform.ts": {
+          "additions": 14,
+          "deletions": 10,
+          "accepted_lines": 14
+        },
+        "src/daemon/app-log-android.ts": {
+          "additions": 11,
+          "deletions": 59,
+          "accepted_lines": 11
+        },
+        "src/core/command-descriptor/registry.ts": {
+          "additions": 32,
+          "deletions": 48,
+          "accepted_lines": 32
+        },
+        "src/daemon/app-log-stream.ts": {
+          "additions": 72,
+          "accepted_lines": 72
+        },
+        "src/daemon/app-log-harmony.ts": {
+          "additions": 19,
+          "deletions": 65,
+          "accepted_lines": 19
+        },
+        "src/platforms/harmony/snapshot.ts": {
+          "additions": 64,
+          "deletions": 35,
+          "accepted_lines": 64
+        },
+        "src/platforms/harmony/hdc.ts": {
+          "additions": 2,
+          "deletions": 6,
+          "accepted_lines": 2
+        },
+        "packages/kernel/src/device.ts": {
+          "additions": 46,
+          "deletions": 37,
+          "accepted_lines": 46
+        },
+        "src/daemon/request-lock-policy.ts": {
+          "additions": 17,
+          "deletions": 20,
+          "accepted_lines": 17
+        }
+      }
+    }
+  }
+}
