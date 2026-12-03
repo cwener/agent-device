@@ -1,0 +1,44 @@
+test/integration/contracts/taco-device-cases.test.ts
+  f19896a2eaa48940 3,7,16-17,145,207-243,293,308-387
+resources/workflows/e2e/README.md
+  f19896a2eaa48940 159-163
+resources/workflows/e2e/taco-cases.mjs
+  f19896a2eaa48940 194-195,222-257,276-279
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.10",
+  "base_commit_sha": "983e4daa010fd60ae6dc2896c1cbeda6d0d44e44",
+  "prompts": {
+    "f19896a2eaa48940": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22c52-9c46-71e0-b094-e943e413e27a",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 220,
+      "total_deletions": 92,
+      "accepted_lines": 170,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "resources/workflows/e2e/README.md": {
+          "additions": 5,
+          "deletions": 1,
+          "accepted_lines": 5
+        },
+        "test/integration/contracts/taco-device-cases.test.ts": {
+          "additions": 173,
+          "deletions": 62,
+          "accepted_lines": 123
+        },
+        "resources/workflows/e2e/taco-cases.mjs": {
+          "additions": 42,
+          "deletions": 29,
+          "accepted_lines": 42
+        }
+      }
+    }
+  }
+}
