@@ -1,0 +1,37 @@
+packages/daemon/src/server/__tests__/request-router-response-level.test.ts
+  bf1a7406fae801f0 2,19,87-90,95-96
+src/commands/schema/cli-help-gestures.ts
+  bf1a7406fae801f0 38
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.10",
+  "base_commit_sha": "e05a7cb2aa9cb4f5e8e233ce5f4a2be91065099f",
+  "prompts": {
+    "bf1a7406fae801f0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24069-a01e-7ea1-8a43-911a4ec71a5d",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 11,
+      "total_deletions": 15,
+      "accepted_lines": 11,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "src/commands/schema/cli-help-gestures.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "packages/daemon/src/server/__tests__/request-router-response-level.test.ts": {
+          "additions": 10,
+          "deletions": 14,
+          "accepted_lines": 10
+        }
+      }
+    }
+  }
+}
