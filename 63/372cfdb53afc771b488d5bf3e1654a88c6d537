@@ -1,0 +1,84 @@
+packages/platform-android/src/input-actions.ts
+  bf1a7406fae801f0 27,67,72,74-75
+src/commands/schema/cli-help-gestures.ts
+  bf1a7406fae801f0 29
+android/snapshot-helper/src/main/java/com/callstack/agentdevice/snapshothelper/TouchPlanInjector.java
+  bf1a7406fae801f0 6,10-11,15,39-62
+website/docs/docs/commands.md
+  bf1a7406fae801f0 977-978
+packages/platform-android/src/touch-helper.ts
+  bf1a7406fae801f0 55-56,62-81,88
+packages/platform-android/src/__tests__/index-dispatch-disclosure.test.ts
+  bf1a7406fae801f0 18
+android/snapshot-helper/src/main/java/com/callstack/agentdevice/snapshothelper/TouchPlan.java
+  bf1a7406fae801f0 11-12,40-51
+packages/platform-android/src/__tests__/touch-helper.test.ts
+  bf1a7406fae801f0 7,185-215
+src/core/interactors/android.ts
+  bf1a7406fae801f0 89
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.10",
+  "base_commit_sha": "63372cfdb53afc771b488d5bf3e1654a88c6d537",
+  "prompts": {
+    "bf1a7406fae801f0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24069-a01e-7ea1-8a43-911a4ec71a5d",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 114,
+      "total_deletions": 36,
+      "accepted_lines": 114,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "packages/platform-android/src/touch-helper.ts": {
+          "additions": 24,
+          "deletions": 2,
+          "accepted_lines": 24
+        },
+        "android/snapshot-helper/src/main/java/com/callstack/agentdevice/snapshothelper/TouchPlanInjector.java": {
+          "additions": 32,
+          "accepted_lines": 32
+        },
+        "contracts/fixtures/dispatch-disclosure.json": {
+          "deletions": 6
+        },
+        "packages/platform-android/src/__tests__/touch-helper.test.ts": {
+          "additions": 34,
+          "accepted_lines": 34
+        },
+        "src/core/interactors/android.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "website/docs/docs/commands.md": {
+          "additions": 2,
+          "accepted_lines": 2
+        },
+        "packages/platform-android/src/input-actions.ts": {
+          "additions": 5,
+          "deletions": 9,
+          "accepted_lines": 5
+        },
+        "android/snapshot-helper/src/main/java/com/callstack/agentdevice/snapshothelper/TouchPlan.java": {
+          "additions": 14,
+          "accepted_lines": 14
+        },
+        "packages/platform-android/src/__tests__/index-dispatch-disclosure.test.ts": {
+          "additions": 1,
+          "deletions": 18,
+          "accepted_lines": 1
+        },
+        "src/commands/schema/cli-help-gestures.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        }
+      }
+    }
+  }
+}
