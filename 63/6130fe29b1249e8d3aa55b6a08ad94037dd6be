@@ -1,0 +1,37 @@
+resources/workflows/e2e/workspace.mjs
+  f19896a2eaa48940 805-820,822
+test/integration/contracts/cloudmusic-atlas-install.test.ts
+  f19896a2eaa48940 80,123
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.10",
+  "base_commit_sha": "636130fe29b1249e8d3aa55b6a08ad94037dd6be",
+  "prompts": {
+    "f19896a2eaa48940": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22c52-9c46-71e0-b094-e943e413e27a",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 19,
+      "total_deletions": 13,
+      "accepted_lines": 19,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "test/integration/contracts/cloudmusic-atlas-install.test.ts": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 2
+        },
+        "resources/workflows/e2e/workspace.mjs": {
+          "additions": 17,
+          "deletions": 11,
+          "accepted_lines": 17
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,208 @@
+resources/workflows/e2e/taco-cases.mjs
+  0a0734345cd34ac3 112-113,224-228
+test/integration/contracts/taco-device-cases.test.ts
+  0a0734345cd34ac3 54,108,118,161-176
+resources/workflows/e2e/README.md
+  0a0734345cd34ac3 151-153
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.10",
+  "base_commit_sha": "0d8d11e4d59f93394efafb2194895835bd3a8da6",
+  "prompts": {
+    "0a0734345cd34ac3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a239a0-c18a-7910-ac85-01e653e2d075",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "dongdongzhang",
+      "messages": [],
+      "total_additions": 33,
+      "total_deletions": 7,
+      "accepted_lines": 461,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "test/integration/contracts/taco-device-cases.test.ts": {
+          "additions": 22,
+          "deletions": 5,
+          "accepted_lines": 21
+        },
+        "resources/workflows/e2e/README.md": {
+          "additions": 3,
+          "deletions": 1,
+          "accepted_lines": 3
+        },
+        "resources/workflows/e2e/taco-cases.mjs": {
+          "additions": 8,
+          "deletions": 1,
+          "accepted_lines": 7
+        }
+      }
+    },
+    "805bb0e5c1f63d40": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_dd065c078ffe27l0YIiEEu1Iz2",
+        "model": "unknown"
+      },
+      "human_author": "chenbangqing",
+      "messages": [],
+      "total_additions": 8,
+      "total_deletions": 8,
+      "accepted_lines": 24,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "packages/proxy/package.json": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "packages/provider-revyl/package.json": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "server.json": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 2
+        },
+        "packages/provider-testmu/package.json": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "packages/provider-tizen/package.json": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "package.json": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "packages/provider-webos/package.json": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        }
+      }
+    },
+    "a780f5830f062f44": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "54c6d9a9-2559-4319-8e6e-9e0cf0af8c74",
+        "model": "deepseek-flash"
+      },
+      "human_author": "xinshen",
+      "messages": [],
+      "total_additions": 319,
+      "total_deletions": 49,
+      "accepted_lines": 9,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "src/cli/e2e-workspace-entry.ts": {
+          "additions": 11,
+          "deletions": 3,
+          "accepted_lines": 11
+        },
+        "resources/workflows/e2e/workspace.mjs": {
+          "additions": 205,
+          "deletions": 29,
+          "accepted_lines": 181
+        },
+        "src/commands/workflows/e2e.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "test/integration/contracts/e2e-mcp-registration.test.ts": {
+          "additions": 92,
+          "deletions": 12,
+          "accepted_lines": 80
+        },
+        "resources/workflows/e2e/README.md": {
+          "additions": 9,
+          "deletions": 5,
+          "accepted_lines": 9
+        },
+        "src/commands/schema/cli-help.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        }
+      }
+    },
+    "bb5c7f0940a1c8c3": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "2e36c6fd-83a0-48a5-b724-fe7b28c1dad9",
+        "model": "deepseek-flash"
+      },
+      "human_author": "xinshen",
+      "messages": [],
+      "total_additions": 0,
+      "total_deletions": 0,
+      "accepted_lines": 21,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "packages/provider-webos/package.json": {
+          "accepted_lines": 1
+        },
+        "package.json": {
+          "accepted_lines": 1
+        },
+        "packages/provider-tizen/package.json": {
+          "accepted_lines": 1
+        },
+        "packages/provider-testmu/package.json": {
+          "accepted_lines": 1
+        },
+        "packages/provider-revyl/package.json": {
+          "accepted_lines": 1
+        },
+        "packages/proxy/package.json": {
+          "accepted_lines": 1
+        },
+        "server.json": {
+          "accepted_lines": 2
+        }
+      }
+    },
+    "f19896a2eaa48940": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22c52-9c46-71e0-b094-e943e413e27a",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 97,
+      "total_deletions": 30,
+      "accepted_lines": 4,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "resources/workflows/e2e/workspace.config.ts.template": {
+          "additions": 63,
+          "deletions": 26,
+          "accepted_lines": 44
+        },
+        "test/integration/contracts/cloudmusic-atlas-install.test.ts": {
+          "additions": 24,
+          "deletions": 1,
+          "accepted_lines": 24
+        },
+        "resources/workflows/e2e/workspace.mjs": {
+          "additions": 6,
+          "deletions": 2,
+          "accepted_lines": 6
+        },
+        "resources/workflows/e2e/README.md": {
+          "additions": 4,
+          "deletions": 1,
+          "accepted_lines": 4
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,51 @@
+test/integration/contracts/cloudmusic-atlas-install.test.ts
+  f19896a2eaa48940 84-101,141,367-395,399,413,418-422,434-436,438-453
+resources/workflows/e2e/workspace.mjs
+  f19896a2eaa48940 36-37,514,583,736-741,759-765,1031-1033,1278-1287,1291,1369
+resources/workflows/e2e/workspace.config.ts.template
+  f19896a2eaa48940 38-43,125-133,140
+resources/workflows/e2e/README.md
+  f19896a2eaa48940 162
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.10",
+  "base_commit_sha": "0235372de3ae73423ef19570eb0428d28ee365ee",
+  "prompts": {
+    "f19896a2eaa48940": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22c52-9c46-71e0-b094-e943e413e27a",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 151,
+      "total_deletions": 34,
+      "accepted_lines": 125,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "test/integration/contracts/cloudmusic-atlas-install.test.ts": {
+          "additions": 76,
+          "deletions": 4,
+          "accepted_lines": 76
+        },
+        "resources/workflows/e2e/workspace.mjs": {
+          "additions": 51,
+          "deletions": 10,
+          "accepted_lines": 32
+        },
+        "resources/workflows/e2e/README.md": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "resources/workflows/e2e/workspace.config.ts.template": {
+          "additions": 23,
+          "deletions": 19,
+          "accepted_lines": 16
+        }
+      }
+    }
+  }
+}

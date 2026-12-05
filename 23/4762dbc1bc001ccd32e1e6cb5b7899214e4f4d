@@ -1,0 +1,44 @@
+resources/workflows/e2e/README.md
+  084ee573464f4ce3 45,48-68
+resources/workflows/e2e/workspace.mjs
+  084ee573464f4ce3 504,512-517,519,666,668-669,746,1121
+test/integration/contracts/cloudmusic-atlas-install.test.ts
+  084ee573464f4ce3 2,118-135
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.10",
+  "base_commit_sha": "234762dbc1bc001ccd32e1e6cb5b7899214e4f4d",
+  "prompts": {
+    "084ee573464f4ce3": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "175f1411-8b60-4755-864d-44116f30e94a",
+        "model": "deepseek-flash"
+      },
+      "human_author": "xinshen",
+      "messages": [],
+      "total_additions": 54,
+      "total_deletions": 81,
+      "accepted_lines": 54,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "resources/workflows/e2e/workspace.mjs": {
+          "additions": 13,
+          "deletions": 64,
+          "accepted_lines": 13
+        },
+        "resources/workflows/e2e/README.md": {
+          "additions": 22,
+          "deletions": 16,
+          "accepted_lines": 22
+        },
+        "test/integration/contracts/cloudmusic-atlas-install.test.ts": {
+          "additions": 19,
+          "deletions": 1,
+          "accepted_lines": 19
+        }
+      }
+    }
+  }
+}

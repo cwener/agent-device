@@ -1,0 +1,87 @@
+resources/workflows/e2e/patcher.d.mts
+  af3fd1df2a9f74fb 1,7-10
+.fallowrc.json
+  af3fd1df2a9f74fb 127-128
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.10",
+  "base_commit_sha": "59b69665ae1a0955db22658e52ab84edc26f4e3f",
+  "prompts": {
+    "af3fd1df2a9f74fb": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_dcb4cb7adffer8MaClCXDZiDcQ",
+        "model": "unknown"
+      },
+      "human_author": "xinshen",
+      "messages": [],
+      "total_additions": 7,
+      "total_deletions": 11,
+      "accepted_lines": 7,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "resources/workflows/e2e/patcher.d.mts": {
+          "additions": 5,
+          "deletions": 10,
+          "accepted_lines": 5
+        },
+        ".fallowrc.json": {
+          "additions": 2,
+          "deletions": 1,
+          "accepted_lines": 2
+        }
+      }
+    },
+    "bb5c7f0940a1c8c3": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "2e36c6fd-83a0-48a5-b724-fe7b28c1dad9",
+        "model": "deepseek-flash"
+      },
+      "human_author": "xinshen",
+      "messages": [],
+      "total_additions": 8,
+      "total_deletions": 8,
+      "accepted_lines": 8,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "packages/proxy/package.json": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "packages/provider-webos/package.json": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "server.json": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 2
+        },
+        "packages/provider-tizen/package.json": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "packages/provider-revyl/package.json": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "package.json": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "packages/provider-testmu/package.json": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        }
+      }
+    }
+  }
+}
