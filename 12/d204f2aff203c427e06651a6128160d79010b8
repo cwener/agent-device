@@ -1,0 +1,46 @@
+packages/ad-script/src/internal/__tests__/script-gesture.test.ts
+  bf1a7406fae801f0 1-47
+packages/daemon/src/server/request-router.ts
+  bf1a7406fae801f0 48
+packages/daemon/src/server/response-views.ts
+  bf1a7406fae801f0 1-8,325-396
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.10",
+  "base_commit_sha": "12d204f2aff203c427e06651a6128160d79010b8",
+  "prompts": {
+    "bf1a7406fae801f0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24069-a01e-7ea1-8a43-911a4ec71a5d",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 130,
+      "total_deletions": 121,
+      "accepted_lines": 128,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "packages/daemon/src/server/request-router.ts": {
+          "additions": 1,
+          "deletions": 76,
+          "accepted_lines": 1
+        },
+        "packages/daemon/src/server/response-views.ts": {
+          "additions": 82,
+          "deletions": 3,
+          "accepted_lines": 80
+        },
+        "packages/ad-script/src/internal/__tests__/script-gesture.test.ts": {
+          "additions": 47,
+          "accepted_lines": 47
+        },
+        "packages/ad-script/src/internal/__tests__/script.test.ts": {
+          "deletions": 42
+        }
+      }
+    }
+  }
+}
