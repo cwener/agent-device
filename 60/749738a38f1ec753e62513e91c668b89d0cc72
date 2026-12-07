@@ -1,0 +1,133 @@
+packages/provider-testmu/package.json
+  b373f84e43f21831 3
+scripts/__tests__/official-mobile-rd.test.ts
+  b373f84e43f21831 21,33,40,59-61,74,85,115,145-147,291-292,321,412,421
+packages/proxy/package.json
+  b373f84e43f21831 3
+resources/workflows/e2e/official-example/e2e.config.ts.template
+  b373f84e43f21831 7
+packages/provider-webos/package.json
+  b373f84e43f21831 3
+server.json
+  b373f84e43f21831 10,15
+resources/workflows/e2e/workspace.mjs
+  b373f84e43f21831 62
+src/commands/workflows/e2e.ts
+  b373f84e43f21831 20,25-26
+test/integration/contracts/cloudmusic-atlas-install.test.ts
+  b373f84e43f21831 2,151,156-165,167,202-208
+resources/workflows/e2e/contract.json
+  b373f84e43f21831 6,10,14,25
+resources/workflows/e2e/official-example/README.md
+  b373f84e43f21831 5,11-12,56-57,60-61
+package.json
+  b373f84e43f21831 3,420
+resources/workflows/e2e/README.md
+  b373f84e43f21831 14-16,228,240,289-290,302-303
+packages/provider-tizen/package.json
+  b373f84e43f21831 3
+packages/provider-revyl/package.json
+  b373f84e43f21831 3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.10",
+  "base_commit_sha": "b21df5134857f1a9034fd191b75533ec2682c91a",
+  "prompts": {
+    "b373f84e43f21831": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2464b-d71a-7cd3-b53a-56436c294628",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 73,
+      "total_deletions": 73,
+      "accepted_lines": 72,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "resources/workflows/e2e/contract.json": {
+          "additions": 4,
+          "deletions": 4,
+          "accepted_lines": 4
+        },
+        "packages/provider-revyl/package.json": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "src/commands/workflows/e2e.ts": {
+          "additions": 3,
+          "deletions": 6,
+          "accepted_lines": 3
+        },
+        "server.json": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 2
+        },
+        "resources/workflows/e2e/official-example/README.md": {
+          "additions": 7,
+          "deletions": 11,
+          "accepted_lines": 7
+        },
+        "resources/workflows/e2e/workspace.mjs": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "resources/workflows/e2e/patcher.mjs": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 1
+        },
+        "package.json": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 2
+        },
+        "test/integration/contracts/cloudmusic-atlas-install.test.ts": {
+          "additions": 20,
+          "deletions": 8,
+          "accepted_lines": 20
+        },
+        "packages/provider-testmu/package.json": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "scripts/__tests__/official-mobile-rd.test.ts": {
+          "additions": 17,
+          "deletions": 17,
+          "accepted_lines": 17
+        },
+        "resources/workflows/e2e/official-example/e2e.config.ts.template": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "packages/provider-tizen/package.json": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "packages/proxy/package.json": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "packages/provider-webos/package.json": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "resources/workflows/e2e/README.md": {
+          "additions": 9,
+          "deletions": 14,
+          "accepted_lines": 9
+        }
+      }
+    }
+  }
+}
