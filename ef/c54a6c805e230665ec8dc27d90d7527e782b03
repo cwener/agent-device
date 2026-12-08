@@ -1,147 +1,27 @@
-packages/platform-android/src/__tests__/touch-helper.test.ts
-  bf1a7406fae801f0 7,185-215
-packages/platform-android/src/touch-helper.ts
-  bf1a7406fae801f0 55-56,62-81,88
-packages/platform-android/src/__tests__/index-dispatch-disclosure.test.ts
-  bf1a7406fae801f0 18
 src/commands/schema/cli-help-gestures.ts
   bf1a7406fae801f0 29
-android/snapshot-helper/src/main/java/com/callstack/agentdevice/snapshothelper/TouchPlanInjector.java
-  bf1a7406fae801f0 6,10-11,15,39-62
+packages/platform-android/src/touch-helper.ts
+  bf1a7406fae801f0 55-56,62-81,88
 src/core/interactors/android.ts
   bf1a7406fae801f0 90
-packages/platform-android/src/input-actions.ts
-  bf1a7406fae801f0 27,67,72,74-75
-website/docs/docs/commands.md
-  3563a6dce4c09099 21,183,206,224,227,1288-1289,1472,1486,2373-2375,2678
-  3fdc258a0f848d4c 2163
-  69e1e2cff9d11443 1537,1539
-  5280b74b11e1dfda 625-626,644-650,654,2148-2149,2159-2161
-  bf1a7406fae801f0 979-980
 android/snapshot-helper/src/main/java/com/callstack/agentdevice/snapshothelper/TouchPlan.java
   bf1a7406fae801f0 11-12,40-51
+packages/platform-android/src/__tests__/touch-helper.test.ts
+  bf1a7406fae801f0 7,185-215
+website/docs/docs/commands.md
+  bf1a7406fae801f0 979-980
+packages/platform-android/src/__tests__/index-dispatch-disclosure.test.ts
+  bf1a7406fae801f0 18
+android/snapshot-helper/src/main/java/com/callstack/agentdevice/snapshothelper/TouchPlanInjector.java
+  bf1a7406fae801f0 6,10-11,15,39-62
+packages/platform-android/src/input-actions.ts
+  bf1a7406fae801f0 27,67,72,74-75
 ---
 {
   "schema_version": "authorship/3.0.0",
   "git_ai_version": "1.2.8-ntes.10",
-  "base_commit_sha": "cc6e1a240de823c644d82abd836a046bf046e20b",
+  "base_commit_sha": "efc54a6c805e230665ec8dc27d90d7527e782b03",
   "prompts": {
-    "21f1d02a88223bd1": {
-      "agent_id": {
-        "tool": "claude",
-        "id": "4209bf29-de83-4634-889f-f8df63bdfac4",
-        "model": "unknown"
-      },
-      "human_author": "chengwen",
-      "messages": [],
-      "total_additions": 3,
-      "total_deletions": 4,
-      "accepted_lines": 0,
-      "overriden_lines": 0,
-      "per_file_stats": {
-        "package.json": {
-          "additions": 2,
-          "deletions": 3,
-          "accepted_lines": 1
-        },
-        "website/docs/docs/commands.md": {
-          "additions": 1,
-          "deletions": 1,
-          "accepted_lines": 1
-        }
-      }
-    },
-    "3563a6dce4c09099": {
-      "agent_id": {
-        "tool": "codex",
-        "id": "01a21be3-f0a6-75d3-aab9-6ee50b2a385a",
-        "model": "gpt-6.2-sol"
-      },
-      "human_author": "chengwen",
-      "messages": [],
-      "total_additions": 122,
-      "total_deletions": 25,
-      "accepted_lines": 13,
-      "overriden_lines": 0,
-      "per_file_stats": {
-        "resources/workflows/e2e/workspace.mjs": {
-          "additions": 72,
-          "deletions": 18,
-          "accepted_lines": 70
-        },
-        "resources/workflows/e2e/configure.mjs": {
-          "additions": 26,
-          "deletions": 4,
-          "accepted_lines": 26
-        },
-        "scripts/__tests__/official-mobile-rd.test.ts": {
-          "additions": 24,
-          "deletions": 3,
-          "accepted_lines": 24
-        }
-      }
-    },
-    "a91815acf57c3f1a": {
-      "agent_id": {
-        "tool": "codex",
-        "id": "01a19b0c-cd22-7dc2-8035-1f375bc96301",
-        "model": "gpt-6.1-sol"
-      },
-      "human_author": null,
-      "messages": [],
-      "total_additions": 0,
-      "total_deletions": 0,
-      "accepted_lines": 0,
-      "overriden_lines": 0,
-      "per_file_stats": {
-        "src/daemon/handlers/__tests__/review-scoped-lumen-evidence.test.ts": {
-          "accepted_lines": 29
-        }
-      }
-    },
-    "ba6c23a3242dd600": {
-      "agent_id": {
-        "tool": "claude",
-        "id": "459db3b9-6b0f-4386-b3e8-a062223fdfcc",
-        "model": "unknown"
-      },
-      "human_author": "chengwen",
-      "messages": [],
-      "total_additions": 128,
-      "total_deletions": 27,
-      "accepted_lines": 0,
-      "overriden_lines": 0,
-      "per_file_stats": {
-        "README.md": {
-          "additions": 10,
-          "deletions": 3,
-          "accepted_lines": 10
-        },
-        "website/docs/docs/commands.md": {
-          "additions": 28,
-          "deletions": 3,
-          "accepted_lines": 26,
-          "overriden_lines": 2
-        },
-        "src/commands/runtime/index.ts": {
-          "additions": 4,
-          "deletions": 2,
-          "accepted_lines": 3,
-          "overriden_lines": 1
-        },
-        "docs/lumen-android-integration.md": {
-          "additions": 31,
-          "deletions": 5,
-          "accepted_lines": 27,
-          "overriden_lines": 4
-        },
-        "src/daemon/__tests__/lumen-libra.test.ts": {
-          "additions": 55,
-          "deletions": 14,
-          "accepted_lines": 55
-        }
-      }
-    },
     "bf1a7406fae801f0": {
       "agent_id": {
         "tool": "codex",
@@ -155,15 +35,15 @@ android/snapshot-helper/src/main/java/com/callstack/agentdevice/snapshothelper/T
       "accepted_lines": 107,
       "overriden_lines": 0,
       "per_file_stats": {
-        "src/commands/schema/cli-help-gestures.ts": {
-          "additions": 1,
-          "deletions": 1,
-          "accepted_lines": 1
-        },
         "packages/daemon/src/server/__tests__/request-router-response-level.test.ts": {
           "additions": 10,
           "deletions": 14,
           "accepted_lines": 10
+        },
+        "src/commands/schema/cli-help-gestures.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
         }
       }
     }
