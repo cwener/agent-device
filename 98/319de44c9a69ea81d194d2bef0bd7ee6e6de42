@@ -1,26 +1,24 @@
-src/commands/schema/cli-help-gestures.ts
-  bf1a7406fae801f0 29
-packages/platform-android/src/touch-helper.ts
-  bf1a7406fae801f0 55-56,62-81,88
 src/core/interactors/android.ts
   bf1a7406fae801f0 90
 android/snapshot-helper/src/main/java/com/callstack/agentdevice/snapshothelper/TouchPlan.java
   bf1a7406fae801f0 11-12,40-51
+android/snapshot-helper/src/main/java/com/callstack/agentdevice/snapshothelper/TouchPlanInjector.java
+  bf1a7406fae801f0 6,10-11,15,39-62
+packages/platform-android/src/__tests__/index-dispatch-disclosure.test.ts
+  bf1a7406fae801f0 18
+packages/platform-android/src/input-actions.ts
+  bf1a7406fae801f0 27,67,72,74-75
 packages/platform-android/src/__tests__/touch-helper.test.ts
   bf1a7406fae801f0 7,185-215
 website/docs/docs/commands.md
   bf1a7406fae801f0 979-980
-packages/platform-android/src/__tests__/index-dispatch-disclosure.test.ts
-  bf1a7406fae801f0 18
-android/snapshot-helper/src/main/java/com/callstack/agentdevice/snapshothelper/TouchPlanInjector.java
-  bf1a7406fae801f0 6,10-11,15,39-62
-packages/platform-android/src/input-actions.ts
-  bf1a7406fae801f0 27,67,72,74-75
+packages/platform-android/src/touch-helper.ts
+  bf1a7406fae801f0 55-56,62-81,88
 ---
 {
   "schema_version": "authorship/3.0.0",
   "git_ai_version": "1.2.8-ntes.10",
-  "base_commit_sha": "efc54a6c805e230665ec8dc27d90d7527e782b03",
+  "base_commit_sha": "98319de44c9a69ea81d194d2bef0bd7ee6e6de42",
   "prompts": {
     "bf1a7406fae801f0": {
       "agent_id": {
@@ -35,15 +33,15 @@ packages/platform-android/src/input-actions.ts
       "accepted_lines": 107,
       "overriden_lines": 0,
       "per_file_stats": {
-        "packages/daemon/src/server/__tests__/request-router-response-level.test.ts": {
-          "additions": 10,
-          "deletions": 14,
-          "accepted_lines": 10
-        },
         "src/commands/schema/cli-help-gestures.ts": {
           "additions": 1,
           "deletions": 1,
           "accepted_lines": 1
+        },
+        "packages/daemon/src/server/__tests__/request-router-response-level.test.ts": {
+          "additions": 10,
+          "deletions": 14,
+          "accepted_lines": 10
         }
       }
     }
