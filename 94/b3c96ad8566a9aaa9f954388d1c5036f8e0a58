@@ -1,0 +1,174 @@
+packages/platform-apple/src/system/runtime.test.ts
+  121bc2b08c775473 68,83-88,91-96,98,100,238,271
+packages/contracts/src/settings-catalog.ts
+  121bc2b08c775473 107,117
+packages/platform-apple/src/core/__tests__/settings-iphone-radio.test.ts
+  121bc2b08c775473 1-179
+packages/platform-apple/src/core/settings-iphone-radio.ts
+  121bc2b08c775473 1-219
+packages/platform-apple/src/core/__tests__/screenshot-status-bar-concurrency.test.ts
+  121bc2b08c775473 410-412
+website/docs/docs/commands.md
+  3fdc258a0f848d4c 2165
+  3563a6dce4c09099 21,183,206,224,227,1289-1290,1473,1487,2375-2377,2680
+  5280b74b11e1dfda 625-626,644-650,654,2150-2151,2161-2163
+  121bc2b08c775473 1821
+  69e1e2cff9d11443 1538,1540
+  bf1a7406fae801f0 980-981
+packages/platform-apple/src/core/physical-device-coredevice.ts
+  121bc2b08c775473 158-187,262,333
+packages/platform-apple/src/core/app-settings.ts
+  121bc2b08c775473 13-19,85,87-101
+packages/platform-apple/src/interactor.ts
+  121bc2b08c775473 289
+packages/platform-apple/src/system/runtime.ts
+  121bc2b08c775473 48,173-187
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.10",
+  "base_commit_sha": "0d66e3f26c72ac31bf4f9b19dade3dea34427a2c",
+  "prompts": {
+    "21f1d02a88223bd1": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "4209bf29-de83-4634-889f-f8df63bdfac4",
+        "model": "unknown"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 3,
+      "total_deletions": 4,
+      "accepted_lines": 0,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "package.json": {
+          "additions": 2,
+          "deletions": 3,
+          "accepted_lines": 1
+        },
+        "website/docs/docs/commands.md": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        }
+      }
+    },
+    "3563a6dce4c09099": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21be3-f0a6-75d3-aab9-6ee50b2a385a",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 122,
+      "total_deletions": 25,
+      "accepted_lines": 13,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "scripts/__tests__/official-mobile-rd.test.ts": {
+          "additions": 24,
+          "deletions": 3,
+          "accepted_lines": 24
+        },
+        "resources/workflows/e2e/configure.mjs": {
+          "additions": 26,
+          "deletions": 4,
+          "accepted_lines": 26
+        },
+        "resources/workflows/e2e/workspace.mjs": {
+          "additions": 72,
+          "deletions": 18,
+          "accepted_lines": 70
+        }
+      }
+    },
+    "a91815acf57c3f1a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a19b0c-cd22-7dc2-8035-1f375bc96301",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": null,
+      "messages": [],
+      "total_additions": 0,
+      "total_deletions": 0,
+      "accepted_lines": 0,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "src/daemon/handlers/__tests__/review-scoped-lumen-evidence.test.ts": {
+          "accepted_lines": 29
+        }
+      }
+    },
+    "ba6c23a3242dd600": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "459db3b9-6b0f-4386-b3e8-a062223fdfcc",
+        "model": "unknown"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 128,
+      "total_deletions": 27,
+      "accepted_lines": 0,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "website/docs/docs/commands.md": {
+          "additions": 28,
+          "deletions": 3,
+          "accepted_lines": 26,
+          "overriden_lines": 2
+        },
+        "src/daemon/__tests__/lumen-libra.test.ts": {
+          "additions": 55,
+          "deletions": 14,
+          "accepted_lines": 55
+        },
+        "src/commands/runtime/index.ts": {
+          "additions": 4,
+          "deletions": 2,
+          "accepted_lines": 3,
+          "overriden_lines": 1
+        },
+        "README.md": {
+          "additions": 10,
+          "deletions": 3,
+          "accepted_lines": 10
+        },
+        "docs/lumen-android-integration.md": {
+          "additions": 31,
+          "deletions": 5,
+          "accepted_lines": 27,
+          "overriden_lines": 4
+        }
+      }
+    },
+    "bf1a7406fae801f0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24069-a01e-7ea1-8a43-911a4ec71a5d",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 11,
+      "total_deletions": 15,
+      "accepted_lines": 2,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "src/commands/schema/cli-help-gestures.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "packages/daemon/src/server/__tests__/request-router-response-level.test.ts": {
+          "additions": 10,
+          "deletions": 14,
+          "accepted_lines": 10
+        }
+      }
+    }
+  }
+}
