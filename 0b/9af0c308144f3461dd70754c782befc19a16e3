@@ -1,0 +1,65 @@
+src/mcp/command-tools.ts
+  bf1a7406fae801f0 655
+packages/platform-android/src/snapshot-helper-capture-budget.test.ts
+  bf1a7406fae801f0 112,122-126
+scripts/perf/metadata.ts
+  bf1a7406fae801f0 9-10,30-32,76
+packages/capture-kit/src/durable-capture/transitions.test.ts
+  bf1a7406fae801f0 144-148
+src/mcp/__tests__/command-tools-timeout-note.test.ts
+  bf1a7406fae801f0 26
+packages/daemon/src/execution/__tests__/android-system-dialog-dispatch-state.test.ts
+  bf1a7406fae801f0 33-52
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.10",
+  "base_commit_sha": "0b9af0c308144f3461dd70754c782befc19a16e3",
+  "prompts": {
+    "bf1a7406fae801f0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24069-a01e-7ea1-8a43-911a4ec71a5d",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 39,
+      "total_deletions": 20,
+      "accepted_lines": 39,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "scripts/perf/metadata.ts": {
+          "additions": 6,
+          "deletions": 3,
+          "accepted_lines": 6
+        },
+        "packages/platform-android/src/snapshot-helper-capture-budget.test.ts": {
+          "additions": 6,
+          "deletions": 4,
+          "accepted_lines": 6
+        },
+        "src/mcp/__tests__/command-tools-timeout-note.test.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "src/mcp/command-tools.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "packages/daemon/src/execution/__tests__/android-system-dialog-dispatch-state.test.ts": {
+          "additions": 20,
+          "deletions": 10,
+          "accepted_lines": 20
+        },
+        "packages/capture-kit/src/durable-capture/transitions.test.ts": {
+          "additions": 5,
+          "deletions": 1,
+          "accepted_lines": 5
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,108 @@
+packages/daemon/package.json
+  a91815acf57c3f1a 38-39
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "6a1baffba14dc19278d3b2a5eb71e595bcb1fc86",
+  "prompts": {
+    "a91815acf57c3f1a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a19b0c-cd22-7dc2-8035-1f375bc96301",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 2,
+      "total_deletions": 1,
+      "accepted_lines": 3793,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "packages/daemon/src/execution/interaction/__tests__/index-readonly-ref-fallback.test.ts": {
+          "accepted_lines": 117
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/rules-run.acceptance.test.ts": {
+          "accepted_lines": 120
+        },
+        "packages/daemon/src/execution/interaction/__tests__/index-readonly-ref-fallback-wait.test.ts": {
+          "accepted_lines": 148
+        },
+        "src/__tests__/platform-runtime-recording-recovery.fixtures.ts": {
+          "accepted_lines": 181
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/session-runtime-command-engineering.test.ts": {
+          "accepted_lines": 137
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/session-runtime-command-ios.fixtures.ts": {
+          "accepted_lines": 228
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/rules-run-errors.acceptance.test.ts": {
+          "accepted_lines": 126
+        },
+        "packages/daemon/src/execution/interaction/__tests__/index-find-default-action.test.ts": {
+          "accepted_lines": 94
+        },
+        "packages/test-kit/src/lumen-ide-fixture.ts": {
+          "accepted_lines": 151
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/rules-verify.fixtures.ts": {
+          "accepted_lines": 351
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/session-runtime-command-ios-host.test.ts": {
+          "accepted_lines": 94
+        },
+        "src/__tests__/platform-runtime-recording-publication-recovery.test.ts": {
+          "accepted_lines": 52
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/rules-verify.acceptance.test.ts": {
+          "accepted_lines": 175
+        },
+        "packages/daemon/src/execution/interaction/__tests__/readonly-ref-runtime.fixtures.ts": {
+          "accepted_lines": 31
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/rules-verify-draft-track.acceptance.test.ts": {
+          "accepted_lines": 109
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/rules-run-fallback.acceptance.test.ts": {
+          "accepted_lines": 208
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/session-runtime-command-ios-cleanup.test.ts": {
+          "accepted_lines": 174
+        },
+        "packages/daemon/src/execution/__tests__/selector-match-errors-acceptance.test.ts": {
+          "accepted_lines": 70
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/rules-run-router.acceptance.test.ts": {
+          "accepted_lines": 108
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/session-runtime-command-ios-assets.test.ts": {
+          "accepted_lines": 113
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/rules-run-draft.acceptance.test.ts": {
+          "accepted_lines": 95
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/rules-verify-show.acceptance.test.ts": {
+          "accepted_lines": 126
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/rules-verify-errors.acceptance.test.ts": {
+          "accepted_lines": 256
+        },
+        "packages/daemon/package.json": {
+          "additions": 2,
+          "deletions": 1,
+          "accepted_lines": 2
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/rules-verify-migration.acceptance.test.ts": {
+          "accepted_lines": 164
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/rules-run.fixtures.ts": {
+          "accepted_lines": 180
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/session-runtime-command-ios-handle.test.ts": {
+          "accepted_lines": 183
+        }
+      }
+    }
+  }
+}

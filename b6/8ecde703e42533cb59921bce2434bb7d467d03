@@ -1,0 +1,63 @@
+test/integration/contracts/e2e-mcp-registration.test.ts
+  a780f5830f062f44 1-80
+src/cli/e2e-workspace-entry.ts
+  a780f5830f062f44 9-12,23-28,39
+resources/workflows/e2e/workspace.mjs
+  a780f5830f062f44 545-546,548-549,552-553,798-877,922-925,958,1284-1356,1371,1382,1386-1387,1397,1405-1414
+resources/workflows/e2e/README.md
+  a780f5830f062f44 81-83,89-94
+src/commands/workflows/e2e.ts
+  a780f5830f062f44 9
+src/commands/schema/cli-help.ts
+  a780f5830f062f44 81
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.10",
+  "base_commit_sha": "b68ecde703e42533cb59921bce2434bb7d467d03",
+  "prompts": {
+    "a780f5830f062f44": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "54c6d9a9-2559-4319-8e6e-9e0cf0af8c74",
+        "model": "deepseek-flash"
+      },
+      "human_author": "xinshen",
+      "messages": [],
+      "total_additions": 319,
+      "total_deletions": 49,
+      "accepted_lines": 283,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "resources/workflows/e2e/README.md": {
+          "additions": 9,
+          "deletions": 5,
+          "accepted_lines": 9
+        },
+        "src/commands/workflows/e2e.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "src/commands/schema/cli-help.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "test/integration/contracts/e2e-mcp-registration.test.ts": {
+          "additions": 92,
+          "deletions": 12,
+          "accepted_lines": 80
+        },
+        "src/cli/e2e-workspace-entry.ts": {
+          "additions": 11,
+          "deletions": 3,
+          "accepted_lines": 11
+        },
+        "resources/workflows/e2e/workspace.mjs": {
+          "additions": 205,
+          "deletions": 29,
+          "accepted_lines": 181
+        }
+      }
+    }
+  }
+}

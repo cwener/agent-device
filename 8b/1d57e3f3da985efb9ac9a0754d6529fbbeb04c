@@ -1,0 +1,37 @@
+test/integration/interaction-contract/interaction-response-shape.contract.test.ts
+  d1fc87a2e16eebe2 67,87,110,129,145,169,186,199,228,241-250,256,291,326,345-347
+test/integration/provider-scenarios/android-tv-remote.test.ts
+  d1fc87a2e16eebe2 141-145
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "8b1d57e3f3da985efb9ac9a0754d6529fbbeb04c",
+  "prompts": {
+    "d1fc87a2e16eebe2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1aa6d-f670-7b12-b7e5-202be559cb57",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "hzmajianming",
+      "messages": [],
+      "total_additions": 117,
+      "total_deletions": 101,
+      "accepted_lines": 65,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "test/integration/interaction-contract/interaction-response-shape.contract.test.ts": {
+          "additions": 112,
+          "deletions": 100,
+          "accepted_lines": 60
+        },
+        "test/integration/provider-scenarios/android-tv-remote.test.ts": {
+          "additions": 5,
+          "deletions": 1,
+          "accepted_lines": 5
+        }
+      }
+    }
+  }
+}

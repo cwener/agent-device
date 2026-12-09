@@ -1,0 +1,30 @@
+scripts/layering/contracts-exports.snapshot.json
+  3563a6dce4c09099 9
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.10",
+  "base_commit_sha": "1e50193a9258ad92faa38d900378f58cfcafac93",
+  "prompts": {
+    "3563a6dce4c09099": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21be3-f0a6-75d3-aab9-6ee50b2a385a",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 1,
+      "total_deletions": 1,
+      "accepted_lines": 1,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "scripts/layering/contracts-exports.snapshot.json": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        }
+      }
+    }
+  }
+}

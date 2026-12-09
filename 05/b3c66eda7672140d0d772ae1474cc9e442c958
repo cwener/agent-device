@@ -1,0 +1,72 @@
+packages/provider-revyl/package.json
+  cf79813cd21d99e4 3
+packages/proxy/package.json
+  cf79813cd21d99e4 3
+packages/provider-webos/package.json
+  cf79813cd21d99e4 3
+packages/provider-testmu/package.json
+  cf79813cd21d99e4 3
+package.json
+  cf79813cd21d99e4 3
+packages/provider-tizen/package.json
+  cf79813cd21d99e4 3
+server.json
+  cf79813cd21d99e4 10,15
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.10",
+  "base_commit_sha": "05b3c66eda7672140d0d772ae1474cc9e442c958",
+  "prompts": {
+    "cf79813cd21d99e4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f2bc-03d3-7e81-8ea4-f0d11e84032c",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 8,
+      "total_deletions": 8,
+      "accepted_lines": 8,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "packages/provider-tizen/package.json": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "package.json": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "packages/provider-revyl/package.json": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "packages/proxy/package.json": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "packages/provider-testmu/package.json": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "server.json": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 2
+        },
+        "packages/provider-webos/package.json": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        }
+      }
+    }
+  }
+}

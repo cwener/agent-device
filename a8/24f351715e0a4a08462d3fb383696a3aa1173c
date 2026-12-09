@@ -1,0 +1,44 @@
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.10",
+  "base_commit_sha": "a824f351715e0a4a08462d3fb383696a3aa1173c",
+  "prompts": {
+    "c477dd65038cedfa": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e35e-b1a7-7720-863a-95c3aab73348",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 51,
+      "total_deletions": 7,
+      "accepted_lines": 32,
+      "overriden_lines": 3,
+      "per_file_stats": {
+        "src/commands/workflows/ios-probe-author.ts": {
+          "additions": 5
+        },
+        "src/commands/workflows/ios-debug.ts": {
+          "additions": 3,
+          "accepted_lines": 3
+        },
+        "skills/raven-device-debug/SKILL.md": {
+          "additions": 6,
+          "deletions": 2,
+          "accepted_lines": 6
+        },
+        "resources/workflows/ios-probe-author/references/review-checklist.md": {
+          "additions": 11
+        },
+        "src/commands/workflows/debug.ts": {
+          "additions": 26,
+          "deletions": 5,
+          "accepted_lines": 23,
+          "overriden_lines": 3
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,44 @@
+src/commands/workflows/debug.ts
+  c477dd65038cedfa 2,12,20,22
+src/commands/workflows/android-debug.ts
+  c477dd65038cedfa 2
+src/commands/workflows/ios-debug.ts
+  c477dd65038cedfa 2
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.10",
+  "base_commit_sha": "4506ad9cda1be6273988d71943e8fe1a69c0acfa",
+  "prompts": {
+    "c477dd65038cedfa": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e35e-b1a7-7720-863a-95c3aab73348",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 6,
+      "total_deletions": 5,
+      "accepted_lines": 6,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "src/commands/workflows/android-debug.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "src/commands/workflows/debug.ts": {
+          "additions": 4,
+          "deletions": 3,
+          "accepted_lines": 4
+        },
+        "src/commands/workflows/ios-debug.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        }
+      }
+    }
+  }
+}

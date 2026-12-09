@@ -1,0 +1,142 @@
+packages/command-surface/src/__tests__/command-surface-metadata.test.ts
+  b10c8706dc7fb8b5 139
+packages/replay-test/src/internal/session-test-discovery.ts
+  815743f2c1fab475 4-8,213-215,218
+  a91815acf57c3f1a 216
+packages/kernel/src/contracts.test.ts
+  815743f2c1fab475 3-7,17-23
+packages/replay-test/src/internal/__tests__/session-test-discovery.test.ts
+  a91815acf57c3f1a 70
+  815743f2c1fab475 17,82-102
+packages/daemon/src/core/devices-advisory.ts
+  815743f2c1fab475 12
+packages/kernel/src/contracts.ts
+  a91815acf57c3f1a 85
+  815743f2c1fab475 84,86
+packages/ad-script/src/internal/script.ts
+  815743f2c1fab475 12,39-40,42,180-183
+packages/daemon/src/core/__tests__/devices-advisory.test.ts
+  815743f2c1fab475 76-88
+packages/ad-script/src/internal/__tests__/script.test.ts
+  a91815acf57c3f1a 599
+  815743f2c1fab475 607-614
+  b10c8706dc7fb8b5 619
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "f32843f3310d854f830a19a08385c6e428a0b96b",
+  "prompts": {
+    "815743f2c1fab475": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "17089518-648d-4838-aab1-14fbd285aa4e",
+        "model": "unknown"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 80,
+      "total_deletions": 15,
+      "accepted_lines": 75,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "packages/kernel/src/contracts.test.ts": {
+          "additions": 12,
+          "deletions": 1,
+          "accepted_lines": 12
+        },
+        "packages/ad-script/src/internal/__tests__/script.test.ts": {
+          "additions": 8,
+          "accepted_lines": 8
+        },
+        "packages/kernel/src/contracts.ts": {
+          "additions": 6,
+          "deletions": 1,
+          "accepted_lines": 2
+        },
+        "packages/ad-script/src/internal/script.ts": {
+          "additions": 8,
+          "deletions": 7,
+          "accepted_lines": 8
+        },
+        "packages/daemon/src/core/devices-advisory.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "packages/replay-test/src/internal/__tests__/session-test-discovery.test.ts": {
+          "additions": 22,
+          "deletions": 1,
+          "accepted_lines": 22
+        },
+        "packages/daemon/src/core/__tests__/devices-advisory.test.ts": {
+          "additions": 13,
+          "accepted_lines": 13
+        },
+        "packages/replay-test/src/internal/session-test-discovery.ts": {
+          "additions": 10,
+          "deletions": 4,
+          "accepted_lines": 9
+        }
+      }
+    },
+    "a91815acf57c3f1a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a19b0c-cd22-7dc2-8035-1f375bc96301",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 4,
+      "total_deletions": 7,
+      "accepted_lines": 4,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "packages/replay-test/src/internal/session-test-discovery.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "packages/kernel/src/contracts.ts": {
+          "additions": 1,
+          "deletions": 4,
+          "accepted_lines": 1
+        },
+        "packages/ad-script/src/internal/__tests__/script.test.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "packages/replay-test/src/internal/__tests__/session-test-discovery.test.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        }
+      }
+    },
+    "b10c8706dc7fb8b5": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "fe633ac6-ec8c-41d0-ade2-fbeaa75839eb",
+        "model": "unknown"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 2,
+      "total_deletions": 0,
+      "accepted_lines": 2,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "packages/command-surface/src/__tests__/command-surface-metadata.test.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "packages/ad-script/src/internal/__tests__/script.test.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        }
+      }
+    }
+  }
+}

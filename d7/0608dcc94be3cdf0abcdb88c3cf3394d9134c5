@@ -1,0 +1,72 @@
+src/commands/schema/cli-help-overview.ts
+  cf79813cd21d99e4 58,61-62
+src/mcp/__tests__/output-schema-validator.ts
+  cf79813cd21d99e4 3,55
+  dd989dd7453b543d 57-68
+src/mcp/__tests__/command-tools-operator-inputs.test.ts
+  cf79813cd21d99e4 94-95,99-100,120-124
+src/mcp/command-tools.ts
+  cf79813cd21d99e4 1,139
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.10",
+  "base_commit_sha": "d70608dcc94be3cdf0abcdb88c3cf3394d9134c5",
+  "prompts": {
+    "cf79813cd21d99e4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f2bc-03d3-7e81-8ea4-f0d11e84032c",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 16,
+      "total_deletions": 26,
+      "accepted_lines": 16,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "src/commands/schema/cli-help-overview.ts": {
+          "additions": 3,
+          "deletions": 3,
+          "accepted_lines": 3
+        },
+        "src/mcp/__tests__/command-tools-operator-inputs.test.ts": {
+          "additions": 9,
+          "deletions": 3,
+          "accepted_lines": 9
+        },
+        "src/mcp/__tests__/output-schema-validator.ts": {
+          "additions": 2,
+          "deletions": 19,
+          "accepted_lines": 2
+        },
+        "src/mcp/command-tools.ts": {
+          "additions": 2,
+          "deletions": 1,
+          "accepted_lines": 2
+        }
+      }
+    },
+    "dd989dd7453b543d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f2d1974c-e835-4264-a7f3-3bcd1d01e794",
+        "model": "unknown"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 29,
+      "total_deletions": 13,
+      "accepted_lines": 12,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "src/mcp/__tests__/output-schema-validator.ts": {
+          "additions": 29,
+          "deletions": 13,
+          "accepted_lines": 12
+        }
+      }
+    }
+  }
+}

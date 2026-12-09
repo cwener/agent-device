@@ -1,0 +1,51 @@
+src/commands/workflows/e2e.ts
+  f19896a2eaa48940 5,7-11,13-15,17
+src/commands/workflows/registry.ts
+  f19896a2eaa48940 37-39
+packages/command-surface/src/runtime/help.ts
+  f19896a2eaa48940 55-61
+resources/workflows/e2e/team-assets.md
+  f19896a2eaa48940 18,38
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.10",
+  "base_commit_sha": "9430ae1322eaf9c2bc3beaba082a2106949b6893",
+  "prompts": {
+    "f19896a2eaa48940": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22c52-9c46-71e0-b094-e943e413e27a",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 29,
+      "total_deletions": 79,
+      "accepted_lines": 25,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "packages/command-surface/src/runtime/help.ts": {
+          "additions": 9,
+          "deletions": 3,
+          "accepted_lines": 7
+        },
+        "resources/workflows/e2e/team-assets.md": {
+          "additions": 3,
+          "deletions": 1,
+          "accepted_lines": 3
+        },
+        "src/commands/workflows/e2e.ts": {
+          "additions": 14,
+          "deletions": 73,
+          "accepted_lines": 12
+        },
+        "src/commands/workflows/registry.ts": {
+          "additions": 3,
+          "deletions": 2,
+          "accepted_lines": 3
+        }
+      }
+    }
+  }
+}

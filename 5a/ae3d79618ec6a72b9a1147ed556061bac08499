@@ -1,0 +1,44 @@
+packages/daemon/src/sessions/handlers/rules-verify.ts
+  a91815acf57c3f1a 32,83-86
+packages/daemon/src/sessions/handlers/session-rules-replay.ts
+  a91815acf57c3f1a 13-14,21-25
+packages/daemon/src/sessions/handlers/rules-run.ts
+  a91815acf57c3f1a 22,68-71
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "5aae3d79618ec6a72b9a1147ed556061bac08499",
+  "prompts": {
+    "a91815acf57c3f1a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a19b0c-cd22-7dc2-8035-1f375bc96301",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 17,
+      "total_deletions": 16,
+      "accepted_lines": 17,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "packages/daemon/src/sessions/handlers/session-rules-replay.ts": {
+          "additions": 7,
+          "deletions": 12,
+          "accepted_lines": 7
+        },
+        "packages/daemon/src/sessions/handlers/rules-run.ts": {
+          "additions": 5,
+          "deletions": 2,
+          "accepted_lines": 5
+        },
+        "packages/daemon/src/sessions/handlers/rules-verify.ts": {
+          "additions": 5,
+          "deletions": 2,
+          "accepted_lines": 5
+        }
+      }
+    }
+  }
+}

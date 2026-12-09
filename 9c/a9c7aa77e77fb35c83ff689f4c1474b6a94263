@@ -1,0 +1,71 @@
+server.json
+  bb5c7f0940a1c8c3 10,15
+packages/provider-testmu/package.json
+  bb5c7f0940a1c8c3 3
+package.json
+  bb5c7f0940a1c8c3 3
+packages/proxy/package.json
+  bb5c7f0940a1c8c3 3
+packages/provider-webos/package.json
+  bb5c7f0940a1c8c3 3
+packages/provider-tizen/package.json
+  bb5c7f0940a1c8c3 3
+packages/provider-revyl/package.json
+  bb5c7f0940a1c8c3 3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.10",
+  "base_commit_sha": "9ca9c7aa77e77fb35c83ff689f4c1474b6a94263",
+  "prompts": {
+    "af3fd1df2a9f74fb": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_dcb4cb7adffer8MaClCXDZiDcQ",
+        "model": "unknown"
+      },
+      "human_author": "xinshen",
+      "messages": [],
+      "total_additions": 0,
+      "total_deletions": 0,
+      "accepted_lines": 0,
+      "overriden_lines": 0
+    },
+    "bb5c7f0940a1c8c3": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "2e36c6fd-83a0-48a5-b724-fe7b28c1dad9",
+        "model": "deepseek-flash"
+      },
+      "human_author": "xinshen",
+      "messages": [],
+      "total_additions": 0,
+      "total_deletions": 0,
+      "accepted_lines": 8,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "packages/provider-testmu/package.json": {
+          "accepted_lines": 1
+        },
+        "packages/provider-tizen/package.json": {
+          "accepted_lines": 1
+        },
+        "packages/proxy/package.json": {
+          "accepted_lines": 1
+        },
+        "server.json": {
+          "accepted_lines": 2
+        },
+        "packages/provider-webos/package.json": {
+          "accepted_lines": 1
+        },
+        "package.json": {
+          "accepted_lines": 1
+        },
+        "packages/provider-revyl/package.json": {
+          "accepted_lines": 1
+        }
+      }
+    }
+  }
+}

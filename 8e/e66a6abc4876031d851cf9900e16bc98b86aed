@@ -1,0 +1,50 @@
+packages/apple-runner/src/__tests__/runner-command-recovery.test.ts
+  3563a6dce4c09099 9
+packages/platform-android/src/snapshot-keyboard.ts
+  3563a6dce4c09099 1-71
+packages/platform-android/src/snapshot.ts
+  3563a6dce4c09099 28,88
+packages/platform-android/src/__tests__/snapshot-keyboard.test.ts
+  3563a6dce4c09099 3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.10",
+  "base_commit_sha": "8ee66a6abc4876031d851cf9900e16bc98b86aed",
+  "prompts": {
+    "3563a6dce4c09099": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21be3-f0a6-75d3-aab9-6ee50b2a385a",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 75,
+      "total_deletions": 71,
+      "accepted_lines": 75,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "packages/platform-android/src/__tests__/snapshot-keyboard.test.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "packages/platform-android/src/snapshot.ts": {
+          "additions": 2,
+          "deletions": 69,
+          "accepted_lines": 2
+        },
+        "packages/apple-runner/src/__tests__/runner-command-recovery.test.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "packages/platform-android/src/snapshot-keyboard.ts": {
+          "additions": 71,
+          "accepted_lines": 71
+        }
+      }
+    }
+  }
+}

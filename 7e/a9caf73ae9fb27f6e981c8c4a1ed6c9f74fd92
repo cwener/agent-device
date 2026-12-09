@@ -1,0 +1,76 @@
+packages/daemon/src/server/request-router.ts
+  d1fc87a2e16eebe2 813-816
+packages/host-kit/src/request.ts
+  d1fc87a2e16eebe2 14
+packages/daemon/src/server/__tests__/request-dispatch-state.test.ts
+  d1fc87a2e16eebe2 7,69-100
+packages/daemon/src/server/request-dispatch-state.ts
+  d1fc87a2e16eebe2 4,39,42-71
+packages/session-journal/src/session-event-log.ts
+  d1fc87a2e16eebe2 8,169-170,173-178,185,198
+packages/daemon/src/server/__tests__/request-dispatch-state-fixtures.ts
+  d1fc87a2e16eebe2 13,19
+packages/host-kit/src/internal/request-cancel.ts
+  d1fc87a2e16eebe2 267-277
+packages/session-journal/src/__tests__/session-event-request.test.ts
+  d1fc87a2e16eebe2 24-31
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "7ea9caf73ae9fb27f6e981c8c4a1ed6c9f74fd92",
+  "prompts": {
+    "d1fc87a2e16eebe2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1aa6d-f670-7b12-b7e5-202be559cb57",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "hzmajianming",
+      "messages": [],
+      "total_additions": 122,
+      "total_deletions": 46,
+      "accepted_lines": 104,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "packages/daemon/src/server/request-router.ts": {
+          "additions": 4,
+          "accepted_lines": 4
+        },
+        "packages/host-kit/src/request.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "packages/daemon/src/server/__tests__/request-dispatch-state.test.ts": {
+          "additions": 44,
+          "deletions": 11,
+          "accepted_lines": 33
+        },
+        "packages/daemon/src/server/request-dispatch-state.ts": {
+          "additions": 39,
+          "deletions": 22,
+          "accepted_lines": 34
+        },
+        "packages/session-journal/src/__tests__/session-event-request.test.ts": {
+          "additions": 8,
+          "accepted_lines": 8
+        },
+        "packages/daemon/src/server/__tests__/request-dispatch-state-fixtures.ts": {
+          "additions": 3,
+          "deletions": 3,
+          "accepted_lines": 2
+        },
+        "packages/host-kit/src/internal/request-cancel.ts": {
+          "additions": 11,
+          "deletions": 8,
+          "accepted_lines": 11
+        },
+        "packages/session-journal/src/session-event-log.ts": {
+          "additions": 12,
+          "deletions": 2,
+          "accepted_lines": 11
+        }
+      }
+    }
+  }
+}

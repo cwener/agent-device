@@ -1,0 +1,30 @@
+test/integration/provider-scenarios/command-admission-denials.test.ts
+  54b1871e320ff552 29,44
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "f2e2ea4627b05fbf62b1be7dedd32856c09a6d85",
+  "prompts": {
+    "54b1871e320ff552": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1b0dc-d8fd-7fb3-ad81-9cbd24534c0f",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "jiangbinyao",
+      "messages": [],
+      "total_additions": 2,
+      "total_deletions": 2,
+      "accepted_lines": 2,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "test/integration/provider-scenarios/command-admission-denials.test.ts": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 2
+        }
+      }
+    }
+  }
+}

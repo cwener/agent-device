@@ -1,0 +1,139 @@
+skills/cloudmusic-ab-check/assets/android/control.js
+  e27dd55d99578f02 1-8
+skills/cloudmusic-ab-check/tests/test_diagnostics.py
+  e27dd55d99578f02 1-102
+skills/cloudmusic-ab-check/references/preflight.md
+  e27dd55d99578f02 1-120
+skills/cloudmusic-ab-check/references/contract.md
+  e27dd55d99578f02 1-63
+skills/cloudmusic-ab-check/references/android.md
+  e27dd55d99578f02 1-59
+skills/cloudmusic-ab-check/references/delivery.md
+  e27dd55d99578f02 1-105
+skills/cloudmusic-ab-check/tests/test_evaluator.py
+  e27dd55d99578f02 1-573
+skills/cloudmusic-ab-check/SKILL.md
+  e27dd55d99578f02 1-66
+docs/device-workflow-skills.md
+  e27dd55d99578f02 16-19
+skills/cloudmusic-ab-check/assets/contracts/android-example.json
+  e27dd55d99578f02 1-50
+skills/cloudmusic-ab-check/tests/validate-runtime.mjs
+  e27dd55d99578f02 1-55
+skills/cloudmusic-ab-check/tests/android-probe.test.cjs
+  e27dd55d99578f02 1-553
+package.json
+  e27dd55d99578f02 256-260
+skills/cloudmusic-ab-check/references/ios.md
+  e27dd55d99578f02 1-15
+skills/cloudmusic-ab-check/assets/android/capture.js
+  e27dd55d99578f02 1-640
+skills/cloudmusic-ab-check/scripts/abcheck.py
+  e27dd55d99578f02 1-141
+skills/cloudmusic-ab-check/agents/openai.yaml
+  e27dd55d99578f02 1-2
+skills/cloudmusic-ab-check/scripts/common.py
+  e27dd55d99578f02 1-442
+skills/cloudmusic-ab-check/scripts/android.py
+  e27dd55d99578f02 1-138
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.10",
+  "base_commit_sha": "73201ea0da54750a5d159712ff7d95bcf005012f",
+  "prompts": {
+    "e27dd55d99578f02": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18bbb-39cb-72a0-8ba4-a585abfe8e5c",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 3147,
+      "total_deletions": 6,
+      "accepted_lines": 3141,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "skills/cloudmusic-ab-check/assets/contracts/android-example.json": {
+          "additions": 50,
+          "accepted_lines": 50
+        },
+        "skills/cloudmusic-ab-check/scripts/android.py": {
+          "additions": 140,
+          "deletions": 2,
+          "accepted_lines": 138
+        },
+        "skills/cloudmusic-ab-check/tests/validate-runtime.mjs": {
+          "additions": 55,
+          "accepted_lines": 55
+        },
+        "skills/cloudmusic-ab-check/tests/test_evaluator.py": {
+          "additions": 573,
+          "accepted_lines": 573
+        },
+        "skills/cloudmusic-ab-check/scripts/common.py": {
+          "additions": 442,
+          "accepted_lines": 442
+        },
+        "skills/cloudmusic-ab-check/references/ios.md": {
+          "additions": 15,
+          "accepted_lines": 15
+        },
+        "skills/cloudmusic-ab-check/tests/test_diagnostics.py": {
+          "additions": 102,
+          "accepted_lines": 102
+        },
+        "skills/cloudmusic-ab-check/references/contract.md": {
+          "additions": 63,
+          "accepted_lines": 63
+        },
+        "skills/cloudmusic-ab-check/references/preflight.md": {
+          "additions": 120,
+          "accepted_lines": 120
+        },
+        "skills/cloudmusic-ab-check/scripts/abcheck.py": {
+          "additions": 141,
+          "accepted_lines": 141
+        },
+        "package.json": {
+          "additions": 5,
+          "accepted_lines": 5
+        },
+        "skills/cloudmusic-ab-check/assets/android/control.js": {
+          "additions": 12,
+          "deletions": 4,
+          "accepted_lines": 8
+        },
+        "skills/cloudmusic-ab-check/SKILL.md": {
+          "additions": 66,
+          "accepted_lines": 66
+        },
+        "docs/device-workflow-skills.md": {
+          "additions": 4,
+          "accepted_lines": 4
+        },
+        "skills/cloudmusic-ab-check/agents/openai.yaml": {
+          "additions": 2,
+          "accepted_lines": 2
+        },
+        "skills/cloudmusic-ab-check/references/delivery.md": {
+          "additions": 105,
+          "accepted_lines": 105
+        },
+        "skills/cloudmusic-ab-check/assets/android/capture.js": {
+          "additions": 640,
+          "accepted_lines": 640
+        },
+        "skills/cloudmusic-ab-check/tests/android-probe.test.cjs": {
+          "additions": 553,
+          "accepted_lines": 553
+        },
+        "skills/cloudmusic-ab-check/references/android.md": {
+          "additions": 59,
+          "accepted_lines": 59
+        }
+      }
+    }
+  }
+}

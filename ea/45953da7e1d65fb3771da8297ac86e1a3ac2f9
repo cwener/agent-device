@@ -1,0 +1,78 @@
+packages/daemon/src/server/request-execution-locks.ts
+  0bc6f6803acb76d5 7,40,42-54,56,106-111
+packages/host-kit/src/internal/request-cancel.test.ts
+  0bc6f6803acb76d5 13,766-848
+packages/host-kit/src/request.ts
+  0bc6f6803acb76d5 12
+docs/lumen-frida-reliability-review.md
+  0bc6f6803acb76d5 76-81
+packages/host-kit/src/internal/request-cancel.ts
+  0bc6f6803acb76d5 25-26,148-152,290-301,307,333-334,338-376,383,391
+packages/kernel/src/keyed-lock.ts
+  0bc6f6803acb76d5 7,74-94,119,136,147,150-151,153,157-158,160,166,169,171-176,178-180,182-185,187-190,205,211-212,231-232,257-258,261-263,268-279,290-295,307-318,340-341
+packages/kernel/src/keyed-lock.test.ts
+  0bc6f6803acb76d5 415-458
+packages/daemon/src/server/request-router.ts
+  0bc6f6803acb76d5 79,81,83-87,220,222,257,1003-1034
+packages/daemon/src/server/__tests__/request-router-lock-policy.test.ts
+  0bc6f6803acb76d5 635-709
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.10",
+  "base_commit_sha": "ea45953da7e1d65fb3771da8297ac86e1a3ac2f9",
+  "prompts": {
+    "0bc6f6803acb76d5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2173f-6f10-78d0-9425-1f47cfa36b6b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 45,
+      "total_deletions": 48,
+      "accepted_lines": 452,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "packages/kernel/src/keyed-lock.test.ts": {
+          "accepted_lines": 44
+        },
+        "docs/lumen-frida-reliability-review.md": {
+          "accepted_lines": 6
+        },
+        "packages/lumen-host/src/__tests__/lumen-declaration-selection.test.ts": {
+          "accepted_lines": 3
+        },
+        "packages/daemon/src/server/request-router.ts": {
+          "additions": 44,
+          "deletions": 3,
+          "accepted_lines": 47
+        },
+        "packages/kernel/src/keyed-lock.ts": {
+          "accepted_lines": 92
+        },
+        "packages/daemon/src/server/__tests__/request-router-lock-policy.test.ts": {
+          "accepted_lines": 75
+        },
+        "packages/daemon/src/server/request-execution-locks.ts": {
+          "additions": 1,
+          "deletions": 45,
+          "accepted_lines": 35
+        },
+        "packages/host-kit/src/internal/request-cancel.test.ts": {
+          "accepted_lines": 84
+        },
+        "packages/host-kit/src/request.ts": {
+          "accepted_lines": 1
+        },
+        "packages/lumen-host/src/__tests__/lumen-catalog.test.ts": {
+          "accepted_lines": 2
+        },
+        "packages/host-kit/src/internal/request-cancel.ts": {
+          "accepted_lines": 63
+        }
+      }
+    }
+  }
+}

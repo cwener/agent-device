@@ -1,0 +1,70 @@
+src/sdk/index.ts
+  a91815acf57c3f1a 47-53
+package.json
+  a91815acf57c3f1a 391-393,403
+pnpm-workspace.yaml
+  a91815acf57c3f1a 34-35
+scripts/check-package.ts
+  66d09fc69e4cce6b 38,95,106,110,130,137,189,242,244
+patches/zod-to-json-schema@3.24.5.patch
+  a91815acf57c3f1a 1-14
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "e047264bb65255a9d5a250ebd24304873d7164bc",
+  "prompts": {
+    "66d09fc69e4cce6b": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "dc65fa4d-6a82-4444-8e5e-abb24fb7d0d4",
+        "model": "unknown"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 9,
+      "total_deletions": 7,
+      "accepted_lines": 9,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "scripts/check-package.ts": {
+          "additions": 9,
+          "deletions": 7,
+          "accepted_lines": 9
+        }
+      }
+    },
+    "a91815acf57c3f1a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a19b0c-cd22-7dc2-8035-1f375bc96301",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 27,
+      "total_deletions": 4,
+      "accepted_lines": 27,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "package.json": {
+          "additions": 4,
+          "deletions": 4,
+          "accepted_lines": 4
+        },
+        "src/sdk/index.ts": {
+          "additions": 7,
+          "accepted_lines": 7
+        },
+        "patches/zod-to-json-schema@3.24.5.patch": {
+          "additions": 14,
+          "accepted_lines": 14
+        },
+        "pnpm-workspace.yaml": {
+          "additions": 2,
+          "accepted_lines": 2
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,26 @@
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.10",
+  "base_commit_sha": "8a0d53aaec02df82102a6cfaa1fff579a65b6f34",
+  "prompts": {
+    "8bd5531d9c7f16a9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24e94-90af-74c0-9d11-17f05edaa029",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 0,
+      "total_deletions": 1,
+      "accepted_lines": 0,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        ".fallowrc.json": {
+          "deletions": 1
+        }
+      }
+    }
+  }
+}

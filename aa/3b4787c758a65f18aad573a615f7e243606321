@@ -1,0 +1,115 @@
+resources/workflows/e2e/README.md
+  c9755d33d3b636bc 31-33,35-49
+resources/workflows/e2e/workspace.mjs
+  c9755d33d3b636bc 626-662,708-710,730-731,760-763,766-767,790-792,795-799,911-912
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.10",
+  "base_commit_sha": "aa3b4787c758a65f18aad573a615f7e243606321",
+  "prompts": {
+    "c9755d33d3b636bc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f6a5-3278-7e10-be41-f5e3e8e4285b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 92,
+      "total_deletions": 54,
+      "accepted_lines": 77,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "resources/workflows/e2e/README.md": {
+          "additions": 18,
+          "deletions": 11,
+          "accepted_lines": 18
+        },
+        "resources/workflows/e2e/workspace.mjs": {
+          "additions": 74,
+          "deletions": 43,
+          "accepted_lines": 74
+        }
+      }
+    },
+    "e93910251c97f89e": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "bc5fda73-b5f3-4b70-b47a-9f1b79a52a16",
+        "model": "unknown"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 738,
+      "total_deletions": 5,
+      "accepted_lines": 492,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "resources/workflows/e2e/workspace.config.ts.template": {
+          "additions": 47,
+          "accepted_lines": 35
+        },
+        "src/cli/e2e-workspace-entry.ts": {
+          "additions": 4,
+          "deletions": 1,
+          "accepted_lines": 4
+        },
+        "resources/workflows/e2e/workspace.mjs": {
+          "additions": 687,
+          "deletions": 4,
+          "accepted_lines": 500
+        }
+      }
+    },
+    "f45f23faabfcd68b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ed68-097b-71e1-afb0-b137ae55a375",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 62,
+      "total_deletions": 10,
+      "accepted_lines": 364,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "src/commands/schema/cli-help-first-screen.test.ts": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 2
+        },
+        "packages/lumen-host/src/lumen-catalog.ts": {
+          "additions": 3,
+          "deletions": 2,
+          "accepted_lines": 3
+        },
+        "packages/lumen-host/src/lumen-plan.ts": {
+          "additions": 3,
+          "deletions": 2,
+          "accepted_lines": 3
+        },
+        "docs/lumen-android-integration.md": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "packages/lumen-host/src/lumen-remote.ts": {
+          "additions": 27,
+          "deletions": 1,
+          "accepted_lines": 27
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/session-runtime-command-remote.test.ts": {
+          "additions": 22,
+          "accepted_lines": 22
+        },
+        "src/commands/workflows/help-assets.ts": {
+          "additions": 4,
+          "deletions": 2,
+          "accepted_lines": 4
+        }
+      }
+    }
+  }
+}

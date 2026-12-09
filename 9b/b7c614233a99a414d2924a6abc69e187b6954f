@@ -1,0 +1,42 @@
+upstream-source.json
+  bf1a7406fae801f0 3-4
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.10",
+  "base_commit_sha": "9bb7c614233a99a414d2924a6abc69e187b6954f",
+  "prompts": {
+    "bf1a7406fae801f0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24069-a01e-7ea1-8a43-911a4ec71a5d",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 2,
+      "total_deletions": 2,
+      "accepted_lines": 1069,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "packages/daemon/src/server/__tests__/lease-session-end.test.ts": {
+          "accepted_lines": 431
+        },
+        "apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/RunnerSimulatorTouch.h": {
+          "accepted_lines": 47
+        },
+        "apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/RunnerSimulatorContact.h": {
+          "accepted_lines": 440
+        },
+        "upstream-source.json": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 2
+        },
+        "apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/RunnerSimulatorTouch.m": {
+          "accepted_lines": 149
+        }
+      }
+    }
+  }
+}

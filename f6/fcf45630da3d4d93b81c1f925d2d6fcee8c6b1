@@ -1,0 +1,11 @@
+resources/workflows/e2e/official-example/README.md
+  b373f84e43f21831 5,11-12,56,62-63
+resources/workflows/e2e/README.md
+  b373f84e43f21831 14-16,228,240,289-290,302
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.10",
+  "base_commit_sha": "f6fcf45630da3d4d93b81c1f925d2d6fcee8c6b1",
+  "prompts": {}
+}

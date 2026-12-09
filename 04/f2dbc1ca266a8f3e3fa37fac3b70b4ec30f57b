@@ -1,0 +1,41 @@
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.10",
+  "base_commit_sha": "04f2dbc1ca266a8f3e3fa37fac3b70b4ec30f57b",
+  "prompts": {
+    "1f2e20799cef57b3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a6af-78a0-7491-9c6e-6fcf7da9a3ac",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 0,
+      "total_deletions": 0,
+      "accepted_lines": 1420,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "skills/android-screen-compat/references/workflow.md": {
+          "accepted_lines": 188
+        },
+        "skills/android-screen-compat/scripts/prepare_emulator.py": {
+          "accepted_lines": 539
+        },
+        "skills/android-screen-compat/SKILL.md": {
+          "accepted_lines": 39
+        },
+        "test/skills/android-screen-compat/test_prepare_emulator.py": {
+          "accepted_lines": 503
+        },
+        "skills/android-screen-compat/references/visual-checks.md": {
+          "accepted_lines": 135
+        },
+        "test/repo-guards/android-screen-compat-helper.test.ts": {
+          "accepted_lines": 16
+        }
+      }
+    }
+  }
+}

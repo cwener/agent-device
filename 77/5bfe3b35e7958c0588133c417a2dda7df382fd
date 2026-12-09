@@ -1,0 +1,171 @@
+resources/workflows/e2e/workspace.mjs
+  c9755d33d3b636bc 264-265,269,275-310,642-646,670-671,680,682-687,708,981
+src/commands/schema/cli-help.ts
+  c9755d33d3b636bc 80
+resources/workflows/e2e/README.md
+  c9755d33d3b636bc 32-43
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.10",
+  "base_commit_sha": "775bfe3b35e7958c0588133c417a2dda7df382fd",
+  "prompts": {
+    "c9755d33d3b636bc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f6a5-3278-7e10-be41-f5e3e8e4285b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 93,
+      "total_deletions": 34,
+      "accepted_lines": 432,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "resources/workflows/e2e/workspace.mjs": {
+          "additions": 80,
+          "deletions": 33,
+          "accepted_lines": 78
+        },
+        "resources/workflows/e2e/README.md": {
+          "additions": 12,
+          "accepted_lines": 12
+        },
+        "src/commands/schema/cli-help.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        }
+      }
+    },
+    "cf79813cd21d99e4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f2bc-03d3-7e81-8ea4-f0d11e84032c",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 8,
+      "total_deletions": 8,
+      "accepted_lines": 1,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "packages/provider-webos/package.json": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "packages/proxy/package.json": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "packages/provider-testmu/package.json": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "packages/provider-tizen/package.json": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "server.json": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 2
+        },
+        "package.json": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "packages/provider-revyl/package.json": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        }
+      }
+    },
+    "e93910251c97f89e": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "bc5fda73-b5f3-4b70-b47a-9f1b79a52a16",
+        "model": "unknown"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 738,
+      "total_deletions": 5,
+      "accepted_lines": 382,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "src/cli/e2e-workspace-entry.ts": {
+          "additions": 4,
+          "deletions": 1,
+          "accepted_lines": 4
+        },
+        "resources/workflows/e2e/workspace.config.ts.template": {
+          "additions": 47,
+          "accepted_lines": 35
+        },
+        "resources/workflows/e2e/workspace.mjs": {
+          "additions": 687,
+          "deletions": 4,
+          "accepted_lines": 500
+        }
+      }
+    },
+    "f45f23faabfcd68b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ed68-097b-71e1-afb0-b137ae55a375",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 62,
+      "total_deletions": 10,
+      "accepted_lines": 232,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "src/commands/schema/cli-help-first-screen.test.ts": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 2
+        },
+        "docs/lumen-android-integration.md": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "packages/lumen-host/src/lumen-plan.ts": {
+          "additions": 3,
+          "deletions": 2,
+          "accepted_lines": 3
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/session-runtime-command-remote.test.ts": {
+          "additions": 22,
+          "accepted_lines": 22
+        },
+        "packages/lumen-host/src/lumen-catalog.ts": {
+          "additions": 3,
+          "deletions": 2,
+          "accepted_lines": 3
+        },
+        "src/commands/workflows/help-assets.ts": {
+          "additions": 4,
+          "deletions": 2,
+          "accepted_lines": 4
+        },
+        "packages/lumen-host/src/lumen-remote.ts": {
+          "additions": 27,
+          "deletions": 1,
+          "accepted_lines": 27
+        }
+      }
+    }
+  }
+}

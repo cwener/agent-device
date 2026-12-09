@@ -1,0 +1,139 @@
+packages/daemon/src/sessions/handlers/__tests__/rules-run-errors.acceptance.test.ts
+  a91815acf57c3f1a 1-126
+packages/daemon/src/sessions/handlers/__tests__/rules-run.fixtures.ts
+  a91815acf57c3f1a 1-180
+packages/daemon/src/sessions/handlers/__tests__/rules-verify-errors.acceptance.test.ts
+  a91815acf57c3f1a 1-256
+packages/daemon/src/sessions/handlers/__tests__/rules-run-router.acceptance.test.ts
+  a91815acf57c3f1a 1-108
+packages/daemon/src/sessions/handlers/__tests__/rules-verify-migration.acceptance.test.ts
+  a91815acf57c3f1a 1-164
+packages/daemon/src/sessions/handlers/__tests__/rules-run-draft.acceptance.test.ts
+  a91815acf57c3f1a 1-95
+packages/daemon/src/sessions/handlers/__tests__/rules-run-fallback.acceptance.test.ts
+  a91815acf57c3f1a 1-208
+packages/daemon/src/sessions/handlers/__tests__/rules-verify-show.acceptance.test.ts
+  a91815acf57c3f1a 1-126
+packages/daemon/src/sessions/handlers/__tests__/rules-run.acceptance.test.ts
+  a91815acf57c3f1a 1-120
+packages/daemon/src/sessions/handlers/__tests__/rules-verify-draft-track.acceptance.test.ts
+  a91815acf57c3f1a 1-109
+packages/daemon/src/sessions/handlers/__tests__/rules-verify.fixtures.ts
+  a91815acf57c3f1a 1-351
+src/__tests__/cli-rules-show-verification.test.ts
+  a91815acf57c3f1a 1-84
+src/__tests__/cli-rules-request-projection.test.ts
+  a91815acf57c3f1a 1-96
+packages/daemon/src/sessions/handlers/__tests__/rules-verify.acceptance.test.ts
+  a91815acf57c3f1a 1-175
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "6a05ca790bbdf6c301fce414fe304ea38b4fbe42",
+  "prompts": {
+    "a91815acf57c3f1a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a19b0c-cd22-7dc2-8035-1f375bc96301",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 2427,
+      "total_deletions": 49,
+      "accepted_lines": 2990,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "packages/daemon/src/sessions/handlers/__tests__/session-runtime-command-ios.fixtures.ts": {
+          "accepted_lines": 228
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/session-runtime-command-ios-host.test.ts": {
+          "accepted_lines": 94
+        },
+        "src/__tests__/cli-rules-request-projection.test.ts": {
+          "additions": 96,
+          "accepted_lines": 96
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/rules-run-draft.acceptance.test.ts": {
+          "additions": 97,
+          "deletions": 2,
+          "accepted_lines": 95
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/rules-run.acceptance.test.ts": {
+          "additions": 121,
+          "deletions": 1,
+          "accepted_lines": 120
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/session-runtime-command-ios-handle.test.ts": {
+          "accepted_lines": 183
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/rules-run-fallback.acceptance.test.ts": {
+          "additions": 211,
+          "deletions": 3,
+          "accepted_lines": 208
+        },
+        "src/__tests__/private-integration/command-surface/rules/rules-request-projection.acceptance.test.ts": {
+          "additions": 99,
+          "deletions": 3
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/session-runtime-command-ios-assets.test.ts": {
+          "accepted_lines": 113
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/rules-verify.acceptance.test.ts": {
+          "additions": 180,
+          "deletions": 5,
+          "accepted_lines": 175
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/rules-verify-draft-track.acceptance.test.ts": {
+          "additions": 111,
+          "deletions": 2,
+          "accepted_lines": 109
+        },
+        "src/__tests__/private-integration/command-surface/rules/rules-show-verification.acceptance.test.ts": {
+          "additions": 103,
+          "deletions": 19
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/rules-run.fixtures.ts": {
+          "additions": 180,
+          "accepted_lines": 180
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/rules-verify.fixtures.ts": {
+          "additions": 351,
+          "accepted_lines": 351
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/rules-run-router.acceptance.test.ts": {
+          "additions": 108,
+          "accepted_lines": 108
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/rules-verify-show.acceptance.test.ts": {
+          "additions": 129,
+          "deletions": 3,
+          "accepted_lines": 126
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/rules-verify-errors.acceptance.test.ts": {
+          "additions": 261,
+          "deletions": 5,
+          "accepted_lines": 256
+        },
+        "src/__tests__/cli-rules-show-verification.test.ts": {
+          "additions": 84,
+          "accepted_lines": 84
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/session-runtime-command-ios-cleanup.test.ts": {
+          "accepted_lines": 174
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/rules-verify-migration.acceptance.test.ts": {
+          "additions": 167,
+          "deletions": 3,
+          "accepted_lines": 164
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/rules-run-errors.acceptance.test.ts": {
+          "additions": 129,
+          "deletions": 3,
+          "accepted_lines": 126
+        }
+      }
+    }
+  }
+}

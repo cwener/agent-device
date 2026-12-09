@@ -1,0 +1,44 @@
+test/integration/provider-scenarios/settle-observation.test.ts
+  bf1a7406fae801f0 961,966-968,974
+test/integration/provider-scenarios/press-selector-resolution.test.ts
+  bf1a7406fae801f0 153-154
+test/integration/provider-scenarios/android-fill-capture-evidence.test.ts
+  bf1a7406fae801f0 84-90,145,260-266,314-320
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.10",
+  "base_commit_sha": "1eb4fab57113e47ce63861f74bc84a11e7b2fb35",
+  "prompts": {
+    "bf1a7406fae801f0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24069-a01e-7ea1-8a43-911a4ec71a5d",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 42,
+      "total_deletions": 19,
+      "accepted_lines": 31,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "test/integration/provider-scenarios/settle-observation.test.ts": {
+          "additions": 5,
+          "deletions": 3,
+          "accepted_lines": 5
+        },
+        "test/integration/provider-scenarios/press-selector-resolution.test.ts": {
+          "additions": 14,
+          "deletions": 12,
+          "accepted_lines": 4
+        },
+        "test/integration/provider-scenarios/android-fill-capture-evidence.test.ts": {
+          "additions": 23,
+          "deletions": 4,
+          "accepted_lines": 22
+        }
+      }
+    }
+  }
+}

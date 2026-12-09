@@ -1,0 +1,77 @@
+packages/contracts/src/daemon-command-surface.ts
+  a91815acf57c3f1a 52-53,226
+packages/daemon/src/execution/interaction/internal/interaction-touch-press.ts
+  a91815acf57c3f1a 182,216
+test/integration/provider-scenarios/settle-observation.test.ts
+  a91815acf57c3f1a 239,276-279,431,445-452,460-462,776,793-811,817-819
+test/integration/provider-scenarios/interaction-noop-guard.test.ts
+  a91815acf57c3f1a 1-45
+packages/daemon/src/execution/interaction/internal/interaction-touch-fill.ts
+  a91815acf57c3f1a 81
+test/integration/provider-scenarios/cloud-webdriver-ios-text-entry.test.ts
+  a91815acf57c3f1a 141,147,303-310
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "005636fb412ef5144c8444fac7a05a31199adab1",
+  "prompts": {
+    "a91815acf57c3f1a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a19b0c-cd22-7dc2-8035-1f375bc96301",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "chengwen",
+      "messages": [],
+      "total_additions": 142,
+      "total_deletions": 56,
+      "accepted_lines": 893,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "packages/daemon/src/execution/interaction/internal/interaction-touch-press.ts": {
+          "additions": 2,
+          "accepted_lines": 2
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/session-runtime-command-ios-cleanup.test.ts": {
+          "accepted_lines": 174
+        },
+        "test/integration/provider-scenarios/cloud-webdriver-ios-text-entry.test.ts": {
+          "additions": 10,
+          "deletions": 4,
+          "accepted_lines": 10
+        },
+        "packages/contracts/src/daemon-command-surface.ts": {
+          "additions": 3,
+          "accepted_lines": 3
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/session-runtime-command-ios.fixtures.ts": {
+          "accepted_lines": 228
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/session-runtime-command-ios-assets.test.ts": {
+          "accepted_lines": 113
+        },
+        "test/integration/provider-scenarios/interaction-noop-guard.test.ts": {
+          "additions": 86,
+          "deletions": 41,
+          "accepted_lines": 45
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/session-runtime-command-ios-handle.test.ts": {
+          "accepted_lines": 183
+        },
+        "test/integration/provider-scenarios/settle-observation.test.ts": {
+          "additions": 40,
+          "deletions": 11,
+          "accepted_lines": 40
+        },
+        "packages/daemon/src/execution/interaction/internal/interaction-touch-fill.ts": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "packages/daemon/src/sessions/handlers/__tests__/session-runtime-command-ios-host.test.ts": {
+          "accepted_lines": 94
+        }
+      }
+    }
+  }
+}

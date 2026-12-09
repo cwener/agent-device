@@ -1,0 +1,44 @@
+resources/workflows/e2e/taco-cases.mjs
+  0a0734345cd34ac3 112-113,224-228
+test/integration/contracts/taco-device-cases.test.ts
+  0a0734345cd34ac3 54,108,118,161-176
+resources/workflows/e2e/README.md
+  0a0734345cd34ac3 151-153
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.10",
+  "base_commit_sha": "5e05ac25ba14729c1b9b15411ac01cb1bc92b55a",
+  "prompts": {
+    "0a0734345cd34ac3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a239a0-c18a-7910-ac85-01e653e2d075",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "dongdongzhang",
+      "messages": [],
+      "total_additions": 32,
+      "total_deletions": 6,
+      "accepted_lines": 30,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "test/integration/contracts/taco-device-cases.test.ts": {
+          "additions": 21,
+          "deletions": 4,
+          "accepted_lines": 20
+        },
+        "resources/workflows/e2e/taco-cases.mjs": {
+          "additions": 8,
+          "deletions": 1,
+          "accepted_lines": 7
+        },
+        "resources/workflows/e2e/README.md": {
+          "additions": 3,
+          "deletions": 1,
+          "accepted_lines": 3
+        }
+      }
+    }
+  }
+}
