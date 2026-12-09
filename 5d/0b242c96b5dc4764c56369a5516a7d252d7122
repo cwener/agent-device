@@ -1,0 +1,89 @@
+packages/platform-apple/src/core/__tests__/settings-iphone-radio.test.ts
+  121bc2b08c775473 1-174
+packages/platform-apple/src/core/app-settings.ts
+  121bc2b08c775473 13-19,85,87-101
+packages/platform-apple/src/core/physical-device-coredevice.ts
+  121bc2b08c775473 158-177,252,323
+website/docs/docs/commands.md
+  121bc2b08c775473 1813
+packages/platform-apple/src/system/runtime.ts
+  121bc2b08c775473 48,173-179
+packages/platform-apple/src/interactor.ts
+  121bc2b08c775473 287
+packages/platform-apple/src/system/runtime.test.ts
+  121bc2b08c775473 68,83-88,226,259
+packages/contracts/src/settings-catalog.ts
+  121bc2b08c775473 107,117
+packages/platform-apple/src/core/settings-iphone-radio.ts
+  121bc2b08c775473 1-215
+packages/platform-apple/src/core/__tests__/screenshot-status-bar-concurrency.test.ts
+  121bc2b08c775473 410-412
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.10",
+  "base_commit_sha": "5d0b242c96b5dc4764c56369a5516a7d252d7122",
+  "prompts": {
+    "121bc2b08c775473": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22b3f-0e22-7002-a635-467b24a467c0",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "chenbowen",
+      "messages": [],
+      "total_additions": 458,
+      "total_deletions": 34,
+      "accepted_lines": 458,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "packages/platform-apple/src/system/runtime.test.ts": {
+          "additions": 9,
+          "deletions": 19,
+          "accepted_lines": 9
+        },
+        "packages/platform-apple/src/core/app-settings.ts": {
+          "additions": 23,
+          "deletions": 2,
+          "accepted_lines": 23
+        },
+        "packages/platform-apple/src/core/__tests__/screenshot-status-bar-concurrency.test.ts": {
+          "additions": 3,
+          "deletions": 9,
+          "accepted_lines": 3
+        },
+        "website/docs/docs/commands.md": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "packages/platform-apple/src/core/physical-device-coredevice.ts": {
+          "additions": 22,
+          "accepted_lines": 22
+        },
+        "packages/platform-apple/src/core/__tests__/settings-iphone-radio.test.ts": {
+          "additions": 174,
+          "accepted_lines": 174
+        },
+        "packages/platform-apple/src/core/settings-iphone-radio.ts": {
+          "additions": 215,
+          "accepted_lines": 215
+        },
+        "packages/platform-apple/src/system/runtime.ts": {
+          "additions": 8,
+          "deletions": 1,
+          "accepted_lines": 8
+        },
+        "packages/contracts/src/settings-catalog.ts": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 2
+        },
+        "packages/platform-apple/src/interactor.ts": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        }
+      }
+    }
+  }
+}
